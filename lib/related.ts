@@ -47,6 +47,41 @@ for (const r of db.competitionResults)
 const pop = (id: string) =>
   (popularity.get(id) ?? 0) + (graph.nodes.get(id)?.photo ? 1 : 0)
 
+// 人気順の枠だけだと、上位の芸人ばかりがどのページにも並び、つながりの少ない芸人の
+// ページへはどこからもリンクが張られない（検索エンジンに見つけてもらえない）。
+// 枠の後ろ RING 件は「決まった並び（人気順）で自分の直後に来る人」にして、
+// 同じ同期・事務所・年の全員が、並びで前の RING 人のページからリンクされるようにする
+export const RING = 3
+const positions = new WeakMap<string[], Map<string, number>>()
+export const ringAfter = (order: string[], selfId: string, n = RING) => {
+  let pos = positions.get(order)
+  if (!pos) {
+    pos = new Map(order.map((id, i) => [id, i]))
+    positions.set(order, pos)
+  }
+  const i = pos.get(selfId)
+  if (i === undefined) return []
+  const out: string[] = []
+  for (let k = 1; k <= n && k < order.length; k++)
+    out.push(order[(i + k) % order.length])
+  return out
+}
+// ranked の先頭（shown - RING 件）に ring の顔ぶれを続け、残りはその後ろに並べる
+export const withRing = <T extends { id: string }>(
+  ranked: T[],
+  ring: string[],
+  shown = RECOMMEND_SHOWN
+): T[] => {
+  const inRing = new Set(ring)
+  const byId = new Map(ranked.map((x) => [x.id, x]))
+  const rest = ranked.filter((x) => !inRing.has(x.id))
+  return [
+    ...rest.slice(0, shown - ring.length),
+    ...ring.flatMap((id) => byId.get(id) ?? []),
+    ...rest.slice(shown - ring.length),
+  ]
+}
+
 const groupsOfPerson = Map.groupBy(db.memberships, (m) => m.person_id)
 const membersOfGroup = Map.groupBy(db.memberships, (m) => m.group_id)
 
@@ -144,6 +179,12 @@ const byAgency = Map.groupBy(
   entityNodes.filter((n) => n.agencyId),
   (n) => n.agencyId!
 )
+// ringAfter に渡す決まった並び（人気順・同点は id 順）
+const popOrder = (xs: GNode[]) =>
+  xs
+    .toSorted((a, b) => pop(b.id) - pop(a.id) || (a.id < b.id ? -1 : 1))
+    .map((n) => n.id)
+const agencyOrder = new Map([...byAgency].map(([id, xs]) => [id, popOrder(xs)]))
 
 // 同じ事務所で活動開始が近い順。年が分からなければ人気順
 const sameAgency = (nodeId: string): Recommendation[] => {
@@ -151,7 +192,7 @@ const sameAgency = (nodeId: string): Recommendation[] => {
   if (!n?.agencyId) return []
   const y = startYear(nodeId)
   const agency = agencyName(n.agencyId)
-  return (byAgency.get(n.agencyId) ?? [])
+  const ranked = (byAgency.get(n.agencyId) ?? [])
     .filter((m) => m.id !== nodeId)
     .map((m) => ({ m, y: startYear(m.id) }))
     .toSorted(
@@ -170,6 +211,7 @@ const sameAgency = (nodeId: string): Recommendation[] => {
           ? `同じ${agency}・同年${m.kind === "group" ? "結成" : "デビュー"}`
           : `同じ${agency}${my ? `・${my}年${m.kind === "group" ? "結成" : "デビュー"}` : ""}`,
     }))
+  return withRing(ranked, ringAfter(agencyOrder.get(n.agencyId) ?? [], nodeId))
 }
 
 // 同じ年に活動を始めた芸人・コンビ（事務所を問わず人気順）
@@ -177,13 +219,12 @@ const byYear = Map.groupBy(
   entityNodes.filter((n) => startYear(n.id)),
   (n) => `${n.kind}:${startYear(n.id)}`
 )
-const sameYear = (nodeId: string, y: number, peers?: string[]) =>
-  (
-    peers?.flatMap((id) => graph.nodes.get(id) ?? []) ??
-    (byYear.get(`${graph.nodes.get(nodeId)?.kind}:${y}`) ?? []).toSorted(
-      (a, b) => pop(b.id) - pop(a.id)
-    )
-  )
+const yearOrder = new Map([...byYear].map(([k, xs]) => [k, popOrder(xs)]))
+const sameYear = (nodeId: string, y: number, peers?: string[]) => {
+  const order =
+    peers ?? yearOrder.get(`${graph.nodes.get(nodeId)?.kind}:${y}`) ?? []
+  const ranked = order
+    .flatMap((id) => graph.nodes.get(id) ?? [])
     .filter((m) => m.id !== nodeId)
     .map((m) => ({
       id: m.id,
@@ -191,6 +232,8 @@ const sameYear = (nodeId: string, y: number, peers?: string[]) =>
       photo: m.photo,
       reason: `${y}年${m.kind === "group" ? "結成" : "デビュー"}${m.agencyId ? `・${agencyName(m.agencyId)}` : ""}`,
     }))
+  return withRing(ranked, ringAfter(order, nodeId))
+}
 
 // 同じ年に生まれた芸人（事務所を問わず人気順）。生年月日の分かる芸人のみ
 const birthYear = (nodeId: string) => {
@@ -203,9 +246,11 @@ const byBirthYear = Map.groupBy(
   entityNodes.filter((n) => birthYear(n.id)),
   (n) => birthYear(n.id)!
 )
-for (const xs of byBirthYear.values()) xs.sort((a, b) => pop(b.id) - pop(a.id))
-const sameAge = (nodeId: string, y: number): Recommendation[] =>
-  (byBirthYear.get(y) ?? [])
+for (const xs of byBirthYear.values())
+  xs.sort((a, b) => pop(b.id) - pop(a.id) || (a.id < b.id ? -1 : 1))
+const sameAge = (nodeId: string, y: number): Recommendation[] => {
+  const xs = byBirthYear.get(y) ?? []
+  const ranked = xs
     .filter((m) => m.id !== nodeId)
     .map((m) => ({
       id: m.id,
@@ -213,6 +258,14 @@ const sameAge = (nodeId: string, y: number): Recommendation[] =>
       photo: m.photo,
       reason: `${y}年生まれ${m.agencyId ? `・${agencyName(m.agencyId)}` : ""}`,
     }))
+  return withRing(
+    ranked,
+    ringAfter(
+      xs.map((m) => m.id),
+      nodeId
+    )
+  )
+}
 
 // 同じライブに出る芸人。芸人は所属コンビとしての出演も含める
 const liveCostars = (nodeId: string): Recommendation[] => {

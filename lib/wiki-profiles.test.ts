@@ -223,3 +223,64 @@ test("既にある師弟関係は重複させない", () => {
   )
   expect(db.relationships).toHaveLength(1)
 })
+
+test("メンバー欄の名前を取り出し、過去のメンバー以降は除く", () => {
+  const box = `{{Infobox お笑いトリオ
+| メンバー = [[水田信二]]<br/>'''テツ'''<br />[[高橋健一 (お笑い芸人)|高橋健一]]<br />過去のメンバー<br />[[元メンバー]]
+}}`
+  expect(extractProfile(box, "X", true).members).toEqual([
+    "水田信二",
+    "テツ",
+    "高橋健一 (お笑い芸人)",
+  ])
+})
+
+test("メンバーのいないグループにメンバー欄から所属を張る", () => {
+  const db = mergeWikiProfiles(
+    {
+      ...base,
+      people: [
+        person("k", "キングコング 梶原雄太"),
+        person("t", "高橋健一", { agency_id: "x" }),
+        person("short1", "永井", { agency_id: "y" }),
+        person("short2", "きむ", { agency_id: "x" }),
+        person("busy", "今野浩喜"),
+      ],
+      groups: [
+        { ...group("kk", "キングコング"), agency_id: "x" },
+        group("other", "別のコンビ"),
+      ],
+      memberships: [
+        {
+          person_id: "busy",
+          group_id: "other",
+          role: null,
+          start_date: null,
+          end_date: null,
+          status: "current",
+        },
+      ],
+    },
+    {
+      fetched_at: "2026-12-01",
+      nodes: {
+        "g:kk": {
+          title: "キングコング (お笑いコンビ)",
+          members: [
+            "梶原雄太",
+            "高橋健一 (お笑い芸人)",
+            "永井",
+            "きむ",
+            "今野浩喜",
+          ],
+        },
+      },
+    }
+  )
+  expect(
+    db.memberships.filter((m) => m.group_id === "kk").map((m) => m.person_id)
+  ).toEqual(["k", "t", "short2"])
+  expect(db.sources.map((s) => s.id)).toContain(
+    "wikipedia:キングコング (お笑いコンビ)"
+  )
+})
