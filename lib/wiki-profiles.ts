@@ -14,6 +14,10 @@ export type WikiProfile = {
   masters?: string[]
   formation_date?: string
   dissolution_date?: string
+  // コンビ・グループのメンバー欄。リンクがあれば記事名、なければ書かれた名前
+  members?: string[]
+  // 芸人のコンビ名欄にリンクされた記事名。期間が閉じているもの・解散したものは former
+  groups?: { title: string; former?: true }[]
 }
 export type WikiProfileDump = {
   fetched_at: string
@@ -82,6 +86,42 @@ export const parseDate = (value: string | undefined, nth = 0) => {
   return [y, m && pad(m), d && pad(d)].filter(Boolean).join("-")
 }
 
+// メンバー欄（「[[近藤春菜]]<br />[[箕輪はるか]]」「テツ<br />トモ」）→ 記事名・名前の並び。
+// テンプレート・太字は除く
+export const memberNames = (value: string | undefined) =>
+  (value ?? "")
+    .replace(/\{\{[^{}]*\}\}/g, "")
+    .split(/<br\s*\/?>|\n|、/i)
+    .map((s) =>
+      s
+        .replace(/^\s*[*・]\s*/, "")
+        .replace(/\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]/g, "$1")
+        .replace(/'''?/g, "")
+        .trim()
+    )
+    .filter((s) => s && s.length <= 30 && !/[=<>{}[\]]/.test(s))
+    // 「過去のメンバー」の見出しより後は元メンバー
+    .reduce<{ names: string[]; done: boolean }>(
+      (acc, s) =>
+        acc.done || /^(過去|旧|元)の?メンバー/.test(s)
+          ? { ...acc, done: true }
+          : { ...acc, names: [...acc.names, s] },
+      { names: [], done: false }
+    ).names
+
+// 芸人のコンビ名欄（「[[和牛 (お笑いコンビ)|和牛]]（2006年 - 2024年）」）→ リンク先記事名
+export const groupLinks = (value: string | undefined) =>
+  (value ?? "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .split(/<br\s*\/?>|\n/i)
+    .flatMap((seg) => {
+      const [title] = linkTargets(seg)
+      if (!title) return []
+      const former =
+        /\d{4}年?\s*[-–—〜~]\s*\d{4}|解散|解消|旧|元/.test(seg) || undefined
+      return [{ title, ...(former && { former }) }]
+    })
+
 // 師匠欄のリンク先記事名。リンクのない名前は誤対応を避けるため使わない
 export const linkTargets = (value: string | undefined) =>
   [...(value ?? "").matchAll(/\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]/g)]
@@ -107,12 +147,14 @@ export const extractProfile = (
   if (isGroup) {
     set("formation_date", parseDate(f.get("結成年") ?? f.get("結成")))
     set("dissolution_date", parseDate(f.get("解散年") ?? f.get("解散")))
+    set("members", memberNames(f.get("メンバー")))
   } else {
     set("birth_date", parseDate(f.get("生年月日")))
     // 死亡年月日テンプレートは生年月日・没年月日の順に6つ並ぶ
     const death = f.get("没年月日")
     set("death_date", parseDate(death, /\{\{/.test(death ?? "") ? 1 : 0))
     set("masters", linkTargets(f.get("師匠")))
+    set("groups", groupLinks(f.get("コンビ名") ?? f.get("グループ名")))
   }
   if (!isGroup) {
     set("school", origin.school)
@@ -128,6 +170,32 @@ const bare = (title: string) =>
     .replace(/\s*[(（][^)）]*[)）]\s*$/, "")
     .replace(/[\s\u3000]/g, "")
     .normalize("NFKC")
+
+const SHORT_NAME = 3
+// メンバー欄の名前 → 人物 id。次の順で探し、候補が1人に絞れたときだけ返す
+// - その記事を出典にした人
+// - 同名の人。吉本の公式プロフィールの「キングコング 梶原雄太」のようにコンビ名を
+//   前に付けた名前も同名とみなす
+// 同名が複数いれば同じ事務所の人に絞る。別のコンビに今いる人は同名の別人とみなす
+export const memberOf = (
+  g: Group,
+  name: string,
+  people: Person[],
+  byTitle: Map<string, string>,
+  inOtherGroup: Set<string>
+) => {
+  if (byTitle.has(name)) return byTitle.get(name)!
+  const want = bare(name)
+  const prefix = bare(g.name)
+  if (!want || want === prefix) return null
+  const xs = people.filter((e) => {
+    const n = bare(e.name)
+    return (n === want && !inOtherGroup.has(e.id)) || n === prefix + want
+  })
+  if (xs.length === 1) return xs[0].id
+  const same = xs.filter((e) => g.agency_id && e.agency_id === g.agency_id)
+  return same.length === 1 ? same[0].id : null
+}
 
 // 公式プロフィール等で埋まっていない項目だけを補い、師匠欄から師弟関係を足す
 export const mergeWikiProfiles = (base: Db, dump: WikiProfileDump): Db => {
@@ -225,6 +293,88 @@ export const mergeWikiProfiles = (base: Db, dump: WikiProfileDump): Db => {
     }
   }
 
+  // メンバー欄からコンビ・グループの所属を張る。メンバーが1人も登録されていない
+  // グループだけに足す（公式プロフィール由来の所属を優先する）
+  const memberships = [...base.memberships]
+  const hasMembers = new Set(base.memberships.map((m) => m.group_id))
+  const agencyOf = new Map(people.map((e) => [e.id, e.agency_id]))
+  const inOtherGroup = new Set(
+    base.memberships
+      .filter((m) => m.status === "current")
+      .map((m) => m.person_id)
+  )
+  for (const g of groups) {
+    const p = dump.nodes[`g:${g.id}`]
+    if (!p?.members?.length || hasMembers.has(g.id)) continue
+    const linked = new Set<string>()
+    // 「永井」「きむ」のような短い名前は同名の別人が多いので、グループか
+    // 長い名前で見つかった他のメンバーと同じ事務所の人に限る
+    const short = (name: string) => bare(name).length <= SHORT_NAME
+    const found = p.members
+      .filter((n) => !short(n))
+      .map((n) => memberOf(g, n, people, byTitle, inOtherGroup))
+    const agencies = new Set(
+      [g.agency_id, ...found.map((id) => id && agencyOf.get(id))].filter(
+        Boolean
+      )
+    )
+    const shortFound = p.members.filter(short).map((n) => {
+      const id = memberOf(g, n, people, byTitle, inOtherGroup)
+      return id && agencies.has(agencyOf.get(id) ?? null) ? id : null
+    })
+    for (const person of [...found, ...shortFound]) {
+      if (!person || linked.has(person)) continue
+      linked.add(person)
+      memberships.push({
+        person_id: person,
+        group_id: g.id,
+        role: null,
+        start_date: null,
+        end_date: null,
+        status: "current",
+      })
+    }
+    if (linked.size) used(p)
+  }
+  // 芸人のコンビ名欄から所属を張る。グループはその記事を出典にしたものを優先し、
+  // なければ同名が1組だけ（同じ事務所に絞って1組）のとき。名前だけで見つけた
+  // グループにメンバーが既にいれば、同名の別グループの可能性があるので張らない
+  const groupByTitle = new Map<string, string>()
+  for (const [id, p] of Object.entries(dump.nodes))
+    if (p && id.startsWith("g:")) groupByTitle.set(p.title, id.slice(2))
+  const groupsByName = Map.groupBy(groups, (e) => bare(e.name))
+  const groupById = new Map(groups.map((g) => [g.id, g]))
+  const pairs2 = new Set(memberships.map((m) => `${m.person_id}:${m.group_id}`))
+  const membered = new Set(memberships.map((m) => m.group_id))
+  for (const e of people) {
+    const p = dump.nodes[`p:${e.id}`]
+    for (const { title, former } of p?.groups ?? []) {
+      let gid = groupByTitle.get(title)
+      if (!gid) {
+        const xs = groupsByName.get(bare(title)) ?? []
+        const same = xs.filter(
+          (g) => e.agency_id && g.agency_id === e.agency_id
+        )
+        const g = xs.length === 1 ? xs[0] : same.length === 1 ? same[0] : null
+        if (!g || membered.has(g.id)) continue
+        gid = g.id
+      }
+      // ピン芸人の記事で「コンビ名 = [[自分]]」と書かれているもの
+      if (bare(groupById.get(gid)?.name ?? "") === bare(e.name)) continue
+      if (pairs2.has(`${e.id}:${gid}`)) continue
+      pairs2.add(`${e.id}:${gid}`)
+      memberships.push({
+        person_id: e.id,
+        group_id: gid,
+        role: null,
+        start_date: null,
+        end_date: null,
+        status: former ? "former" : "current",
+      })
+      used(p!)
+    }
+  }
+
   const known = new Set(base.sources.map((s) => s.id))
   const sources: Source[] = [...titles]
     .filter((t) => !known.has(sourceId(t)))
@@ -240,6 +390,7 @@ export const mergeWikiProfiles = (base: Db, dump: WikiProfileDump): Db => {
     ...base,
     people,
     groups,
+    memberships,
     relationships,
     sources: [...base.sources, ...sources],
   }
