@@ -17,7 +17,13 @@ import {
   raceId,
   raceSlugs,
 } from "@/lib/graph"
-import { faqOf, recommendations, timelineOf } from "@/lib/related"
+import {
+  faqOf,
+  recommendations,
+  ringAfter,
+  timelineOf,
+  withRing,
+} from "@/lib/related"
 import {
   groupById,
   groupsOfPerson,
@@ -65,9 +71,16 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
             t.term === self.training_school_term
         )
       : undefined
-  const termPeers = (nscTerm?.members ?? []).filter(
-    (m) => `p:${m.id}` !== nodeId
-  )
+  // 人気順の上位に、期の並びで自分の直後に来る同期を足す（全員に同期からのリンクが付く）
+  const termPeers = withRing(
+    (nscTerm?.members ?? [])
+      .filter((m) => `p:${m.id}` !== nodeId)
+      .map((m) => ({ ...m, id: `p:${m.id}`, personId: m.id })),
+    ringAfter(
+      (nscTerm?.members ?? []).map((m) => `p:${m.id}`),
+      nodeId
+    )
+  ).map(({ personId, ...m }) => ({ ...m, id: personId }))
   const crumbs: [string, string][] = [
     ["トップ", "/"],
     ...(race

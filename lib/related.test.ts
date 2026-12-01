@@ -1,6 +1,12 @@
 import { expect, test } from "vitest"
 import { db, nodeInfo } from "@/lib/db"
-import { faqOf, recommendations, timelineOf } from "@/lib/related"
+import {
+  faqOf,
+  recommendations,
+  ringAfter,
+  timelineOf,
+  withRing,
+} from "@/lib/related"
 
 const personId = (name: string) =>
   `p:${db.people.find((p) => p.name === name)!.id}`
@@ -64,4 +70,22 @@ test("同い年のおすすめは同じ生まれ年の芸人だけで、他の�
     ...r.age,
   ].map((x) => x.id)
   expect(new Set(all).size).toBe(all.length)
+})
+
+test("ringAfter は並びで自分の直後の人を末尾から先頭へ循環して返す", () => {
+  expect(ringAfter(["a", "b", "c", "d"], "c", 3)).toEqual(["d", "a", "b"])
+  expect(ringAfter(["a", "b"], "a", 3)).toEqual(["b"])
+  expect(ringAfter(["a", "b"], "x", 3)).toEqual([])
+})
+
+test("withRing は人気順の上位に ring の顔ぶれを続ける", () => {
+  const xs = ["a", "b", "c", "d", "e", "f"].map((id) => ({ id }))
+  expect(withRing(xs, ["f", "b"], 4).map((x) => x.id)).toEqual([
+    "a",
+    "c",
+    "f",
+    "b",
+    "d",
+    "e",
+  ])
 })
