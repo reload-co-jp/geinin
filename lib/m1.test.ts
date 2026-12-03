@@ -3,6 +3,7 @@ import {
   mergeM1Formation,
   mergeM1Prelims,
   prelimPeers,
+  resolver,
   stageRank,
   type M1Prelim,
 } from "@/lib/m1"
@@ -105,4 +106,15 @@ test("予選の進出を成績に加え、同じ日・会場の組を引ける",
     ["2回戦", ["g:b"]],
   ])
   expect(stageRank("3回戦")).toBeGreaterThan(stageRank("2回戦"))
+})
+
+test("コンビとメンバーが同じ出典 URL を持つときはコンビを引く", () => {
+  const person = {
+    id: "a-1",
+    name: "メンバー",
+    reading: "めんばー",
+    source_ids: ["s-a"],
+  } as unknown as Db["people"][number]
+  const find = resolver({ ...base, people: [person] })
+  expect(find(URL_A, "エー")?.id).toBe("a")
 })

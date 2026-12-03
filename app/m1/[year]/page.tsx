@@ -91,11 +91,16 @@ const Page = async ({ params }: Props) => {
         ))}
         が出場しました。
         {finals.length > 0 &&
-          `決勝には${finals.length}組が進出し、${finals[0].rank === 1 ? `${finals[0].name}が優勝` : `${finals.map((f) => f.name).join("・")}が出場`}しました。`}
+          (finals[0].rank === 1
+            ? `決勝には${finals.length}組が進出し、${finals[0].name}が優勝しました。`
+            : // 順位が未登録＝決勝の前（進出者の発表時点）
+              `決勝には${finals.map((f) => f.name).join("・")}の${finals.length}組が進出しました。`)}
       </p>
       {finals.length > 0 && (
         <section>
-          <h2 className="pf-section">決勝の結果</h2>
+          <h2 className="pf-section">
+            {finals.some((f) => f.rank) ? "決勝の結果" : "決勝進出"}
+          </h2>
           <ol style={{ fontSize: ".85rem", paddingLeft: "1.5rem" }}>
             {finals.map((f) => (
               <li key={f.nodeId}>
@@ -115,7 +120,7 @@ const Page = async ({ params }: Props) => {
         <Heat
           key={s}
           title={`${s}進出`}
-          // 決勝進出組は上の決勝の結果に出ているので後ろに回す
+          // 決勝進出組は上の決勝の欄に出ているので後ろに回す
           entrants={es.toSorted(
             (a, b) =>
               Number(finalists.has(a.nodeId ?? "")) -

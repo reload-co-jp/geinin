@@ -48,11 +48,7 @@ test("情報の少ないページだけを isThin とする", () => {
 
 test("芸人・コンビとのつながりがあるページは isThin でも noindex にしない", () => {
   // 検索流入のある isThin ページ（Search Console 2026年11月）
-  for (const id of [
-    "p:maseki-m1-30074-1",
-    "g:kdash-m1-42763",
-    "g:yoshimoto-m1-41816",
-  ]) {
+  for (const id of ["p:maseki-m1-30074-1", "g:yoshimoto-m1-41816"]) {
     expect(isThin(id)).toBe(true)
     expect(isNoindex(id)).toBe(false)
   }

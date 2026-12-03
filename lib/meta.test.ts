@@ -32,7 +32,9 @@ test("芸人の title はコンビ名と、登録されている項目だけを�
   )
   // 生年月日・養成所の無い芸人は「年齢」「同期」を title に入れない
   const thin = personMeta("maseki-m1-30074-1")!
-  expect(thin.title).toBe("水質（南京町宮殿）のプロフィール｜相方・所属事務所")
+  expect(thin.title).toBe(
+    "水質（南京町宮殿）のプロフィール｜相方・M-1戦績・所属事務所"
+  )
   expect(thin.description).not.toContain("師弟")
 })
 

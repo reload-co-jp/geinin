@@ -46,7 +46,8 @@ const key = (s: string) => s.normalize("NFKC").replace(/[\s・]/g, "")
 export const resolver = (db: Db) => {
   const byUrl = new Map<string, Person | Group>()
   const urlOf = new Map(db.sources.map((s) => [s.id, s.source_url]))
-  for (const e of [...db.groups, ...db.people])
+  // M-1 は2人以上の組で出場するので、コンビとメンバーが同じ出典 URL を持つときはコンビを採る（後に入れた方が残る）
+  for (const e of [...db.people, ...db.groups])
     for (const sid of e.source_ids) {
       const u = urlOf.get(sid)
       if (u) byUrl.set(u, e)
