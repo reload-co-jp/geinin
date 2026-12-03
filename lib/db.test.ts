@@ -8,6 +8,7 @@ import {
   isThin,
   nodeInfo,
   programIds,
+  raceStagesOf,
 } from "@/lib/db"
 import { relationSummary } from "@/lib/node-info"
 
@@ -80,3 +81,24 @@ test("事務所ページには isThin でない芸人・コンビだけを載せ
   expect(people.every((p) => !isThin(`p:${p.id}`))).toBe(true)
   expect(agencyIndexable("yoshimoto")).toBe(true)
 }, 60_000)
+
+test("開催ページには決勝に届かなかった準決勝進出組を載せる", () => {
+  const stages = raceStagesOf("M-1グランプリ", 2025)
+  const semi = stages.find((s) => s.stage === "準決勝")!
+  expect(semi.entrants.length).toBeGreaterThan(10)
+  const finalists = db.competitionResults
+    .filter(
+      (r) =>
+        r.competition_name === "M-1グランプリ" &&
+        r.year === 2025 &&
+        r.stage === "決勝"
+    )
+    .map((r) => r.entrant_id)
+  expect(semi.entrants.some((e) => finalists.includes(e.id))).toBe(false)
+  // 先の段階から並ぶ
+  expect(stages.map((s) => s.stage)).toEqual(
+    ["敗者復活戦", "準決勝", "準々決勝"].filter((x) =>
+      stages.some((s) => s.stage === x)
+    )
+  )
+})

@@ -9,7 +9,9 @@ import { Photo } from "@/components/photo"
 import { years } from "@/app/doki/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
-import { agencyName, nodeInfo, raceIds, sameName } from "@/lib/db"
+import { prelimYears } from "@/app/m1/shared"
+import { agencyName, nodeInfo, raceIds, raceStagesOf, sameName } from "@/lib/db"
+import { M1, prelimHref } from "@/lib/m1"
 import {
   graphHref,
   nodeHref,
@@ -50,6 +52,12 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         })
         .sort((a, b) => a - b)
     : []
+  // 決勝に届かなかった組（準決勝・敗者復活戦など）と、M-1 は予選ページへの導線
+  const raceStages = race ? raceStagesOf(race.competition, race.year) : []
+  const prelimPage =
+    race?.competition === M1 && prelimYears.includes(race.year)
+      ? `/m1/${race.year}/`
+      : null
   const prevYear = race && raceYears.findLast((y) => y < race.year)
   const nextYear = race && raceYears.find((y) => y > race.year)
   // 一覧・同期ページへの導線は芸人・グループのみ
@@ -178,7 +186,17 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
               </Link>
             )}
           </span>
-          <Link href={`/races/${raceSlugs[race.competition]}/`}>歴代決勝</Link>
+          <span>
+            <Link href={`/races/${raceSlugs[race.competition]}/`}>
+              歴代決勝
+            </Link>
+            {prelimPage && (
+              <>
+                {" ・ "}
+                <Link href={prelimPage}>予選の結果</Link>
+              </>
+            )}
+          </span>
           <span>
             {nextYear && (
               <Link href={nodeHref(raceId(race.competition, nextYear))}>
@@ -243,6 +261,48 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         info={info}
         toc
         extra={[
+          ...raceStages.map(({ stage, entrants }) => ({
+            title: `${info.name.replace(/ 決勝$/, "")} ${stage}進出`,
+            body: (
+              <>
+                {/* 組の多い段階（準々決勝など）は写真を付けず名前だけ並べる */}
+                {entrants.length <= 40 ? (
+                  <ul className="pf-cast">
+                    {entrants.map((e) => (
+                      <li key={e.id}>
+                        <Photo src={e.photo} size={48} />
+                        <span className="pf-cast-body">
+                          <Link
+                            href={nodeHrefLib(e.id)}
+                            style={{ fontWeight: "bold" }}
+                          >
+                            {e.name}
+                          </Link>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p style={{ fontSize: ".85rem", lineHeight: 1.9 }}>
+                    {entrants.map((e, i) => (
+                      <span key={e.id}>
+                        {i > 0 && " ／ "}
+                        <Link href={nodeHrefLib(e.id)}>{e.name}</Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
+                {race && prelimHref(race.year, stage) && (
+                  <p className="pf-small">
+                    <Link href={prelimHref(race.year, stage)!}>
+                      {stage}の出場コンビをすべて見る →
+                    </Link>
+                  </p>
+                )}
+              </>
+            ),
+            position: "bottom" as const,
+          })),
           ...(personGroups.length > 0
             ? [
                 {

@@ -10,6 +10,9 @@ import { entrantsOf, prelimYears, stagesOf } from "../shared"
 
 type Props = { params: Promise<{ year: string }> }
 
+// 年ページにまとめて並べる回戦の組数の上限（1回戦・2回戦は回戦ページに任せる）
+const HEAT_MAX = 400
+
 // その年の決勝の順位。決勝ページへのリンクと、予選から決勝までの流れを1ページで見せる
 const finalsOf = (year: number) =>
   db.competitionResults
@@ -43,7 +46,13 @@ const Page = async ({ params }: Props) => {
   if (!prelimYears.includes(y)) notFound()
   const stages = stagesOf(y)
   const finals = finalsOf(y)
-  const semi = stages.includes("準決勝") ? entrantsOf(y, "準決勝") : []
+  // 先の回戦から、出場組の少ない回戦（準決勝・準々決勝、開催中なら最新の回戦）を並べて各コンビへリンクする
+  const finalists = new Set(finals.map((f) => f.nodeId))
+  const heats = stages
+    .toReversed()
+    .map((s) => ({ s, es: entrantsOf(y, s) }))
+    .filter(({ es }) => es.length <= HEAT_MAX)
+    .slice(0, 2)
   const counts = stages.map((s) => [s, entrantsOf(y, s).length] as const)
   return (
     <div
@@ -102,7 +111,29 @@ const Page = async ({ params }: Props) => {
           </p>
         </section>
       )}
-      {semi.length > 0 && <Heat title="準決勝進出" entrants={semi} />}
+      {heats.map(({ s, es }) => (
+        <Heat
+          key={s}
+          title={`${s}進出`}
+          // 決勝進出組は上の決勝の結果に出ているので後ろに回す
+          entrants={es.toSorted(
+            (a, b) =>
+              Number(finalists.has(a.nodeId ?? "")) -
+              Number(finalists.has(b.nodeId ?? ""))
+          )}
+        />
+      ))}
+      {heats.length > 0 && (
+        <p style={{ fontSize: ".85rem" }}>
+          {heats.map(({ s }, i) => (
+            <span key={s}>
+              {i > 0 && "・"}
+              <Link href={`/m1/${y}/${STAGE_SLUGS[s]}/`}>{s}の日程・会場</Link>
+            </span>
+          ))}
+          {" →"}
+        </p>
+      )}
       <InArticleAd />
       {prelimYears.length > 1 && (
         <p style={{ fontSize: ".85rem" }}>
