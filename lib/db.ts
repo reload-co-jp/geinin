@@ -262,6 +262,34 @@ const raceInfo = (nodeId: string): NodeInfo | null => {
   }
 }
 
+// 開催の決勝以外の段階（準々決勝・準決勝・敗者復活戦）に進んだ組。決勝進出組は除き、先の段階から並べる。
+// 開催ページから決勝に届かなかった芸人へもリンクを張るため
+const RACE_STAGES = ["敗者復活戦", "準決勝", "準々決勝"]
+export const raceStagesOf = (competition: string, year: number) => {
+  const rs = db.competitionResults.filter(
+    (r) => r.competition_name === competition && r.year === year
+  )
+  const finalists = new Set(
+    rs.filter((r) => r.stage === "決勝").map((r) => r.entrant_id)
+  )
+  return RACE_STAGES.flatMap((stage) => {
+    const entrants = [
+      ...new Set(
+        rs
+          .filter((r) => r.stage === stage && !finalists.has(r.entrant_id))
+          .map((r) => r.entrant_id)
+      ),
+    ]
+      .filter((id) => graph.nodes.has(id))
+      .map((id) => ({
+        id,
+        name: graph.nodes.get(id)!.label,
+        photo: graph.nodes.get(id)!.photo,
+      }))
+    return entrants.length ? [{ stage, entrants }] : []
+  })
+}
+
 // 開催ノードのID一覧（詳細JSONに含めるため）
 export const raceIds = [
   ...new Set(
