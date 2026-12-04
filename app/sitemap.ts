@@ -69,6 +69,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
       // 日程別のページ（/m1/{年}/{回戦}/{日付}/）は noindex なので載せない
       ...stagesOf(y).map((s) => `/m1/${y}/${STAGE_SLUGS[s]}/`),
     ]),
+    "/tokushu/m1-2026/",
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),
   ].map((path) => ({ url: base + path }))

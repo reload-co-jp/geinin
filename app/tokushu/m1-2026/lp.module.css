@@ -1,0 +1,443 @@
+/* M-1 特集 LP。色・書体はサイト共通の変数（app/reset.css）を使う */
+
+.lp {
+  gap: 2.5rem;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 15%, #ffd54a55 0, transparent 40%),
+    linear-gradient(135deg, #1b1b1b 0%, #3a0a10 55%, var(--accent) 140%);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.hero a {
+  color: inherit;
+}
+
+.kicker {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--pop);
+}
+
+.heroTitle {
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  line-height: 1.2;
+}
+
+.heroSub {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: clamp(1.05rem, 3.2vw, 1.5rem);
+  color: var(--pop);
+}
+
+.heroLead {
+  max-width: 44em;
+  font-size: 0.95rem;
+  color: #ffffffdd;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 0.5rem;
+}
+
+.facts > div {
+  padding: 0.6rem 0.8rem;
+  background: #ffffff14;
+  border: 1px solid #ffffff2e;
+  border-radius: var(--radius);
+}
+
+.facts dt {
+  font-size: 0.75rem;
+  color: #ffffffb3;
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 800;
+}
+
+.facts :global(.num) {
+  font-size: 1.8rem;
+  margin-right: 0.15rem;
+  color: var(--pop);
+}
+
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.hero .toc :global(.chip) {
+  color: var(--ink);
+}
+
+.section {
+  display: grid;
+  gap: 1rem;
+  scroll-margin-top: 1rem;
+}
+
+.h2 {
+  font-size: clamp(1.3rem, 4vw, 1.75rem);
+  padding-left: 0.75rem;
+  border-left: 6px solid var(--accent);
+}
+
+.h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.h4 {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+
+/* ---- 優勝確率の横棒 ---- */
+
+.bars {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0;
+  list-style: none;
+}
+
+.barRow {
+  display: grid;
+  grid-template-columns: 1.5rem 9.5rem 1fr 3.8rem;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2rem;
+  font-size: 0.9rem;
+}
+
+.barRank {
+  font-family: var(--display);
+  text-align: center;
+  color: var(--muted);
+}
+
+.barName {
+  font-weight: 800;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.barTrack {
+  height: 1.1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  min-width: 4px;
+  background: var(--blue);
+  border-radius: 0 4px 4px 0;
+}
+
+.bar[data-top] {
+  background: var(--accent);
+}
+
+.bar[data-muted] {
+  background: var(--line);
+}
+
+.barValue {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  text-align: right;
+}
+
+.callouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+/* ---- 表 ---- */
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  background: var(--surface);
+}
+
+.table caption {
+  text-align: left;
+  padding-bottom: 0.4rem;
+}
+
+.table th,
+.table td {
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table tbody th {
+  background: var(--surface);
+}
+
+.table thead th {
+  font-size: 0.75rem;
+  color: var(--muted);
+  background: var(--surface-2);
+}
+
+.numCell {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  text-align: right !important;
+}
+
+/* ---- 各組のカード ---- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr));
+  gap: 1rem;
+}
+
+.finalist {
+  display: grid;
+  gap: 0.8rem;
+  align-content: start;
+  scroll-margin-top: 1rem;
+}
+
+.finalistHead {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.finalistName {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.35rem;
+}
+
+.catch {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.meta {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.prob {
+  display: grid;
+  justify-items: end;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.prob :global(.num) {
+  font-size: 1.6rem;
+  color: var(--accent-text);
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2px;
+  padding: 0;
+  list-style: none;
+}
+
+.cell {
+  display: grid;
+  justify-items: center;
+  padding: 0.15rem 0;
+  font-size: 0.7rem;
+  background: var(--surface-2);
+  border-radius: 2px;
+}
+
+.cellYear {
+  font-size: 0.6rem;
+  color: var(--muted);
+}
+
+.cellValue {
+  font-weight: 800;
+  min-height: 1.2rem;
+}
+
+.cell[data-stage="決勝"] {
+  background: var(--accent);
+  color: #fff;
+}
+
+.cell[data-stage="決勝"] .cellYear {
+  color: #ffffffcc;
+}
+
+.cell[data-stage="準決勝"] {
+  background: var(--pop);
+  color: var(--ink);
+}
+
+.cell[data-stage="準決勝"] .cellYear {
+  color: var(--ink);
+}
+
+.cell[data-stage="none"] {
+  background: transparent;
+  border: 1px dashed var(--line);
+  color: var(--muted);
+}
+
+.finalistBody {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 0.8rem;
+}
+
+.awards {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+}
+
+.awardYear {
+  display: inline-block;
+  width: 2.7rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.factors {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.75rem;
+}
+
+.factors li {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr 2rem;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.factorTrack {
+  height: 0.5rem;
+  background: var(--surface-2);
+  border-radius: 2px;
+}
+
+.factorBar {
+  display: block;
+  height: 100%;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.factorValue {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.take {
+  font-size: 0.875rem;
+  padding: 0.6rem 0.8rem;
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+}
+
+.take strong {
+  color: var(--accent-text);
+  margin-right: 0.3rem;
+}
+
+/* ---- 歴代 ---- */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 0.75rem;
+}
+
+.tile {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.tileLabel {
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.tileNum {
+  font-size: 2.2rem;
+  color: var(--accent-text);
+}
+
+.points {
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.sources {
+  padding-left: 1.25rem;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 1.5rem 1rem;
+  }
+  .barRow {
+    grid-template-columns: 1.2rem 7rem 1fr 3.4rem;
+    font-size: 0.8rem;
+  }
+  .finalistHead {
+    grid-template-columns: auto 1fr;
+  }
+  .prob {
+    grid-column: 1 / -1;
+    justify-items: start;
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+  .factors li {
+    grid-template-columns: 7.5rem 1fr 2rem;
+  }
+}

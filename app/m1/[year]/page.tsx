@@ -114,6 +114,13 @@ const Page = async ({ params }: Props) => {
               M-1グランプリ{y} 決勝の詳細 →
             </Link>
           </p>
+          {y === 2026 && (
+            <p style={{ fontSize: ".85rem" }}>
+              <Link href="/tokushu/m1-2026/">
+                特集: 決勝9組の戦績と優勝確率の考察 →
+              </Link>
+            </p>
+          )}
         </section>
       )}
       {heats.map(({ s, es }) => (
