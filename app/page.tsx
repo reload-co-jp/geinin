@@ -14,6 +14,7 @@ import {
 } from "@/lib/graph"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
+import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 
 // トップの特集はすべて登録データから組み立てる。該当データがなければ節ごと出さない
 
@@ -383,6 +384,8 @@ const Page: FC = () => (
       </div>
       {hero.length > 0 && <HeroGraph />}
     </section>
+
+    <M1TokushuBanner />
 
     {picks.length > 0 && (
       <section className="sec">
