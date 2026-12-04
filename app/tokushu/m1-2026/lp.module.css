@@ -224,6 +224,10 @@
   gap: 1rem;
 }
 
+.cardAd {
+  grid-column: 1 / -1;
+}
+
 .finalist {
   display: grid;
   gap: 0.8rem;

@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { Fragment } from "react"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -114,6 +115,9 @@ const FAQ: [string, string][] = [
     `優勝賞金は1000万円。決勝の司会は今田耕司・上戸彩、敗者復活戦の司会は陣内智則・渋谷凪咲です。`,
   ],
 ]
+
+// 各組のカードのうち、この添字の組の前に記事内広告を入れる（4組目の後）
+const CARD_AD_AFTER = 4
 
 const CELL: Record<string, string> = {
   決勝: "決",
@@ -345,6 +349,8 @@ const Page = () => (
       </div>
     </section>
 
+    <InArticleAd />
+
     <section id="compare" className={s.section}>
       <h2 className={s.h2}>
         決勝進出者9組の基本データ（事務所・結成年・ラストイヤー）
@@ -401,85 +407,89 @@ const Page = () => (
         年表はM-1での各年の最高到達。数字は決勝の順位、「準」は準決勝、「準々」は準々決勝、「3」「2」「1」は予選の回戦、「–」は記録なし（不参加を含む）。
       </p>
       <div className={s.cards}>
-        {finalists.map((f) => {
+        {finalists.map((f, i) => {
           const e = estimateOf.get(f.nodeId)!
           const photo = groupById.get(f.nodeId.slice(2))?.photo_url
           return (
-            <section
-              key={f.nodeId}
-              id={f.nodeId.slice(2)}
-              className={`card ${s.finalist}`}
-            >
-              <div className={s.finalistHead}>
-                <Photo src={photo} size={72} />
-                <div>
-                  <h3 className={s.finalistName}>
-                    <Link href={nodeHref(f.nodeId)}>{f.name}</Link>
-                  </h3>
-                  <p className={s.catch}>{f.catchCopy}</p>
-                  <p className={s.meta}>
-                    <span className="sticker" data-tone="plain">
-                      {f.count === "初" ? "初決勝" : f.count}
-                    </span>{" "}
-                    {f.lastYear && (
-                      <span className="sticker" data-tone="red">
-                        ラストイヤー
-                      </span>
-                    )}{" "}
-                    {f.agency}・{f.formed}結成
+            <Fragment key={f.nodeId}>
+              {/* カードの途中（2列表示で行の切れ目になる4組目の後）に記事内広告を挟む */}
+              {i === CARD_AD_AFTER && (
+                <div className={s.cardAd}>
+                  <InArticleAd />
+                </div>
+              )}
+              <section id={f.nodeId.slice(2)} className={`card ${s.finalist}`}>
+                <div className={s.finalistHead}>
+                  <Photo src={photo} size={72} />
+                  <div>
+                    <h3 className={s.finalistName}>
+                      <Link href={nodeHref(f.nodeId)}>{f.name}</Link>
+                    </h3>
+                    <p className={s.catch}>{f.catchCopy}</p>
+                    <p className={s.meta}>
+                      <span className="sticker" data-tone="plain">
+                        {f.count === "初" ? "初決勝" : f.count}
+                      </span>{" "}
+                      {f.lastYear && (
+                        <span className="sticker" data-tone="red">
+                          ラストイヤー
+                        </span>
+                      )}{" "}
+                      {f.agency}・{f.formed}結成
+                    </p>
+                  </div>
+                  <p className={s.prob}>
+                    <small>優勝確率</small>
+                    <span className="num">{pct(e.prob)}</span>
                   </p>
                 </div>
-                <p className={s.prob}>
-                  <small>優勝確率</small>
-                  <span className="num">{pct(e.prob)}</span>
-                </p>
-              </div>
-              <TimelineRow cells={timeline(rs, f.nodeId, YEARS)} />
-              <div className={s.finalistBody}>
-                <div>
-                  <h4 className={s.h4}>M-1以外の賞レース</h4>
-                  {f.awards.length > 0 ? (
-                    <ul className={s.awards}>
-                      {f.awards.map((a) => (
-                        <li key={`${a.year}${a.race}`}>
-                          <span className={s.awardYear}>{a.year}</span>
-                          {a.race} <strong>{a.label}</strong>
-                          {a.prev && <small>（{a.prev}として）</small>}
-                        </li>
-                      ))}
-                    </ul>
-                  ) : (
-                    <p className="lead">
-                      主な賞レース（NHK・ABC・ytv・上方漫才大賞・キングオブコントなど）での決勝の記録はなし。M-1一本で実績を積み上げてきた。
-                    </p>
-                  )}
-                </div>
-                <div>
-                  <h4 className={s.h4}>試算の内訳</h4>
-                  <ul className={s.factors}>
-                    {(Object.keys(WEIGHTS) as (keyof typeof WEIGHTS)[]).map(
-                      (k) => (
-                        <li key={k}>
-                          <span>{FACTOR_LABELS[k]}</span>
-                          <span className={s.factorTrack}>
-                            <span
-                              className={s.factorBar}
-                              style={{ width: `${e.norm[k] * 100}%` }}
-                            />
-                          </span>
-                          <span className={s.factorValue}>
-                            {Math.round(e.norm[k] * 100)}
-                          </span>
-                        </li>
-                      )
+                <TimelineRow cells={timeline(rs, f.nodeId, YEARS)} />
+                <div className={s.finalistBody}>
+                  <div>
+                    <h4 className={s.h4}>M-1以外の賞レース</h4>
+                    {f.awards.length > 0 ? (
+                      <ul className={s.awards}>
+                        {f.awards.map((a) => (
+                          <li key={`${a.year}${a.race}`}>
+                            <span className={s.awardYear}>{a.year}</span>
+                            {a.race} <strong>{a.label}</strong>
+                            {a.prev && <small>（{a.prev}として）</small>}
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p className="lead">
+                        主な賞レース（NHK・ABC・ytv・上方漫才大賞・キングオブコントなど）での決勝の記録はなし。M-1一本で実績を積み上げてきた。
+                      </p>
                     )}
-                  </ul>
+                  </div>
+                  <div>
+                    <h4 className={s.h4}>試算の内訳</h4>
+                    <ul className={s.factors}>
+                      {(Object.keys(WEIGHTS) as (keyof typeof WEIGHTS)[]).map(
+                        (k) => (
+                          <li key={k}>
+                            <span>{FACTOR_LABELS[k]}</span>
+                            <span className={s.factorTrack}>
+                              <span
+                                className={s.factorBar}
+                                style={{ width: `${e.norm[k] * 100}%` }}
+                              />
+                            </span>
+                            <span className={s.factorValue}>
+                              {Math.round(e.norm[k] * 100)}
+                            </span>
+                          </li>
+                        )
+                      )}
+                    </ul>
+                  </div>
                 </div>
-              </div>
-              <p className={s.take}>
-                <strong>考察</strong> {f.take}
-              </p>
-            </section>
+                <p className={s.take}>
+                  <strong>考察</strong> {f.take}
+                </p>
+              </section>
+            </Fragment>
           )
         })}
       </div>
@@ -559,6 +569,8 @@ const Page = () => (
         </li>
       </ul>
     </section>
+
+    <InArticleAd />
 
     <section id="method" className={s.section}>
       <h2 className={s.h2}>試算の方法</h2>
