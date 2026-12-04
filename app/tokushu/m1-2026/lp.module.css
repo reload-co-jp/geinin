@@ -383,6 +383,34 @@
   margin-right: 0.3rem;
 }
 
+/* ---- よくある質問 ---- */
+
+.faq {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.faq > div {
+  padding: 0.8rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.faq dt {
+  font-weight: 800;
+}
+
+.faq dt::before {
+  content: "Q. ";
+  color: var(--accent-text);
+}
+
+.faq dd {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+
 /* ---- 歴代 ---- */
 
 .tiles {

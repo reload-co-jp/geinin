@@ -46,7 +46,8 @@ export const finalists: Finalist[] = [
     formed: "2022年",
     lastYear: false,
     count: "2年ぶり2回目",
-    catchCopy: "NHK新人お笑い大賞2年連続準優勝。結成5年目の若手",
+    catchCopy:
+      "NHK新人お笑い大賞2年連続準優勝の「無冠の新星」。勝てば最速タイの結成4年V",
     awards: [
       {
         year: 2023,
@@ -82,7 +83,7 @@ export const finalists: Finalist[] = [
     formed: "2011年",
     lastYear: true,
     count: "4年連続4回目",
-    catchCopy: "2023年準優勝。ラストイヤーで4度目の決勝",
+    catchCopy: "王者まであと1票だった2023年。ラストイヤー、これが最後の挑戦",
     awards: [
       {
         year: 2024,
@@ -100,7 +101,7 @@ export const finalists: Finalist[] = [
     formed: "2019年",
     lastYear: false,
     count: "2年連続2回目",
-    catchCopy: "今年のNHK新人お笑い大賞王者。勢いは9組でいちばん",
+    catchCopy: "NHK新人お笑い大賞を獲って乗り込む、今年いちばんの上り調子",
     awards: [
       { year: 2023, race: "ytv漫才新人賞", label: "決勝3位", result: "決勝" },
       { year: 2025, race: "上方漫才大賞", label: "新人賞", result: "優勝" },
@@ -121,7 +122,7 @@ export const finalists: Finalist[] = [
     formed: "2019年",
     lastYear: false,
     count: "初",
-    catchCopy: "準々決勝止まりから一気に決勝へ。ytv漫才新人賞王者",
+    catchCopy: "準々決勝止まりから一気に決勝へ。ytv漫才新人賞王者が放つ大穴",
     awards: [
       { year: 2024, race: "ytv漫才新人賞", label: "優勝", result: "優勝" },
     ],
@@ -134,7 +135,8 @@ export const finalists: Finalist[] = [
     formed: "2026年",
     lastYear: false,
     count: "初",
-    catchCopy: "結成4か月。元トンツカタン森本としんたろう×永田敬介の新ユニット",
+    catchCopy:
+      "結成わずか4か月で決勝へ。元トンツカタン森本×永田敬介、前代未聞の下剋上なるか",
     awards: [
       {
         year: 2019,
@@ -167,7 +169,7 @@ export const finalists: Finalist[] = [
     formed: "2011年",
     lastYear: true,
     count: "3年ぶり2回目",
-    catchCopy: "キングオブコントでも決勝。漫才もコントもこなすラストイヤー",
+    catchCopy: "キングオブコント決勝の二刀流。ラストイヤーにすべてを懸ける",
     awards: [
       {
         year: 2024,
@@ -191,7 +193,7 @@ export const finalists: Finalist[] = [
     formed: "2012年",
     lastYear: false,
     count: "8年ぶり3回目",
-    catchCopy: "2017年3位・2018年4位。8年ぶりに帰ってきた兄弟コンビ",
+    catchCopy: "8年ぶりの帰還。昨年は敗者復活1票差に泣いた兄弟の逆襲",
     awards: [
       {
         year: 2016,
@@ -217,7 +219,7 @@ export const finalists: Finalist[] = [
     formed: "2011年",
     lastYear: true,
     count: "初",
-    catchCopy: "2年の不参加を経て、ラストイヤーで悲願の初決勝",
+    catchCopy: "2年の不参加からの再挑戦。ラストイヤーで掴んだ悲願の初決勝",
     awards: [
       {
         year: 2015,
@@ -265,7 +267,8 @@ export const finalists: Finalist[] = [
     formed: "2011年（2012年とする資料もある）",
     lastYear: null,
     count: "6年連続6回目",
-    catchCopy: "6年連続の決勝。2024年3位、2025年4位の「優勝候補の常連」",
+    catchCopy:
+      "6年連続決勝、最高3位。悲願の初優勝か、また「無冠の常連」で終わるか",
     awards: [],
     take: "2021年から毎年決勝に進み、順位は6位→5位→5位→3位→4位。決勝実績・予選の安定度は9組で群を抜く。一方で、決勝に5回以上進んだ組が優勝したのは笑い飯（2010年、9回目）だけ。",
   },

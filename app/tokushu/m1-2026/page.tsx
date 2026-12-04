@@ -19,18 +19,36 @@ import {
 } from "./model"
 import s from "./lp.module.css"
 
-const TITLE = `M-1グランプリ${YEAR} 決勝進出9組の戦績と優勝確率を考察`
-const DESCRIPTION = `M-1グランプリ${YEAR}の決勝に進んだ真空ジェシカ・ヤーレンズ・豪快キャプテン・ミキ・アインシュタインら9組の、M-1予選から決勝までの戦績と他の賞レースの実績を比較。歴代王者のデータをもとに優勝確率を試算します`
+const rs = db.competitionResults
+const estimates = estimate(rs, finalists)
+const nameOf = (nodeId: string) =>
+  finalists.find((f) => f.nodeId === nodeId)?.name ?? nodeId
+const favorite = nameOf(estimates[0].nodeId)
+const rival = nameOf(estimates[1].nodeId)
+
+// 検索で狙う語（M-1 2026・優勝予想・決勝進出者・優勝確率）をタイトルの前半に置く
+const TITLE = `【M-1 2026 優勝予想】決勝進出者9組の優勝確率ランキング｜本命${favorite}か、勢いの${rival}か`
+const DESCRIPTION = `12月20日（日）18:30生放送のM-1グランプリ2026を徹底予想。6年連続の真空ジェシカ、ラストイヤーのヤーレンズ、NHK新人お笑い大賞王者の豪快キャプテン、結成4か月のしんみ…決勝進出者9組の優勝確率を戦績データで算出。歴代王者の傾向・敗者復活戦・放送時間もまとめて解説`
 const PATH = `/tokushu/m1-${YEAR}/`
+const SITE = "https://geinin.reload.co.jp"
+const PUBLISHED = "2026-12-04"
+const MODIFIED = "2026-12-04"
 
 export const metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: TITLE, description: DESCRIPTION, type: "article" },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    type: "article",
+    url: PATH,
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
+  },
+  twitter: { title: TITLE, description: DESCRIPTION },
 }
 
-const rs = db.competitionResults
 const YEARS = Array.from({ length: YEAR - 2015 + 1 }, (_, i) => 2015 + i)
 const formedYear = (nodeId: string) =>
   Number(
@@ -39,7 +57,6 @@ const formedYear = (nodeId: string) =>
 const label = (nodeId: string) => graph.nodes.get(nodeId)?.label ?? nodeId
 const pct = (p: number) => `${(p * 100).toFixed(1)}%`
 
-const estimates = estimate(rs, finalists)
 const estimateOf = new Map(estimates.map((e) => [e.nodeId, e]))
 const maxProb = Math.max(...estimates.map((e) => e.prob), REVIVAL_SHARE)
 const champs = champions(rs, formedYear)
@@ -56,6 +73,47 @@ const bestRank = (nodeId: string) =>
       )
       .map((r) => r.rank!)
   )
+
+// よくある質問。本文と FAQPage の構造化データの両方に使う
+const FAQ: [string, string][] = [
+  [
+    `M-1グランプリ${YEAR}の決勝はいつ？何時から？`,
+    `決勝は${EVENT.final}。敗者復活戦は${EVENT.revival}で、決勝の直前に行われます。`,
+  ],
+  [
+    `M-1グランプリ${YEAR}の決勝進出者は？`,
+    `${finalists.map((f) => f.name).join("、")}の9組（発表順）。これに敗者復活戦を勝ち上がった1組が加わり、計10組で優勝を争います。`,
+  ],
+  [
+    `M-1グランプリ${YEAR}の優勝予想は？`,
+    `当サイトの試算では${estimates
+      .slice(0, 3)
+      .map((e) => `${nameOf(e.nodeId)}（${pct(e.prob)}）`)
+      .join(
+        "、"
+      )}が上位。ただし2015年以降の決勝では、初めて決勝に進んだ組と経験のある組の優勝率はほぼ同じで、どの組にも優勝の可能性があります。`,
+  ],
+  [
+    `初めて決勝に進んだのは？`,
+    `${finalists
+      .filter((f) => f.count === "初")
+      .map((f) => f.name)
+      .join("、")}の3組です。`,
+  ],
+  [
+    `今年がラストイヤーのコンビは？`,
+    `${finalists
+      .filter((f) => f.lastYear)
+      .map((f) => f.name)
+      .join(
+        "、"
+      )}の3組（2011年結成）。M-1の出場資格は結成15年以内です。真空ジェシカは結成年が資料で分かれます。`,
+  ],
+  [
+    `優勝賞金と司会は？`,
+    `優勝賞金は1000万円。決勝の司会は今田耕司・上戸彩、敗者復活戦の司会は陣内智則・渋谷凪咲です。`,
+  ],
+]
 
 const CELL: Record<string, string> = {
   決勝: "決",
@@ -98,7 +156,20 @@ const Page = () => (
         "@type": "Article",
         headline: TITLE,
         description: DESCRIPTION,
-        datePublished: "2026-12-04",
+        datePublished: PUBLISHED,
+        dateModified: MODIFIED,
+        image: `${SITE}${PATH}opengraph-image.png`,
+        mainEntityOfPage: `${SITE}${PATH}`,
+        author: {
+          "@type": "Organization",
+          name: "芸人データベース",
+          url: SITE,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "芸人データベース",
+          url: SITE,
+        },
         about: {
           "@type": "Event",
           name: `M-1グランプリ${YEAR} 決勝`,
@@ -112,8 +183,20 @@ const Page = () => (
           performer: finalists.map((f) => ({
             "@type": "PerformingGroup",
             name: f.name,
+            url: `${SITE}${nodeHref(f.nodeId)}`,
           })),
         },
+      }}
+    />
+    <JsonLd
+      data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: FAQ.map(([q, a]) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: { "@type": "Answer", text: a },
+        })),
       }}
     />
     <Breadcrumbs
@@ -130,17 +213,19 @@ const Page = () => (
         <span className="sticker" data-tone="red">
           特集
         </span>{" "}
-        決勝 12月20日（日）
+        決勝 12月20日（日）18:30〜 生放送
       </p>
       <h1 className={s.heroTitle}>
-        M-1グランプリ{YEAR}
+        M-1グランプリ{YEAR} 優勝予想
         <br />
-        <span className={s.heroSub}>決勝9組の戦績と、優勝確率を考察する</span>
+        <span className={s.heroSub}>
+          決勝進出者9組の優勝確率を、戦績データで丸裸にする
+        </span>
       </h1>
       <p className={s.heroLead}>
         史上最多{EVENT.entries.toLocaleString()}
-        組の頂点へ。6年連続の真空ジェシカ、ラストイヤーのヤーレンズ、今年のNHK新人お笑い大賞を制した豪快キャプテン、結成4か月のしんみ——。
-        決勝に進んだ9組の予選から決勝までの戦績と、M-1以外の賞レースの実績を並べ、歴代王者のデータから優勝の行方を読み解きます。
+        組の頂点に立つのは誰だ。6年連続決勝でいまだ無冠の真空ジェシカか。あと1票で王者を逃したヤーレンズの最後の挑戦か。NHK新人お笑い大賞を獲って乗り込む豪快キャプテンか。それとも結成わずか4か月のしんみが歴史を塗り替えるのか——。
+        9組のM-1予選から決勝までの戦績と、M-1以外の賞レースの実績、歴代王者のデータから、優勝の行方を数字で読み解く。
       </p>
       <dl className={s.facts}>
         <div>
@@ -176,7 +261,7 @@ const Page = () => (
       </dl>
       <nav aria-label="目次" className={s.toc}>
         <a className="chip" href="#odds">
-          優勝確率
+          優勝確率ランキング
         </a>
         <a className="chip" href="#compare">
           9組の比較
@@ -187,14 +272,14 @@ const Page = () => (
         <a className="chip" href="#history">
           歴代王者の傾向
         </a>
-        <a className="chip" href="#method">
-          試算の方法
+        <a className="chip" href="#faq">
+          放送日時・よくある質問
         </a>
       </nav>
     </header>
 
     <section id="odds" className={s.section}>
-      <h2 className={s.h2}>優勝確率の試算</h2>
+      <h2 className={s.h2}>【結論】M-1 2026 優勝確率ランキング</h2>
       <p className="lead">
         M-1の決勝・予選の戦績、他の賞レースの実績、今年の勢いを点数にして確率に直した当サイト独自の試算です（
         <a href="#method">方法</a>
@@ -238,30 +323,32 @@ const Page = () => (
       </ol>
       <div className={s.callouts}>
         <div className="card">
-          <h3 className={s.h3}>本命: {label(estimates[0].nodeId)}</h3>
+          <h3 className={s.h3}>◎ 本命: {favorite}</h3>
           <p>
-            決勝の実績と予選の安定度は9組で最高。ただし決勝の常連が勝ち切れないのもM-1の歴史で、5回以上決勝に進んで優勝したのは笑い飯だけ。
+            決勝実績・予選の安定度ともに9組でトップ。ただし死角もある。5回以上決勝に進んで優勝できたのは、M-1の歴史で笑い飯ただ1組。「常連は勝てない」ジンクスを破れるか。
           </p>
         </div>
         <div className="card">
-          <h3 className={s.h3}>対抗: {label(estimates[1].nodeId)}</h3>
+          <h3 className={s.h3}>○ 対抗: {rival}</h3>
           <p>
-            2025年の上方漫才大賞新人賞、2026年のNHK新人お笑い大賞と、この1年の勢いは随一。2年目の決勝で一気に頂点を狙う。
+            2025年に上方漫才大賞新人賞、2026年にNHK新人お笑い大賞。この1年の勢いは9組で随一。2回目の決勝で頂点に駆け上がるパターンは、錦鯉・ウエストランド・令和ロマンと近年の王道だ。
           </p>
         </div>
         <div className="card">
-          <h3 className={s.h3}>穴: 初決勝の3組</h3>
+          <h3 className={s.h3}>▲ 大穴: 初決勝の3組</h3>
           <p>
-            2015年以降の王者{history.years}組のうち
+            数字は低いが侮れない。2015年以降の王者{history.years}組のうち
             {history.groups.first.wins}
-            組が初めての決勝で優勝。空前メテオ・しんみ・アインシュタインの試算は低めでも、歴史的には「初決勝」は不利ではない。
+            組は初めての決勝でいきなり優勝している。空前メテオ・しんみ・アインシュタインが番狂わせを起こしても、まったく不思議はない。
           </p>
         </div>
       </div>
     </section>
 
     <section id="compare" className={s.section}>
-      <h2 className={s.h2}>9組の基本データ</h2>
+      <h2 className={s.h2}>
+        決勝進出者9組の基本データ（事務所・結成年・ラストイヤー）
+      </h2>
       <div className={s.tableWrap}>
         <table className={s.table}>
           <caption className="lead">
@@ -309,7 +396,7 @@ const Page = () => (
     <InArticleAd />
 
     <section id="finalists" className={s.section}>
-      <h2 className={s.h2}>9組の戦績と考察</h2>
+      <h2 className={s.h2}>決勝進出者9組の戦績と優勝予想</h2>
       <p className="lead">
         年表はM-1での各年の最高到達。数字は決勝の順位、「準」は準決勝、「準々」は準々決勝、「3」「2」「1」は予選の回戦、「–」は記録なし（不参加を含む）。
       </p>
@@ -399,7 +486,7 @@ const Page = () => (
     </section>
 
     <section id="history" className={s.section}>
-      <h2 className={s.h2}>歴代王者のデータから見る傾向</h2>
+      <h2 className={s.h2}>歴代王者のデータで読む「勝つコンビ」の条件</h2>
       <div className={s.tiles}>
         {Object.values(history.groups).map((g) => (
           <div key={g.label} className={`card ${s.tile}`}>
@@ -500,6 +587,20 @@ const Page = () => (
       <p className="lead">
         M-1の予選の記録は当サイトの登録データ（公式サイトの予選結果・Wikipedia）、他の賞レースは各コンビのWikipediaの記事と報道から。ネタの内容・審査員との相性・出順（笑神籤）は数字にできないため含めていません。
       </p>
+    </section>
+
+    <section id="faq" className={s.section}>
+      <h2 className={s.h2}>
+        M-1 2026 放送日時・敗者復活戦・賞金（よくある質問）
+      </h2>
+      <dl className={s.faq}>
+        {FAQ.map(([q, a]) => (
+          <div key={q}>
+            <dt>{q}</dt>
+            <dd>{a}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
 
     <section className={s.section}>

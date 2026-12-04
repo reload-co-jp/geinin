@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
+import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 import { xUrl } from "@/lib/x"
 import { groupMeta } from "@/lib/meta"
 import {
@@ -64,6 +65,7 @@ const Page = async ({ params }: Props) => {
             : undefined,
         }}
       />
+      <M1TokushuBanner nodeId={`g:${id}`} />
       <NodeDetail nodeId={`g:${id}`} />
     </>
   )

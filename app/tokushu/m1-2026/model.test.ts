@@ -106,3 +106,15 @@ test("本文の歴代データの記述と登録データが合う", () => {
   expect(h.years).toBe(11)
   expect(h.groups.first.wins).toBe(6)
 })
+
+test("OGP画像（opengraph-image.png）に焼き込んだ上位3組の数字が試算と合う", () => {
+  // 試算やデータを変えたら画像も作り直す
+  const top = estimate(rs, finalists)
+    .slice(0, 3)
+    .map((e) => [e.nodeId, (e.prob * 100).toFixed(1)])
+  expect(top).toEqual([
+    ["g:shinkujessica", "17.5"],
+    ["g:y7235", "16.6"],
+    ["g:yarlens", "14.6"],
+  ])
+})
