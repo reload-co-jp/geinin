@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { Suspense } from "react"
 import { Explorer } from "@/components/graph/explorer"
+import { InArticleAd } from "@/components/in-article-ad"
 
 export const metadata = {
   title: "関係性グラフ",
@@ -27,6 +28,7 @@ const Page = () => (
     <Suspense>
       <Explorer />
     </Suspense>
+    <InArticleAd />
   </>
 )
 

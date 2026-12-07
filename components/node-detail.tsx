@@ -257,6 +257,8 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           </Link>
         )}
       </p>
+      {/* 芸人・コンビページは本文が長いのでプロフィール前にも1枠 */}
+      {/^[pg]:/.test(nodeId) && <InArticleAd />}
       <Profile
         info={info}
         toc
