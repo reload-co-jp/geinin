@@ -1,0 +1,177 @@
+// 外部URLを直接参照している写真（photo が http で始まるもの）をダウンロードし、
+// WebP に変換・圧縮して public/images/photos/ に保存する。photo はローカルパスに書き換える。
+// 元URLがリンク切れ（404 やサイト停止）のときは Wayback Machine のアーカイブから取り直す。
+//
+//   node scripts/localize-photos.mjs                       data/yoshimoto.json と data/agencies.json を処理
+//   node scripts/localize-photos.mjs data/yoshimoto.json   指定したファイルだけ処理
+//   node scripts/localize-photos.mjs --limit=10            先頭10件だけ処理
+//   node scripts/localize-photos.mjs --no-wayback          Wayback Machine を使わない
+//
+// 保存名: 吉本は yoshimoto-<id>.webp、他事務所は <agency>-<元ファイル名>.webp。
+// 取得できなかったものは photo を元URLのまま残すので、あとで再実行すれば取り直せる。
+// 要 cwebp（apt install webp / brew install webp）。
+import {
+  existsSync,
+  readFileSync,
+  writeFileSync,
+  mkdirSync,
+  rmSync,
+} from "node:fs"
+import { fileURLToPath } from "node:url"
+import { execFile } from "node:child_process"
+import { promisify } from "node:util"
+
+const PUBLIC_DIR = fileURLToPath(
+  new URL("../public/images/photos/", import.meta.url)
+)
+const TMP_DIR = fileURLToPath(new URL("../tmp/photos/", import.meta.url))
+const DEFAULT_FILES = ["data/yoshimoto.json", "data/agencies.json"]
+const WAIT_MS = 1000
+const WEBP_QUALITY = 80
+const MAX_DIM = 400
+const UA = "geinin-db photo downloader (1 req/s)"
+
+mkdirSync(PUBLIC_DIR, { recursive: true })
+mkdirSync(TMP_DIR, { recursive: true })
+
+const execFileAsync = promisify(execFile)
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+
+// 画像を取得する。見つからなければ null、通信エラーは2回まで再試行
+const getImage = async (url) => {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": UA },
+        signal: AbortSignal.timeout(30000),
+      })
+      if (res.status === 404 || res.status === 410) return null
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      // 停止中のサイトは画像URLでも HTML のお知らせページへ転送するので弾く
+      const type = res.headers.get("content-type") ?? ""
+      if (!type.startsWith("image/")) return null
+      return Buffer.from(await res.arrayBuffer())
+    } catch (e) {
+      if (i >= 2) {
+        console.warn(`  取得失敗 ${url}: ${e.message}`)
+        return null
+      }
+      await sleep(5000)
+    }
+  }
+  return null
+}
+
+// Wayback Machine に残っている一番新しい版の画像そのもの（id_ で枠なし）
+const waybackUrl = (url) => `https://web.archive.org/web/2id_/${url}`
+
+const slugFromUrl = (url) => {
+  const segments = new URL(url).pathname.split("/").filter(Boolean)
+  const last = decodeURIComponent(segments.at(-1) ?? "")
+  return last.replace(/\.(jpe?g|png|webp|gif|bmp)$/i, "") || null
+}
+
+const outNameOf = (t, file) =>
+  file.endsWith("yoshimoto.json")
+    ? `yoshimoto-${t.id}.webp`
+    : `${t.agency}-${slugFromUrl(t.photo)}.webp`
+
+const toWebp = async (buf, name) => {
+  const tmp = `${TMP_DIR}${name}.src`
+  writeFileSync(tmp, buf)
+  try {
+    await execFileAsync(
+      "cwebp",
+      [
+        "-quiet",
+        "-q",
+        String(WEBP_QUALITY),
+        "-resize",
+        String(MAX_DIM),
+        String(MAX_DIM),
+        tmp,
+        "-o",
+        `${PUBLIC_DIR}${name}`,
+      ],
+      { timeout: 30000 }
+    )
+    return true
+  } catch (e) {
+    console.warn(`  cwebp 失敗 ${name}: ${e.message}`)
+    return false
+  } finally {
+    rmSync(tmp, { force: true })
+  }
+}
+
+const processFile = async (file, { limit, wayback }) => {
+  const path = fileURLToPath(new URL(`../${file}`, import.meta.url))
+  let text = readFileSync(path, "utf8")
+  const raw = JSON.parse(text)
+  // ファイルの整形（prettier）を崩さないよう、書き換えた photo の値だけを文字列で置き換える
+  const replaced = new Map()
+  const save = () => {
+    for (const [from, to] of replaced)
+      text = text.replaceAll(
+        `"photo": ${JSON.stringify(from)}`,
+        `"photo": ${JSON.stringify(to)}`
+      )
+    replaced.clear()
+    writeFileSync(path, text)
+  }
+  const todo = raw.talents
+    .filter((t) => typeof t.photo === "string" && t.photo.startsWith("http"))
+    .slice(0, limit)
+  console.log(`${file}: 外部URLの写真 ${todo.length}件`)
+
+  let saved = 0
+  let failed = 0
+  for (const [i, t] of todo.entries()) {
+    const name = outNameOf(t, file)
+    let ok = existsSync(`${PUBLIC_DIR}${name}`)
+    let via = "保存済み"
+    if (!ok) {
+      let buf = await getImage(t.photo)
+      via = "元URL"
+      if (!buf && wayback) {
+        await sleep(WAIT_MS)
+        buf = await getImage(waybackUrl(t.photo))
+        via = "Wayback"
+      }
+      ok = !!buf && (await toWebp(buf, name))
+      await sleep(WAIT_MS)
+    }
+    if (ok) {
+      replaced.set(t.photo, `/images/photos/${name}`)
+      t.photo = `/images/photos/${name}`
+      saved++
+      console.log(`  ✓ ${t.name} (${via}) -> ${t.photo}`)
+    } else {
+      failed++
+      console.log(`  - ${t.name} 取得できず ${t.photo}`)
+    }
+    if ((i + 1) % 25 === 0) {
+      save()
+      console.log(
+        `[${i + 1}/${todo.length}] 保存 ${saved}件 / 失敗 ${failed}件`
+      )
+    }
+  }
+  save()
+  console.log(`${file}: 保存 ${saved}件 / 失敗 ${failed}件`)
+}
+
+const main = async () => {
+  const args = process.argv.slice(2)
+  const limitArg = args.find((a) => a.startsWith("--limit="))
+  const opts = {
+    limit: limitArg ? Number(limitArg.split("=")[1]) : undefined,
+    wayback: !args.includes("--no-wayback"),
+  }
+  const files = args.filter((a) => !a.startsWith("--"))
+  for (const file of files.length ? files : DEFAULT_FILES)
+    await processFile(file, opts)
+  rmSync(TMP_DIR, { recursive: true, force: true })
+}
+
+await main()
