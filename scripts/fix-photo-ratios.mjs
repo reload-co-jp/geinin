@@ -149,10 +149,24 @@ const saveList = (list) =>
 
 // ---- 確認と作り直し ----
 
+// Wayback Machine はアクセスが続くと 429 を返し、しばらくその IP を受け付けなくなる。
+// 間隔を空けて取り、429 が続くときは中断する（未確認のまま残し、時間を置いて再実行する）
+const WAYBACK_INTERVAL_MS = 5000
+const RATE_LIMIT_MAX_WAIT_MS = 15 * 60 * 1000
+class RateLimited extends Error {}
+let lastWayback = 0
+
 // 画像を取得する。失敗したときは理由（HTTP ステータス・Content-Type・通信エラー）を返す
 const fetchImage = async (url) => {
+  const wayback = url.startsWith("https://web.archive.org/")
   let reason = "不明"
-  for (let i = 0; i < 4; i++) {
+  let waited = 0
+  for (let i = 0; i < 6; i++) {
+    if (wayback) {
+      const gap = lastWayback + WAYBACK_INTERVAL_MS - Date.now()
+      if (gap > 0) await sleep(gap)
+      lastWayback = Date.now()
+    }
     try {
       const res = await fetch(url, {
         headers: { "User-Agent": UA },
@@ -161,7 +175,16 @@ const fetchImage = async (url) => {
       if (res.status === 429 || res.status === 503) {
         reason = `HTTP ${res.status}`
         await res.body?.cancel()
-        await sleep(30000 * (i + 1))
+        // Retry-After があれば従い、なければ 1, 2, 4, 8 分と延ばす
+        const after = Number(res.headers.get("retry-after"))
+        const wait = after > 0 ? after * 1000 : 60000 * 2 ** i
+        if (waited + wait > RATE_LIMIT_MAX_WAIT_MS) {
+          if (wayback) throw new RateLimited(reason)
+          break
+        }
+        console.log(`    ${reason}: ${Math.round(wait / 1000)}秒待って再試行`)
+        await sleep(wait)
+        waited += wait
         continue
       }
       const type = res.headers.get("content-type") ?? ""
@@ -171,6 +194,7 @@ const fetchImage = async (url) => {
       }
       return { buf: Buffer.from(await res.arrayBuffer()) }
     } catch (e) {
+      if (e instanceof RateLimited) throw e
       reason = e.cause?.code ?? e.name ?? e.message
       await sleep(5000)
     }
@@ -178,21 +202,36 @@ const fetchImage = async (url) => {
   return { reason }
 }
 
-// Wayback Machine にある一番新しい版の画像そのもの（id_ で枠なし）。
-// 空き状況 API で版の日時を引けたらそれを、引けなければ「2」（最新に転送される）を使う
-const waybackUrl = async (url) => {
-  try {
-    const res = await fetch(
-      `https://archive.org/wayback/available?url=${encodeURIComponent(url)}`,
-      { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30000) }
+// 事務所の公式プロフィールから今の写真URLを引く。一覧ページは事務所ごとに1回だけ取る
+const listCache = new Map()
+const agencyPhotoUrl = async (talent) => {
+  const ag = talent.agency
+  if (listExtractors[ag]) {
+    if (!listCache.has(ag)) {
+      const html = await getHtml(LIST_URLS[ag])
+      await sleep(WAIT_MS)
+      listCache.set(
+        ag,
+        html ? listExtractors[ag](html, LIST_URLS[ag]) : new Map()
+      )
+    }
+    const map = listCache.get(ag)
+    return (
+      (ag === "shochiku"
+        ? map.get(nameKey(talent.name))
+        : map.get(talent.url)) ?? null
     )
-    const ts = (await res.json())?.archived_snapshots?.closest?.timestamp
-    if (ts) return `https://web.archive.org/web/${ts}id_/${url}`
-  } catch {
-    /* 下の既定のURLを使う */
   }
-  return `https://web.archive.org/web/2id_/${url}`
+  if (detailExtractors[ag]) {
+    const html = await getHtml(talent.url)
+    await sleep(WAIT_MS)
+    return html ? detailExtractors[ag](html, talent.url) : null
+  }
+  return null
 }
+
+// Wayback Machine にある一番新しい版の画像そのもの（id_ で枠なし。「2」は最新の版に転送される）
+const waybackUrl = (url) => `https://web.archive.org/web/2id_/${url}`
 
 // 保存名は「<事務所id>-<元のファイル名>.webp」。元のファイル名を取り出す
 const originalSlug = (entry) => {
@@ -250,7 +289,7 @@ const check = async (entry, talents) => {
   let { buf, reason } = await fetchImage(url)
   if (!buf) {
     await sleep(WAIT_MS)
-    const archived = await fetchImage(await waybackUrl(url))
+    const archived = await fetchImage(waybackUrl(url))
     buf = archived.buf
     reason = `元URL: ${reason} / Wayback: ${archived.reason}`
   }
@@ -299,7 +338,17 @@ const run = async ({ only, limit }) => {
   mkdirSync(TMP_DIR, { recursive: true })
   const stats = { square: 0, fixed: 0, unavailable: 0 }
   for (const [i, entry] of todo.entries()) {
-    entry.status = await check(entry, talents)
+    try {
+      entry.status = await check(entry, talents)
+    } catch (e) {
+      if (!(e instanceof RateLimited)) throw e
+      saveList(list)
+      console.log(
+        `Wayback Machine のレート制限（${e.message}）が続くので中断します。` +
+          `しばらく（1時間ほど）置いてから再実行してください。確認済み ${i}件は保存しました`
+      )
+      return
+    }
     stats[entry.status]++
     const mark = { square: "=", fixed: "✓", unavailable: "-" }[entry.status]
     console.log(
