@@ -8,6 +8,8 @@
 //   node scripts/fix-photo-ratios.mjs                  リストの未確認・取得失敗分を確認し、歪んでいれば作り直す
 //   node scripts/fix-photo-ratios.mjs --only=yoshimoto 吉本だけ（--only=agencies で他事務所だけ）
 //   node scripts/fix-photo-ratios.mjs --limit=50       50件だけ
+//   node scripts/fix-photo-ratios.mjs --from-estimate  吉本の写真を、透かしから推定した比率（estimate）で作り直す
+//                                                      （推定は python3 scripts/estimate-yoshimoto-ratios.py）
 //
 // リストの対象: 400x400 の WebP のうち、元画像が正方形と分かっているもの（X・YouTube のアイコン）を除いたもの。
 // 元画像のURL:
@@ -25,7 +27,8 @@ import {
   rmSync,
 } from "node:fs"
 import { fileURLToPath } from "node:url"
-import { execFileSync } from "node:child_process"
+import { execFile, execFileSync } from "node:child_process"
+import { promisify } from "node:util"
 import { imageSize, toWebp } from "./to-webp.mjs"
 import {
   key as nameKey,
@@ -54,6 +57,7 @@ const SQUARE_SOURCES = [/^https:\/\/pbs\.twimg\.com\/profile_images\//]
 //   9d4f002: YouTube のアイコン（正方形）/ 0228265・949ddf6: 劇場サイトの写真（比率を保って変換済み）
 const SAFE_COMMITS = ["9d4f002", "0228265", "949ddf6"]
 
+const execFileAsync = promisify(execFile)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const git = (...args) =>
   execFileSync("git", args, { cwd: ROOT, maxBuffer: 1 << 28 }).toString()
@@ -369,10 +373,55 @@ const run = async ({ only, limit }) => {
   )
 }
 
+// 元画像が取れない吉本の写真を、透かしから推定した比率に縮め直す（引き伸ばしを戻す）。
+// 元画像から作り直すより画質は落ちるが、比率は正しくなる
+const ESTIMATE_SIZES = { "3:4": [300, 400], "4:3": [400, 300] }
+const fromEstimate = async ({ limit }) => {
+  const list = JSON.parse(readFileSync(LIST, "utf8"))
+  const todo = list
+    .filter((e) => e.status === "unchecked" || e.status === "unavailable")
+    .filter((e) => ESTIMATE_SIZES[e.estimate?.ratio])
+    .slice(0, limit)
+  console.log(`推定した比率で作り直す写真: ${todo.length}件`)
+  mkdirSync(TMP_DIR, { recursive: true })
+  let fixed = 0
+  for (const entry of todo) {
+    const path = `${ROOT}public${entry.photo}`
+    const size = imageSize(readFileSync(path))
+    // すでに作り直したもの（400x400 でなくなったもの）は触らない
+    if (size?.width !== MAX_DIM || size?.height !== MAX_DIM) continue
+    const [w, h] = ESTIMATE_SIZES[entry.estimate.ratio]
+    const tmp = `${TMP_DIR}estimate.webp`
+    await execFileAsync("cwebp", [
+      "-quiet",
+      "-q",
+      "90",
+      "-resize",
+      String(w),
+      String(h),
+      path,
+      "-o",
+      tmp,
+    ])
+    writeFileSync(path, readFileSync(tmp))
+    entry.status = "fixed"
+    entry.original = `${entry.estimate.ratio}（透かしから推定）`
+    delete entry.reason
+    fixed++
+  }
+  saveList(list)
+  rmSync(TMP_DIR, { recursive: true, force: true })
+  console.log(`完了: 作り直し ${fixed}件`)
+}
+
 const args = process.argv.slice(2)
+const limitArg = args.find((a) => a.startsWith("--limit="))
 if (args.includes("--list")) buildList()
+else if (args.includes("--from-estimate"))
+  await fromEstimate({
+    limit: limitArg ? Number(limitArg.split("=")[1]) : undefined,
+  })
 else {
-  const limitArg = args.find((a) => a.startsWith("--limit="))
   await run({
     only: args.find((a) => a.startsWith("--only="))?.split("=")[1],
     limit: limitArg ? Number(limitArg.split("=")[1]) : undefined,
