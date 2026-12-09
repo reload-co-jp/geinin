@@ -18,8 +18,7 @@ import {
   rmSync,
 } from "node:fs"
 import { fileURLToPath } from "node:url"
-import { execFile } from "node:child_process"
-import { promisify } from "node:util"
+import { toWebp } from "./to-webp.mjs"
 
 const PUBLIC_DIR = fileURLToPath(
   new URL("../public/images/photos/", import.meta.url)
@@ -34,7 +33,6 @@ const UA = "geinin-db photo downloader (1 req/s)"
 mkdirSync(PUBLIC_DIR, { recursive: true })
 mkdirSync(TMP_DIR, { recursive: true })
 
-const execFileAsync = promisify(execFile)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 // 画像を取得する。見つからなければ null、通信エラーは2回まで再試行
@@ -80,21 +78,10 @@ const toWebp = async (buf, name) => {
   const tmp = `${TMP_DIR}${name}.src`
   writeFileSync(tmp, buf)
   try {
-    await execFileAsync(
-      "cwebp",
-      [
-        "-quiet",
-        "-q",
-        String(WEBP_QUALITY),
-        "-resize",
-        String(MAX_DIM),
-        String(MAX_DIM),
-        tmp,
-        "-o",
-        `${PUBLIC_DIR}${name}`,
-      ],
-      { timeout: 30000 }
-    )
+    await toWebp(tmp, `${PUBLIC_DIR}${name}`, {
+      maxDim: MAX_DIM,
+      quality: WEBP_QUALITY,
+    })
     return true
   } catch (e) {
     console.warn(`  cwebp 失敗 ${name}: ${e.message}`)

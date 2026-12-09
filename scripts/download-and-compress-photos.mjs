@@ -13,8 +13,7 @@ import {
 } from "node:fs"
 import { Buffer } from "node:buffer"
 import { fileURLToPath } from "node:url"
-import { execFile } from "node:child_process"
-import { promisify } from "node:util"
+import { toWebp } from "./to-webp.mjs"
 
 const OUT = new URL("../data/agencies.json", import.meta.url)
 const PUBLIC_DIR = new URL("../public/images/photos/", import.meta.url)
@@ -26,7 +25,6 @@ const MAX_DIM = 400
 mkdirSync(fileURLToPath(PUBLIC_DIR), { recursive: true })
 mkdirSync(fileURLToPath(TMP_DIR), { recursive: true })
 
-const execFileAsync = promisify(execFile)
 const unlinkAsync = promisify(unlink)
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -81,20 +79,10 @@ const downloadAndConvert = async (url, agency) => {
   writeFileSync(tmpWithExt, Buffer.from(buf))
 
   try {
-    await execFileAsync(
-      "cwebp",
-      [
-        "-q",
-        String(WEBP_QUALITY),
-        "-resize",
-        String(MAX_DIM),
-        String(MAX_DIM),
-        tmpWithExt,
-        "-o",
-        outFsPath,
-      ],
-      { timeout: 30000 }
-    )
+    await toWebp(tmpWithExt, outFsPath, {
+      maxDim: MAX_DIM,
+      quality: WEBP_QUALITY,
+    })
     return `/images/photos/${outName}`
   } catch (e) {
     console.warn(`  cwebp 失敗 ${slug}: ${e.message}`)
