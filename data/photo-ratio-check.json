@@ -7983,15 +7983,16 @@
     "key": "221",
     "name": "新井義幸",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/221/6063eb5b2872d4bf1c7a0c9d378d016e0fc3ad1b.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.829,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-228.webp",
@@ -8358,15 +8359,16 @@
     "key": "304",
     "name": "石橋尊久",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/304/981bfc9c371b09195a674c4a02cdd9f37a64e040.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.815,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-305.webp",
@@ -8537,7 +8539,7 @@
       "score": 0.653,
       "sx": 0.72,
       "sy": 0.98,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -8786,7 +8788,7 @@
       "score": 0.303,
       "sx": 0.61,
       "sy": 0.74,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -9296,7 +9298,7 @@
       "score": 0.422,
       "sx": 0.58,
       "sy": 1.36,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -10652,15 +10654,16 @@
     "key": "736",
     "name": "島田珠代",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/736/72a4b0c98b10833755d50e59dbf2cccdfac1fa79.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.808,
       "sx": 1.1,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-737.webp",
@@ -10917,7 +10920,7 @@
       "score": 0.639,
       "sx": 0.6,
       "sy": 1.06,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -10943,15 +10946,16 @@
     "key": "786",
     "name": "太田芳伸",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/786/44759995f1a424a866f06b0ab8907e84bd5dd5f6.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark.png",
       "score": 0.952,
       "sx": 1.1,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-787.webp",
@@ -12026,7 +12030,7 @@
       "score": 0.587,
       "sx": 0.92,
       "sy": 0.74,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -12397,7 +12401,7 @@
       "score": 0.181,
       "sx": 0.66,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -12443,7 +12447,7 @@
       "score": 0.649,
       "sx": 0.81,
       "sy": 1.06,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -12574,15 +12578,16 @@
     "key": "3063",
     "name": "南出仁寛",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/3063/c27ed9daeddf2252cec7befa6da896d5ffe744b1.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.844,
       "sx": 1.1,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-3066.webp",
@@ -13227,15 +13232,16 @@
     "key": "3258",
     "name": "西川忠志",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/3258/d6a72f4104d17225e1c508f71da4ff9eabb75d1b.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.758,
       "sx": 1.11,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-3261.webp",
@@ -13474,7 +13480,7 @@
       "score": 0.604,
       "sx": 0.92,
       "sy": 0.74,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -13643,15 +13649,16 @@
     "key": "3350",
     "name": "井上安世",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/3350/d62571d677c5b85ed5919a458a2a51bd027698f8.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.877,
       "sx": 1.1,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-3362.webp",
@@ -14233,15 +14240,16 @@
     "key": "3541",
     "name": "鈴川絢子",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/3541/a1619761b25ebe62eb84093b8bb42594d3becff0.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.852,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-3543.webp",
@@ -15740,15 +15748,16 @@
     "key": "5204",
     "name": "ちょんまげラーメン",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/5204/af98c386f08f4eb6ab29e91042d224b591d01ea6.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.835,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-5209.webp",
@@ -15885,7 +15894,7 @@
       "score": 0.34,
       "sx": 1.17,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -16276,15 +16285,16 @@
     "key": "5862",
     "name": "中西悠子",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/5862/f95b08e58d9cfeec1cb17e8c5396953be6ea953e.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.843,
       "sx": 1.11,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-5863.webp",
@@ -16299,7 +16309,7 @@
       "score": 0.257,
       "sx": 0.6,
       "sy": 1.54,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -16420,7 +16430,7 @@
       "score": 0.66,
       "sx": 1.1,
       "sy": 1.04,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -16975,7 +16985,7 @@
       "score": 0.22,
       "sx": 0.79,
       "sy": 0.86,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -17083,7 +17093,7 @@
       "score": 0.635,
       "sx": 0.59,
       "sy": 1.08,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -17159,7 +17169,7 @@
       "score": 0.306,
       "sx": 0.57,
       "sy": 0.94,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -17175,7 +17185,7 @@
       "score": 0.264,
       "sx": 0.57,
       "sy": 0.94,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -17263,15 +17273,16 @@
     "key": "6257",
     "name": "水谷千重子",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/6257/74f0220641542535f0caffb167853497fc5b128f.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.881,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-6265.webp",
@@ -19030,7 +19041,7 @@
       "score": 0.28,
       "sx": 0.87,
       "sy": 0.86,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -19103,15 +19114,16 @@
     "key": "6837",
     "name": "谷口 隆志",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/6837/d92893fa31efd9cd3de230bfab08aa3a4ae0adf2.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.78,
       "sx": 1.11,
       "sy": 0.98,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-6845.webp",
@@ -19342,7 +19354,7 @@
       "score": 0.53,
       "sx": 0.64,
       "sy": 1.22,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -19706,15 +19718,16 @@
     "key": "7029",
     "name": "京極風斗",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/7029/4e26a283e3aa2934ebfba52376cdd8053257943e.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.812,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-7031.webp",
@@ -19838,7 +19851,7 @@
       "score": 0.669,
       "sx": 0.6,
       "sy": 1.06,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -19916,7 +19929,7 @@
       "score": 0.369,
       "sx": 0.9,
       "sy": 1.38,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -20494,15 +20507,16 @@
     "key": "7312",
     "name": "渡辺銀次",
     "url": "https://profile.yoshimoto.co.jp/assets/data/profile/7312/2c9a3c332fe9605d5537e506b1f95a1569fe8115.jpg",
-    "status": "unchecked",
+    "status": "fixed",
     "estimate": {
-      "ratio": null,
+      "ratio": "2:3",
       "template": "yoshimoto-watermark-thin.png",
       "score": 0.805,
       "sx": 1,
       "sy": 0.9,
-      "version": 2
-    }
+      "version": 3
+    },
+    "original": "2:3（透かしから推定）"
   },
   {
     "photo": "/images/photos/yoshimoto-7317.webp",
@@ -21219,7 +21233,7 @@
       "score": 0.674,
       "sx": 0.66,
       "sy": 1.06,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -23222,7 +23236,7 @@
       "score": 0.271,
       "sx": 1.06,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -23783,7 +23797,7 @@
       "score": 0.311,
       "sx": 1.11,
       "sy": 0.74,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -23816,7 +23830,7 @@
       "score": 0.509,
       "sx": 0.7,
       "sy": 1.22,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -25578,7 +25592,7 @@
       "score": 0.418,
       "sx": 0.7,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -28018,7 +28032,7 @@
       "score": 0.3,
       "sx": 0.99,
       "sy": 0.74,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -28100,7 +28114,7 @@
       "score": 0.695,
       "sx": 0.64,
       "sy": 1.4,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -29046,7 +29060,7 @@
       "score": 0.656,
       "sx": 0.77,
       "sy": 1.04,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -29637,7 +29651,7 @@
       "score": 0.293,
       "sx": 1.17,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -30418,7 +30432,7 @@
       "score": 0.55,
       "sx": 0.58,
       "sy": 1.36,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -30896,7 +30910,7 @@
       "score": 0.043,
       "sx": 0.74,
       "sy": 0.94,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -33228,7 +33242,7 @@
       "score": 0.641,
       "sx": 0.92,
       "sy": 0.8,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -33819,7 +33833,7 @@
       "score": 0.278,
       "sx": 1.15,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -34252,7 +34266,7 @@
       "score": 0.304,
       "sx": 0.7,
       "sy": 0.9,
-      "version": 2
+      "version": 3
     }
   },
   {
@@ -34268,7 +34282,7 @@
       "score": 0.413,
       "sx": 0.7,
       "sy": 0.74,
-      "version": 2
+      "version": 3
     }
   },
   {

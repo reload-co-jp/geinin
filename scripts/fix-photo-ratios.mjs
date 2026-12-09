@@ -375,7 +375,7 @@ const run = async ({ only, limit }) => {
 
 // 元画像が取れない吉本の写真を、透かしから推定した比率に縮め直す（引き伸ばしを戻す）。
 // 元画像から作り直すより画質は落ちるが、比率は正しくなる
-const ESTIMATE_SIZES = { "3:4": [300, 400], "4:3": [400, 300] }
+const ESTIMATE_SIZES = { "2:3": [267, 400], "3:4": [300, 400], "4:3": [400, 300] }
 const fromEstimate = async ({ limit }) => {
   const list = JSON.parse(readFileSync(LIST, "utf8"))
   const todo = list
