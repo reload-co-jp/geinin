@@ -3,10 +3,12 @@
 // 吉本のプロフィールサイトが停止していて元画像が取れないための代替手段。
 //
 // 取得元（この順に試す）:
+//   0. 吉本の劇場・新喜劇サイトの所属芸人一覧: 写真に吉本プロフィールへのリンク（id）が付いているので確実に紐付く
 //   1. Wikipedia: 記事名がタレント名と一致し、記事の説明が芸人・タレントのもの。記事の代表画像（Wikimedia Commons）
 //   2. YouTube: data/youtube.json でそのタレントのページから張られ、チャンネル名にタレント名を含むチャンネルのアイコン
 //
-//   node scripts/recover-yoshimoto-photos.mjs                 両方試す
+//   node scripts/recover-yoshimoto-photos.mjs                 すべて試す
+//   node scripts/recover-yoshimoto-photos.mjs --only=theater
 //   node scripts/recover-yoshimoto-photos.mjs --only=wikipedia
 //   node scripts/recover-yoshimoto-photos.mjs --only=youtube
 //   node scripts/recover-yoshimoto-photos.mjs --limit=20      先頭20件だけ
@@ -21,8 +23,7 @@ import {
   rmSync,
 } from "node:fs"
 import { fileURLToPath } from "node:url"
-import { execFile } from "node:child_process"
-import { promisify } from "node:util"
+import { toWebp } from "./to-webp.mjs"
 
 const DATA = fileURLToPath(new URL("../data/yoshimoto.json", import.meta.url))
 const YOUTUBE = fileURLToPath(new URL("../data/youtube.json", import.meta.url))
@@ -37,7 +38,6 @@ const WIKI_BATCH = 50
 const WEBP_QUALITY = 80
 const MAX_DIM = 400
 
-const execFileAsync = promisify(execFile)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const norm = (s) =>
   s
@@ -80,21 +80,10 @@ const downloadWebp = async (url, name) => {
   const tmp = `${TMP_DIR}${name}.src`
   writeFileSync(tmp, Buffer.from(await res.arrayBuffer()))
   try {
-    await execFileAsync(
-      "cwebp",
-      [
-        "-quiet",
-        "-q",
-        String(WEBP_QUALITY),
-        "-resize",
-        String(MAX_DIM),
-        String(MAX_DIM),
-        tmp,
-        "-o",
-        `${PUBLIC_DIR}${name}`,
-      ],
-      { timeout: 30000 }
-    )
+    await toWebp(tmp, `${PUBLIC_DIR}${name}`, {
+      maxDim: MAX_DIM,
+      quality: WEBP_QUALITY,
+    })
     return true
   } catch (e) {
     console.warn(`  cwebp 失敗 ${name}: ${e.message}`)
@@ -102,6 +91,46 @@ const downloadWebp = async (url, name) => {
   } finally {
     rmSync(tmp, { force: true })
   }
+}
+
+// ---- 0. 劇場・新喜劇の所属芸人一覧 ----
+
+// 各ページの <li> に「写真」と「profile.yoshimoto.co.jp/talent/detail?id=<id>」が並んでいる
+const MEMBER_PAGES = [
+  "https://manzaigekijyo.yoshimoto.co.jp/profile/",
+  "https://jimbocho-manzaigekijyo.yoshimoto.co.jp/profile/",
+  "https://shibuya-manzaigekijyo.yoshimoto.co.jp/profile/",
+  "https://omiya.yoshimoto.co.jp/profile/",
+  "https://fukuokagekijyo.yoshimoto.co.jp/profile/",
+  "https://shinkigeki.yoshimoto.co.jp/member/",
+]
+
+// 吉本id -> 写真URL
+const theaterPhotos = async () => {
+  const found = new Map()
+  for (const page of MEMBER_PAGES) {
+    const res = await fetchRetry(page)
+    await sleep(WAIT_MS)
+    if (!res?.ok) {
+      console.warn(`  取得失敗 ${page}`)
+      continue
+    }
+    const html = await res.text()
+    let n = 0
+    for (const block of html.split(/<li[\s>]|<div class="profile"/).slice(1)) {
+      const id = block.match(
+        /profile\.yoshimoto\.co\.jp\/talent\/detail\?id=(\d+)/
+      )?.[1]
+      const src = block.match(
+        /<img[^>]+src="([^"]+\.(?:jpe?g|png|webp))"/i
+      )?.[1]
+      if (!id || !src || found.has(Number(id))) continue
+      found.set(Number(id), new URL(src, page).href)
+      n++
+    }
+    console.log(`  ${page}: ${n}件`)
+  }
+  return found
 }
 
 // ---- 1. Wikipedia ----
@@ -243,7 +272,23 @@ const main = async () => {
     pending.delete(t.id)
     console.log(`  ✓ ${t.name} (${source}) -> ${local}`)
   }
-  const stats = { wikipedia: 0, youtube: 0 }
+  const stats = { theater: 0, wikipedia: 0, youtube: 0 }
+
+  if (!only || only === "theater") {
+    console.log("0. 劇場・新喜劇の所属芸人一覧")
+    const photos = await theaterPhotos()
+    for (const [id, url] of photos) {
+      const t = pending.get(id)
+      if (!t) continue
+      if (await downloadWebp(url, `yoshimoto-${t.id}.webp`)) {
+        done(t, `劇場: ${url}`)
+        stats.theater++
+        if (stats.theater % 25 === 0) save()
+      }
+      await sleep(WAIT_MS)
+    }
+    save()
+  }
 
   if (!only || only === "wikipedia") {
     console.log("1. Wikipedia")
@@ -286,7 +331,7 @@ const main = async () => {
 
   rmSync(TMP_DIR, { recursive: true, force: true })
   console.log(
-    `完了: Wikipedia ${stats.wikipedia}件 / YouTube ${stats.youtube}件 / 残り ${pending.size}件`
+    `完了: 劇場 ${stats.theater}件 / Wikipedia ${stats.wikipedia}件 / YouTube ${stats.youtube}件 / 残り ${pending.size}件`
   )
 }
 
