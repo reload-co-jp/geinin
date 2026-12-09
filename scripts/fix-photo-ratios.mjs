@@ -201,10 +201,53 @@ const agencyPhotoUrl = async (talent) => {
 
 const waybackUrl = (url) => `https://web.archive.org/web/2id_/${url}`
 
+// 保存名は「<事務所id>-<元のファイル名>.webp」。元のファイル名を取り出す
+const originalSlug = (entry) => {
+  const talent = entry.key.split(" ")[0]
+  const name = entry.photo
+    .replace(/^\/images\/photos\//, "")
+    .replace(/\.webp$/, "")
+  return name.startsWith(`${talent}-`) ? name.slice(talent.length + 1) : null
+}
+
+// WordPress の縮小版はファイル名の末尾に「-幅x高」が付く。そこから元画像の比率が分かる
+const sizeFromName = (entry) => {
+  const m = entry.photo.match(/-(\d+)x(\d+)\.webp$/)
+  return m ? { width: Number(m[1]), height: Number(m[2]) } : null
+}
+
+// 抽出処理がサイトの変更で使えないとき: プロフィールページと一覧ページから、同じファイル名の画像を探す
+const findBySlug = async (talent, slug) => {
+  if (!slug) return null
+  const pages = [talent.url, LIST_URLS[talent.agency]].filter(Boolean)
+  for (const page of pages) {
+    const html = await getHtml(page)
+    await sleep(WAIT_MS)
+    if (!html) continue
+    for (const m of html.matchAll(/(?:src|srcset|href)="([^"]+)"/g)) {
+      for (const part of m[1].split(",")) {
+        const u = part.trim().split(/\s+/)[0]
+        const base = decodeURIComponent(u.split("?")[0].split("/").pop() ?? "")
+        if (base.replace(/\.(jpe?g|png|webp|gif)$/i, "") === slug)
+          return new URL(u, page).href
+      }
+    }
+  }
+  return null
+}
+
 const check = async (entry, talents) => {
+  const named = sizeFromName(entry)
+  if (named && named.width === named.height) {
+    entry.original = `${named.width}x${named.height}`
+    return "square"
+  }
   let url = entry.url
   if (!url && entry.source === "agencies") {
-    url = await agencyPhotoUrl(talents.get(entry.key))
+    const talent = talents.get(entry.key)
+    url =
+      (await findBySlug(talent, originalSlug(entry))) ??
+      (await agencyPhotoUrl(talent))
     if (url) entry.url = url
   }
   if (!url) return "unavailable"
