@@ -149,57 +149,50 @@ const saveList = (list) =>
 
 // ---- 確認と作り直し ----
 
+// 画像を取得する。失敗したときは理由（HTTP ステータス・Content-Type・通信エラー）を返す
 const fetchImage = async (url) => {
+  let reason = "不明"
   for (let i = 0; i < 4; i++) {
     try {
       const res = await fetch(url, {
         headers: { "User-Agent": UA },
-        signal: AbortSignal.timeout(30000),
+        signal: AbortSignal.timeout(60000),
       })
       if (res.status === 429 || res.status === 503) {
+        reason = `HTTP ${res.status}`
+        await res.body?.cancel()
         await sleep(30000 * (i + 1))
         continue
       }
-      if (!res.ok) return null
-      if (!(res.headers.get("content-type") ?? "").startsWith("image/"))
-        return null
-      return Buffer.from(await res.arrayBuffer())
-    } catch {
+      const type = res.headers.get("content-type") ?? ""
+      if (!res.ok || !type.startsWith("image/")) {
+        await res.body?.cancel()
+        return { reason: `HTTP ${res.status} ${type}`.trim() }
+      }
+      return { buf: Buffer.from(await res.arrayBuffer()) }
+    } catch (e) {
+      reason = e.cause?.code ?? e.name ?? e.message
       await sleep(5000)
     }
   }
-  return null
+  return { reason }
 }
 
-// 事務所の公式プロフィールから今の写真URLを引く。一覧ページは事務所ごとに1回だけ取る
-const listCache = new Map()
-const agencyPhotoUrl = async (talent) => {
-  const ag = talent.agency
-  if (listExtractors[ag]) {
-    if (!listCache.has(ag)) {
-      const html = await getHtml(LIST_URLS[ag])
-      await sleep(WAIT_MS)
-      listCache.set(
-        ag,
-        html ? listExtractors[ag](html, LIST_URLS[ag]) : new Map()
-      )
-    }
-    const map = listCache.get(ag)
-    return (
-      (ag === "shochiku"
-        ? map.get(nameKey(talent.name))
-        : map.get(talent.url)) ?? null
+// Wayback Machine にある一番新しい版の画像そのもの（id_ で枠なし）。
+// 空き状況 API で版の日時を引けたらそれを、引けなければ「2」（最新に転送される）を使う
+const waybackUrl = async (url) => {
+  try {
+    const res = await fetch(
+      `https://archive.org/wayback/available?url=${encodeURIComponent(url)}`,
+      { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30000) }
     )
+    const ts = (await res.json())?.archived_snapshots?.closest?.timestamp
+    if (ts) return `https://web.archive.org/web/${ts}id_/${url}`
+  } catch {
+    /* 下の既定のURLを使う */
   }
-  if (detailExtractors[ag]) {
-    const html = await getHtml(talent.url)
-    await sleep(WAIT_MS)
-    return html ? detailExtractors[ag](html, talent.url) : null
-  }
-  return null
+  return `https://web.archive.org/web/2id_/${url}`
 }
-
-const waybackUrl = (url) => `https://web.archive.org/web/2id_/${url}`
 
 // 保存名は「<事務所id>-<元のファイル名>.webp」。元のファイル名を取り出す
 const originalSlug = (entry) => {
@@ -250,15 +243,28 @@ const check = async (entry, talents) => {
       (await agencyPhotoUrl(talent))
     if (url) entry.url = url
   }
-  if (!url) return "unavailable"
-  let buf = await fetchImage(url)
+  if (!url) {
+    entry.reason = "元画像のURLが見つからない"
+    return "unavailable"
+  }
+  let { buf, reason } = await fetchImage(url)
   if (!buf) {
     await sleep(WAIT_MS)
-    buf = await fetchImage(waybackUrl(url))
+    const archived = await fetchImage(await waybackUrl(url))
+    buf = archived.buf
+    reason = `元URL: ${reason} / Wayback: ${archived.reason}`
   }
   await sleep(WAIT_MS)
-  const size = buf && imageSize(buf)
-  if (!size) return "unavailable"
+  if (!buf) {
+    entry.reason = reason
+    return "unavailable"
+  }
+  const size = imageSize(buf)
+  if (!size) {
+    entry.reason = "画像の大きさを読めない"
+    return "unavailable"
+  }
+  delete entry.reason
   entry.original = `${size.width}x${size.height}`
   if (Math.abs(size.width / size.height - 1) <= SQUARE_TOLERANCE)
     return "square"
@@ -297,7 +303,8 @@ const run = async ({ only, limit }) => {
     stats[entry.status]++
     const mark = { square: "=", fixed: "✓", unavailable: "-" }[entry.status]
     console.log(
-      `  ${mark} ${entry.name} ${entry.original ?? ""} ${entry.status}`
+      `  ${mark} ${entry.name} ${entry.original ?? ""} ${entry.status}` +
+        (entry.reason ? `（${entry.reason}）` : "")
     )
     if ((i + 1) % 25 === 0) {
       saveList(list)
