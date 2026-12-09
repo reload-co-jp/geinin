@@ -3,7 +3,7 @@
 // 吉本のプロフィールサイトが停止していて元画像が取れないための代替手段。
 //
 // 取得元（この順に試す）:
-//   0. 吉本の劇場・新喜劇サイトの所属芸人一覧: 写真に吉本プロフィールへのリンク（id）が付いているので確実に紐付く
+//   0. 吉本の劇場・地方拠点・新喜劇サイトの所属芸人一覧: 写真に吉本プロフィールへのリンク（id）が付いているので確実に紐付く
 //   1. Wikipedia: 記事名がタレント名と一致し、記事の説明が芸人・タレントのもの。記事の代表画像（Wikimedia Commons）
 //   2. YouTube: data/youtube.json でそのタレントのページから張られ、チャンネル名にタレント名を含むチャンネルのアイコン
 //
@@ -102,6 +102,9 @@ const MEMBER_PAGES = [
   "https://shibuya-manzaigekijyo.yoshimoto.co.jp/profile/",
   "https://omiya.yoshimoto.co.jp/profile/",
   "https://fukuokagekijyo.yoshimoto.co.jp/profile/",
+  "https://sapporo.yoshimoto.co.jp/profile/",
+  "https://nagoya.yoshimoto.co.jp/profile/",
+  "https://hiroshima.yoshimoto.co.jp/profile/",
   "https://shinkigeki.yoshimoto.co.jp/member/",
 ]
 
