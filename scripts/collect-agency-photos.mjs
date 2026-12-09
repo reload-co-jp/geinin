@@ -12,9 +12,9 @@ const WAIT_MS = 1000
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
-const key = (s) => s.normalize("NFKC").replace(/[\s・]/g, "")
+export const key = (s) => s.normalize("NFKC").replace(/[\s・]/g, "")
 
-const get = async (url) => {
+export const get = async (url) => {
   for (let i = 0; i < 3; i++) {
     try {
       const res = await fetch(url, {
@@ -49,7 +49,7 @@ const toAbsolute = (u, base) => {
 
 // 各事務所の詳細ページからメイン画像を抽出（1タレントずつ詳細ページを取得）
 // 戻り値: 絶対URL または null
-const detailExtractors = {
+export const detailExtractors = {
   ohtapro: (html, url) => {
     const mSlug = url.match(new RegExp("talent/([^/]+?)(?:\\.html)?/?$"))
     const slug = mSlug ? mSlug[1] : null
@@ -147,7 +147,7 @@ const detailExtractors = {
 // 戻り値: Map<識別子, 画像絶対URL>
 //   shochiku: 識別子 = タレント名（key正規化）
 //   titan・prime: 識別子 = 詳細ページURL
-const listExtractors = {
+export const listExtractors = {
   shochiku: (html, listUrl) => {
     const result = new Map()
     // <li data-talent-gender=...> 各エントリ: <a href="..."> + 画像 + <p class="name">名前</p>
@@ -223,7 +223,7 @@ const listExtractors = {
   },
 }
 
-const LIST_URLS = {
+export const LIST_URLS = {
   shochiku: "https://www.shochikugeino.co.jp/talents/03/",
   titan: "https://www.titan-net.co.jp/talent/",
   prime: "https://www.primecorp.co.jp/talent/?category=comedian",
