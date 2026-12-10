@@ -44,6 +44,11 @@ jobs:
       - name: Build application
         run: pnpm build
 
+      # __next._full.txt は index.txt と同一内容で、静的書き出しのクライアントからは
+      # 読まれない。約 1GB・2 万ファイルあり Pages の同期が遅れる原因になるので消す
+      - name: Remove unused RSC payloads
+        run: find out -name "__next._full.txt" -delete && du -sh out
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -52,10 +57,17 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # Pages 側のファイル同期が 10 分（deploy-pages の上限）を超えて失敗することがあるため 1 回だけやり直す
+      - name: Retry deploy to GitHub Pages
+        id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
