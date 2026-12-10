@@ -4,16 +4,26 @@ import { FC } from "react"
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Heading, Profile } from "@/components/profile"
-import { FaqList, NextReads, Timeline } from "@/components/related"
+import {
+  Cards,
+  ConnectionSummary,
+  FaqList,
+  NextReads,
+  RelatedPeople,
+  Timeline,
+} from "@/components/related"
+import { TrackClicks } from "@/components/track-clicks"
 import { Photo } from "@/components/photo"
 import { years } from "@/app/doki/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
 import { prelimYears } from "@/app/m1/shared"
 import { agencyName, nodeInfo, raceIds, raceStagesOf, sameName } from "@/lib/db"
+import { connectionSummary, relatedPeople, rivalCount } from "@/lib/connections"
 import { M1, prelimHref } from "@/lib/m1"
 import {
   graphHref,
+  hasPage,
   nodeHref,
   parseRaceId,
   raceId,
@@ -79,6 +89,9 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
             t.term === self.training_school_term
         )
       : undefined
+  // 関係のある芸人（相方・師弟・賞レース・事務所の決勝経験者）。ここに出した人は下の枠に重ねない
+  const related = relatedPeople(nodeId)
+  const relatedIds = new Set(related.flatMap((c) => c.items.map((r) => r.id)))
   // 人気順の上位に、期の並びで自分の直後に来る同期を足す（全員に同期からのリンクが付く）
   const termPeers = withRing(
     (nscTerm?.members ?? [])
@@ -88,7 +101,24 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
       (nscTerm?.members ?? []).map((m) => `p:${m.id}`),
       nodeId
     )
-  ).map(({ personId, ...m }) => ({ ...m, id: personId }))
+  )
+    .filter((m) => !relatedIds.has(m.id))
+    .map(({ personId, ...m }) => ({
+      id: m.id,
+      name: m.name,
+      photo: m.photo,
+      personId,
+      reason: [
+        `${nscTerm?.label}の同期`,
+        m.groups
+          .filter((g) => !g.former)
+          .map((g) => g.name)
+          .join("・"),
+        m.best,
+      ]
+        .filter(Boolean)
+        .join(" / "),
+    }))
   const crumbs: [string, string][] = [
     ["トップ", "/"],
     ...(race
@@ -110,19 +140,51 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
   const recs = listed
     ? recommendations(
         nodeId,
-        doki && { year: doki[0], ids: doki[1].map((p) => p.id) }
+        doki && { year: doki[0], ids: doki[1].map((p) => p.id) },
+        relatedIds
       )
     : null
+  // この芸人のつながり（芸人のみ）。件数はリンク先の一覧と同じ数え方
+  const dokiSelf = doki?.[1].find((p) => p.id === nodeId)
+  const summary = connectionSummary(nodeId, {
+    term: nscTerm && {
+      label: nscTerm.label,
+      href: nscTerm.href,
+      count: nscTerm.members.length,
+    },
+    debut: doki && {
+      year: doki[0],
+      count: doki[1].length,
+      estimated: !!dokiSelf?.estimated,
+    },
+    rivals: rivalCount(nodeId),
+  })
+  // プロフィール項目のリンク。期・同期のページがある項目だけ（デビュー年は同期ページの年と同じときのみ）
+  const factHrefs: Record<string, string> = {
+    ...(nscTerm && { 養成所: nscTerm.href }),
+    ...(dokiYear &&
+      self?.debut_date &&
+      Number(self.debut_date.slice(0, 4)) === dokiYear && {
+        デビュー: `/doki/${dokiYear}/`,
+      }),
+  }
+  // 決勝に届かなかった記録は、その年の開催ページ（準決勝などの進出者も載る）か大会の歴代ページへ
+  const raceIdSet = new Set(raceIds)
+  const resultHref = (r: { competition: string; year: number }) => {
+    const id = raceId(r.competition, r.year)
+    return raceIdSet.has(id) && hasPage(id)
+      ? nodeHref(id)
+      : raceSlugs[r.competition]
+        ? `/races/${raceSlugs[r.competition]}/`
+        : null
+  }
   // 所属コンビ・グループ（芸人）
   const personGroups = nodeId.startsWith("p:")
     ? (groupsOfPerson.get(nodeId.slice(2)) ?? [])
-        .map((m) => groupById.get(m.group_id))
-        .filter(
-          (
-            g
-          ): g is typeof g & { id: string; name: string; group_type: string } =>
-            !!g
-        )
+        .flatMap((m) => {
+          const g = groupById.get(m.group_id)
+          return g ? [{ ...g, former: m.status === "former" }] : []
+        })
         .map((g) => ({
           id: g.id,
           name: g.name,
@@ -131,7 +193,14 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           ],
           formation_date: g.formation_date,
           dissolution_date: g.dissolution_date,
+          former: g.former,
         }))
+        // 現在の所属を先に
+        .toSorted(
+          (a, b) =>
+            Number(a.former || !!a.dissolution_date) -
+            Number(b.former || !!b.dissolution_date)
+        )
     : []
   // メンバー（コンビ・グループ）
   const groupMembers = nodeId.startsWith("g:")
@@ -229,6 +298,8 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           href={graphHref(nodeId)}
           rel="nofollow"
           style={{ fontSize: ".875rem" }}
+          data-ev="graph_open"
+          data-source-person-id={nodeId}
         >
           相関図で見る →
         </Link>
@@ -259,10 +330,39 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
       </p>
       {/* 芸人・コンビページは本文が長いのでプロフィール前にも1枠 */}
       {/^[pg]:/.test(nodeId) && <InArticleAd />}
+      <TrackClicks />
       <Profile
         info={info}
         toc
+        factHrefs={factHrefs}
+        resultHref={resultHref}
         extra={[
+          ...(summary.length > 0
+            ? [
+                {
+                  title: `${info.name}のつながり`,
+                  body: (
+                    <ConnectionSummary
+                      nodeId={nodeId}
+                      name={info.name}
+                      items={summary}
+                    />
+                  ),
+                  position: "top" as const,
+                  id: "connections",
+                },
+              ]
+            : []),
+          ...(related.length > 0
+            ? [
+                {
+                  title: `${info.name}と関係のある芸人`,
+                  body: <RelatedPeople nodeId={nodeId} categories={related} />,
+                  position: "bottom" as const,
+                  id: "related",
+                },
+              ]
+            : []),
           ...raceStages.map(({ stage, entrants }) => ({
             title: `${info.name.replace(/ 決勝$/, "")} ${stage}進出`,
             body: (
@@ -309,6 +409,7 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
             ? [
                 {
                   title: `${info.name}が所属するコンビ・グループ`,
+                  id: "groups",
                   body: (
                     <ul className="pf-list">
                       {personGroups.map((g) => (
@@ -327,6 +428,14 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                             {g.dissolution_date &&
                               `～${g.dissolution_date.slice(0, 4)}年解散`}
                           </span>
+                          {(g.former || g.dissolution_date) && (
+                            <span className="pf-muted pf-small">
+                              {" "}
+                              {g.former
+                                ? "過去に所属していたコンビ・グループ"
+                                : "解散したコンビ・グループ"}
+                            </span>
+                          )}
                         </li>
                       ))}
                     </ul>
@@ -378,32 +487,12 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                   title: `${info.name}と同期（${nscTerm.label}）の芸人`,
                   body: (
                     <>
-                      <ul className="pf-cast">
-                        {termPeers.slice(0, 8).map((m) => (
-                          <li key={m.id}>
-                            <Photo src={m.photo} size={48} />
-                            <span className="pf-cast-body">
-                              <Link
-                                href={nodeHrefLib(`p:${m.id}`)}
-                                style={{ fontWeight: "bold" }}
-                              >
-                                {m.name}
-                              </Link>
-                              <span className="pf-muted pf-small">
-                                {[
-                                  m.groups
-                                    .filter((g) => !g.former)
-                                    .map((g) => g.name)
-                                    .join("・"),
-                                  m.best,
-                                ]
-                                  .filter(Boolean)
-                                  .join(" / ")}
-                              </span>
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
+                      <Cards
+                        items={termPeers.slice(0, 8)}
+                        size={48}
+                        source={nodeId}
+                        rel="nsc_doki"
+                      />
                       <p className="pf-small">
                         <Link href={nscTerm.href}>
                           {nscTerm.label}の芸人をすべて見る（
@@ -421,29 +510,21 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                 {
                   title: `${info.name}と同じ${agencyName(recs.agencyId) || "事務所"}の芸人`,
                   body: (
-                    <ul className="pf-cast">
-                      {recs.agency.slice(0, 8).map((r) => (
-                        <li key={r.id}>
-                          <Photo src={r.photo} size={48} />
-                          <span className="pf-cast-body">
-                            <span className="pf-muted pf-small">
-                              {r.id.startsWith("g:")
-                                ? "コンビ・グループ"
-                                : "芸人"}
-                            </span>
-                            <Link
-                              href={nodeHrefLib(r.id)}
-                              style={{ fontWeight: "bold" }}
-                            >
-                              {r.name}
-                            </Link>
-                            <span className="pf-muted pf-small">
-                              {r.reason}
-                            </span>
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
+                    <>
+                      <Cards
+                        items={recs.agency.slice(0, 8)}
+                        size={48}
+                        source={nodeId}
+                        rel="agency"
+                      />
+                      {recs.agencyId && (
+                        <p className="pf-small">
+                          <Link href={`/agencies/${recs.agencyId}/`}>
+                            {agencyName(recs.agencyId)}所属の芸人をすべて見る →
+                          </Link>
+                        </p>
+                      )}
+                    </>
                   ),
                   position: "bottom" as const,
                 },
@@ -454,29 +535,19 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                 {
                   title: `${info.name}と同じ${dokiYear}年デビューの芸人`,
                   body: (
-                    <ul className="pf-cast">
-                      {recs.year.slice(0, 8).map((r) => (
-                        <li key={r.id}>
-                          <Photo src={r.photo} size={48} />
-                          <span className="pf-cast-body">
-                            <span className="pf-muted pf-small">
-                              {r.id.startsWith("g:")
-                                ? "コンビ・グループ"
-                                : "芸人"}
-                            </span>
-                            <Link
-                              href={nodeHrefLib(r.id)}
-                              style={{ fontWeight: "bold" }}
-                            >
-                              {r.name}
-                            </Link>
-                            <span className="pf-muted pf-small">
-                              {r.reason}
-                            </span>
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
+                    <>
+                      <Cards
+                        items={recs.year.slice(0, 8)}
+                        size={48}
+                        source={nodeId}
+                        rel="debut_doki"
+                      />
+                      <p className="pf-small">
+                        <Link href={`/doki/${dokiYear}/`}>
+                          {dokiYear}年デビューの同期芸人をすべて見る →
+                        </Link>
+                      </p>
+                    </>
                   ),
                   position: "bottom" as const,
                 },
@@ -507,29 +578,12 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                 {
                   title: `${info.name}とM-1予選で同じ組だった芸人`,
                   body: (
-                    <ul className="pf-cast">
-                      {recs.prelim.slice(0, 8).map((r) => (
-                        <li key={r.id}>
-                          <Photo src={r.photo} size={48} />
-                          <span className="pf-cast-body">
-                            <span className="pf-muted pf-small">
-                              {r.id.startsWith("g:")
-                                ? "コンビ・グループ"
-                                : "芸人"}
-                            </span>
-                            <Link
-                              href={nodeHrefLib(r.id)}
-                              style={{ fontWeight: "bold" }}
-                            >
-                              {r.name}
-                            </Link>
-                            <span className="pf-muted pf-small">
-                              {r.reason}
-                            </span>
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
+                    <Cards
+                      items={recs.prelim.slice(0, 8)}
+                      size={48}
+                      source={nodeId}
+                      rel="prelim"
+                    />
                   ),
                   position: "bottom" as const,
                 },
@@ -592,8 +646,14 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
       />
       {recs && (
         <NextReads
+          nodeId={nodeId}
           name={info.name}
           {...recs}
+          // 事務所・予選・同期（デビュー年）の枠は本文の節に出しているので重ねない
+          agency={[]}
+          prelim={[]}
+          venues={[]}
+          year={dokiYear ? [] : recs.year}
           agencyName={agencyName(recs.agencyId)}
           group={nodeId.startsWith("g:")}
           dokiHref={dokiYear ? `/doki/${dokiYear}/` : null}

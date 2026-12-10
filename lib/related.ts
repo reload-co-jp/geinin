@@ -44,7 +44,7 @@ for (const e of graph.edges) {
 }
 for (const r of db.competitionResults)
   popularity.set(r.entrant_id, (popularity.get(r.entrant_id) ?? 0) + 2)
-const pop = (id: string) =>
+export const pop = (id: string) =>
   (popularity.get(id) ?? 0) + (graph.nodes.get(id)?.photo ? 1 : 0)
 
 // 人気順の枠だけだと、上位の芸人ばかりがどのページにも並び、つながりの少ない芸人の
@@ -351,13 +351,16 @@ export const RECOMMEND_SHOWN = 8
 
 // 詳細ページ下部の「次に見る」。重複しないよう上の枠から順に取る
 // doki: 同期ページと同じ顔ぶれにするため、芸人は同期ページの年と並び（人気順）を渡す
+// exclude: ページ内の別の枠（関係のある芸人）に出した相手
 export const recommendations = (
   nodeId: string,
-  doki?: { year: number; ids: string[] }
+  doki?: { year: number; ids: string[] },
+  exclude: Iterable<string> = []
 ) => {
   // 自分・直接つながっている相手（詳細ページに出ている）・所属コンビは出さない
   const seen = new Set([
     nodeId,
+    ...exclude,
     ...(edgeIndex.get(nodeId) ?? []).map((e) =>
       e.source === nodeId ? e.target : e.source
     ),

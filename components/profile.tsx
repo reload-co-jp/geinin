@@ -161,7 +161,11 @@ export const Heading: FC<{ info: NodeInfo; level?: 1 | 2 }> = ({
   )
 }
 
-export const Facts: FC<{ info: NodeInfo }> = ({ info }) =>
+// hrefs: 項目名 → 関連ページ（養成所の期・同期など）。ページのある項目だけ渡す
+export const Facts: FC<{ info: NodeInfo; hrefs?: Record<string, string> }> = ({
+  info,
+  hrefs = {},
+}) =>
   info.facts.length > 0 && (
     <dl className="pf-facts">
       {info.facts.map(([term, value]) => (
@@ -170,6 +174,8 @@ export const Facts: FC<{ info: NodeInfo }> = ({ info }) =>
           <dd>
             {term === "所属事務所" && info.agencyId ? (
               <Link href={`/agencies/${info.agencyId}/`}>{value}</Link>
+            ) : hrefs[term] ? (
+              <Link href={hrefs[term]}>{value}</Link>
             ) : (
               value
             )}
@@ -306,17 +312,24 @@ export const Links: FC<{
   )
 }
 
-export const Results: FC<{ info: NodeInfo }> = ({ info }) =>
+type Result = NodeInfo["results"][number]
+// href: 決勝・M-1予選以外の記録のリンク先（詳細ページで開催ページの有無を見て渡す）
+export const Results: FC<{
+  info: NodeInfo
+  href?: (r: Result) => string | null
+}> = ({ info, href }) =>
   info.results.length > 0 && (
     <ol className="pf-timeline">
       {info.results.map((r) => (
         <li key={`${r.year}-${r.competition}-${r.stage}-${r.via}`}>
           <span className="num pf-year">{r.year}</span>
           <span>
-            {r.raceId || prelimHref(r.year, r.stage) ? (
+            {r.raceId || prelimHref(r.year, r.stage) || href?.(r) ? (
               <Link
                 href={
-                  r.raceId ? nodeHref(r.raceId) : prelimHref(r.year, r.stage)!
+                  r.raceId
+                    ? nodeHref(r.raceId)
+                    : (prelimHref(r.year, r.stage) ?? href!(r)!)
                 }
               >
                 {r.competition}
@@ -559,11 +572,12 @@ export const SectionTitle: FC<{ children: ReactNode }> = ({ children }) => (
 )
 
 // 関係を種類ごとの節にまとめる。ここに無い種類は「関連する芸人」へ
-const LINK_SECTIONS: [string, string[]][] = [
-  ["コンビ・グループとメンバー", ["member", "former_member"]],
-  ["師弟関係", ["master"]],
-  ["同期・養成所", ["doki"]],
-  ["賞レースで競った芸人", ["competition"]],
+// 3つ目は節のアンカー（要約からのページ内リンク先）
+const LINK_SECTIONS: [string, string[], string][] = [
+  ["コンビ・グループとメンバー", ["member", "former_member"], "members"],
+  ["師弟関係", ["master"], "shitei"],
+  ["同期・養成所", ["doki"], "doki"],
+  ["賞レースで競った芸人", ["competition"], "finals"],
 ]
 
 // 詳細パネル・詳細ページ共通の本文
@@ -572,15 +586,23 @@ export const Profile: FC<{
   renderOther: (l: LinkInfo) => ReactNode
   // 詳細ページでは節への目次を出す
   toc?: boolean
-  // 詳細ページだけの節。top は経歴の直後、bottom は出典の直前に入れる
-  extra?: { title: string; body: ReactNode; position: "top" | "bottom" }[]
-}> = ({ info, renderOther, toc, extra = [] }) => {
+  // 詳細ページだけの節。top は経歴の直後、bottom は出典の直前に入れる。id は節のアンカー
+  extra?: {
+    title: string
+    body: ReactNode
+    position: "top" | "bottom"
+    id?: string
+  }[]
+  // 詳細ページでプロフィール項目・賞レース記録を関連ページへリンクする
+  factHrefs?: Record<string, string>
+  resultHref?: (r: Result) => string | null
+}> = ({ info, renderOther, toc, extra = [], factHrefs, resultHref }) => {
   // 芸人・コンビの番組共演は下の「テレビ出演番組」に出すので関係の一覧からは外す
   const rels = info.id.startsWith("v:")
     ? info
     : { ...info, links: info.links.filter((l) => l.kind !== "tv") }
-  // [見出し, 本文]。目次と本文で共用する
-  const sections: [string, ReactNode][] = []
+  // [見出し, 本文, アンカー]。目次と本文で共用する。アンカーが無ければ s<番号>
+  const sections: [string, ReactNode, string?][] = []
   const isPersonOrGroup = /^[pg]:/.test(info.id)
 
   // 基本情報（芸人・コンビは必ず表示）
@@ -592,7 +614,7 @@ export const Profile: FC<{
         {relationSummary(info) && (
           <p className="pf-lead">{relationSummary(info)}</p>
         )}
-        <Facts info={info} />
+        <Facts info={info} hrefs={factHrefs} />
         <XAccounts info={info} />
         {info.profileChecked !== undefined && (
           <p className="pf-checked">
@@ -622,8 +644,8 @@ export const Profile: FC<{
       </div>,
     ])
   for (const x of extra)
-    if (x.position === "top") sections.push([x.title, x.body])
-  const linkSections: [string, LinkInfo[]][] = info.id.startsWith("v:")
+    if (x.position === "top") sections.push([x.title, x.body, x.id])
+  const linkSections: [string, LinkInfo[], string?][] = info.id.startsWith("v:")
     ? [[`出演者（${rels.links.length}件）`, rels.links]]
     : rels.links.length === 0
       ? []
@@ -634,12 +656,15 @@ export const Profile: FC<{
             Object.keys(EDGE_KINDS).filter(
               (k) => !LINK_SECTIONS.some(([, ks]) => ks.includes(k))
             ),
-          ] as [string, string[]],
-        ].flatMap(([title, kinds]): [string, LinkInfo[]][] => {
+            "others",
+          ] as [string, string[], string],
+        ].flatMap(([title, kinds, anchor]): [string, LinkInfo[], string][] => {
           const links = rels.links.filter((l) => kinds.includes(l.kind))
-          return links.length ? [[`${title}（${links.length}件）`, links]] : []
+          return links.length
+            ? [[`${title}（${links.length}件）`, links, anchor]]
+            : []
         })
-  for (const [title, links] of linkSections)
+  for (const [title, links, anchor] of linkSections)
     sections.push([
       title,
       info.id.startsWith("v:") ? (
@@ -651,11 +676,13 @@ export const Profile: FC<{
           renderOther={renderOther}
         />
       ),
+      anchor,
     ])
   if (info.results.length > 0)
     sections.push([
       `賞レース（${info.results.length}件）`,
-      <Results key="r" info={info} />,
+      <Results key="r" info={info} href={resultHref} />,
+      "races",
     ])
   if (info.lives)
     sections.push([
@@ -673,7 +700,7 @@ export const Profile: FC<{
       <Programs key="v" info={info} />,
     ])
   for (const x of extra)
-    if (x.position === "bottom") sections.push([x.title, x.body])
+    if (x.position === "bottom") sections.push([x.title, x.body, x.id])
   if (info.sources.length > 0 || /^[pg]:/.test(info.id))
     sections.push([
       "出典・確認状況",
@@ -691,8 +718,11 @@ export const Profile: FC<{
     toc && sections.length >= 4
       ? Math.ceil(sections.length / 2)
       : sections.length
-  const renderSec = ([title, body]: (typeof sections)[number], i: number) => (
-    <section key={title} id={`s${i}`} className="pf-sec">
+  const renderSec = (
+    [title, body, anchor]: (typeof sections)[number],
+    i: number
+  ) => (
+    <section key={title} id={anchor ?? `s${i}`} className="pf-sec">
       <SectionTitle>{title}</SectionTitle>
       {body}
     </section>
@@ -702,8 +732,8 @@ export const Profile: FC<{
       <Stats info={info} />
       {toc && sections.length >= 3 && (
         <nav aria-label="目次" className="pf-toc">
-          {sections.map(([title], i) => (
-            <a key={title} href={`#s${i}`}>
+          {sections.map(([title, , anchor], i) => (
+            <a key={title} href={`#${anchor ?? `s${i}`}`}>
               {title}
             </a>
           ))}
