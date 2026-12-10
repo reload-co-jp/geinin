@@ -44,10 +44,12 @@ jobs:
       - name: Build application
         run: pnpm build
 
-      # __next._full.txt は index.txt と同一内容で、静的書き出しのクライアントからは
-      # 読まれない。約 1GB・2 万ファイルあり Pages の同期が遅れる原因になるので消す
+      # __next._full.txt は index.txt と同一内容で、静的書き出しのクライアントからは読まれない。
+      # __next.*.__PAGE__.txt などはリンクの事前読み込み専用で、components/link.tsx で
+      # 事前読み込みを止めているため使われない（遷移時は index.txt を読む）。
+      # 合わせて約 2GB・4 万ファイルあり Pages の同期が遅れる原因になるので消す
       - name: Remove unused RSC payloads
-        run: find out -name "__next._full.txt" -delete && du -sh out
+        run: find out -name "__next.*.txt" ! -name "__next._tree.txt" -delete && du -sh out
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

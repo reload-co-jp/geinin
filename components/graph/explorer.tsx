@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/link"
 import { useSearchParams } from "next/navigation"
 import { FC, useEffect, useMemo, useRef, useState } from "react"
 import { CyGraph } from "@/components/graph/cy-graph"

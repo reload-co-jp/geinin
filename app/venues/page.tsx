@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { InArticleAd } from "@/components/in-article-ad"
 import { livesFetchedAt, venues } from "@/lib/db"

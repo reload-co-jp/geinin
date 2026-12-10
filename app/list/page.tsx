@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { CONFIDENCE_LABEL, db, personById } from "@/lib/db"
 import { EDGE_KINDS } from "@/lib/graph"

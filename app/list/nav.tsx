@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { db } from "@/lib/db"
 import { OTHER, ROWS, rowOf } from "./shared"

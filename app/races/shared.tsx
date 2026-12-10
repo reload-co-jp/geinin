@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { db, graph } from "@/lib/db"
 import { NextFinal } from "@/app/races/client"

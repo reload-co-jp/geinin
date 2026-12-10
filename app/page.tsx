@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { SearchBox } from "@/components/search-box"
 import { WeeklyPick, type Pick } from "@/components/weekly-pick"

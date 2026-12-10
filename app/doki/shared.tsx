@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { Photo } from "@/components/photo"
 import { db, edgeIndex, graph, groupById, personById } from "@/lib/db"

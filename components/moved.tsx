@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 
 // 静的書き出し（GitHub Pages）では permanentRedirect が HTTP の 301 にならず、

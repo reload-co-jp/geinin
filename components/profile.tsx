@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC, Fragment, ReactNode } from "react"
 import { LineSample } from "@/components/graph/legend"
 import { InArticleAd } from "@/components/in-article-ad"

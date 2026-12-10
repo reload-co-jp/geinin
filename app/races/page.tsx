@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { races, Schedule, Years } from "@/app/races/shared"
 import { FinalsView, YearData } from "@/components/finals-view"

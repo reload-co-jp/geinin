@@ -1,5 +1,5 @@
 "use client"
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC, useState, useSyncExternalStore } from "react"
 import type { Race } from "@/app/races/shared"
 import { Photo } from "@/components/photo"

@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { Suspense } from "react"
 import { Explorer } from "@/components/graph/explorer"
 import { InArticleAd } from "@/components/in-article-ad"

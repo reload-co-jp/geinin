@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { notFound } from "next/navigation"
 import { css, ESTIMATED_NOTE, Names, years } from "@/app/doki/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"

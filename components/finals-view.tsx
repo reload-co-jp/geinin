@@ -1,5 +1,5 @@
 "use client"
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC, ReactNode, useState } from "react"
 import { Photo } from "@/components/photo"
 

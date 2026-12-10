@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { Fragment } from "react"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"

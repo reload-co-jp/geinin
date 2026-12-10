@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { FC } from "react"
 import { edgeIndex, graph, programIds } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"

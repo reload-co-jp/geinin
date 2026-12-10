@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/link"
 import { AdSlot } from "@/components/ad-slot"
 import { Footer, Header, Main, Title } from "@/components/elements/layout"
 import "./reset.css"
