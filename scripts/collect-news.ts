@@ -1,11 +1,13 @@
 // Google News RSS から芸人・グループの記事を収集し、data/news/<シャード>.json に保存する。
 // 全ての芸人・グループを対象にする。
+// 前回までに保存した記事は消さず、新しく取得した記事を足していく。
 // ノードごとに最終取得日時（fetched_at）を記録し、
 // REFRESH_DAYS 日以内に取得済みのノードはスキップする。
 //   npx tsx scripts/collect-news.ts
 import { db } from "@/lib/db"
 import {
   NEWS_DIR,
+  mergeArticles,
   needsRefresh,
   newsRssUrl,
   newsShardOf,
@@ -17,7 +19,7 @@ import {
 } from "@/lib/news"
 
 const WAIT_MS = 1000
-// 1人あたりの保存件数。画面に出すのは最大5件なので、表示分だけ残す
+// 1回の取得で足す件数（新しい順）。画面に出すのは最大5件
 const MAX_ARTICLES = 5
 const REFRESH_DAYS = 7 // 最終取得からこの日数が経ったら取り直す
 const HEADERS = {
@@ -80,13 +82,15 @@ for (const [i, e] of targets.entries()) {
   const xml = await get(rssUrl)
   if (xml) {
     const articles = sortAndLimit(parseRss(xml), MAX_ARTICLES)
+    // 前回までの記事も残す
+    const items = mergeArticles(shardOf(shard)[nodeId]?.items ?? [], articles)
     shardOf(shard)[nodeId] = {
       fetched_at: new Date().toISOString(),
-      items: articles,
+      items,
     }
     dirty.add(shard)
     console.log(
-      `  [${i + 1}/${targets.length}] ${e.name} - ${articles.length}件`
+      `  [${i + 1}/${targets.length}] ${e.name} - 取得 ${articles.length}件 / 保存 ${items.length}件`
     )
   } else {
     // 失敗時は既存の記事と取得日時を残し、次回に取り直す

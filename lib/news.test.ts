@@ -4,6 +4,7 @@ import { join } from "node:path"
 import { afterEach, describe, expect, it } from "vitest"
 import {
   formatFetchedAt,
+  mergeArticles,
   needsRefresh,
   newsShardOf,
   newsStore,
@@ -98,5 +99,29 @@ describe("relevantNews", () => {
   })
   it("半角カナの名前でも全角の見出しに一致する", () => {
     expect(relevantNews([a("レナチョ、お笑いライブ")], "ﾚﾅﾁｮ")).toHaveLength(1)
+  })
+})
+
+describe("mergeArticles", () => {
+  const a = (title: string, link: string, pubDate: string) => ({
+    title,
+    link,
+    pubDate,
+    source: "例",
+  })
+  it("前回までの記事を残し、同じ記事は新しく取得した方を使って新しい順に並べる", () => {
+    const old = [
+      a("古い記事", "https://example.com/1", "Mon, 09 Nov 2026 00:00:00 GMT"),
+      a("重複", "https://example.com/2", "Tue, 10 Nov 2026 00:00:00 GMT"),
+    ]
+    const fresh = [
+      a("新しい記事", "https://example.com/3", "Thu, 10 Dec 2026 00:00:00 GMT"),
+      a("重複", "https://example.com/2b", "Tue, 10 Nov 2026 00:00:00 GMT"),
+    ]
+    expect(mergeArticles(old, fresh).map((x) => x.link)).toEqual([
+      "https://example.com/3",
+      "https://example.com/2b",
+      "https://example.com/1",
+    ])
   })
 })

@@ -1,6 +1,6 @@
 {
   "g:asai-receipts": {
-    "fetched_at": "2026-11-12T16:53:28.381Z",
+    "fetched_at": "2026-12-11T15:57:08.139Z",
     "items": [
       {
         "title": "【若手芸人】イベント出演情報 - 浅井企画",
@@ -16,9 +16,12 @@
       }
     ]
   },
-  "g:jinrikisha-m1-35165": { "fetched_at": "2026-11-11", "items": [] },
+  "g:jinrikisha-m1-35165": {
+    "fetched_at": "2026-12-11T16:00:44.029Z",
+    "items": []
+  },
   "g:watanabe-m1-17520": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T16:23:50.482Z",
     "items": [
       {
         "title": "ケミカル幕府のソーダ割り#77 2026年10月31日放送分 - YouTube",
@@ -45,15 +48,45 @@
         "source": "YouTube"
       },
       {
+        "title": "ア～ナ～グラム、アナグラムっ♪｜川谷絵音の約30分我慢してくれませんか - JFN Pods",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qUk5NVlNRbk1HOEQtWGxPR3NaaUVpc3hmNURONk10UGtlRnNuN05PeUlaUHBEQ2dSV0ZXRG54aHl2RW1ld0VMRHJzVTFMM2ZuOXA2UVlyb3dQdExaOUVFNk1Hbw?oc=5",
+        "pubDate": "Thu, 19 Mar 2026 11:52:17 GMT",
+        "source": "JFN Pods"
+      },
+      {
         "title": "【漫才】「怖い話」ケミカル幕府 - YouTube",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qWEVYYXRJLXpjMVNXLUtZQ1R5OUtVd3FhZ1BVU0N3VUNtdkxDTUpZeWdjNzdkeWtjc0pUNnNSRzg2cFI2MG9PQ1Q5MXVMMzROcUx2d3J2WUIzV0FJ?oc=5",
         "pubDate": "Sat, 14 Mar 2026 07:00:00 GMT",
         "source": "YouTube"
+      },
+      {
+        "title": "「見つかりまち芸人」がライブチケット無料キャンペーンを実施！ MCはエル・カブキ！ - valuepress",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55Uzl3ajZMeE02amxHTGpJMXJWSnd4YmtPTVQ4U0dMYUFXM3BoUTM2NXEyNGp2ZWp2WHpsdzMwN1RUemZTTWpuR1lNTjNFOExxU2hpc3BKMUV1R1k?oc=5",
+        "pubDate": "Tue, 03 Jun 2025 07:00:00 GMT",
+        "source": "valuepress"
+      },
+      {
+        "title": "「ワタナベお笑いNo.1決定戦」準決勝ブロック分け、ちゃんぴおんずやフタリシズカ激突 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zTzkzN082RFhBa0prVWRaMkFoZXJqM1R3SlYySldqTmtob1JlU0UxWnJRb2xoYmVGRVJnN1NVSFZwVmtuTmxwZE1uZ1F3dw?oc=5",
+        "pubDate": "Sat, 10 May 2025 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "新たな芸人グループ「見つかりまち芸人」のメンバー決定、ケミカル幕府ら16組 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85RGZKaE9UZ25pbW5JOXpjTDZFQVZUdEFFOWgxa3UxajZwbHJnLWFnRUpmbkJNSGtWcVBhTEQ1OEtaSURTSWs4aFZNQ3FVQQ?oc=5",
+        "pubDate": "Wed, 23 Apr 2025 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "応募総数285組の中から「見つかりまち芸人」メンバーが決定！ 5月に開催する定期ライブのMCはネコニスズ！ - アットプレス",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RWG0wWnZJQ0R6VExmNnAxRF9uZ1pydFMwTEhnUk9HNU9HTTVwX3RVbFBwSWFEanRaZG5JM1JVZVU0LTRlUzRPd2c3dVlpQQ?oc=5",
+        "pubDate": "Wed, 23 Apr 2025 07:00:00 GMT",
+        "source": "アットプレス"
       }
     ]
   },
   "g:y10424": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T15:38:44.578Z",
     "items": [
       {
         "title": "川柳を また作ろうって 思ったの - YouTube",
@@ -66,11 +99,17 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ldXNmUFM4VTBlS0JhNHRERWlOdnVxbGYtcVp5VE1CQTQzcF95bC00Q1VLUXZYZXM2RDdqTWZIak1zRldsZXFYZTByY3h2ZWw3S0YzRWNxVHhFX1hO?oc=5",
         "pubDate": "Sat, 04 Jul 2026 07:00:00 GMT",
         "source": "YouTube"
+      },
+      {
+        "title": "ミシマウドのプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12STUwVnVHNVBucTgwV3NzbjRCWERuQUhxQkcwdUw3c1dNdzBjREpTVjZMYjVSX3hybjlYcjNfS3lyUXNQUzlXTF8xVQ?oc=5",
+        "pubDate": "Wed, 28 Jun 2023 21:08:54 GMT",
+        "source": "WEBザテレビジョン"
       }
     ]
   },
   "g:y11719": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T15:42:47.546Z",
     "items": [
       {
         "title": "「Kakeru翔グランプリWEST」でシカノシンプが今年度2回目の総合優勝! 「連覇して『THE BEST OF MANGEKI』に出場する人数を減らしたい」 - Fany Magazine",
@@ -97,6 +136,12 @@
         "source": "ナタリー"
       },
       {
+        "title": "【キングオブコント2025】 準々決勝･東京1日目 第3部レポ（8/13）｜推し沼 - note",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KQ0RhUU1vWXhLdUJoLXRYajBmalY1cWRUSmxYOG5JXzFXcDNkOTRfTnFXWG4wMFhmZmdlNUs0c2VELW44cWw4TU1PeGNSSUJRTGJWYVBZWjlsZw?oc=5",
+        "pubDate": "Wed, 13 Aug 2025 07:00:00 GMT",
+        "source": "note"
+      },
+      {
         "title": "ニワトリの駆け回る庭でプラレールを走らせてみた！ 1 - ニコニコニュース",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WNkNUM1YzbTVnSG42Tlp0c3dMS0psTTlaYXF1dE9uc0dsS0J0TG1EY1BhcjMxWFJuRzRpZ3V4SUdyeTcyX1Jhd3RCM3R3TFRBVjVScQ?oc=5",
         "pubDate": "Thu, 31 Jul 2025 07:00:00 GMT",
@@ -105,7 +150,7 @@
     ]
   },
   "g:y9929": {
-    "fetched_at": "2026-11-12T16:49:03.296Z",
+    "fetched_at": "2026-12-11T15:37:52.502Z",
     "items": [
       {
         "title": "大阪・森ノ宮で新春お笑いフェス、ニューヨーク×黒帯「黒ヨーク」など9公演 - ナタリー",
@@ -114,9 +159,21 @@
         "source": "ナタリー"
       },
       {
+        "title": "「M-1グランプリ2026」2回戦大阪会場の合格者が出揃う、電気ジュースや銀鬼が追加合格 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HNHVSZkxLTnVtSDJRRjNMSDJ2cjVuY0ROVm1vR2ZwakdjVkZqQ3FCRUZJNm9zT19RZElVLXVib0xScndKeG4wY0VfU3p5Zw?oc=5",
+        "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
         "title": "今年度4回目の「Kakeru翔グランプリWEST」を制したのはぐろう! 家村「歴代最多優勝コンビ、そこはちょっと狙いたいですね」 - Fany Magazine",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04cDJBVFczR21CV255SUVXUS10RDE2aDM4amhSa1RqSHY2dXh5MEdGbC13ZzBMQkhEOVZQbC1fVk1kakJ4Z0FlbA?oc=5",
         "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "マンゲキカップのすべて“裏”をいく! 黒帯、ドナピ、三遊間、例えば炎率いる「裏フェス」は“表ではできないこと”全部盛り - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41cHFvSmRHMHQ4eEh4aWtOUWZtOHJRdFNJWFFqVVFaVS12clNvUjJlWU9sRzVQOEpOaVRUY0o2Rk9TNkJZeG5hMA?oc=5",
+        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
         "source": "Fany Magazine"
       },
       {
@@ -132,17 +189,62 @@
         "source": "YouTube"
       },
       {
+        "title": "“新人賞”W受賞のぐろう1年半ぶり単独ライブ、新作漫才4本に“推しネタ”誕生! 「ぜひ配信で見てほしい」のは幕間のVTR!? - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OcDBGeXVhR0FxUTVVZnFIUE4xVWxOdHlJeUxGWWlMcE54Rk11MXg3MzgzcGNCLVpjT0ZYVl9ld1podWRJN28wSg?oc=5",
+        "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
         "title": "九ノ段 漫才 - YouTube",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qR2s2ODNIRExzdU9Va0E4d3diUHNmU1RaV1Mxb2NTZWx4YXVlSi0xeTdEVzhvZnF5bnN1VFFQZ2FIT2pBNEZjMkJRb0RRcXRCbmY0MFlDTGdVTnlL?oc=5",
         "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT",
         "source": "YouTube"
+      },
+      {
+        "title": "「Kakeru翔グランプリWEST」でシカノシンプが今年度2回目の総合優勝! 「連覇して『THE BEST OF MANGEKI』に出場する人数を減らしたい」 - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTRFpfc1BNSVBpQS1QNTU4RGVFWEdNeWdMZDJOYjlpSjJLZXc5QjZVaUF0WjJiTVdIOXpOSlZNemE4amNDMnh1Zw?oc=5",
+        "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "source": "Fany Magazine"
       }
     ]
   },
-  "g:yoshimoto-m1-22825": { "fetched_at": "2026-11-11", "items": [] },
+  "g:yoshimoto-m1-22825": {
+    "fetched_at": "2026-12-11T16:28:07.430Z",
+    "items": []
+  },
   "g:yoshimoto-m1-33773": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T16:38:26.108Z",
     "items": [
+      {
+        "title": "エナジー・ボールト株、ジェフリーズが「ホールド」格付けと目標株価3.33ドルを設定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMmhUZWNnMXMyTksyQ0pyTkZLeVE2OEhwR0NZRHlJSWR5SDBqd3F1U20ybXBjLWhEaHJZOGN0NkxjRThKN3RRY25uTGplWnh2Uk9EWk1qZ3NEaG9wSTRhZ1dLVGs4MF9OdHNkTUN5NkxBV0oz?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 12:43:00 GMT",
+        "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+      },
+      {
+        "title": "フェブラリーフラワー賞３歳未格付選定馬ＪＲＡ選定馬オッズ｜2013年2月26日 川崎10R - 競馬予想のウマニティ",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb0JwWkt6MHVRNU9zVmdwcTljYldVaWZZRXk2Z3JPZnV4V0NuOEVFRnBJOThJcFBoNENSaWJobnhDNkk1MHo4MjRCZ2FDbm1fOEFlOW9kc3ZUdl9ySktMQTVvNHpuX0k2Ul82dVRveGRUc1BNMWZKZEU2Y09lNVdJYTRn?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 23:44:42 GMT",
+        "source": "競馬予想のウマニティ"
+      },
+      {
+        "title": "里昂証券が第一弾、テスラ格付けを「アンダーパフォーム」に引き下げ 目標株価42％減の300ドル - BigGo ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLR2NOWllZNkg0Y0o0RGh2RUc4TGFyaUVCaGI0aUJIcy0tUWxJb01RQnl1Z1NwTUFFZVAweXdwTlpjT2FhMFBhRlVuTlJDSFVfUFFDZzRvOVdIc1FManFJQ1dyNlFCenE5OXk2bXpuVmlRTVkw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 06:55:00 GMT",
+        "source": "BigGo ファイナンス"
+      },
+      {
+        "title": "「東京リベンジャーズ」最強ランキングTOP30！実力の頂点に立つキャラは誰だ【強さ議論】 - ciatr[シアター]",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE83VUpjMjVnbmhFSWpmM2MzMTMxUUMzMGg3TlY2bEVadFZweXEyWWNEMzA5ZllVdHhZNjJZMGhSMllWZURk?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 08:00:00 GMT",
+        "source": "ciatr[シアター]"
+      },
+      {
+        "title": "香港株証券会社の格付け発表：理想汽車は弱気評価、Tencentの目標株価は488香港ドルに下方修正 - BigGo ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nSnZRaWNsWVllTnVoLTJKVU1wYVA2d2o2SkwxUXFObEdmUi1TNDNOa2E0RTU3Znloa1ppcmJ2VTVUUGFlY1FLRHJZWEhnbXJLWDRRY1R2c0RqTkFTOGJFbnB4eURvOUVLQUs2VE8yRF9KRHIx?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "source": "BigGo ファイナンス"
+      },
       {
         "title": "ジェフリーズ、MLR改善を受けヒューマナの買い格付けを維持 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtUG9Bc2ZraGJWTDI5TnAycHFjTTR6T21LVXN5Yk1yY1dhVE9BbzRuOTlXbVl3OEJtcVppNkZoQlhLdk1BZUdTRXhsQjAzcF9RTGNuZDd2SGxnTnJXaV9td256TFhtWFFiSGtZTHNSWmFNcV9y?oc=5",
@@ -176,13 +278,37 @@
     ]
   },
   "g:yoshimoto-m1-39807": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T16:46:17.570Z",
     "items": [
       {
         "title": "― 漢の絆セレクション第2弾 ―『PTU ４Ｋ』『ドラッグ・ウォー 毒戦 ４Ｋ』 - Cinem＠rt",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13MXhHcG5sV3k1U2JzTDRfMncxcEdtTVpHSWFpWnNKdVlsdG5TVUM4Qnh5eWVoalNzVzBvNFlGR1FzbWJVd1hmLUJKYWMyUGZGOUk4bnZwT1ctVVJ4ZGprVWpRcUJzMXRhblh0ZUtn?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 07:44:36 GMT",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
         "source": "Cinem＠rt"
+      },
+      {
+        "title": "PTU 4K：映画作品情報・あらすじ・評価 - MOVIE WALKER PRESS",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zX2E1ZUFGeFNOaXNtcXJET0hUOE9TNVYxZ3FBSDlYTUtXa25rZm1QVEFCQXc5M3N5MVd5NnFTWWMyZW81Y3VKbkhGaVJTZw?oc=5",
+        "pubDate": "Thu, 12 Nov 2026 12:00:16 GMT",
+        "source": "MOVIE WALKER PRESS"
+      },
+      {
+        "title": "ドラッグ・ウォー 毒戦 4K - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1NmJDY2ZJMHpiVmV0Ym1hd1N6Z0FHU2VIVzQ3bWdYOHpaUTBmNndPSXdEQThwQ0pvLUN6UmpPRUdNWTlmeFZDeWRmQQ?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 16:30:08 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "ジョニー・トー監督『PTU』『ドラッグ・ウォー 毒戦』4Kリマスター版、2027年1月8日公開へ - リアルサウンド",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrRmtVVWdFRkZsWDQtYUZldmhMd3J5VjFkdFl6M1RlRmwyUWxheGN3cXNCbFM1ZXV5cmZqUGlXT0FpaEhLczlIdXhpeTZoSjlsREdSelgzVGxjV3pTXzZ2V0JR0gFnQVVfeXFMTU9NeVA0VlBQM0lENHZIMTFHSXM3eEhIeGRQazUyUHZULS1qSXB6cDhjUWo4a0QtMEFDY2w0UGF6WExPX0FMcHlkN0dhVmlxajltbHhlVE1MQzNRdHhaaW9RMjJiUC02TQ?oc=5",
+        "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "source": "リアルサウンド"
+      },
+      {
+        "title": "香港ノワールの巨匠ジョニー・トー監督の傑作「PTU」「ドラッグ・ウォー　毒戦」1月8日から4Kデジタルリマスター版の公開が決定 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MVGViQUZMQU1Kb3pRVmhPc3BuRXlUZDNuWVJjdjZYUFhIVHM0dXliVy1HR0NWcFlGdVpwc3BmTFpwYktqdm54dkpqZS16Uks3Y09kMEpKRFI2LXVKZWdNbm9CNUdhN2PSAWxBVV95cUxOUFpRbmVpQl90ZlAtVmVOUW84cE0yU00wWFl5QWJNSlpUeTlEYkg0VDFHZ2RNUUJNZHBUa3AtWVpiR3FYVXRPRlhVRGxPR1A1UzRKLTFhYXR1ZFlWNV9mTW5WMzktc0dTTEVxX3U?oc=5",
+        "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "source": "Infoseek"
       },
       {
         "title": "「長安のライチ」漢文調のセリフに突如“住宅ローン”が登場、磯尚太郎が脚本の魅力語る - ナタリー",
@@ -211,8 +337,14 @@
     ]
   },
   "g:yoshimoto-m1-41347": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T16:59:40.560Z",
     "items": [
+      {
+        "title": "夜明け前に輝く金星と見えにくい水星：11月25日に見る方法 - Star Walk",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jSzE3WGEwcXJOTGlLWnFRbWlBMmFOYms0cE1KZkx3ZUo2UFdHLUF3U3J6N0lsTlo0eW1xbTBBbUJ4THJrcXl6bHJubHhhaF90SWZIM3VKTjl6TGJlOEhvQkRFS2JVRVNCNHBHR1hn?oc=5",
+        "pubDate": "Mon, 24 Nov 2025 08:00:00 GMT",
+        "source": "Star Walk"
+      },
       {
         "title": "望海風斗に聞く「アール・デコ100年展」 - flying-postman.com",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuSi10UFVpbVJfV3FvQkdfQmkwMjI4N0NsZ1dYRTNvZG9aNkQyYjdESktlQkZteXp2NjNXSXB1RWNDZzI1RWVoV1VpSHQ4VE5wbjlmOTFEMUwtdHg2R3Y1TGhtVQ?oc=5",
@@ -242,12 +374,36 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHVjdWaDZjZGtWcjNQeFJSdnN1b0FtMUNmSll2ZEZEbWZDc0pGMGoxRk1HdjdaUnRTTVVzanlXTFdRNVpZelpnV0VtZUY5Z2l0Qms2SFhla01DVDA?oc=5",
         "pubDate": "Fri, 02 Feb 2024 08:00:00 GMT",
         "source": "環境省"
+      },
+      {
+        "title": "「K-1 RING OF VENUS」6.25代々木 “K-1初の女子大会”フライ級王者・KANAが劇的KO防衛でメインイベントを締める！本日一夜明け会見を生配信 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTVXlWUFo0THR4cHNyV1YwYjI0V3RyY3lOMFY3bVNteWhKc0I5NVdoUnEwc3JhclM3MEtETkJEdHBtM3puVFJnR0s3MEhEcHY0c0JpSUdMSmRnbk9VUVVfT1E5d2VSTUVVUUE?oc=5",
+        "pubDate": "Sun, 26 Jun 2022 07:00:00 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "激闘のセリーナを労い 姉ビーナスの\"愛ある146文字\"投稿に海外反響「素敵ね」 - the-ans.jp",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5jVmhXamJlZnNGM09RVTdPM2FvMmVEdnBfMzQ2VjNrZHBMQlRablVLVWpPZ0pwejhlaVpWcS1xdnZpVy16?oc=5",
+        "pubDate": "Mon, 09 Sep 2019 07:00:00 GMT",
+        "source": "the-ans.jp"
+      },
+      {
+        "title": "明けの明星とオリオン - 多摩六都科学館",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ickxCVzMxMU4yY1ZZNGE4M3FZa0h1aUxTcU1ZOVRzbTB1RGdzdVdDT3NEbm9xQWNRTElLeEkxa3k4bjNhc0l0ZmY4aDRUOWFjR0pmWjFST0NkbVRhRTZ1VkJwUHptZE9wRkJCaDBIT29fOVk?oc=5",
+        "pubDate": "Thu, 07 Aug 2014 07:00:00 GMT",
+        "source": "多摩六都科学館"
       }
     ]
   },
   "g:yoshimoto-m1-42193": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T17:05:59.814Z",
     "items": [
+      {
+        "title": "双子姉妹ユニット“Ac!u Gromov”、ぱやちのら参加の1stアルバムを発表 リリース・パーティーも開催 - CDJournal.com",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VWTNVUjZWc3JJS2ppald6NVQycExhdWpaaDJDNFdxWTM5ZTV2blZwaUlpa3ViQXo0dE54ck1fMzAtSS1QdGgwd1htYzhIOUZvOXJ6Z3dhbGRWZ0FYanE0MTVJSQ?oc=5",
+        "pubDate": "Fri, 17 Jan 2025 08:00:00 GMT",
+        "source": "CDJournal.com"
+      },
       {
         "title": "Ac!u Gromov、1stアルバム『TR!CKSTER』発売決定 - OTOTOY",
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB5RTduMmlrNm9UeHZLUTRDbXEzUVF0R0dIVGdtMGhZcXA3MENYZVRKS2owWmpSVHdlZmZJZFBaUDJFczg?oc=5",
@@ -261,6 +417,18 @@
         "source": "OTOTOY"
       },
       {
+        "title": "カミダノミリバイヴ - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pZE5KcTBVeG1pd05lNGx3V3p1TGlpa2UxQ0JtNHkzODNtUGtUYmNXZDhxblQ1cjBHNjhtUGpDWjlSS1FKTlVFZmoxNF9PNUFB?oc=5",
+        "pubDate": "Sun, 29 Jan 2023 08:00:00 GMT",
+        "source": "YouTube"
+      },
+      {
+        "title": "八面楚歌 | ReVision of Sence - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zd1FYa1VKQTBfZ19rNno4MGNTUkVodTRwX2ZRWURhS3ViX013TmVPSHJQelhjTWtzRlRQQ3RqdndtQXJBOGxXZEhMLURmdkJkQW1YWXQ3NkVhdG5rZnRhSFp1SjVXbFU?oc=5",
+        "pubDate": "Thu, 26 Oct 2017 20:38:13 GMT",
+        "source": "オリコンニュース"
+      },
+      {
         "title": "ReVision of Sence「八面楚歌」インタビュー - ナタリー",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wN2hRLVAtSDVZRW83R2xVcE9vRlVZMk5UbndIMDNRbjFMMGVoR25ydHdfN0JiUjlHUmtQcXZ6MFVKWEI1Z2FpSV84WDZRRl8xX2d6WHln?oc=5",
         "pubDate": "Wed, 10 Aug 2016 07:00:00 GMT",
@@ -269,19 +437,19 @@
     ]
   },
   "g:yoshimoto-m1-42405": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T17:06:34.140Z",
     "items": [
-      {
-        "title": "前田拳太郎×柏木悠「君には届かない。」に田中偉登、松本怜生、百瀬拓実が出演 - ナタリー",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRkxNNWF0Zl9pWlpKZ2RSQ3dvRE4tUnBXdzJqQnQ1ZFRxdjFkbURTNVA5SXp5eTJxemllakxaUWNCejlONjRPaTNHOA?oc=5",
-        "pubDate": "Tue, 05 Sep 2023 07:00:00 GMT",
-        "source": "ナタリー"
-      },
       {
         "title": "田中偉登、松本怜生、百瀬拓実の出演決定！ 前田拳太郎×柏木悠（超特急）Ｗ主演『君には届かない。』 - TBSテレビ",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mSE84bDNsYlNGVmlxcGV1ZlR2MXZfV1FzckQ0Nm9PS0R6TFZYdG8tdGFzZjFyUWlzMGZCNE5rV0txUzI2djBZMnF6WW1fSzgxVl9RaG1pbDNiMDZ5ekE?oc=5",
         "pubDate": "Tue, 05 Sep 2023 07:00:00 GMT",
         "source": "TBSテレビ"
+      },
+      {
+        "title": "前田拳太郎×柏木悠「君には届かない。」に田中偉登、松本怜生、百瀬拓実が出演 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRkxNNWF0Zl9pWlpKZ2RSQ3dvRE4tUnBXdzJqQnQ1ZFRxdjFkbURTNVA5SXp5eTJxemllakxaUWNCejlONjRPaTNHOA?oc=5",
+        "pubDate": "Tue, 05 Sep 2023 07:00:00 GMT",
+        "source": "ナタリー"
       },
       {
         "title": "THE JET BOY BANGERZ from EXILE TRIBE - LDH",
@@ -298,8 +466,38 @@
     ]
   },
   "g:yoshimoto-m1-44708": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T17:14:11.582Z",
     "items": [
+      {
+        "title": "中尾・蔵内両氏に「宣戦布告」した樋口明氏を見て｜NetIB-News - NET-IB NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mSTVuTFBBZmFJRmtXMFJJUEdEYmVKX081dDVNR2U1VmRGazVYZUY0YUhITF9UMTllZEpFV1RMOXczNVFLVkl2TWRpVkh5VzdfaHc?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 05:30:00 GMT",
+        "source": "NET-IB NEWS"
+      },
+      {
+        "title": "【新日本】大岩陵平＆ハートリー・ジャクソンが上村＆永田組を撃破し有終の美！ジャクソンがYuto-Iceへ宣戦布告「炎はとっくに燃え上がってる」 - プロレスTODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bHduTkpiOFlxMFFtRm9jR2lCcjFPdUZQU2dUM0FhSmw2SGo2STFEd3pLUVlJWWU0dDlUdzRVTklFamhla1QyUnBKX2F1NTJheUFmRQ?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 01:26:05 GMT",
+        "source": "プロレスTODAY"
+      },
+      {
+        "title": "第28話 黒芒楼の宣戦布告 - TVer",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JQmpyYzNJSTF4M0xKZGdiM3dRa1g3VG40VUxoTkd5MDZwQUhBZ3FlZDBFM2hKSERiT3AtMHNMRExNQ21CalVCV0pWQQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:19:01 GMT",
+        "source": "TVer"
+      },
+      {
+        "title": "40歳俳優・田中惇之、リハーサル中に倒れ救急搬送 舞台中止のいきさつ説明し謝罪 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDN09MUVpiRE9WMHFGT0YySlBSSkt6X1lWV3VmNGJDMnkxQVd4bmRpaUs3Y2JralpsRnJXdGx2eVBJeUYyZmpWVk9qd25GUXp1QVR3LUVR?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 03:40:00 GMT",
+        "source": "オリコンニュース"
+      },
+      {
+        "title": "【漫画】「正妻に宣戦布告」夫の不倫相手がSNSで妻をタグ付け 今日も2人は一緒に!?【同じ女に二度奪われた夫 Vol.5】 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xbkdVZ3BlUzI2dEZ2Y1JZM1V0V01vc3hDb2hhcWY0TlBVWTNFTEtFUkpXSFhIaVFwYVhvVE5oTDZsSVZlMkUxeHFqdUhzaHY4eUp3ZUZvb0hHUQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 09:00:00 GMT",
+        "source": "オリコンニュース"
+      },
       {
         "title": "奈緒、気さくな一面で会見盛り上げる ミキ昴生「ＣＭを奪う」宣戦布告に乗っかり＆最後はミキ特化商品を展望 - スポーツ報知",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zQmtzU09JLUFLaDE2amgwVnQ4NWNubFpSUEZqaGwySnJjWGRkcTNqbFRjNmlTUG43d01nTU9nWlBSQVdtakFhZ0t4Z0N5R2hPVTMwZjZ3UG5UWVcwSHJ4UzNB?oc=5",
@@ -332,15 +530,42 @@
       }
     ]
   },
-  "g:yoshimoto-m1-44876": { "fetched_at": "2026-11-11", "items": [] },
+  "g:yoshimoto-m1-44876": {
+    "fetched_at": "2026-12-11T17:14:26.873Z",
+    "items": []
+  },
   "g:yoshimoto-m1-44942": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T17:14:39.056Z",
     "items": [
       {
-        "title": "仕事から寝る前の読書まで。リビングもベッドサイドも照らすサンワサプライ「LEDデスクライト」 - ライフハッカー・ジャパン",
+        "title": "アウトレット家具専門店「ビッグウッド泉大津店」2026年11月27日(金) グランドオープン - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQMVhWaEQzTnJWUVNBSXk5UW9LcmdicXEtQVJWTkhpZ1lfd28xRlZXV2E1MEdCbzI5b1VnTGdiRl9yV2RwMExMZ0Y0bkN1Um5TRm51Uw?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "イタリアの家庭用家具：市場シェア分析、業界動向と統計、成長予測（2026年～2031年） - Newscast.jp",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyX0Z3VjZkUF9lV3c2Q2M3YW5lVVNyY04xNi0wOG8wNUhiNl85dWhNbWl2LWNlMXlINEhjYUxqbVpfRjVyU0lBY0lNMlFrT2s?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "source": "Newscast.jp"
+      },
+      {
+        "title": "仕事から寝る前の読書まで。リビングもベッドサイドも照らすサンワサプライ「LEDデスクライト」 - ライフハッカー",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5THVnUEhPMDZUOXBDbGd1Z0JjX21wdFlpZzhCT2JhWEplZTRZZlRzeVZsQkhXLXNxdXdxbUJwa2hXWnlDYU10Q0VSR3h1aFFYMTVkVEk5WHpYZUx4YTFUTFdsMVpKelEzVzB3U2RMeDRVZEFRU2VnWW5Ldw?oc=5",
         "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
-        "source": "ライフハッカー・ジャパン"
+        "source": "ライフハッカー"
+      },
+      {
+        "title": "大阪・難波に新ホテル「MIMARU大阪 難波STATION ANNEX」が10月1日開業 全68室でグループ滞在に対応 - AMP[アンプ]",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95V2RSRWVMWm45TzV3RUFRWnJfVVFCQ3BQbmN1elZQaXh4dy1JSnZueHBnMzY1WDJSMkhHM01lbUhRcldsZjdlZU1jLU5SV1JxaFAtNmlTdEhVT0VxX3c?oc=5",
+        "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "source": "AMP[アンプ]"
+      },
+      {
+        "title": "【神奈川県初】愛犬と過ごす会員制シェア別荘「ResidenceVilla箱根CALM」が箱根仙石原に誕生 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtazJvNWNKZmJYOWU2N2FjaFByVmpSeXlMcEZjUnQ0ZmF3LWhZV21yek53U1hFVFBybkk5Z3VrdndrYWRpXzUtal9qYUdmYjVkWURLUXNoS3hYMDJfdjk2LUE4a2hNMVdoMUE?oc=5",
+        "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
+        "source": "PR TIMES"
       },
       {
         "title": "150坪の敷地で「LDKは要らないから、寝室だけ作って」!? 前代未聞の要望から生まれた斬新な「豪邸」を拝見！（モダンリビング） - Yahoo!ニュース",
@@ -369,8 +594,20 @@
     ]
   },
   "g:yoshimoto-m1-45079": {
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-11T17:15:30.613Z",
     "items": [
+      {
+        "title": "【本日発売】吉野家に「牛スンドゥブチゲ鍋」！ ご飯おかわり無料、肉大盛もできる - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBybFdxSE5ITlA1RFVOdXhWM1dUWjdlU0MxZVg1d3FqaVBjSlQ5OGo1WW1UTWVjNS0zblF1a0pJZnR2cXc5UWhiRk43WG9sY2hFa21MNg?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "Hey! Say! JUMP有岡大貴、CM撮影後もお昼休憩でオムライスおかわり「いつも朝食を抜いて」ジュニア時代からの“一途な愛” 明かす - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mVmozV1dielVCblEzMmdQTU5lVEZLRlFQZUR2QjZ6b0NadXJ6V0RfZkpyZFhIaUlZVEd6TEhVeEVfS3lJUnVGX0JyeTJGbUlfcDdaMWtZMnpGSFI5QU5SQ21lZTJJbVJjcHVNZk1B?oc=5",
+        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
+        "source": "au Webポータル"
+      },
       {
         "title": "国民民主党 またおかわり開始 玉木雄一郎代表 まさに『解決より対決』【議員定数削減】2026年11月5日 - YouTube",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tYW5QSUJhYWExTXRPVU1nSkFzVDFWYWcxbm1majlSQVF0dHVrRmZOZk0wbGlHX2VmTHlzbWh5eXdoTG5tdjM4aEx5TWpFdWhXd0JfVmR2UWstYWFw?oc=5",
@@ -400,12 +637,48 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBORGJqOGRzTXVuQ2ZHMC0tTzhXZ2pGS0d2aXZ4T3B4UHVTeUNaOWNvYWdzdExESWtGbXRadDl2cm5zY3RGVFlSbUZmT3dhV1l5cEZkaw?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "ASCII.jp"
+      },
+      {
+        "title": "ライスがまた「おかわり」弾！ ＰＳ２度目の１試合２発で４戦４発 ジャッジ不在ヤンキースで孤軍奮闘 - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUc0xjM1hLblIwakJaLWtzWG9CRHpWMUFHdndkcWlCWjh0cTZZbkNsVDN1d0NpS2NDZVVoZXE1MlhkUVYzUUEzVVZyd2FOY3ZsTDNFb2RCMk5mSjFKTjJvdFN3?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "source": "スポーツ報知"
+      },
+      {
+        "title": "レイズが連勝でリーグ優勝決定シリーズ進出王手 ヤンキースはライスが２度目の「おかわり」、ＰＳ４戦４発もミス連発で自滅 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVTZ6anVWbG5GdURSTzktUEVzNmNUbHNabmRSUndSdDgwOGpoZ0N5Nmt3Vk9hOGowYS13M3h5SjBQMXNrbEJKVFVWanVaNDdHX05uVnJqaUlBQ3NnMGtRdWlsb29mbVRqWXJkVm9WZVo1UExfeGthTXFxRUR6Q0k?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "source": "Yahoo!ニュース"
       }
     ]
   },
   "p:amemiya": {
-    "fetched_at": "2026-11-12T14:37:38.840Z",
+    "fetched_at": "2026-12-11T10:28:18.648Z",
     "items": [
+      {
+        "title": "AMEMIYAさん母校にエール 全員が天才。好きなこと伸ばして 「冷やし中華」熱唱 80周年式典 佐倉志津中 給食囲み笑顔 - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tdjZHcUFEbmpkQlNMczltZTJhSzM4OU9VN083RlozRFc3VFJlbEVjMUdmekhNWFpVVjdkbTJ4R19xaG1Yb0JGakUtSjFha1NPRGNxdE9VektBcGpKUDdQMEJIajkyZFJDcXU2UVNR?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 06:00:00 GMT",
+        "source": "au Webポータル"
+      },
+      {
+        "title": "AMEMIYAさん母校にエール 全員が天才。好きなこと伸ばして 「冷やし中華」熱唱 80周年式典 佐倉志津中 給食囲み笑顔 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxUjRyd25ZYVJCVl90bjR1WExuRUxJNnZxYWVYa0VYTG9XZ3pMUHR4NjZVXy1zRUJDVElWZENLYXoyRUxmdFVXS28yNVN0S1lpT3FvRGRyMnJrT3EtbkZYYjBhbEpyRUZGeHVraFJRSThQUmdKcFZ6T056TUZyS1E?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 10:00:45 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "参加無料！AMEMIYAや小林麻耶が登場する献血イベントが大分で初開催 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuVkNNUEt6b0xlX2U1S3NUVThCek9fRlp5OEwyLWJNUV9rTmFZemdibXV5VmtabGRtSEpQNTRHbm83WHJzMG4tWlJ1RFNLdExNdVM4VFp5UEljNmx6TmozU2J3c19Ldw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 17:22:20 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "Kaneee（Photo by Yukitaka Amemiya） - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fNlFWZHdBSEdkc25CaHA3N3NOcER2d0ttdzYzdW5HVGtvSmltaU5uUFBRU0FtU20xNlcwVU84a1ljODJNbXFtdThtbUxmWjY1Y0RKUjh5UUs2OUVjUkROa19B?oc=5",
+        "pubDate": "Sat, 14 Nov 2026 10:06:23 GMT",
+        "source": "ナタリー"
+      },
       {
         "title": "セクシー女優の導きでAMEMIYA 「AV男優はじめました」！？：ゴッドタン - テレビ東京",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4REtjb3NHZlZNam9DaG5pa1g0WWg5YzBhbzhFTzZkUU42XzYwZElXakRyM3BfLXhlWXFkREE0N0JlRGNXaVUyUUVEUjlQQ2VPQWJsaXY2T0JlQ096UTY2enBydE8wSEpneFFVdDl4ZWNiT0V5TFV3bw?oc=5",
@@ -439,13 +712,37 @@
     ]
   },
   "p:asai-nakamuraai": {
-    "fetched_at": "2026-11-12T16:21:58.653Z",
+    "fetched_at": "2026-12-11T12:16:13.909Z",
     "items": [
       {
         "title": "中村愛のプロフィール・画像・写真 - WEBザテレビジョン",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jSXZtUjUyMkFpdktESUJlaUtMaU0wYWlTaWUySFZfNDJ0cE9GNnl3dWRUNjlfQk1lTXZjNXZpZDlqOTVRUFM0S1pTdw?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 00:01:05 GMT",
+        "pubDate": "Wed, 09 Dec 2026 23:36:05 GMT",
         "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "能條愛未、中村橋之助との結婚報告「めでたく“中村”愛未に」 自身のYouTubeチャンネルも開設 2025年11月に婚約発表 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ISHM4V19tejZSbkZJMHRMQnpLNkpHSlpGbzVpTzhhTVduZGp5NW1GYS1lVHRCdWZqYmkwOGdZX05ZbzZKYjFNQWd1eDUwT1BNaEtxQXJQS0tmVjU2QXFLdWg5S0M?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 21:27:39 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "能條愛未「仏のように優しい方」夫・中村橋之助との新婚生活の悩みを告白 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzZ0hNRmE0bTVNWENmMzllNG5NX2VFZG5Qd0ZRYXRlODJfZW52bDlfSzRWWlA1aXQweHFOdW5fcnozbklEakY2UktzbHFVZjg2QmxGSHNWTkFUc3JYV3pZMF83LTBYQjhQNUtGR0lyV2xBQzZ2Y3hV0gF_QVVfeXFMT05faHFITTF1WVNoWWhKb0hsdkE2cGZIWFRPdHdRN0t6QUVHNUk4NGNjVmNnUnF6Vnl0VFhQejZ0d25IeHVMOUFWcFVDRHNmeVV1UUtBb2xlVWFGbWlBTWE1anZpOV92TUJPbW9hTEw1cDRNdUNmRTEzQ2VPa3k4UQ?oc=5",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "“大学2年生”学割適用ママタレント「誰が金太郎やw」のジャグジー姿 18年に帝王切開で女児出産 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YTGUyNUVNa0xaRHc5TDNmWDA3Q24wam9QbFBuWjJtVnVkWXZmX01TQ3kwUVpIUHZPY1YxeXJaSEtrNVFNbEtMU3NfaTRVSWNsRjNjRWw1b1E4X2ZVRmY0VUpXemloeGkwRVJ3NGR6RzdNdkJ1aGt4b1hvNi1NUDQ?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "能條愛未 夫・中村橋之助と贅沢新婚旅行“2人だけの島”満喫する様子を公開！モルディブで透き通る海とサンセットを独占するひとときに反響 - めざましmedia",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91R24wTkgxX3M1ZV9MZGVrSWRTeER6bjE1YnJGdlZqeGlwVEtxNDFJa1NaTDROWEt6M3NaeVJFQ2lsMGJzWUhoS3N5bjJwZGRVRkhr?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "source": "めざましmedia"
       },
       {
         "title": "能條愛未 夫・中村橋之助と贅沢新婚旅行“2人だけの島”満喫する様子を公開!モルディブで透き通る海とサンセットを独占するひとときに反響（めざましmedia） - Yahoo!ニュース",
@@ -474,7 +771,7 @@
     ]
   },
   "p:batten-arakawa-m1-1365-2": {
-    "fetched_at": "2026-11-12T09:58:18.976Z",
+    "fetched_at": "2026-12-11T12:17:27.219Z",
     "items": [
       {
         "title": "西江井ヶ島プラザにお弁当屋さんの「おかべん」がオープン！からあげがオススメ！ - 明石じゃーなる",
@@ -487,11 +784,17 @@
         "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4TXhfcGxpS1dMWkJxOFVMckk2WGU1SFBvRldNc0tYcUNrSDRGaFUwY2VFSDdDOXhvVURUVG1JclNkS0g5bXc?oc=5",
         "pubDate": "Tue, 30 May 2023 07:00:00 GMT",
         "source": "QJWeb クイック・ジャパン ウェブ"
+      },
+      {
+        "title": "【地方自治体】植物肉のミートボールを発表 代替肉の国内ベンチャーと協業で - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51REF2emk0SXdwOW85bVdJSS1ISmdqdmViWGNYdnA0Y3FIN1pPaWc0eGtuUUlwR202Z3NsRDFabTBYeG5EV0pVelgzYVVMQVJqY1UxU3VlcjJ4bnVTNmxJcHM5akVvMldtTFE?oc=5",
+        "pubDate": "Fri, 13 Sep 2019 07:00:00 GMT",
+        "source": "PR TIMES"
       }
     ]
   },
   "p:jinrikisha-meoshibutton-2": {
-    "fetched_at": "2026-11-12T10:08:29.078Z",
+    "fetched_at": "2026-12-11T12:41:45.666Z",
     "items": [
       {
         "title": "めおしぼたんのプロフィール - ナタリー",
@@ -526,8 +829,38 @@
     ]
   },
   "p:ohtapro-blackpinnersos-2": {
-    "fetched_at": "2026-11-12T10:20:36.490Z",
+    "fetched_at": "2026-12-11T12:56:39.662Z",
     "items": [
+      {
+        "title": "「静岡まつり」来春の\"大御所役\"は俳優の内藤剛志さんと中山優馬さん 「静岡の食を楽しむエリア」も設置へ（静岡放送（SBS）） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tNzU3Q0M2b2llWU5HN09nLVpPRGI4cUFFR2Nqc2twMmwya0w0RURsNm5jTUhYY3kzcUlBSFpLVGlBN1F1SWxmRHJoSHJPb1JZdlQ2TjdCV2ZxeEotU19FUU4wR2traXQyZ1NUNkxaUmduV1BSMUpUUkdiLVRIdVU?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 12:27:17 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "「静岡まつり」来春の\"大御所役\"は俳優の内藤剛志さんと中山優馬さん 「静岡の食を楽しむエリア」も設置へ - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tMVE3cHUxcGloM2pqTkx4Wlg5c2JGamN5R25CV1lKZ3FxajlWclY2bkpmelRwU2RJVlR4dDFrenlaYXVCOFN2eTNIVE9KX2RiRzlFY0lnZUtpbTB5V0tib0tnaW9TTk0?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 12:26:00 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
+        "title": "【高校】県高野連が上田西・内藤、松商・久保田ら5人を優秀選手表彰 : nines WEB - タグマ！",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fd0VMcGNjclFQWVZFWEY0VlJtS2dUdno3ZWxNSDQwdHNmYmtpT01FU1diMGNsREIyUThkVTgtTktZTnlodnFoaFc3cDQ5TmVOR3QzZlowcktmcFRUekxB?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 12:28:45 GMT",
+        "source": "タグマ！"
+      },
+      {
+        "title": "「静岡まつり」２０２７年は４月２～４日 大御所役に俳優の内藤剛志さん、中山優馬さん - 静岡新聞DIGITAL",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKdU1jaVA4M2NaVW5HN3Nla3NoRmZ1RVRCS1UtYWczUWhYVzdoVkRHN2VMcDhNeERtbUx3R09UTFlwcmktMi03VEh4QnFmQQ?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 08:10:00 GMT",
+        "source": "静岡新聞DIGITAL"
+      },
+      {
+        "title": "長野県高野連、優秀選手5人を表彰 松商主将の久保田内野手や上田西の内藤投手ら - 信濃毎日新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IN0stMmxyd3VLTWI5OXFFYUpuTjMyVi1LeFBTekFkZUV2VjRHa2RMdWJONGlxcjBZZE5JdFB1SGhaYmFodDJDLTE3WUFZOFNObGdoYzlwYW9iUThNYkViQ2FacTl0VnNLNUJKN2F5MVo?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 11:51:00 GMT",
+        "source": "信濃毎日新聞デジタル"
+      },
       {
         "title": "JAL路線事業本部副本部長の内藤氏、アラスカ航空の共同事業参画は「競争力上の大きなアドバンテージ」 北米線の上級クラス需要も引き続き堅調との見通し - sky-budget スカイバジェット",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oeGNEckhRc3U0TkNkcWd5RWY1QUVfbW15V29hZjdzNHowb0lBb0x1cGlveVRuaU9WUUJPYzl0N1FNNjh6T1ExV19MSmV4N1p1dWh4UndheHgxd3JCeGhZRkNLYw?oc=5",
@@ -561,7 +894,7 @@
     ]
   },
   "p:shochiku-m1-40230-1": {
-    "fetched_at": "2026-11-12T10:26:35.214Z",
+    "fetched_at": "2026-12-11T13:04:47.751Z",
     "items": [
       {
         "title": "奈良県生駒市の宅地開発許可取り消し訴訟、原告住民が会見 「盛り土への地下水侵入判明」 - 47NEWS",
@@ -570,9 +903,21 @@
         "source": "47NEWS"
       },
       {
+        "title": "ネコはマタタビ派？ 自由行動下でキャットニップより反応が高い傾向を名大と岩手大の研究グループが確認 - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RXzZ2SDhCZ1l5V0dnU1pPaXdfcUFvZmN3a1hJeFUxVVlRc3U5VjVBYWl6ZzRqRWVVQ0pmUzFWRWdLU09tWl9MQzBBbzBLM1BpaE9LSk5iLTdHZHhDamxpb3pQRjJJaE5m?oc=5",
+        "pubDate": "Tue, 19 May 2026 07:00:00 GMT",
+        "source": "マイナビニュース"
+      },
+      {
         "title": "ジャガー・ランドローバー・ジャパンのマシュー・スリースさんに聞く、車業界が注目する香りの有意性【記憶に残る香り vol.24】 - RICHESSE（リシェス）",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWVBBMzdzajZLN0pBMXl0TjVibmRHUFVWVVcwNVpHS1pqcWFRWU9pajg0elRicWxOZ0FrUFFWVUJzaUNvR1JEajFCU1EtN3FLZUd4SGFkRFJsRUhnTkhfdjNPdFZKbG1CZUtYY1lfRXZUM0t3M0tGWG9mYjFkLTFwVlBMb01qN25zZEJjbVI5RnRodw?oc=5",
-        "pubDate": "Tue, 30 Sep 2025 07:00:00 GMT",
+        "pubDate": "Wed, 01 Oct 2025 07:00:00 GMT",
+        "source": "RICHESSE（リシェス）"
+      },
+      {
+        "title": "「Restaurant O」の大岡洋一さんに聞く、唯一無二の食体験へ誘う香り戦略【記憶に残る香り vol.23】 - RICHESSE（リシェス）",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWG1oTS1Ib0ktWHhSYnBQWkRzeTgxbDNEUHFHREUyWGFvQ0hDRXh1akhEYXdwLTVHLW5JWEZEWFpNbXhnMXlrS1U3UGdBOUJrNTktYkt0cFc5LTJIc1kzZGNtRUd5S1dGNThvZEZWYlNEV010ME02VGd4ZWhLWmoyR2lzWlpycTRRSklkQ214RDM?oc=5",
+        "pubDate": "Sun, 31 Aug 2025 07:00:00 GMT",
         "source": "RICHESSE（リシェス）"
       },
       {
@@ -588,6 +933,12 @@
         "source": "NHK"
       },
       {
+        "title": "【どうする家康】毎熊克哉、大河ドラマ初出演 信康に仕える家臣・大岡弥四郎を演じる - ENCOUNT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CVnhvMFk3V3ZZNlBtMnM5YVlXdVJLN3F5aGJhcjF0TkV0X1FHMEtVc2FZQTIzMEdEUHh2S2VNWURZeFNia1d5MDZ1UC1MSkU?oc=5",
+        "pubDate": "Fri, 10 Feb 2023 08:00:00 GMT",
+        "source": "ENCOUNT"
+      },
+      {
         "title": "尾上松緑とペリー荻野が“時代劇愛”を込めて語る“大岡越前”、4月は「天一坊大岡政談」で会いましょう - ナタリー",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81bEExd3J3YXdab0VCSkJjSVFQWFR4UjZrNjE4eUdpOUVyajNNNHFUcnE1OU1Mc1FqWlZPU2dSZlc1S2xJdHhLVWtZakVZeVE?oc=5",
         "pubDate": "Thu, 31 Mar 2022 07:00:00 GMT",
@@ -596,13 +947,37 @@
     ]
   },
   "p:sma-m1-37389-1": {
-    "fetched_at": "2026-11-12T10:35:32.462Z",
+    "fetched_at": "2026-12-11T13:18:19.395Z",
     "items": [
       {
         "title": "【ドラフト2026】桐蔭横浜大の剛腕・渡邊夏一！度重なる故障を乗り越えプロを目指す Bce Tassi (wmWXqVv5ua) - Unisba Media",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02d25sYllWVXA5ek5KWUoyZXdESEFxbVpqWTh0MklmRW11UWdseUE4Snd1WTFmR2tfU2JyMnc0b1JndjRCdG91NU5UUFNqN2lYWDR6MGRGcXkzeGVEalRzaXpkaEFoMVRyMF9n?oc=5",
         "pubDate": "Fri, 06 Nov 2026 22:43:45 GMT",
         "source": "Unisba Media"
+      },
+      {
+        "title": "兵庫県いなみ野学園公開講座「田口 壮 氏 講演会」を開催します - 兵庫県",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01WDRpUVVXenhLNTlRNlRqR2ZEdHRlU1FPaFAwWmNNbHRDX3JNSjdQUWk4bmM1bmE1QS1nazlxT2U4Zm5FRWZNZE0xT0NMaHFudS1FX2sxZGdmcEYxRHFLNTNmVmxidFU?oc=5",
+        "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
+        "source": "兵庫県"
+      },
+      {
+        "title": "食野 壮磨 - jslink.jp",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2S3RBYWg0WXpPSHU4Nkp4Qi0yaTh2T3pIY1k0NnBHNDVLcGFOS21fRWtTSWF6TC10U2VrYzYyaTBOVkk3Y1p1akFUWWl1ejRKUHMtZk1sTHBrZVNWMFdBeXpxSEc?oc=5",
+        "pubDate": "Thu, 25 Jun 2026 14:38:04 GMT",
+        "source": "jslink.jp"
+      },
+      {
+        "title": "【スカウト会議】日本ハムが今年度3回目のスカウト会議、指名候補100人前後でドラフト1位クラスは15人ほど - ドラフト会議ホームページ Draft home page",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWjNxUEpXYW41SjBUUDRoeXdnd1hIQ2VFNHBadm5BYUJSM0lTTmNBbTBfM2FNOUJubmE5NGhqa1dXUEtpVlkxYy02Vl9uR3JFSmhCN0NlRy1JN05vOHd1ZlNsblU5ZERoQmNQMW53Um1veXhnYzIzNW5XMzVCdjN5cnJ3?oc=5",
+        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+        "source": "ドラフト会議ホームページ Draft home page"
+      },
+      {
+        "title": "大学野球選手権（２０２６）出場チーム紹介 - ドラフト会議ホームページ Draft home page",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtNnBrRUFqZFpjbmR3NUdBakgxZXJIei0wbGJ2RGpaaF9FSUNobEI1Y1gyOTRaTXAzbTZSNl9XNEV6MUp0N25SVFo0MzBTTDQ1SmxSdDN1clFVY0x6M1ZvMGZPdXJsZkR2QVRF?oc=5",
+        "pubDate": "Fri, 05 Jun 2026 07:00:00 GMT",
+        "source": "ドラフト会議ホームページ Draft home page"
       },
       {
         "title": "大学選手権に出場するドラフト上位候補14名！ 東北福祉大の155キロ右腕、今春覚醒を遂げた149キロ左腕など逸材が集結！ - 高校野球ドットコム",
@@ -631,13 +1006,37 @@
     ]
   },
   "p:sma-n035-2": {
-    "fetched_at": "2026-11-12T16:32:17.173Z",
+    "fetched_at": "2026-12-11T13:16:33.787Z",
     "items": [
+      {
+        "title": "菊地優志のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92TGlJZTZ0aU1jZ3A4d3dLdzBrTG1VQXlKdlRvX0RoTWpLWk96QjNNNllFSlJrOXBDWTBGRXdlbU9Gd1Z6RElGcFpZTQ?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 01:14:19 GMT",
+        "source": "WEBザテレビジョン"
+      },
       {
         "title": "だーりんずのプロフィール - ナタリー",
         "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WRnRfQm1qNWpRdEY0Tzhya3U1dnZHM0xxY0Z3WlUyNlpyOXFWeUYwSmNXNTZoZkt5VHpUcGI3TWpYZFNfQXRN?oc=5",
         "pubDate": "Thu, 03 Sep 2026 17:14:36 GMT",
         "source": "ナタリー"
+      },
+      {
+        "title": "『アメトーーク!』「元々コンビ組んでた芸人」を含む過去回4エピソードをTVerで無料配信開始! - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CYjJTSEdFWUtGcERBTFU0QlFQa1oyT1AzOGpsTEdzV2tQTVhSQTA2X1FHZFc3bmJkTW9SRmpXUjdRY0NwREJ6SA?oc=5",
+        "pubDate": "Thu, 04 Dec 2025 08:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "「アメトーーク！」の「元々コンビ組んでた芸人」など厳選4エピソードをTVerで無料配信 - TVガイドWeb",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSHZNcWdxamxhYVdJVmhLMF9wQ0h4Um5Mb0ZQZzBxYVFzdk5rOFJ2X0RVRkVheEdoXzdEeGRCcG5vdnRET3QtcmNyQ3c1cnp2akZoOU8yaEtZRnNja09J?oc=5",
+        "pubDate": "Thu, 04 Dec 2025 08:00:00 GMT",
+        "source": "TVガイドWeb"
+      },
+      {
+        "title": "アメトーーク！＞ミキ昴生＆ちょんまげラーメン田渕ら「元々コンビ組んでた芸人」など、過去回をTVerにて無料配信 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ILVFqTFZYQW55U2ZjZXM3bk53eW16Wnd0cV9rdENQOFV4dlVFOFlLOVpJSWpBZ0laRXBNU0VWejFpNkJVRWVqYnZDbGkxQQ?oc=5",
+        "pubDate": "Thu, 04 Dec 2025 08:00:00 GMT",
+        "source": "WEBザテレビジョン"
       },
       {
         "title": "小峠英二 愛ある叱責が行き過ぎて…林家三平に「落研くずれが！」 - めざましmedia",
@@ -666,8 +1065,38 @@
     ]
   },
   "p:y10018": {
-    "fetched_at": "2026-11-12T15:30:39.321Z",
+    "fetched_at": "2026-12-11T11:22:58.204Z",
     "items": [
+      {
+        "title": "シアターリュウラ新作『無知との遭遇』、上杉祥三書下ろし×ペーター・ストルマーレ28年ぶり日本演出で上演 - エントレ",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMzY3cEZVTDRDWno0UDlVT2FUaER3S0N0V2E3el9aaExCeTc4UVRWYXVCZnM1b2RHWEkyWlZqRjZPY0pvaWZRTDd3cHpnSnZwYVhj?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 03:44:24 GMT",
+        "source": "エントレ"
+      },
+      {
+        "title": "リュウさん☆ (@dragonngt) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45aUctUDFqYjlBbzdVR2NwUW5qcnBMZTdzaUVoc0Y2blMwTVZqN0J1d3g1N0JIQllzM3Jz?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 05:41:18 GMT",
+        "source": "Howl.Link"
+      },
+      {
+        "title": "『スト6』リュウとルークの筋肉がバッキバキ！新作プライズフィギュアや、キャラボイスが流れるUFOキャッチャーなど展開 - インサイド",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05RTlEREpyQk5xam5iV3NaMXlzNjlOeFBCQjJ1WS1Qbi1oRWd2YzdXNDNUOHo0NTEtQ1NCdGp0azE4eE1lN0xyVlZDOHFRakthNFlOUzNmUUN5M3pySWZZMndWTklTbW8wUVE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 23:00:04 GMT",
+        "source": "インサイド"
+      },
+      {
+        "title": "「アイコニックだね」フィギュア女子五輪2冠・アリサ・リュウ、『アライグマ』ヘア人形でニッコリ、ファン垂ぜん「フランスでも手に入る？」「とっても美しい！」（中日スポーツ） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UTkhzZGl6TFFIbk1jMXk1U2E2dEQxdkREcVdZYkpPZjFrcjF3bDNxRW56VFIyazFEMHhCcU0wWTI1OUtaM2R5WWtyZG1jNnlrc2Z2QmpCVGtybXJuajg1c2ZuTzRxbHVxT0lUWWpwNW5FbUlZTms3VUFHeTlMTEE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 21:10:52 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "【実際の投稿】「とっても美しい！」アリサ・リュウ、『アライグマ』ヘア人形を手にニッコリ - 中日新聞Web",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15VjNKY0djOWxONjdwZFRQaDRDZHp6M3BKbFF3Y2dXVHY4MUhvbXQ4bno0cVhCdTZTeVBmbUl6Rk9yc1ZwMFVMdzlhU1g1T2ZPVHFKVQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 04:14:44 GMT",
+        "source": "中日新聞Web"
+      },
       {
         "title": "『スト6』リュウ＆春麗DLC登場。『Desktop Mate』波動拳やスピニングバードキックでウィンドウを吹き飛ばす 6枚目の写真・画像 - Game*Spark",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GNzMwdFNXcXlhRWp0STNfUHZERUY5ZDdRejY0ZWZ5bEpCdlJkejhVQVZVN0NCc3VxakJ0SzRiQ2VYaDVMNkJPc0JOYnBwcWI5eVJLZ0l2ZUl3cFpCT285Vlo1bUdJSW1zTjVLemx2RThvUlJIaHc?oc=5",
@@ -701,8 +1130,14 @@
     ]
   },
   "p:y10494": {
-    "fetched_at": "2026-11-12T15:34:14.381Z",
+    "fetched_at": "2026-12-11T11:26:36.681Z",
     "items": [
+      {
+        "title": "おねがいアイプリ ずっと おともだちフェス - TVO テレビ大阪",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42MXo4a0N6MEJzVmpWcjlsckItcFp2V2Jzbzg1dUNiVUEtX21JSG1FV1ROZjRLQ2JteDcyaTNVanNfVEJYU1I1aXpuUW9vSmdFVjJTNkQ5TlFES3A3TDJCbC1MRQ?oc=5",
+        "pubDate": "Sun, 01 Nov 2026 07:00:00 GMT",
+        "source": "TVO テレビ大阪"
+      },
       {
         "title": "西川美和 × 小八重葵美 「子供がギリギリ観られる戦争映画を作りたかった」 映画「わたしの知らない子どもたち」インタビュー - WWDJAPAN",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4RV91M3FhZmlZb1pLc3MxTUNXc3ZiWnBkaGRZRU9pSFU4WHpjQ3lucUtoNW1ENnZtSHQ2d2VuejdZTDIzOF9ibFFuV0I3OEkwbVkw?oc=5",
@@ -714,6 +1149,30 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMTVrN2g2UjY2RmpjRWh6TmxLWjlUdVJjeWpfYlVBUVlaZWQwVXdPYzBnVlBHQnlOX1VqUmg5SkE1bTZVTjJaV1BGbGdNLVA3UXFhT1JJSlR5UVgxNmpHcGYxQ09naWs0TnV3?oc=5",
         "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
         "source": "elhuyar.eus"
+      },
+      {
+        "title": "#17 あおいとおねがいかなえ隊 - TVer",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00ZUFKOEhpcm5vTThGZF9xQkdYYUZ5dkxPcnJsUVNOSVh5QjlXbEtURlo4VVFib011Qk9CQXlXZ3NCcVlCR3M2OHJtRQ?oc=5",
+        "pubDate": "Tue, 28 Jul 2026 08:18:49 GMT",
+        "source": "TVer"
+      },
+      {
+        "title": "おねがいアイプリ はばたけ！アイプリフェス！ - TVO テレビ大阪",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4VC13bVNSNFUwWUQ1REpHUFIwZ2M2N2oydTVxcmFrb2NzQWJ5TnJKR2RYaTUzc21wYnVGUUdoZm1KVDIzeUN0aXVuYThncUdfb0VyVHpRVUVuMnV3Yl9hVldMVQ?oc=5",
+        "pubDate": "Sun, 28 Jun 2026 07:00:00 GMT",
+        "source": "TVO テレビ大阪"
+      },
+      {
+        "title": "ニューヨークでのプロポーズが話題♡ 伊原 葵さんの結婚を独占インタビュー！ - CanCam.jp",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtSU1OeWV3dmZyNk5tbVVvVXktczI5QXlqa3ZuU0loMUhjc2Jock02a0tZOTRXOFBvVEpocFBWVlBtOElsTmcxTjJR?oc=5",
+        "pubDate": "Thu, 25 Jun 2026 07:00:00 GMT",
+        "source": "CanCam.jp"
+      },
+      {
+        "title": "「スーパースターに負けない存在感」頭に青い星描かれたメッシのエスコートキッズに注目集まる - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORXNlS29nVFlfc25rWVlURjBFYUhWUUpHTkNHMURmUXh1N0E4UjhkQjE4RFZCMWFKVEthaEFQb1cwQU5ISTZGckNXbDlZNEZNRGQtWElaQXFlSnpZTXNFWEpxbWR4bWx1WnJUV2dUOHZhNDljMjcwazNTZXNzaUlTek9wSWx4NjN4aU9qNnotQjh6Q2RXZHZIN2FqZ09Pdw?oc=5",
+        "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+        "source": "日刊スポーツ"
       },
       {
         "title": "KIDS PARK X ゴールデンウィーク2026 - アットエス",
@@ -736,8 +1195,20 @@
     ]
   },
   "p:y10771": {
-    "fetched_at": "2026-11-12T15:37:18.837Z",
+    "fetched_at": "2026-12-11T11:29:47.655Z",
     "items": [
+      {
+        "title": "ドラマ【良いこと悪いこと】キャスト＆相関図！同級生をめぐる考察ミステリー - dorama9",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Gc1h1MWc1Z0VhUEpONVRCTDFNbVJrczVLdHdVZWtCUkZrS3p0MG1IdVFnSVJzXzZpcEg0dzBIbUxhRUVVMWVMdXZ0MFFNcXpvRHhYWGhR?oc=5",
+        "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
+        "source": "dorama9"
+      },
+      {
+        "title": "「良いこと悪いこと」最終回 “真犯人”が明らかに 「考察が当たっていた人すごい」「いじめは殺人、立派な犯罪だ」 - エンタメOVO",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWnNGdE1KZ0FpbGw4SS1QSVVwN1FSRDRNdUFEVElmNWR2NzBMWXdCOFltWThuS2g4SE1YSWFsZ3pscE94YnByZXFGTnFpS0h3V09pMHBwZXM?oc=5",
+        "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
+        "source": "エンタメOVO"
+      },
       {
         "title": "良いこと悪いこと：「結局成長してない」「普通にクズ過ぎる」 変わらない“高木”間宮祥太朗に厳しい声続々（ネタバレあり） - Mantan Web",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NM2h4LUp4Tkw5bk9qai1WMXRtSjdSYWJOQ09WX0Ytc3E1eGhpelA1UzlTSkNtMDY2V2x3VjZETFhqUFZ1T1BTZUluX19vT2g5aElhWkF1QW0xLWlwX2hBU09sRTdFeEpKd0lF?oc=5",
@@ -749,6 +1220,18 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5cmcyMThZUkNmd25ZMWF4dzcxQzl0Y1hjblZhanN3MjdnQU9KNmZIT1FIclVSS2E0X0ZjdUVtdldVNG54NUo4aktDWGJYTUxfODBhUQ?oc=5",
         "pubDate": "Tue, 25 Nov 2025 08:00:00 GMT",
         "source": "中日新聞Web"
+      },
+      {
+        "title": "『良いこと悪いこと』第7話 “高木”間宮祥太朗、元担任の「お別れの会」で非難の声を浴びる - ドラマ - ニュース - クランクイン！",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4YjAwWjYwWEt6MjBZOVRHMFNNa2Y1R2xjWklSU1hEbjhVOTAzakhWcDVHN1BVSUxZTTFrRnJCZF9QZ09lc1VRZjREcC11aDg?oc=5",
+        "pubDate": "Sat, 22 Nov 2025 08:00:00 GMT",
+        "source": "クランクイン！"
+      },
+      {
+        "title": "「良いこと悪いこと」真犯人はコイツだ “共犯”はなぜか現場から消えた人物 “伏線”からわかったこと - デイリー新潮",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OWWlpYmdlUlFSU3ZtWVRaUTI3Ry1BXzVYd1JtbXBLX0NETl9mVGhPOUNCSFJsRFlZNzI0NjZqY0VRMTRweTVZSE5KdG43V2ZQSDdDblR3d21jUXdUUGFV?oc=5",
+        "pubDate": "Sat, 22 Nov 2025 08:00:00 GMT",
+        "source": "デイリー新潮"
       },
       {
         "title": "第7話「バトン」（2025年11月22日放送）｜土曜ドラマ『良いこと悪いこと』 - 日本テレビ",
@@ -771,13 +1254,37 @@
     ]
   },
   "p:y11404": {
-    "fetched_at": "2026-11-12T15:43:14.905Z",
+    "fetched_at": "2026-12-11T11:35:51.849Z",
     "items": [
       {
+        "title": "ドリーム戦1号艇の今泉友吾が前検一番時計 - 競艇マクール",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yclhuVUZKcm1fN1RweVVseGRYZlhnZjVyTHY0MlVURUNPZXFKT0dDZWVqTFZEanlOSUphdlVES2t5alhTTzZkZQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 12:00:00 GMT",
+        "source": "競艇マクール"
+      },
+      {
         "title": "男子日本代表 第1回海外遠征 参加メンバーのお知らせ - 公益財団法人 日本ハンドボール協会",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXhGUVZEVkEyTWZBdEtXYlZpS2poNlNUREhsYUhJUXl4N3h6WTZScVl2aXhhR2Y4cjdqOVVmYjJLMlVnZDc1QjlCQXNPRXlMOE1UQlMyUm9VY3NXdUlzOFM1c0d2MjRsaFI3bTgwd2REdE1EOXlZbkVNVDU0UFRNTkZ3YWE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3NEVTBfc3ROaEtCaHRrblVVMElRa3ViRW45OFlxaEk2UTdsNjV2X0pNVzAwX1lzNFRxY2F5NFpHSlFYZXpxeEhKMF81bFVVX2g4Qm56UUZMR0pGbERibXJObC0xNlBDLVRhY2hTSVJwZzBPY3BoZlppSXlub1pqNktEVDhyNTM5RGc?oc=5",
         "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
         "source": "公益財団法人 日本ハンドボール協会"
+      },
+      {
+        "title": "鈴木勝吾、平野良、小南光司、内藤光佑ら、『モリミュ』緋色の研究 Repriseキャラビジュ解禁 - 舞台 - ニュース - クランクイン！",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0UW9hTkZ1ZFhoX1paeEhKOU1URS1OTHdDRWE2NUtXcmhxR09DVlpyRnY3VUJvaHVDLTMzYjlrazhpa2tOekNsMTB4eEJuV2s?oc=5",
+        "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT",
+        "source": "クランクイン！"
+      },
+      {
+        "title": "健全な食生活とは？ 高校生への食育教室開催 意識高め将来に生かそうと企画／岡山・津山市 - 津山朝日新聞社",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPTUp3NDhlbmhwN3NzUXJ5RVFyanJCdWg3UlU2UWtoNk41WXNYd0pfekJiMThYMHVhdHJBVnJkSDVMbjdsa1hDR1F2bVlUbHRkODhXSDF4VFUyX1QyenhlWm5KNEF0dUhKYVoyR0VwWFVyR20yS0VKRWdCY0otUTEzR1EwazlaSjRmc0VuOVRwOU1PZlRYS2NKWXFsck9uZExCUFJCaVRuQkVPcmJVNnJOTEJ2dGhFREE0MjlsNHRtNkRUMUoxZUZQSGVkZ0FxTVNmR2NrdXh6T0E1RVg5UGk5Xy1GMmV3MWVTcmFJMnpYTElqYlJ3QTNvaUg2bjFQRTluWW9RanVLUkcxaHZDV2NhN0ROOEREUjU5eWEwM3kzWklLajItaDUzNGNLcHNnME00UHNxbE1LWFU0bW03ZHBCVTF4OW1SUkNzWkE?oc=5",
+        "pubDate": "Wed, 29 Oct 2025 07:00:00 GMT",
+        "source": "津山朝日新聞社"
+      },
+      {
+        "title": "男子2年100mランキング - 第70回全日本中学校通信陸上競技大会 - 日本陸上競技連盟公式サイト",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzFZd2pWcW9BOU5lTU1mbkpSMktHMjl2ajFnaUEyc0ZEQXNHYWJaSTNsWlprREE1YXltUE9zVlUzQ2VHaXNsd2hic2Q1RHdDNTlOTDlEVnhrWERHWjhlY25WdThFbkhzWFk2TFk2Y3pjMVBweV9LWmxCcVhHOU04U2hkbHhMbUNsaVIxRVlDaXFIRmMw?oc=5",
+        "pubDate": "Fri, 04 Jul 2025 11:58:22 GMT",
+        "source": "日本陸上競技連盟公式サイト"
       },
       {
         "title": "東京・大阪の吉本興業所属一年目芸人による総勢237のYouTubeチャンネルが誕生! - Fany Magazine",
@@ -806,8 +1313,38 @@
     ]
   },
   "p:y12553": {
-    "fetched_at": "2026-11-12T15:50:58.335Z",
+    "fetched_at": "2026-12-11T11:43:43.372Z",
     "items": [
+      {
+        "title": "福島駅西口・ピボット、第2弾リニューアル 土産店や飲食店など新規オープン:地域ニュース - 福島民友新聞社",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNeXNGRm5XVjJvQ1o5Z2RJdFJhXy0yU196aXVtSjB3Y1FzRmpwVG1RTkxveU03UGYtZXVQcXdnQnhyTTFEOEEyc0lFZW53ZXlZeExGMkRqaGU3WGtrZ1hPU1BJY2RWUENX?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 00:24:48 GMT",
+        "source": "福島民友新聞社"
+      },
+      {
+        "title": "【福島県・12月12日（土）の天気】昼過ぎから雨 夜は冷たい風に 週明け再び南岸低気圧！？（福島テレビ） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZGJQQTlwRUszR3FLWjh1c2h2a1ZmUklheEQwOHJBT3JKT3o3c05uRFNYRjJGMWJsTlFQMFdlTkJQWmsyS2xKQlpPVjd1N2J0ZkhzOU15QnJOYWhRT1BTRnd0OXhUejFhSV8yRzFtam9lXzNzck1nTFROeUpBTFE?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 11:05:02 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "来年度に避難指示の解除開始 福島・浪江町の特定帰還居住区域（朝日新聞） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GWDduSHBBMUxYNnBKeUlxUzJFY0xTVnJFWENuQVlvc0d0dEJpYmVJZkNRSG1fbXYtdFhZbTZJWm5DbTlZalUwcmdRZ3lSNVdGUW5PM1MxOTg5cEFjaGxlbmpGeUZqR3VaQ2duZFNZX0owM1hHU19VLWliYW9XNDA?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 01:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "12月21日午前9時に避難指示解除を決定 福島・双葉町の羽鳥・三字 特定帰還居住区域では初（福島テレビ） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BSlJJcXdjQXRHZGpEQ2ZaTmU3Tmo2a0d5aVhhaVhxWFV5cmhFR1ByVUpLX2xOejlKbW16V0hLdXhRbHp0b0dEeVdfRXR4SWUyNFBYNDBNUTdCQ3Q4RXRCYmJyVDJLamRTcW5mcEZJRi03RjE0bnlmZW5Cb29qNlE?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 10:12:02 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "福島・双葉町の特定帰還居住区域、2地区を21日初解除 政府決定 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndkhISzhaend0ZVdSTDkyb250ZDg5bV9IdW5fY0NuOHNsYi1qQkFfd25OX3JUUzlkQVBBNTc0alROYWNCdVRkSWNONkR6V2NaUmIwQmtuR1pQeU9ESVZISUYyY1hlMnhDdUhnWg?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 02:55:58 GMT",
+        "source": "日本経済新聞"
+      },
       {
         "title": "イオンモール、福島駅至近に新生「ふくしまひらいビル」11月27日オープン（Impress Watch） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kZmNjdDc5azg5Q0lzeEg5bFFLN3J3M0dubXNtVG9UeEFnVnE2Y0NYT1RiZzBfNzdpblZnUWZXeTUzWGxwN1ZVZUlLQVQwcFpMYV9oemc4blI3bUhhV1hHMDBBMlNxbHlFUmFjLWFybVkxR19wM1dfa3doV21obFk?oc=5",
@@ -840,10 +1377,40 @@
       }
     ]
   },
-  "p:y13327": { "fetched_at": "2026-11-12T16:00:01.535Z", "items": [] },
+  "p:y13327": { "fetched_at": "2026-12-11T11:52:55.048Z", "items": [] },
   "p:y14322": {
-    "fetched_at": "2026-11-12T16:10:06.415Z",
+    "fetched_at": "2026-12-11T12:02:57.861Z",
     "items": [
+      {
+        "title": "【エグリプト】イッキュウ・書初の評価とステータス - GameWith",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6YzREQy1sYlgwZmtpc21BMnF3VmxneVNYYTdCYmFKOWEzZWwyenB4cXNrejM1ZGVwM2lxYjZYSGVVc3liaWF1bGxEWjFzUDN6ZjJMbi1ZeGFMR0tv?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 09:39:21 GMT",
+        "source": "GameWith"
+      },
+      {
+        "title": "mudy on the 昨晩、新AL『The Golden Age』リリース - OTOTOY",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBhM0IzbE52MkQycjI3M3VsZHJIQmxlT0tPUGt5MTRNRFBPOVk3N2VFN0ltcXA3ZkVEMkRZdklmWmJvUW8?oc=5",
+        "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
+        "source": "OTOTOY"
+      },
+      {
+        "title": "『KOYABU SONIC』ジェニーハイ、コヤソニ完結で誓う今後の飛躍「このメンバーで長く続けていきたい」 - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4aU9CTzVvNXdDODJ4QzJKQzRiTkwzUjZ4YUhPNmdhSWpIYVRRbkdWbDJtTXRZd0YtN2g5WkFmU1FlcXpadUp5RQ?oc=5",
+        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "ジェニーハイ、最後のコヤソニで1年ぶり復活！ 活動継続へ「われこそは大きい、勢いあるレーベルの方お待ちしています」 - サンスポ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QNF9Sd3haRXFLNnREM0plTkRnMDJVUFlSS2lMQ3Z2YXkxNWpfT1VkeGVZck1GZFpmejlXd3Zkb1R3d28tSUpyREJ2M3YtZkFUWmhjZjhuTHQwTmlEbUY0Z3lHcS02ajhpMlFxdDdQT3FJTW5OdUE?oc=5",
+        "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+        "source": "サンスポ"
+      },
+      {
+        "title": "「KOYABUSONIC 2026」の最終日に出演した（前列左から）小籔千豊、紅しょうが・熊元プロレス、稲田美紀、（後列左から）川谷絵音、中嶋イッキュウ、新垣隆、くっきー！ - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnJHb2NqNkh2d3U3eHROajN5dE10VzlvdXZubkNqMDV0TTNZazRsSkh1Y01PZHZFTksxXzdwVTFUQWRPb0J6Mkl1UUViSERjMURwZ0piTVZpeWZXeEptb0JuLW05Y25TTVNkQVlhMGxRYm81aFN5bkl1VzRUQlVEeEJpZWFsUVhCYTQyeTJqbFJ4NTZxdHc?oc=5",
+        "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+        "source": "スポニチ Sponichi Annex"
+      },
       {
         "title": "DALLJUB STEP CLUB、新曲に中嶋イッキュウ参加 - OTOTOY",
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mZGItbjk0Yk40MGZHeklnbWxXeGhsR0VNN1lOWDVHTnRZYXFiald2QUYzaEpqYWhDdUxYaVlqc1ljRzA?oc=5",
@@ -877,8 +1444,38 @@
     ]
   },
   "p:y477": {
-    "fetched_at": "2026-11-12T14:43:40.181Z",
+    "fetched_at": "2026-12-11T10:34:34.167Z",
     "items": [
+      {
+        "title": "探偵！ナイトスクープ＞タヌキに手をかまれてから四足走行のとりこ かつて出演「サル人間」2人と競争、特訓 野山を駆け巡る！？（MANTANWEB） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DR3EtdlRJYVFTSW95QTdjLWlRNUYzSkhtc0RzTzloc0k5Y3FwVVBSVDJSVGY0Vm5wQVp4bjVENC1XeWlodjJod1BneEZKUkR3WHQzd0FRSEJQUFFROWs0U0FON0U3WHFOUzRKSmNxYjM2bDNzM2JiZ2FLZlJ2M2s?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 02:33:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "『探偵！ナイトスクープ』短歌で依頼文…体を張った短歌作りに著名な歌人もサポート（オリコン） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NcDQ3X1VGVkVCbE1PTnVTOXFsMlRvWTEydDFIQ0pQTnRmU0J2WTM4eDlSYTZEVnZQQ3ZJVVNTZHNQdXd6c2hvcmliTGtVcFRBU0dicDdqejNRSzB5ZGpqMURSRU8zRllnWUExTVgwSWo1aXZ4ZlE5MzFGbF9lN28?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 03:10:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "スリム真栄田賢「Ｍ－１出場芸人逮捕」報道受けツッコミ「２回戦しか行ってないやないかい笑」 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2ckpIbDNKYmJuTFh4Y1lKNnVYREtjTUNObDQ0bmRBZ19ZcnduY291R2NvcHVnWl9ZS1VyRlJ0aUVrTEoySDh4bHhNTUY3R1c2TGNBc0FWdm5KaHhKYV8zV1dMZnRJNzJULTh1eDNIRndhSE45TFZR0gF_QVVfeXFMUEVEUzFObmdNYVZCd2tWNlJ1enlqOENpOTFrTFQ4dE5ZSHU5VU9LdTJLTGwtZXNXbTRnVVI0bXFLU0NNTGVLckVwQ0NFUWhBOHdYZlV1aElwa1VfRjJqbUVJMmdiWndZZTNkVUs1WE9qZlVIbU1MM1Jmb3NmcDV4bw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 07:27:00 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "スリム真栄田賢「Ｍ－１出場芸人逮捕」報道受けツッコミ「２回戦しか行ってないやないかい笑」 (日刊スポーツ) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWVzVjR6R3F4MlFwRl9SbER5SFUwdkRnV0s5XzF0ZlVhNUpHMXZ2YlZDS1prNzRiMEVTdTAyZDduTlVjcGx2TGdVMG1LY3ZOZWNzR1N6ZWJaX2dEYjZVQTRhazY5YXNfS0pabU1GTHVGZm00azJaangtdVpLRVRjRm5FSnd6cGNSckxxbGd3?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 07:26:52 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "スリム真栄田賢「Ｍ－１出場芸人逮捕」報道受けツッコミ「２回戦しか行ってないやないかい笑」 - お笑い写真ニュース - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2FicURBcnJGaG03MzdQS3J3a1pBY1gtWXo3ODkwVnBFZGVhOGwyWXllbzRDUHo1ZUdGMURjRW05ckJkdWIza3dIa1BZUXRSVE4zaDNsUTNqbVk5X0JaRlEycjlCZFZuRVBmX1RJQ3VqenZ6QWZrUmR4ZTJweHMxY09lcF9RdlFqTTVIamtkS0hDbnUwV2c?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 21:56:15 GMT",
+        "source": "日刊スポーツ"
+      },
       {
         "title": "スリム真栄田「想像以上にメンツがエグい」超大物とのゴルフ報告が反響 「どうなるか分かりませんね」（スポニチアネックス） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OTkdTNzNmbUtNdWxyUEdfeW4ybDVVdDFaemNUemxtR0VUWUUza3ZhNTlLMy1GUUpXZFZKTlJPTFdiYU92akdkdTl5d0ZMd0pRSTF5X1RHZWxXdVdabEZ0cUhCN0hqTHVKdElCNmVTMW00dllnVWxjUDVEenJ6NWM?oc=5",
@@ -912,8 +1509,38 @@
     ]
   },
   "p:y6192": {
-    "fetched_at": "2026-11-12T14:58:56.145Z",
+    "fetched_at": "2026-12-11T10:50:24.431Z",
     "items": [
+      {
+        "title": "画像 | ｢中学生で月30万円稼いでいた｣カードゲームに夢中だった中学生→アニメプロデュース会社社長になった原点は\"相場眼\" - 東洋経済オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZenBKdVRuSnJlb3BRaUI0TFlnanhjY3NST0JCTFh0OGxXdWw0eHBlOW1KRE9pc0xBa0JrdlVsZ19XQWtQdkNyMU5ZVDVKMnFJMkR4WmhWWQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 03:00:00 GMT",
+        "source": "東洋経済オンライン"
+      },
+      {
+        "title": "「アンメット」が切り開いた新しいドラマの道！ 「アンメット ある脳外科医の日記」【夫婦のじかん・大貫さん】（画像 1 4 - J:magazine!",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YNG03cWpRZ1ZjRmNaZmJ5WWFIYlVpYm84SFRVUks2Y3VCMjVoMTBHZzFqQ3FWWnJHa2RRY1lXV2hIMVdoVTY4dWdVVmE0d2pWdTRjVTNTVkRkSEVSN1BTenl1UWw4a0xld0x0QkVfU0FlTDVIRGNWMnZn?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "source": "J:magazine!"
+      },
+      {
+        "title": "杉咲花×多部未華子×今泉力哉が描く、心地よい人間関係「クロエマ」【夫婦のじかん・大貫さん】 - J:magazine!",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HdVA3ZVpjb1pWNmNFQ3J4ZTl0X3doT2psT3V2MFViQkZoZEZfVGg4RlZMUFR1UmVMdVVvMndRVU5jblExTTNDc2xxSGNNTFhOSV84UXlpb1RWM3JfTHVpaFZNdHRfMjU0Rl9xYTFaWQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 03:32:11 GMT",
+        "source": "J:magazine!"
+      },
+      {
+        "title": "ワインディング 大貫さんが優勝 - 北海道新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CRm9kcWVHYlNCOG0tRkVjS0hRQmtCQkFENF95WWFIRXVsN3VkRHRIZmIwcE9wWTRQcnVCUTZ2TXhWWTl5Z3l3TmFpbDdZWE1UQ0IzM1pkZUdGQQ?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "source": "北海道新聞デジタル"
+      },
+      {
+        "title": "大貫重雄と栃木県の城山杯の50年 。伝説の卓球大会が幕を閉じた - 卓球王国",
+        "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNUEdnZDRYb3R5eVlhV3BHamVPWFUtUzlTVzBGTXg3Sms0aVFveXBpejVYTHR2b1hxUkR1bEtJX19jaWtlNHV1VGV1S1JsczliWXNIakFCTDl1ZnlqQ0xrbFhzNURidXYtZGNnRkR5RVlqclVmc2RNRmwxSzNLaEZfNUNldUlaRzdOSFI4Q1pXc0hfc3VudzZ0YlJMMW5qN180ZDU1ZTRMUlNWWjhpMWlQcnZmR1c0NWZ6d1UwdjhWN21HQ2w3Y2pxUlRhOVFDeXNSODVEbzVQeU9GZHpqbXQxZ1ZWRHp6d202RFd1Y3ZWOFVvd3dNa0U2eWR4b191eUE5QnFqamRiajgxZlRGLTZ4ZjA1MFVPNDAxR0NJQmNLOHZXZjROZlRVZVctOHptZUl0Y2d3VlNqQ1JkUE5VY01r?oc=5",
+        "pubDate": "Fri, 06 Nov 2026 00:25:18 GMT",
+        "source": "卓球王国"
+      },
       {
         "title": "（画像）フルポン・村上＆夫婦のじかん・大貫さんが北大路欣也さんの印象を回顧...「 偉大さ に恐れ多い」 - J:magazine!",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtYkRuOXEtZ1dKSThURUNSYW5SSU1yZUlqZy03Q0stdHVqTXYybjB1Q2dVc3hfTE9ENHNYTE5EVVVDYTBxN3lOUVdLbTJkN1hLSldISU9tNjZUYWNZT2lxdzZoNVJGdHlMWEROVmpwcnRWb2tjU0Qta2tn?oc=5",
@@ -947,8 +1574,14 @@
     ]
   },
   "p:y6530": {
-    "fetched_at": "2026-11-12T15:00:46.162Z",
+    "fetched_at": "2026-12-11T10:52:22.262Z",
     "items": [
+      {
+        "title": "美女ゴルファー・都玲華、“小顔ポーズ”で反町隆史と２ショット！「美男美女」「マジのポイズンやん」 - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FWDNfTkFUa3czU1dyWTdqZ2p0NC1Zd011Y3lkam1tejRlcVYxcWVFcDFYaW5oUWRXaE9DMVNDVFV0a0xGcUg2NmZCZElsSlFTUVJld3JKY25qN0JCSGlQSXp3?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "source": "スポーツ報知"
+      },
       {
         "title": "お笑いコンビ「シカゴ実業」山本プロ野球が改名発表 「ポイズン反町」に…理由を説明 - 山陽新聞",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRnJEektCbGRiVjBTb1hQYXgwY1NTbFZwT29OVlVYMlduWXlaLUxySGE2Snp3b1JONUlfMHUyY1VZekRneEJMT0l4empBWUxXeGFBRENUOWJlRTdfY2c?oc=5",
@@ -962,10 +1595,28 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "美女ゴルファー・都玲華、“小顔ポーズ”で反町隆史と２ショット！「美男美女」「マジのポイズンやん」 - スポーツ報知",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FWDNfTkFUa3czU1dyWTdqZ2p0NC1Zd011Y3lkam1tejRlcVYxcWVFcDFYaW5oUWRXaE9DMVNDVFV0a0xGcUg2NmZCZElsSlFTUVJld3JKY25qN0JCSGlQSXp3?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 20:07:00 GMT",
-        "source": "スポーツ報知"
+        "title": "山崎育三郎プロデュース、もっとも泣けるオーディション『OK！Diamonds』完結！「POISON」を反町隆史本人の前で熱唱 - THE FIRST TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oZzRaUjBBNFlwNjU5NXVSeFZ0VEk4eE0zRkg0ekJsTnNVRi0tVmkyUnhZZTRzY08xNUY3SUxEN2Iyb2YzOWdsNnBfOHI2S3NmLTRaZzMwMkI?oc=5",
+        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "source": "THE FIRST TIMES"
+      },
+      {
+        "title": "反町隆史の「ＰＯＩＳＯＮ」がダウンロード数でプラチナ（２５万）認定 日本レコード協会（スポーツ報知） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KUmlxS2V0ZkpuNTN5VW9uaFh5eDRFMmdGYlh0bDhkN3ZNOXR6Zkg0ZlBtMmZFUVBmYmZrTHdDRHFQWnFLQ0JJSVBPUmZiWmxZd0diV2szanctZ2ZMRnl3YndFUzBHWFRSN2xhOFJLcUp5dm4xS0NUaVhIRTFNdGM?oc=5",
+        "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "山崎育三郎プロデュース【OK！Diamonds】、最終候補者11名による「POISON」パフォーマンス映像公開 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OeTVmSzFxTjM1OXpleEg4LWVVUTNyb3B2V0I2YzhITzJNd2dENjh5MmNzVnhQUkJ4Q3lRODZwdGE0R3BfTTRudXo0anFVUnZ6T3c5UXdwc09STWZDcFI4bnFnZFBZRnc0cFF1RldLREZYS1JwSUZwR0ZyOWpoTms?oc=5",
+        "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "結局どれが頂点？ 主役が歌った最強ドラマ主題歌（2）最高すぎる…世紀末の空気を一発で思い出す超名曲は？ - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JMTVQYU9TTFdLMURLQ1hjRUpSc1dXMXZtVkEzNGExcnRZckZkM1pzS3JnM2FkaURBbjgyUU0xOGtoWnpuUW5KQllEOTdrMmcwVDhKdHl6STNHcld2QmZUTko2Z1BadlZrSTFDNFNwdmpXQ1Z4eGpUc2hVRXg1UEk?oc=5",
+        "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT",
+        "source": "Yahoo!ニュース"
       },
       {
         "title": "シカゴ実業・山本プロ野球が「ポイズン反町」への改名を発表! - Fany Magazine",
@@ -982,8 +1633,38 @@
     ]
   },
   "p:y6545": {
-    "fetched_at": "2026-11-12T15:00:58.218Z",
+    "fetched_at": "2026-12-11T10:52:34.156Z",
     "items": [
+      {
+        "title": "カーネーション・岡下雅典、一般女性と結婚…「未熟な2人で御座いますが」後輩芸人が報告→「何でお前が発表すんねん!!!」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lV1ZaSTJFb0pmaXRSQmZ3aU9vZmFBaVlGZWZXMHJOTXJiS3FGY0s0S2JKNG9mWmJnSXA4aGZaQ0hLZzJWeFF5anhTdzBFTThhMFlzeEZIczFTX05f?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 17:35:59 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "カーネーション岡下雅典、一般女性と結婚「何でお前が発表すんねん！！」なぜか後輩芸人が公表 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CZ2NUWWtPZG9ERjVyMUdPZG5qaGdzN210OXpDUS1mM0NsanhWclFrc2ZBTWh3Y1dmSGdsREVmVUFuMmJBMFJMb0draEoxeW5MNVpueW5fTTYwWGFaS0NiaXN6YmdrODd4aHZ3eUQtYm9nVGfSAXhBVV95cUxQVng5NHZ6VlFvUGdTWUg2X1BpeHNza1lUSVZtdXpsdndpYWI2RS1fTmZ0N1FqZ2I2ck10R0JJNjFadWx6cFNGVk9BTzlyd0x4RzNXbzlBSXktU3lpei1IM3R5N0VUUEdab2NyZVhONlJ6eV9mX0VtQ2s?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:40:25 GMT",
+        "source": "Infoseek"
+      },
+      {
+        "title": "「カーネーション」岡下雅典 結婚を報告 なぜか後輩芸人が先に公表「5年お付き合いした一般女性と」 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43ekVMb0ZYSUJ6Y3FNM0swaUs3WEhYNEFsU3JFRUpfZGcwLUlNUHlONkpYNTRlV01FTmNZWGVnVmpnSV9PaWZyMWpxNUtXX3Ey?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 12:23:41 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "「カーネーション」岡下雅典 結婚を報告 なぜか後輩芸人が先に公表「5年お付き合いした一般女性と」（スポニチアネックス） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRUVGU3pYQmxZZThUc0M1QnRlbzEzaFRpd2RNV2FXOWtDX2tRemd3TXdsbXlTNzJmUzhBYkNwVnRaSHNyV216QTJwX3J4eGRwbnBSM1lSOEo2aXBSU1ZibkpFMWlTZmJTMTRpeF9hY1BTWFJJNWNpRkVjQW1XY0E?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 08:33:26 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "カーネーション・岡下雅典、結婚を発表…後輩芸人の“暴走公表”受け認めた上で謝罪「直接言えてない関係者の皆様！！！すみません」 - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjdEhLUnVrODFMclFhTERPX2F5QndtY2tMUFBJbkNGVUdpaF9hUEdFckt3VHRlTXptY1JmYUVNSU04VXFYajdvOTlKY3BYc1U2bmJBbFAtbnBkRmZpMUR1Y2dn?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 12:58:00 GMT",
+        "source": "スポーツ報知"
+      },
       {
         "title": "「カーネーション」岡下雅典のインスタグラム（@carnation_okasita）から - スポニチ Sponichi Annex",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ25YMkMxZGh5dkdhM0pSbDZudFAyXzlLdkwxamVnbXNya084Qi13OXJydFNFUW1TSzZkZ1N0Qk9QRHVabVJhUXBTREt2UnlMRUl3bG1KZHFGUVBOal9FOFJ5dGdyd2lHeUZJQV82SVN6WFpfbEItRTZQTnhDVjF1MnVoZkZiTWlEXzRWOFl6a1F5bVhfTUE?oc=5",
@@ -1016,10 +1697,34 @@
       }
     ]
   },
-  "p:y7546": { "fetched_at": "2026-11-12T15:09:06.912Z", "items": [] },
+  "p:y7546": { "fetched_at": "2026-12-11T11:00:57.134Z", "items": [] },
   "p:y77": {
-    "fetched_at": "2026-11-12T14:39:57.735Z",
+    "fetched_at": "2026-12-11T10:30:44.767Z",
     "items": [
+      {
+        "title": "マンボウやしろ「しっかり当てさせていただきました！」スギちゃん＆サンスポ記者の予想が「競輪祭女子王座戦」で1・2着的中 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObjdzdFdCdTJtX3A5NmFXemlHcjQzbkZiMTFjWkFGU3N2bVk2YnZWQ1V2RkZ3NTlfZHVjdjJrS3QtaTg1Nlk4VzVXaXNsSXdzZUZ0Zkp5YTlfVXZqZlZ2djQtODBUYmpMakdWQWVyT1RQU1ZORUlzN0JTUUZRaldBcFc4VGNpSzlaUXlrSk93?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:50:26 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "11/26(木) 第139回放送＜ゲスト：マンボウやしろさん＞ - On Air Report - ラジオのタマカワ -TOKYO FM 80.0MHz- 玉川徹 - TOKYO FM",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yYXgwTnFfVHRYYW1QS2dzdDc2QllIRGpDYzVFY1VZal9ZMklXbC11U0RfTG9Nd04wMmVGUm9ieDNINnVuMEhVMG0taWRJMDFqYzZoalJtbw?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 02:30:00 GMT",
+        "source": "TOKYO FM"
+      },
+      {
+        "title": "スギちゃんも注目！「誰が佐藤水菜を倒すか」2026年最後のガールズGI「競輪祭女子王座戦」を徹底解説 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0akRjS3JqLThTNzBYUGJQWlFKVVBicUFFVEhTbkNvZDRONGdiTGFuc254ZVVBNkNVUndxdGhfVXFHTzhOYnMwaFNIWGtpTkJfSTZGcA?oc=5",
+        "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "(3ページ目)のっち結婚でPerfumeファンがザワザワ 「かしゆかは来年11月に結婚発表？」の予想広がる - 日刊ゲンダイDIGITAL",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoS1JKRmpPaEFlUng4OFFfYml6Q21vaXd5UEp4LWw4TW5MZWdXU3BHbEtXNXNhd29yZnp2Wmo1YW1CY0oyRFU3Q3Jrc0dmWGNpcGFRU0swcTd2RkJtSzk5UWNtWDgxaDV2ZlE?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "source": "日刊ゲンダイDIGITAL"
+      },
       {
         "title": "出場枠を懸けた最終決戦が開幕！ スギちゃん＆秋田ガラパゴス麻子記者が語る「競輪祭」と「女子王座戦」の注目点 - ニコニコニュース",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kdFNjai1yVGlFTWdOb3M4TFE0dlB5TjFnTi1reGlDWHFKTEFIZnFHMEdkbWNYNHg4ZlZiczR4b3JteVZiZG14RlI1REdnOEoxeUV6MzBxcTA5eVdoRXFZb1Axdm54RlhWbFI1UUtSZWZsNTNhMlE?oc=5",
@@ -1053,7 +1758,7 @@
     ]
   },
   "p:y8385": {
-    "fetched_at": "2026-11-12T15:17:29.078Z",
+    "fetched_at": "2026-12-11T11:09:32.727Z",
     "items": [
       {
         "title": "トーク #589 Ｍ-1グランプリ2026 2回戦 - YouTube",
@@ -1080,21 +1785,69 @@
         "source": "YouTube"
       },
       {
+        "title": "生ファラオの画像 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54a3Z5Snp5VmdKTWc5eHM1YlhtaVJpcTk2aFcwR1RlaWFyalFhUTdDdXlnYVFDU0RfNWEyUDRzME1mdlgtcU16aURqQ01ZdUhBUTIw?oc=5",
+        "pubDate": "Thu, 17 Sep 2026 02:58:49 GMT",
+        "source": "ナタリー"
+      },
+      {
         "title": "トーク #580 ほしあられ感動して涙した話 - YouTube",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WZTJFYXhsLVJOMDExMGFuckdWUEt2N3MwQmF0c0xDVnhoZXduSWxKZ25Na1RTejRwWDJzVUlkREtxY2wzZTFqM3RReU9BWUFfVFQ5emZrTDN0ZjFf?oc=5",
         "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
+        "source": "YouTube"
+      },
+      {
+        "title": "スナフキンズのプロフィール - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16M2ZvTmo2UDZPNG81NzltekxVempkd3kyRU42ZThjMUg0b2MtdkF0dDd0VjRkczZlTU1YUlNDTjlHUGZERlVTUA?oc=5",
+        "pubDate": "Fri, 04 Sep 2026 12:47:27 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "“100人以上在籍”の芸人サッカーチーム「吉田たちシティ」が体験入部イベント! “ほぼプロ”ジョックロックゆうじろーのテクニックに大興奮 - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81aktpbFl3eFNXTG9iQmEyRDN6bWxnUDRIZmhoeWRiYUMxNGpQYmNRQUY0QmIyby1GVVFFYUNxYmZvay1fZ1dhNQ?oc=5",
+        "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "カップリング率50%⁉アツ過ぎる婚活バスツアーに恋愛下手芸人たちが参戦 - ABCマガジン",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KQnUyVXV1NE1ZZFJtekYyOFU0QlYteDczT1FxUnBseVI3ZFRyV1ZFc1Z6TERyQlhkdkx1dDZybnhqbFVjVjBCLU52Qk13Z3B3NHVndEFEUQ?oc=5",
+        "pubDate": "Fri, 20 Dec 2024 08:00:00 GMT",
+        "source": "ABCマガジン"
+      },
+      {
+        "title": "トーク #331 大成功ほしぐみライブ - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yLTBvcWcycWM4anh0ZlU4V01Ud3pxbi04bHlPelJtZUgxdzRvSnRWeXUwMkcyZ0h0MnNDdXItMkZpdkd3a0pLa3dyc2poVUxjaFotNkdUVVhuRDBn?oc=5",
+        "pubDate": "Mon, 29 Apr 2024 07:00:00 GMT",
         "source": "YouTube"
       }
     ]
   },
   "p:y8914": {
-    "fetched_at": "2026-11-12T15:22:03.553Z",
+    "fetched_at": "2026-12-11T11:14:11.742Z",
     "items": [
+      {
+        "title": "アニメ『おでかけ子ザメ』シーズン2、第32話のあらすじ公開！ 高校生のおねえさんと子ザメちゃんは、カラオケで相部屋することになり… - eeo",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zTDBiWUcteTVwNERwMFUzaV8wWmZ0WnRmWllQT1JOUFd4Q1lISElFc1BUM2c4Q1B0Nk1jOVhNeWVXckRWa19rQ0piamlXdXlPckVsMQ?oc=5",
+        "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "source": "eeo"
+      },
       {
         "title": "アニメ『おでかけ子ザメ』シーズン2、第31話のあらすじ公開！ どこかサメに似た車に目を輝かせる子ザメちゃんだが… - eeo",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51WFM4YjJHRlBZc2pzdXRESi01UmlHQ1g2OTkyY2RhcFhLS3JhWVIwUmF3UzktWHlxRXU1Z1UtWWVwX0NwelR2YjZOVm1zZFo5UWxSaQ?oc=5",
         "pubDate": "Fri, 06 Nov 2026 08:38:30 GMT",
         "source": "eeo"
+      },
+      {
+        "title": "〈今の恋人は…〉“ホテル連日密会”三山凌輝が語った趣里・元宝塚女優との関係「（連絡は）取ってない」「ちょっとタイミング見てて」 - 文春オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44eE5HcVJoRlJNNmhmX2JicDRvZ1I5Y2pnUnotd241UXUwOFlwT1U3SkRMbWg0dG5taWZZRTdRU1I0Rmhua1R1T3M2SWVveXQxSnpvdVd2cw?oc=5",
+        "pubDate": "Tue, 18 Aug 2026 08:47:07 GMT",
+        "source": "文春オンライン"
+      },
+      {
+        "title": "SNSで話題の「コワモテ料理長」＆「ちゃんさん」が銀座に上陸！ひろしまブランドショップTAUで『俺の肉たれうどん』出張販売＆『ブチ呉フェア』開催 - ラブすぽ",
+        "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOb29YWTRuNDdIY1Z3OEI5Q2tkcXhXUVFMVktaQkNUc25VRGt2Q3ZsazlaRFhmcExwWTRLNlBDREd1cFhlUUpiWS16X3dpaVZtUDZhd3hOTkVCY21rYnVvMVNHTUFnRWtWempESGtsLVVzbi1McnlnN0xmbXFSQ3VYRDJRWlFWRlVQYVp2SlFKOFdtczh0Q2RRaHhOWW5XRjNvRXBNY2YtT3hrNy1YNXpHdDgwS2gtZHN0TWJzU0FmSXVHb0NnRUp1c1NiUk50OGdvTkNlRWpqSDA0OHRyYXJRd2x2QWNPZ0NBclF2WldjT1hxaFh5LTlscEhrMUZ2SUJmVWdMbTkxTVZ3S2lkQTNhcGxqVXJybkpvcHFpMWVfaXZZWlF0QnBXVm9RSHVnb2FTU0pkTEMxdnVBQnZMZzRQczlMUEM?oc=5",
+        "pubDate": "Sat, 01 Aug 2026 07:00:00 GMT",
+        "source": "ラブすぽ"
       },
       {
         "title": "趣里 夫・三山凌輝の「ホテル密会報道」で「可哀想過ぎる」集まる同情“産後復帰作”に水差す“スピード裏切り”（SmartFLASH） - Yahoo!ニュース",
@@ -1115,6 +1868,18 @@
         "source": "Yahoo!ニュース"
       },
       {
+        "title": "三山凌輝と結婚した趣里 母・伊藤蘭との親子ショットに反響「親子共演ステキでした」父・水谷豊との2ショットも話題に - ABEMA",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fQmJheVdRM21HMFRZekktSWYzMjNYQnpnSExTUjN0ZGo5VkRkZlJ4dVVrLThwRF9SM0lTMG5FRzVrbmhBWnhLRFYtSnBVdERkdWdiMG9DbDN1djBt?oc=5",
+        "pubDate": "Mon, 01 Jun 2026 07:00:00 GMT",
+        "source": "ABEMA"
+      },
+      {
+        "title": "プラレールで遊び放題 「鉄ちゃん」の支配人が考えた夢の宿泊プラン [山口県] - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jQklTRDZvWjBIR0ZIbGxvTjFETDRpbWVFQ1d3QXBWUno2YWUtZ0k3V1h1akE0VzUwQXpCWDduYzFDdEd5bGRCWmZOeWg3VlhscGc2N09saHVvQ3I5S1ZtYm94WlZyRVU?oc=5",
+        "pubDate": "Fri, 17 Apr 2026 07:00:00 GMT",
+        "source": "朝日新聞"
+      },
+      {
         "title": "去年9月 第1子の出産報告・趣里(35) 父・水谷豊(73)との親子ショット公開に夫・三山凌輝が反応 ファンからも「仲良し家族でステキ！」「元気そうでよかった」 - ABEMA",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RcDk2aFJmTnFtRU5nMmFueHJPYjkwUVU2a3lBMEt5c2htS0NsYkVFNWZIVkgyeTVmNE5wZ3hZd1JvSFVZVmpDTlpWei1GRjk4YWViWXBnaEZmcEdz?oc=5",
         "pubDate": "Mon, 19 Jan 2026 08:00:00 GMT",
@@ -1123,8 +1888,14 @@
     ]
   },
   "p:y9067": {
-    "fetched_at": "2026-11-12T15:23:00.695Z",
+    "fetched_at": "2026-12-11T11:15:09.530Z",
     "items": [
+      {
+        "title": "ピストジャム＠第一芸人文芸部 (@pistjam1978) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAydGNmMnNxSGF0LXVrZnU1c3hIRndDV09QRzQwRHJubm1xanl0OFpNcExlNDNDTDJDbHRJ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 19:02:02 GMT",
+        "source": "Howl.Link"
+      },
       {
         "title": "No.178／バイト探し中のあなたへ！ おすすめのエッセイ——装苑エディターの編集日記 - 装苑ONLINE",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RYUFVTkVsU183R21tZ0pjYzFoMnVqS0VqUFBjdVZra1hvaUVWVGd1bXBaSkpkd05CekE4Nms2Unp5TFN1Q2x4M2diOA?oc=5",
@@ -1132,10 +1903,22 @@
         "source": "装苑ONLINE"
       },
       {
+        "title": "吉本ばなな氏をゲストに迎え、文芸の境界線を拡張する『第一芸人文芸部 創刊準備四号』5月4日（月・祝）「文学フリマ東京42」で発売開始！ - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yeEgteEtmMHI2dThEQ1BlMl9BMkg5clBfdHpSRVNsWk9aZXdiUkt0djB2V0RZMjg5VF92dVZPN28zbElVT29wbmYzVXdqSHpvOXJSV1RoRVZxdkxXUjJUSFF6LWczNC02Q2c?oc=5",
+        "pubDate": "Mon, 20 Apr 2026 07:00:00 GMT",
+        "source": "PR TIMES"
+      },
+      {
         "title": "【イベント】『ローワライ』刊行記念 雪野朝哉 ×ピストジャム・ファビアン（第一芸人文芸部）トークイベント | 代官山T-SITE - 蔦屋書店ポータル",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBadGVJUUN3TERRVlRoZWJBdG1pdjlpODdHS0N3UTVCajNoUmgydmJtLUZSMkRXZGViQ0FCYzROeTlMcjBlc2Y1MWNDNGNDcUZzRmdwQ2tobERnUTdYa2NOZ3RHelI0Nlo2X1BMWU1YUFcyMUVPeFE?oc=5",
         "pubDate": "Fri, 27 Mar 2026 13:22:58 GMT",
         "source": "蔦屋書店ポータル"
+      },
+      {
+        "title": "「松本清張賞はM-1だ」!? 受賞作家・井上先斗×住田祐の“真逆”の創作アプローチに〈清張賞ウォッチャー〉ピストジャムが切り込む！ - 本の話",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VN041YjBvZFpMUVlsRG5kUllpXzZMeS10dG80Tzd2OFJCZ2dEeG5wVzlpcGNuRThaTS1QZnVjcFIwZnB3MVFZZmtLUDV2aWVlc3Ew?oc=5",
+        "pubDate": "Fri, 23 Jan 2026 03:05:14 GMT",
+        "source": "本の話"
       },
       {
         "title": "【シモキタ歴25年の読書芸人ピストジャムおすすめの書店10選】File.6〜日記屋 月日 - 下北沢経済新聞",
@@ -1158,13 +1941,37 @@
     ]
   },
   "p:yoshimoto-m1-28067-2": {
-    "fetched_at": "2026-11-12T10:59:05.654Z",
+    "fetched_at": "2026-12-11T13:47:17.670Z",
     "items": [
+      {
+        "title": "【コアレックス・自治体】計40市町とクローズドリサイクルを実施ミックスペーパー納入量は約2万5千t - 古紙ジャーナル",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HSWx3SVpMak82OTBpNDdUTHdvOGVTMkxIcE03Tm1fcDR6LU42QWNFcFNJNjl0cG5HdkNTNUhZbkc2Nkh2Mk5HekYzakZPREppZ0t2a2dNb0pTSjRZ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "source": "古紙ジャーナル"
+      },
+      {
+        "title": "【カープ道】広島ホームテレビ「カープ道的 ドラ１ 山里 宝を徹底フカボリ」を放送 - Newscast.jp",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41ajBnaGxLT0RlLVBsZUpCLVBIa0dlWjR2OXdLS2RvZi14S3huNmFQbTh5bUJGNVktMnBFTW1RMlJYSTZyWDdydE13UDVaYU0?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "source": "Newscast.jp"
+      },
+      {
+        "title": "【カープ道】広島ホームテレビ「カープ道的 ドラ１ 山里 宝を徹底フカボリ」を放送 - ワクワクニュース",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRWHRHY09hX0l4WGI5cmVESDJDbk1kMldzZnZKbzMwX1JJSzViV1dHd3VDYklaZ0JtMHV1RDhEZHBMZnVMMzhDWVpTNU1QZWVzMEE?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "source": "ワクワクニュース"
+      },
       {
         "title": "【国際興業】バス運転士へ保護メガネ（TALEX製偏光サングラス）を導入 - PR TIMES",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01UFB6NXJLdHU3OW5wdW9rLThqSG5iVEZOc3B0dE1faEEtOXJWejlPWk8xMEpGWjVpM0FtdXVndUpqam5jc0RoMUlwSkU3M01pUUMzdm90QlpHZlhRYzNUckVsdnpzX05qUmc?oc=5",
         "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
         "source": "PR TIMES"
+      },
+      {
+        "title": "Alex🌟 LiSA ッ子💫 (@alexela423) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NQTV1cDUzSUVxUmVTRlRuN2NHdmc0NmtCelhZZmh0NG9KcUROcnU5VjVnQmxEUjBycWt3?oc=5",
+        "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "source": "Howl.Link"
       },
       {
         "title": "セサミストリートのフォトプリントがインパクト大！「Alfred Alex」のオーバーサイズTを夏の定番に（ウォーカープラス） - Yahoo!ニュース",
@@ -1193,8 +2000,38 @@
     ]
   },
   "p:yoshimoto-m1-34127-2": {
-    "fetched_at": "2026-11-12T11:08:40.503Z",
+    "fetched_at": "2026-12-11T13:57:22.575Z",
     "items": [
+      {
+        "title": "プロレスラー・鈴木みのるがミュージシャンとの異色2ショット公開 音楽遍歴にファン驚き - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDh2eFJlMUlJZWxicVdHVjlTVENwZW1xLWF6UzRXNURya3VUeEJJT3Ixd25oU2hyb1FYUTlMU0dGcHJjemtCRThNRGNaNS1sYmtNc2hjWjRPTVFEOXdVX0UxU0c0dk4zSk40SlZ3bm5ocG1JOE11VERySURmYmt3VnBPMExGZw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 21:48:17 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "やわらかくてもっちもちのお餅を作ろう！ みのる産業「3合餅つき機 つき姫」の実力をLDKが本音レビュー - 360LiFE",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hTDRSdVVFSjV0UFhHdGtNaW1SbmR6TjAzX3c3cnBhbzN5T0MwWWl5LXJVLUtTMGNXS2dqUkpGdUtTT3RLU3BLeFMycF9ZaGtTek5FRE0tMHVKdTBp?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 02:45:00 GMT",
+        "source": "360LiFE"
+      },
+      {
+        "title": "１人用のボックス型冷房室開発 みのる産業、建設現場の暑さ対策向け - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OeFZlZGhKeDNpU1pWY2pqV0IxRjdFSnRsVnc1SkxCQ0NweVhnMEk5N2pFdFREQW40WlFKZnQ2U3VkaTQ4VTRWeHg1ZEJ6TS01bDJCemJ3cG1lYmhrZXVsUE9SblVFbzg?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "12/5 活動報告_磯子駅 - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1udjBGdTFYdFUtU0preTVpemFtV2FLSHZ2d05GRjEtTExVc3h1WFRaOENFbmdUcVUzVjRNa2EyVS1tb1c5SEZLNTZ6dFBVVy14SkE4NmpHbW9wcW1fSlJr?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 11:33:28 GMT",
+        "source": "選挙ドットコム"
+      },
+      {
+        "title": "みのるダイニング フェザン盛岡店で岩手県産りんご「純情はるかフェア」を１２月７日（月）～１２月２０日（日）に開催 - Newscast.jp",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BR0VJTjNsRk9NSmpvRS15a1BkdGhJQ1JrbGxLLWVCZ3hGcU9oTnlxR0xwaEEtWTFLazV3NVRPTDFPRGxJeDNkRVhFakFxeHM?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "Newscast.jp"
+      },
       {
         "title": "岡山がホームゲームでパターゴルフ体験を開催！ ゲームスポンサーの「みのるグループ」ブースにて（バレーボールキング） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTcm5hdW5MZnA5OGtiNE1mRk1qUk5RUXZTbEFpLTIwTUpNN1BkdThfeTc2b3VKNy1tN081MFJfcEJMbkI5cUpXSEUyZ29LdDA5MS11V2ZtT0FmOTVJRG8tUm9IbHlrRXJPQm1wRUZvczQ1cFgzWGFWdmg4LVFuUHc?oc=5",
@@ -1228,47 +2065,59 @@
     ]
   },
   "p:yoshimoto-m1-35450-2": {
-    "fetched_at": "2026-11-12T11:12:43.453Z",
+    "fetched_at": "2026-12-11T14:35:40.130Z",
     "items": []
   },
   "p:yoshimoto-m1-40191-2": {
-    "fetched_at": "2026-11-12T11:26:11.405Z",
+    "fetched_at": "2026-12-11T14:15:50.327Z",
     "items": [
+      {
+        "title": "つゆ蕎麦（山田） (@eeeeeeeeeee1_1) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LM0s1UUh2Z09JRzN0WkZtREFVV2RfSVhqbXY3NzZGeGRRWUJISW1DTlFyVkFNUnNlM0VV?oc=5",
+        "pubDate": "Fri, 05 Jun 2026 07:00:00 GMT",
+        "source": "Howl.Link"
+      },
       {
         "title": "『いとうのライブ 2025年3月は毎日開催！！』 アマチュアお笑い 前代未聞のチャレンジ！！ - motion-gallery.net",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WT0E5TlVtajJwdkpwRmhLTXpaUTFodmhiQ2F5SkVWQmY0c1hHcFplMFlGWEFSZklyU1FER0cyc0l3ZUlHb0l4dkVKbEhsVW5tZnphTFBQNGMwUk9YVjNZaDRnNm9ZQUxoSmlxb0VSMXhvZw?oc=5",
         "pubDate": "Sun, 26 Jan 2025 08:00:00 GMT",
         "source": "motion-gallery.net"
-      },
-      {
-        "title": "『いとうのライブ 2025年3月は毎日開催！！』 アマチュアお笑い 前代未聞のチャレンジ！！ - motion-gallery.net",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KYU1vVjk2X3BELU1qc0EyY0RaVU9EQ3pfNTNtTC1tbkZqTnhieVFOZnBaS0pEWEE4UTl5V3FwV1hFMFhmbEl1MEFjVkxJejRWNEFXSDFGZ29fQVczNVM5X1UzNThIMEtyUENJWDhDR0dBdw?oc=5",
-        "pubDate": "Thu, 23 Jan 2025 08:00:00 GMT",
-        "source": "motion-gallery.net"
-      },
-      {
-        "title": "『いとうのライブ 2025年3月は毎日開催！！』 アマチュアお笑い 前代未聞のチャレンジ！！ - motion-gallery.net",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdndSTkxOcUZIZGQyOVhiOFN5OTBfcm01a2pnc0duWUNwSmtKMnYwb21ESjR2S0U4YXhEOG5QS1dHZVBaSE96bGRBcGJMNjBkOVdhRDNMamV4MG9XMnJrak5MaTljdTdYeElZUGk0b3h4QQ?oc=5",
-        "pubDate": "Wed, 15 Jan 2025 08:00:00 GMT",
-        "source": "motion-gallery.net"
-      },
-      {
-        "title": "『いとうのライブ 2025年3月は毎日開催！！』 アマチュアお笑い 前代未聞のチャレンジ！！ - motion-gallery.net",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pQ090ZlE5NDJNajNqUlNqLW9TcFdIbWhhOEx0WGZ2NWt1NTB3dmJqUjdRbWp0cGFnY2NDWG50TDY5T2VrTzJtbG5pdkNuX1dlSEw1UjZDSUlQeGVsQTJSZTBsZllmU3JOejdwR1h6TkFzQQ?oc=5",
-        "pubDate": "Wed, 01 Jan 2025 08:00:00 GMT",
-        "source": "motion-gallery.net"
-      },
-      {
-        "title": "『いとうのライブ 2025年3月は毎日開催！！』 アマチュアお笑い 前代未聞のチャレンジ！！ - motion-gallery.net",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HMzc4dlZKNmZBMTFTVmEwRjNIVFJOWG1YQlEzRnFQdmstXzVRNmx6TVNSckdXUzN5Rm5jb2tGSkgtV1JXczQ3Q0Z2czVmRnhsUUZrZ3ZNVzlJUEkwMFpWMEE2ZjhUc2FpMnJyMnRESEFGdw?oc=5",
-        "pubDate": "Fri, 27 Dec 2024 08:00:00 GMT",
-        "source": "motion-gallery.net"
       }
     ]
   },
   "p:yoshimoto-m1-40317-2": {
-    "fetched_at": "2026-11-12T11:29:18.428Z",
+    "fetched_at": "2026-12-11T14:19:07.178Z",
     "items": [
+      {
+        "title": "熱く「人生は夢の追求だ」 半導体研究の柴山さん、母校で講演 生成ＡＩなど説明、笠松中生に助言 - 岐阜新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YMEUzOVFkQnZobmtpbmxKMU1ZcFhqeVNmVnhvcGk3ZWVhdzM5TmVsNUdCanlMekllR1NIWWtBQTZ1M2JVdlFmMUt5TnZPcnowNW5pUVhn?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+        "source": "岐阜新聞デジタル"
+      },
+      {
+        "title": "長期離脱中の選手近影が「手術跡が痛々しい」 リハビリ開始とクラブが報告…ファン安堵「大きな進歩」 - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40Z21scFNuaVNtYUE2aERMOWNzcU9BNDk3a0dDMmJBa2lORmNfel9INjJ1NnpkN1FMdGZZRHBFWjRGbEFzUkg3ZFU1X2FQTHJqWFdacmFFUDduV3VUVjVCR1Q3djQ1eVh2cHlKWXpB?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "source": "au Webポータル"
+      },
+      {
+        "title": "大学入学金の“二重払い”に大学側はどこまで対応すべきか 受験生の負担軽減と大学経営の両立は？理想とすべき道筋は 元文科大臣・柴山氏が指摘する現状と課題 - ABEMA TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WdlJOcVViOEVMZ1oyVXh4bjNHTnh4c1d0cEllRnhFRmlzOGdndVRTYTNaWkd4bFVSWjRvM1NzWjlIbkpPTmo4M2d1ZEFVaUNQRHVzMQ?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 08:00:00 GMT",
+        "source": "ABEMA TIMES"
+      },
+      {
+        "title": "大学入学金の“二重払い”に大学側はどこまで対応すべきか 受験生の負担軽減と大学経営の両立は？理想とすべき道筋は 元文科大臣・柴山氏が指摘する現状と課題 - テレ朝NEWS",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZYVJidTcwLWFVdUl3TjJJOVd4ZERXRVJSeXNvOE9hbW5kODhGblo1MWpMRVBFMGlkZnNQNUpfeW9QZVlaZ3ZGUWRocGU5OHV6Z0U4NmdGSEVieW9oTGlRUnZjY3d0ZG1GNDNTNDdXd0wyUQ?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 08:00:00 GMT",
+        "source": "テレ朝NEWS"
+      },
+      {
+        "title": "【フィギュア】「あゆとも」柴山歩、木村智貴組が初Ｖ「自分たちだけの黒鳥」演じ自己ベスト更新 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuYThkNlZEeTNVMDNpVEl1bEJUUkdGU3lZTFJocF9VMWc5Y0RlbjhFTUN5dkpjWGV5TWctaW5fYUFLNmdBd1BBZm5fbGZyQllQVUtueEJKTjU1cmFHUXpHMlhxaHp6NzM4cUc1TUdaWGE0NWhGVHZV0gF_QVVfeXFMTmkzUzM3NlJaZ09BeEdTQWJQQXV3cHRsSkNaRzRLNTFYZDItNk9YdWRXc01tQmNMaWJiRkNsMWt6OENYczRHQ2hVS05IbDVWZDk5YWlwcnlaYl9rc0dMc1BlcWZUQ09EX1V4M0JiSUV4VUhqa29ndHktekpsX1JiZw?oc=5",
+        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+        "source": "日刊スポーツ"
+      },
       {
         "title": "勤務先の高校内で着替え中の女子生徒を盗撮か 高校教師の男（32）を逮捕 スマホなどには“盗撮”動画が複数… 神奈川県警 - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BNERHdmE2UXpPVWtoR1pjWjJpT0VDYWJXSnVoeU9rNFNHQ1Z6azZNX0IzMk5sOFpXNEtsZjN2eEcxTkZUX0Rna1F0eDlXV1RmeUJ3SWZIM2NiU0N4Tl9VZmg3TlVGRmF4NG14VnNIYXVaQ1hIRnFIaUY2eE5NRlE?oc=5",
@@ -1302,13 +2151,43 @@
     ]
   },
   "p:yoshimoto-m1-40620-1": {
-    "fetched_at": "2026-11-12T11:31:36.657Z",
+    "fetched_at": "2026-12-11T14:21:35.466Z",
     "items": [
+      {
+        "title": "白石麻衣と行く、麻布台周辺の旅！ - TVer",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBldHdWTzZMOEF4M29UU2ppVUkwaVBPSEZ6NTQ3Y2lwMFhRSHdjYmpVRWU3ZXdPMG1peVFfQ3M2UVg2cWh6RlMxRmRZOA?oc=5",
+        "pubDate": "Sun, 02 Feb 2025 05:20:34 GMT",
+        "source": "TVer"
+      },
       {
         "title": "横浜・みなとみらいの名所巡り！関東のお伊勢様へ参拝！帆船・日本丸に潜入！野毛で塩モツ、浜焼き、小木茂光とはしご酒！ - TVer",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iRFZlYndOWTFUamVUUHlvQWx0RUJMeDY0cmJId1NDSnNIWEJ2SlJFbnQtOXdIYUh2WWFwWXZEa3laZHUya0REU0NiVQ?oc=5",
         "pubDate": "Sun, 25 Feb 2024 05:21:06 GMT",
         "source": "TVer"
+      },
+      {
+        "title": "山崎樹範・モモコグミカンパニーと行く、秋葉原の旅！ - TVer",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10cWN0alZLdDdndHI2ekZ6ajRjRVducU13TlJFRFhicVV6NTlqNEdTVmNNZHAwU3cwUncweEt1ekNDbkc0VVpvckk0bw?oc=5",
+        "pubDate": "Sun, 03 Dec 2023 05:26:40 GMT",
+        "source": "TVer"
+      },
+      {
+        "title": "多部未華子、フジ系「なりゆき街道旅」に念願の出演 決めゼリフに歓喜「自分が言う日が来るなんて…」 - サンスポ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBObktpaFE3QWVSTFFMZEJyUE9zMm43QUVjd2hwOG9sNW5VUjdrX3d4c3U2d2QtOHpFZjRBQ0lnS1NydHRLLW5SREQ3dHRySTVxMkMtTlN4V0hHaGh3ZDd3WE90SnpYUVRoVEppQlVtM2ZYUmpfcWc?oc=5",
+        "pubDate": "Sun, 13 Feb 2022 08:00:00 GMT",
+        "source": "サンスポ"
+      },
+      {
+        "title": "「ゴゴスマ」「チャント！」の過去の人気コーナーをギュ～っとまとめてみました！【CBCテレビ】 | エンタメ | よみもの - locipo.jp",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WWVpTUXc2djVWQ3ZyQzBhTEh6S21nRGJNR0N3bl9zSTNXODloOFAxQnB3R3dIU25EQUtCWGFVdFB3N0IybzRYdGZhMndZN1FjTHNUWGhkMUxERktPU2Qyb0Qxdw?oc=5",
+        "pubDate": "Wed, 26 Jan 2022 08:00:00 GMT",
+        "source": "locipo.jp"
+      },
+      {
+        "title": "仲良し寿司職人とうどん職人が作る絶品定食に大満足！岐阜県下呂市でなりゆきグルメ旅『なりゆきアフロ』 | グルメ | よみもの - locipo.jp",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uM2Rac3hYX3QwbFd0OUNRZnJmQld6ZmpiVTBlZmh4Mlp4Q3V2bDIwNzVmc3F2UkNDa1lJT2pxY0kzSUd0a3pZZ3lkMTlabVdQR1B3NzZ3NjRsRDA?oc=5",
+        "pubDate": "Mon, 29 Nov 2021 08:00:00 GMT",
+        "source": "locipo.jp"
       },
       {
         "title": "三重県菰野町の絶品『カレーうどん』＆歯が折れちゃう？名物・堅焼きせんべい！『なりゆきアフロ』 | グルメ | よみもの - locipo.jp",
@@ -1319,8 +2198,32 @@
     ]
   },
   "p:yoshimoto-m1-40894-2": {
-    "fetched_at": "2026-11-12T11:37:37.638Z",
+    "fetched_at": "2026-12-11T14:27:53.682Z",
     "items": [
+      {
+        "title": "【メディア情報】Cocotameにインタビュー掲載 | Wakeys | ソニーミュージックオフィシャルサイト - ソニーミュージックオフィシャルサイト",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNd19YZ3VXQkZRdDdZSDdRMnBnSEZYS21tOS1VZW9DVUN6MjZQbEdTNTJIOGNtSEZ1d3Nra3JSQW5OaHA4TjRfdWRYcng2RVpzN3J3UGhFTS1idlI3Wlo3R01SNA?oc=5",
+        "pubDate": "Wed, 25 Nov 2026 12:47:35 GMT",
+        "source": "ソニーミュージックオフィシャルサイト"
+      },
+      {
+        "title": "『NHKハート展』×『The Wakey Show』――障がいとともに生きる人たちの詩に触れて、感じたこと、わかったこと① - Cocotame",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBIZjRhZjJ3R2tGX2hRN0o5d3JxYlRQUzA5VTZQd3BhZER2eHhSSjMteThuY096R3N6LUFJOWdQN0s1ZVZDeWVEeWhR?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "source": "Cocotame"
+      },
+      {
+        "title": "『NHKハート展』×『The Wakey Show』――障がいとともに生きる人たちの詩に触れて、感じたこと、わかったこと② - Cocotame",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tdllidU5ta1B4M01fZUNYaE9iaHpsY2J2SEc5cXFiUWZZYnpIa2RReVhvcmp5RGY0U1pXdUV5Mk4xUlRIN0hXZTJuNmJJeHhId0VpRw?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 05:10:19 GMT",
+        "source": "Cocotame"
+      },
+      {
+        "title": "三重スペシャルWEEK(2) | The Wakey Show 〜 ザ・ウェイキー・ショウ - NHK ONE",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjSWUyS05MWjFuMmY1ZVg4Mll6Y3NnTXhLc0MwMl83LVhVWTJCNllicmxzMlozek9TdHFKUnBDcV9kelc5RjdTY2RVcm9JZkJ3ZDBNRFppQ0xGT3gzQnFySlc1VzRjUzFwd3kyTFZaaDBSTFVMODk1bnV0akQyTFk?oc=5",
+        "pubDate": "Sun, 30 Aug 2026 22:27:32 GMT",
+        "source": "NHK ONE"
+      },
       {
         "title": "山下優太郎 デビュー直前の心情を日記で紐解く『THE FIRST TIMES DIARY』 - THE FIRST TIMES",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16d2sycHNRSEJ1UVVqNk5tUEhyNW1WZ1dtc3ZoRER2RkE0dWxTRTM4VURyc3dXS0NrSGJUb0REZENwU1dVbVRISFhJTThGNllRUDBZd2xjc3VUQlkxUi13?oc=5",
@@ -1354,8 +2257,14 @@
     ]
   },
   "p:yoshimoto-m1-41646-2": {
-    "fetched_at": "2026-11-12T11:55:11.023Z",
+    "fetched_at": "2026-12-11T14:50:41.075Z",
     "items": [
+      {
+        "title": "12月13日、12月20日放送分 株式会社ROCKY-ICHIMARU 代表取締役社長 市丸寛展さん - RKB毎日放送",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aX0txbXVzcE52NXNta2pvWkZsbExWTlV6bHY1Y3YtOUtXN1VEVEFQdFFqZVlDZmFpTkJGdkhjWXVXNjlHYlJOczFrVjRQN1k?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 15:00:00 GMT",
+        "source": "RKB毎日放送"
+      },
       {
         "title": "【App Store(11/5)】2026 アニバーサリーセレクション第1弾開催で『プロスピA』トップ3入り 「 [三番隊隊長] 市丸ギン」登場の『BLEACH ミラハイ』は15位に - gamebiz【ゲームビズ】",
         "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE83VkR5bUE0OWl4a0lIS3B0bGVjTlo2SjBrZzVWcjJEVFpBdGQyS2xvQVc1ZmE5c2tjc2RlcjY4T2YyUVhu?oc=5",
@@ -1367,6 +2276,24 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RjRkRFZkV2FCbXFmQ21VX1NfNmpEWHNhODQ0WE1jcTgwcExZT1Q1aE1ITi12aUFEa1lIb3hTX3ZMVG9lYWpyTFBTbFBZMXcxOEk2RVpFeE9NQQ?oc=5",
         "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
         "source": "電撃オンライン"
+      },
+      {
+        "title": "「BLEACH Mirrors High」に「［三番隊隊長］市丸 ギン」が登場！ガシャチケットや育成アイテムをゲットできるミッションバトルも - Gamer",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tbklkdGRKbWZGZ1Z6cFZrbFhHdW12SWNvOXFZM3J3Ti1Sanh4OGlVRXpuRWhjMmMzUkdEeEZRendYS0E3c3ZyTFhFbjJtNkxyWU5IaA?oc=5",
+        "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
+        "source": "Gamer"
+      },
+      {
+        "title": "『BLEACH Mirrors High』に「[三番隊隊長]市丸 ギン」が登場！ - GameWith",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50WGN5MDd6UUNOT2RWVl9UZndRb1Ytd0hsenItZmlZTzYtVEZKOXVvdTZ0V0J6NVZMU2tJWGtDaVhoUlRIUDdKMkhXd0c0di03WHhWUW5pT0d3Wms?oc=5",
+        "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
+        "source": "GameWith"
+      },
+      {
+        "title": "なぜこんなに早く…。20代で現役引退した日本の超才能6人（フットボールチャンネル） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZE0xN0FqdmZIVWNqUmFSMVg4U3RYQ3FYSUQwazV5UFJsSE5xMUs1cldXLVVOU1ZGdF8zQjlsRlRzUFNWV3JXWF9aT3FNZjkwTExwd3ZwZTNrQlI1c3d5ZTlUQThwZ2I1alBDWlh5SkpsMVJCV3BzR0JjWDdZa01nNnF1VE1ESkxr?oc=5",
+        "pubDate": "Sat, 17 Oct 2026 07:00:00 GMT",
+        "source": "Yahoo!ニュース"
       },
       {
         "title": "「衝撃のラスト、からの、衝撃の冒頭！？」ディスクロージャー・デイ 市丸よんさんの映画レビュー（ネタバレ） - 映画.com",
@@ -1389,8 +2316,38 @@
     ]
   },
   "p:yoshimoto-m1-43027-1": {
-    "fetched_at": "2026-11-12T13:07:11.169Z",
+    "fetched_at": "2026-12-11T14:59:27.550Z",
     "items": [
+      {
+        "title": "映画『VIVANT』飯田和孝Pが語る「赤い布の薫」の謎とベキへの想い 小日向文世演じる長野専務は“消された”のか？【前編】 - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QTHRKVDFDVjlFVlBOcktrNlpMVG43Q0pfNEg4OWJpdEk1dUxRQmRoU2ZUa3ZNa2FXTEk3aS1EVnpzQmgyWDVuTldLQzdIMFozR1dRUmtQWkZTOWVqTXI0SmJ4UmdJeVE?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 13:00:00 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
+        "title": "JR飯田線の鼎駅が100周年 取り壊し前に鼎中有志がイベント企画（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUDU3RW0yeUljTEI4TDFMOTlTalVaTDg5WXNOb0pzRzJkeHctTW51OW1jcEhYbGJpRmNaczh0UzFiSklta3pjMjc0aWVpdmFObGdUUHVwcm5DLVdlNEQ5Uk1jYzdrYzlPMnc1NFBtSHBVci1PUXYwcUtUSzBwV0k?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "中2階「大人の隠れ家」 - 飯田経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnZXJheVpld1g5bFJ1QldvaEZkZTlGMVAyQ3ZoTTR0cUlSYW04VlhxOEpfWDN2LXgydm9yMEdIcHA4MHM5TUVCWnJYTHh5V0NKYnc?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 10:02:18 GMT",
+        "source": "飯田経済新聞"
+      },
+      {
+        "title": "冷たい雨の中、たすきつなぐ 飯田市でみなみ信州駅伝、一般の部は高森町が優勝 - 47NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11Zmktc2hUbDNaWmdJY3duMTBFTnpGSjI1czREUjRXLTItTThDbld2d3NRWVotaGtVTVE2cGktaW1oWmVIc3dfb0tkQQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 20:05:00 GMT",
+        "source": "47NEWS"
+      },
+      {
+        "title": "元モー娘。飯田圭織、“シャツの大きさ”変化で中1息子の成長にしみじみ「並べてみて涙 大きくなったなぁ…」 - AGARA 紀伊民報",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzVzFVcFpoMVVfLVdwa1hPeE42dHhwcGdWd2hhTG1PRHdSaFAyR1NMQmdzM1NMTVNLQ2pqRlhFT0JYcE0wNE5jSk9mMnhwZlE?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 07:42:46 GMT",
+        "source": "AGARA 紀伊民報"
+      },
       {
         "title": "午前中の交流サッカー後に記念撮影 - 飯田経済新聞",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1b1lBaDE0TnhPTTllVFlCWWN6MVdzcjRmY0hvOEhyQUFmbjVrMVIwT1ZYNWs0emlCR3dUQ2ZPNjY2VUZfamRIVXpPcTdydEZDZGc?oc=5",
@@ -1424,8 +2381,38 @@
     ]
   },
   "p:yoshimoto-m1-43378-2": {
-    "fetched_at": "2026-11-12T13:09:25.152Z",
+    "fetched_at": "2026-12-11T15:01:42.660Z",
     "items": [
+      {
+        "title": "上田慎一郎監督「恋する地球人」初日、カトウシンスケと涼瀬一颯の手紙に涙声（日刊スポーツ） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JNFpEaER4amJFY24zdVJCVEkwbGFxOVZjbmp4SzBod2ZDUUFKTDdPZnJ5UnBGLXFuVG94ZXpHZEt2anNxNF82SGpfc1BoQWNlOVJBQTJ4YUZTblhLbFItZzU4ZGtZYjJPWFJGQmx2SWctVmZ2UVI0SjBOa1pkTm8?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 14:07:39 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "「カメ止め」上田慎一郎監督が明かす 新作映画を「縦型」にした理由 - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lMzluZFctVXBnSHhSR3BVYUpGazdWVkdIRU9QM3BhcW5iVGFLUTJLYUZ4ZDlubUNHX0NqYjZRODhrSjg1RzdXczdJVWNudTIxcHlUaXhlcDMzZHBPX1lQeHJ4dE9TMjQ?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 09:30:00 GMT",
+        "source": "朝日新聞"
+      },
+      {
+        "title": "『カメラを止めるな！』上田慎一郎監督の新作は「縦型ショートドラマ」から生まれた。どうやって長編映画に再構築した？ 映画『恋する地球人』【レビュー】 - ダ・ヴィンチWeb",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5udFNOYjVlczh0R084Z21MMFNoelBDSFdWWlhlM19tN3hKNkxRd2NNVC1jT0hWVE1EeXlJeHZqTW5aejFDNWYxQ1pvRVFTZw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 11:00:00 GMT",
+        "source": "ダ・ヴィンチWeb"
+      },
+      {
+        "title": "東信エリア初出店！「ビアードパパ アリオ上田店」12/16(水)オープン！5日間限定のお得なオープニングセットも！店舗で手作りする、できたて･作りたてのシュークリームを味わって♪＠長野県上田市 - Web-Komachi",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rRjFxMnZWa21kUHkxU0tnaTFlcDA1MUhfaEpYbnpmVEtKT2otUDBkSVBYZkloWU54dDVGa1lFN0tyRkV1M0t2blM1dG5rdw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 04:10:32 GMT",
+        "source": "Web-Komachi"
+      },
+      {
+        "title": "上田綺世の美人モデル妻 「オーナメントを買いに行った日」最新ショットに「可愛すぎる」絶賛の声 - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnRsUEFDejI2RVZtdlRQQl8yNldtMnh6enZlN18tRjBjTXZzVi02dFBmZHdCNGtYcDF4MFR3T1Bub1Q0OTlURUNvbVR0NVN1NGlEdnRWckM5ckNCTUl3SFA4RTNCZ2xOcWI2bFRLWmxGMlVZQ0cwNmIwWHcxdER3S2hXWUpwMl93dkxHM0pINVZKbHQyMFE?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 02:14:00 GMT",
+        "source": "スポニチ Sponichi Annex"
+      },
       {
         "title": "登校中か…女子児童が車にはねられ病院搬送、顔にけが…長野・上田市の横断歩道と信号機のある交差点「車と歩行者がぶつかった」と通報 | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BT1JodUQ5VlFvWk96bnVhVzZzYklZYkl5ang2UTQzMFQ1VDNmRVA1aW1ieVVVOG1aM2JGeWRHRU9hUzBMdVB1ZXFDd3otUlpSVnhBd3VhUWxzQQ?oc=5",
@@ -1459,7 +2446,7 @@
     ]
   },
   "p:yoshimoto-m1-43464-2": {
-    "fetched_at": "2026-11-12T13:10:09.700Z",
+    "fetched_at": "2026-12-11T15:02:28.181Z",
     "items": [
       {
         "title": "「僕ヤバ」最終14巻発売、特装版に200Pの「第十二中学校卒業アルバム風画集」（コミックナタリー） - Yahoo!ニュース",
@@ -1474,10 +2461,28 @@
         "source": "エンタメ特化型情報メディア スパイス"
       },
       {
+        "title": "「パンどろぼう」書店フェアが全国約160店舗で開催！グッズ購入でスマホステッカーがもらえる - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5MFItaVpOVmF3UGg0WGFjV1NMNHFwMFc3WlhQcXVmU2U3aE9EYTRSZEVEOHlpOWxONldzOXdrMWFBQi1ieFRuZjQxeEJObnZKem82UQ?oc=5",
+        "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
         "title": "「パンどろぼう」書店フェアが全国約160店舗で開催！グッズ購入でスマホステッカーがもらえる（ウォーカープラス） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdDlNR1FLSVBaak9JMnV0dk8ybE12SE9XMDM5b0JlZ2tDbURiN3UzekFsNVMwMmZ3UVA4MlBNNE1LaGpfTDE0cFVTRnFWZUcxRjM5TzVLakpuZEdpTjdxM2l0ZGc5TDVicWJER25XUDFUak14UVVCYk9KTUhEczA?oc=5",
         "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT",
         "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "パンどろぼう ほかほかフェア 開催決定！ - KADOKAWAオフィシャルサイト",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sSkRGdFU5ajdQREFwa2djQWtwNFJHNmxYTTlYc3hvcmY2UUxZLV96a1FWUFZ4Wm5lbWZ1QUdRWWRJb1l3U0RaSjFMTXROWWpSSFE?oc=5",
+        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
+        "source": "KADOKAWAオフィシャルサイト"
+      },
+      {
+        "title": "『僕の心のヤバイやつ』未来屋書店限定グッズフェア、2月13日より開催 - リアルサウンド",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3Y1YzaUtzeGlXNEFPd1RJeXM3eHVmbXZ5UXhwTUZyYUtjak93akFyNEx3bWVqTVp3WTgtSVdjZ09kcnNjT1FXYkp5OWxPbEZjSUlJWmlkRk5YMV92VkgzY9IBZkFVX3lxTE50Z0J6bVV5X0gwWnVMR0Q0REJCaEhHUXpQRDFvQmhvUVIwR0ptMWh4QmpUT01HU1ZXQ25iRFh6dGo3aEpOaS11a2VDN2FqR014MUtRdGhuSlY1M0gwUVI1SXVVMUs4dw?oc=5",
+        "pubDate": "Mon, 02 Feb 2026 08:00:00 GMT",
+        "source": "リアルサウンド"
       },
       {
         "title": "広島 蔦屋書店が選ぶ本 VOL.365『もつれ星は最果ての夢を見る』市川 憂人 著 PHP研究所 - 蔦屋書店ポータル",
@@ -1486,16 +2491,58 @@
         "source": "蔦屋書店ポータル"
       },
       {
+        "title": "「双葉文庫パステルNOVEL」1/2周年記念フェアを開催！ 未来屋書店・アシーネ対象店舗限定！ ミニクリアファイルがもらえるハーフアニバーサリーキャンペーン - Newscast.jp",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ua0kyX2s0aThRREV3WTFNRUNQaGFYeDI4bVdLOTRSVzJ1RVNDT1dlXzFKYmNYc1NMQU90eTRyNFQ4U1BOT013?oc=5",
+        "pubDate": "Fri, 05 Sep 2025 07:00:00 GMT",
+        "source": "Newscast.jp"
+      },
+      {
         "title": "【展示】市川慧「Neo-Futurism Lab」 - 蔦屋書店ポータル",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ca0RIa3FNVElvdmN5aG1nbEVJVV9nRF9ZZ21nSm5OeXJsU19KNEJPZXozdUowcktUQThKNmxHQk1VUFpjNDhIUDhUS2RZTWlDU3AxSERRQVhaNFZmZzZKOUpsYjRaQWw3WGppdQ?oc=5",
         "pubDate": "Tue, 13 Feb 2024 06:12:48 GMT",
+        "source": "蔦屋書店ポータル"
+      },
+      {
+        "title": "【フェア】『十三代目 市川團十郎白猿』刊行記念 - 蔦屋書店ポータル",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hQWgtM1JaTDAtRW14c3NGQ2R4U0lSb0ZXUEkwZ2xRWFc4SF93V3pZLXZGVkNfeEdkVlM5QkZGc0FEOHFBQnJ0eHAta0lTS3B6Q3A3UmdxX0t6ZWJNTmlnU1hWYXVyZEFtbjRhcUd0WHZaRlJLdVE?oc=5",
+        "pubDate": "Wed, 22 Nov 2023 08:00:00 GMT",
         "source": "蔦屋書店ポータル"
       }
     ]
   },
   "p:yoshimoto-m1-43777-1": {
-    "fetched_at": "2026-11-12T13:12:32.981Z",
+    "fetched_at": "2026-12-11T15:04:57.464Z",
     "items": [
+      {
+        "title": "かさこ (@kasachi_1008) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15SklwTktfU0ZqaTZIc3NsNG5CeENLaWVHdTVqcEczRmV0SmZfbngyTzZoVnp5c05QZVY0?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 08:33:47 GMT",
+        "source": "Howl.Link"
+      },
+      {
+        "title": "📷背景資料写真家かさこー｜無料画像毎日投稿 - X",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUVyRUY1TV9TcVJEM3k3WmozU3FnWnd1X1NnYy15MkdnVHZTOWVxNTFNNVlSb0YybWI1OE1mNXE2S1J6dXdRczRCbXdyY0JnRnRUc0pHNm1mdm4tME1CNmJvRE1IV3J5LUdfWjlmc1hqSllwY0VzeUJUYkNEeE0temV2ZmtnUG80WUpHTVFQMTVOQW9lMzhrbmlwZXU?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 15:21:00 GMT",
+        "source": "X"
+      },
+      {
+        "title": "AKB48 커뮤니티 포스트 - \\\\ 🤍🩵#さこくどラジオ❤️💚 // - Weverse",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtUjBpc1Z0R05ESGF2Y0ZDaDhONTlDUkZSNlVlS0I2R0tfRWZlLVJBSzVEaFhhcEExMi1NLTNMb0hZTl9FcGdOYmF6aUp3NjJSZWtQQnRBVzdHcmwtYmc?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 05:00:17 GMT",
+        "source": "Weverse"
+      },
+      {
+        "title": "つよさこ (@tsuyoiotoko315) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5QY1ZYSWR4TXFxdXlaM1ZzM0NBX3RHUVRXcXN2T3BIc3NOcHg3RFVQRm1vMDJyMFVFRzJ3?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 12:47:43 GMT",
+        "source": "Howl.Link"
+      },
+      {
+        "title": "画像3 / 28＞【高知観光】「四万十川 屋形舟 さこや」で清流を間近に感じられる屋形舟体験！沈下橋をくぐる約50分の絶景船旅をレポート - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwckxwMFNLcWZWM2wxQkxwQ3EybW5reEF2ejFSWTU3ME14dEJCTk52N3B6N0lKekg2cldoeTBHeEtnaXI3N0pHQ0VtN3VWMUxObUhXTV82OEt4VWZDTFp2Z3NjbHRkdkNUZGxEeXpB?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 06:19:32 GMT",
+        "source": "ウォーカープラス"
+      },
       {
         "title": "【池田市】地元の秋祭り - 選挙ドットコム",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yUmxSX25SejY1YUVKV1k1ejVsNEtaUi1hNHprSDFqaEkwNDZYWFUwVzhrb2lOa0tMY3V5MXgydXo2Z1kyZExxck9GY0FDMlhFUWVkS1RWVkJ3eGFkdERV?oc=5",
@@ -1529,8 +2576,38 @@
     ]
   },
   "p:yoshimoto-m1-43842-2": {
-    "fetched_at": "2026-11-12T13:13:13.305Z",
+    "fetched_at": "2026-12-11T15:05:37.118Z",
     "items": [
+      {
+        "title": "高根公団駅近くの高根台7丁目に「和バル 柊-SHU-」がオープン、全国の日本酒・焼酎と手作りのおばんざい、看板は「とろ芽巻き」 - 船橋つうしん",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tY2k3eng1UlNsd1hsU1UxcjAzNnZvMWdZM0JacEFfTkdMMk1VdTA3cExWckJNSExkSzVseUpFZUNrdklEWXdmVkFxM0RZNndrQlE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 02:52:54 GMT",
+        "source": "船橋つうしん"
+      },
+      {
+        "title": "横浜の闇バイト強盗致死、実行役２４歳男に懲役３０年判決…横浜地裁「金ほしさに犯行に安易に加わった」（読売新聞オンライン） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HNGVETnllRjJpQWNhVWd0UzljVjlnRzk3cjV4bWlUbkgwdGlQeWhzRXhDOGtSZzlwMDJVZUdZRUE5RFYxZm9kVmVfUkhGUzFxV2ZMSUZJVlBqN3R0cThEeGpjZEpvWFRIQ1NvWlh5aDVhM2prLTBicWdlMDBIMFU?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 15:26:23 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "オリックスから育成指名を受けた同朋大の若藤季柊って誰だ！？ : 愛知野球通信＋ - タグマ！",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXU181QlJ6cGpKU24yRzdCdGprMlYyTzEyMUxGMVlFNWhrSGlMUmVrdk1lMEdpS2JzNU1vRGRRR3NxNDV3X3VGbzZTYTd3VHlyaHA2ZDJtSE8xYXRSdktfd2NOR0xLQQ?oc=5",
+        "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
+        "source": "タグマ！"
+      },
+      {
+        "title": "高根公団駅近くに和バル「柊」 幅広い世代がゆっくり過ごせる店に - 船橋経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42azNRVDBMWWRKcThMM2R6VnYxejVJLVdzQzIyYjVHYUhkcnZ1QlVvR28wYVowc29ibzZNcTJzUndXTnBNSGw3MHF1eVBxSFJUdFFqSV9B?oc=5",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "source": "船橋経済新聞"
+      },
+      {
+        "title": "店内はカウンター6席、6人がけテーブル1卓、4人がけテーブル2卓の計20席 - 船橋経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OeC1YcUxsLUhzU0czT1M5bmg4VUN5ZE1ETjRzWXBKNXoySmZnYVRDRExhMHJTVGNPZ1UwQUZGb2hKSWY5UmJ6MjB2enZoeHduMTVOS3NJQkY?oc=5",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "source": "船橋経済新聞"
+      },
       {
         "title": "高根公団駅近くに和バル「柊」 幅広い世代がゆっくり過ごせる店に（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fdFFHaS1kSkZpcGNkOWlMeE1aTVpSRVRXV2JNN2ZuV1FtSmprWFRtRlFRbXNWSW1SYk14UUp5dlJBZ0VibnMzOGk0d3VMMG9aaVBSTHgyTkRsemF2VTk4VVo1MEFjNXZZanBKX2R6S3RVc0tVcy1OZWRHS3RTdmc?oc=5",
@@ -1564,8 +2641,38 @@
     ]
   },
   "p:yoshimoto-m1-44408-1": {
-    "fetched_at": "2026-11-12T13:15:35.490Z",
+    "fetched_at": "2026-12-11T15:08:01.926Z",
     "items": [
+      {
+        "title": "懐かしのパンとおしゃれな洋菓子が魅力のステキな老舗店「OKAZAKI」 - ほっとこうち",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZRjU3a3hkYjlNUGotTVBObVdBa0VIV01LSldGUko5dXE2cWZaWnh0YmFqem1ZNTBlNnFYbnp4V0xMR1pNZ0V0OFFydTFQZFE?oc=5",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "source": "ほっとこうち"
+      },
+      {
+        "title": "【DISHES and TART『SAN』】季節限定の「桃のかき氷」と「桃のタルト」が登場！～暑い季節のご褒美に、旬の桃を贅沢に～ - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42aml0cDc2cExxYjJtLV9hZ1kwS1BsVW5EMVU1c2k2OVZ6VnN5ekp2UXRQSE5JYkNUWV9mMlVlSWlJc19XdFFsV2RGY1cxRFV3eU1YaGtiVmZ2ZUZwR2pSTEk1R3NXYTBNYmc?oc=5",
+        "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "【DISHES and TART SAN】ひなまつりのお祝いに。限定ホールタルトが登場！予約開始2026年2月1日 - CLASSY.[クラッシィ]",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVE84UzNqVzVITS03NnlXRW1tTDF2Z1NDQjV2YndmeDVCbV9zaFVPU2twRWhUTDY3YUVyQ19WQW9ER1gzTGpNZ3pmemlfT0JmbFljN09n?oc=5",
+        "pubDate": "Fri, 12 Jun 2026 03:35:47 GMT",
+        "source": "CLASSY.[クラッシィ]"
+      },
+      {
+        "title": "【DISHES and TART SAN】旬のいちごを楽しむ「いちごフェア」を開催／2026年2月16日～季節限定タルトを販売。 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVZmtsQTVwOFlpZ0VobV8za29vREsxU0RvUS1YOTRjR1BLN3g1U3JUcXFRY05vMVB2Zm9IS0p4eVZXYUFEa1drUDFSeVNPWGIzVUJidGZaNm1kQ1lHLWhnWG5Ca1FpSVNmMUE?oc=5",
+        "pubDate": "Tue, 10 Feb 2026 08:00:00 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "【DISHES and TART SAN】バレンタインシーズン限定タルトが登場！販売期間：2026/2/1~2/15 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzb2FkMEFRS3VHN2k3LVpkYVlNT1BnSTlCdFlNdjNJMkR2Y3RDZElWbVQ4Q0ZfQlpOZ2pfdE1yYW1MZHlLcU5EX1FzcUF5T190Rmp6YTNpMWlIZy1CWDFWM0VpNmZtT1l5V2c?oc=5",
+        "pubDate": "Tue, 27 Jan 2026 08:00:00 GMT",
+        "source": "PR TIMES"
+      },
       {
         "title": "タルトとスコーンの有名店が閉店予定 - 岡崎にゅーす",
         "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE13WTZzLW1BdmJDZmsyU3VGenVKeTZvUHprOW1XZ3ZrazlnVlUtRk1fSk1pcE1qYUtqbWR4aHNFb19mUQ?oc=5",

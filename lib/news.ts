@@ -100,6 +100,23 @@ export const sortAndLimit = (
     )
     .slice(0, limit)
 
+// 新しく取得した記事を既存の記事に足す。前回までの記事は消さずに残し、
+// 同じ記事（リンクか、見出しと提供元が同じもの）は新しく取得した方を使う
+export const mergeArticles = (
+  existing: NewsArticle[],
+  fresh: NewsArticle[]
+): NewsArticle[] => {
+  const seen = new Set<string>()
+  const merged: NewsArticle[] = []
+  for (const a of [...fresh, ...existing]) {
+    const keys = [a.link, `${a.title}\u0000${a.source}`]
+    if (keys.some((k) => seen.has(k))) continue
+    keys.forEach((k) => seen.add(k))
+    merged.push(a)
+  }
+  return sortAndLimit(merged, Infinity)
+}
+
 // ノードIDから NewsEntry を引く。読んだシャードは直近 CACHE_SIZE 個だけ保持する
 const CACHE_SIZE = 16
 export const newsStore = (dir: string = NEWS_DIR) => {
