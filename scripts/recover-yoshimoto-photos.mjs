@@ -16,12 +16,12 @@
 // 取得できなかったものは photo を元URLのまま残す（吉本サイトの再開後に localize-photos.mjs で取り直せるように）。
 // 要 cwebp（apt install webp / brew install webp）。
 import {
-  existsSync,
   readFileSync,
   writeFileSync,
   mkdirSync,
   rmSync,
 } from "node:fs"
+import { Buffer } from "node:buffer"
 import { fileURLToPath } from "node:url"
 import { toWebp } from "./to-webp.mjs"
 

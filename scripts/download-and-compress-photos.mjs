@@ -12,6 +12,7 @@ import {
   unlink,
 } from "node:fs"
 import { Buffer } from "node:buffer"
+import { promisify } from "node:util"
 import { fileURLToPath } from "node:url"
 import { toWebp } from "./to-webp.mjs"
 

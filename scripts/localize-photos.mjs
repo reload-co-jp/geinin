@@ -17,6 +17,7 @@ import {
   mkdirSync,
   rmSync,
 } from "node:fs"
+import { Buffer } from "node:buffer"
 import { fileURLToPath } from "node:url"
 import { toWebp } from "./to-webp.mjs"
 
@@ -74,7 +75,7 @@ const outNameOf = (t, file) =>
     ? `yoshimoto-${t.id}.webp`
     : `${t.agency}-${slugFromUrl(t.photo)}.webp`
 
-const toWebp = async (buf, name) => {
+const saveWebp = async (buf, name) => {
   const tmp = `${TMP_DIR}${name}.src`
   writeFileSync(tmp, buf)
   try {
@@ -125,7 +126,7 @@ const processFile = async (file, { limit, wayback }) => {
         buf = await getImage(waybackUrl(t.photo))
         via = "Wayback"
       }
-      ok = !!buf && (await toWebp(buf, name))
+      ok = !!buf && (await saveWebp(buf, name))
       await sleep(WAIT_MS)
     }
     if (ok) {

@@ -26,6 +26,7 @@ import {
   mkdirSync,
   rmSync,
 } from "node:fs"
+import { Buffer } from "node:buffer"
 import { fileURLToPath } from "node:url"
 import { execFile, execFileSync } from "node:child_process"
 import { promisify } from "node:util"
