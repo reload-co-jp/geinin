@@ -152,10 +152,14 @@ export const matchesTarget = (c: string, t: Target) => {
   if (!COMEDY.test(c)) return false
   if (t.clues.length && !t.clues.some((w) => c.includes(w))) return false
   const box = c.slice(0, c.indexOf("\n}}") + 1 || 5000)
-  // 「メンバー1 =」形式や Infobox 名でもコンビ記事と分かるようにする
+  // 「メンバー1 =」形式や Infobox 名でもコンビ記事と分かるようにする。
+  // 芸人個人の Infobox にもコンビの「結成年」欄があるので、生年月日欄があれば個人の記事とみなす
+  // 本文中にコンビの Infobox を持つ芸人記事もあるので、記事冒頭の Infobox の種類で見る
+  const kind = c.match(/\{\{\s*Infobox\s*([^\n|}]*)/i)?.[1] ?? ""
   const isGroupPage =
-    /Infobox お笑い(コンビ|トリオ|グループ|ユニット)/.test(c) ||
-    /^\s*\|\s*(結成年|メンバー\d*)\s*=/m.test(box)
+    /お笑い(コンビ|トリオ|グループ|ユニット)/.test(kind) ||
+    (!/^\s*\|\s*生年月日\s*=/m.test(box) &&
+      /^\s*\|\s*(結成年|メンバー\d*)\s*=/m.test(box))
   return isGroupPage === t.isGroup
 }
 

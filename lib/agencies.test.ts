@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest"
 import { db } from "@/data/db"
-import { mergeAgencies, type AgencyTalent } from "./agencies"
+import {
+  mergeAgencies,
+  mergeAgencyBirths,
+  parseBirths,
+  type AgencyTalent,
+} from "./agencies"
 
 const talent = (t: Partial<AgencyTalent> & { name: string }): AgencyTalent => ({
   agency: "ohtapro",
@@ -59,5 +64,73 @@ describe("mergeAgencies", () => {
   it("詳細未取得の新規は追加しない", () => {
     const r = merge(talent({ name: "未知の芸人", members: null }))
     expect(r.people.length).toBe(db.people.length)
+  })
+})
+
+describe("parseBirths", () => {
+  const page = (body: string) =>
+    `<html><head><meta content="生年月日 1900年1月1日"></head><body>${body}</body></html>`
+
+  it("個人ページは生年月日が1つだけのときに採る", () => {
+    expect(
+      parseBirths(page("<dt>生年月日</dt><dd>1995年9月18日</dd>"), ["赤プル"])
+    ).toEqual({ 赤プル: "1995-09-18" })
+    expect(
+      parseBirths(
+        page("生年月日：1995年9月18日 ／ 今日の誕生日 生年月日 2000年1月2日"),
+        ["赤プル"]
+      )
+    ).toEqual({})
+  })
+
+  it("グループは直前に書かれたメンバーに割り当て、空白のゆれを許す", () => {
+    expect(
+      parseBirths(
+        page(
+          "名前 長瀬 弘人 ※写真左 生年月日 1987年10月14日 名前 阿部慎也 生年月日 1987年7月3日"
+        ),
+        ["長瀬弘人", "阿部 慎也"]
+      )
+    ).toEqual({ 長瀬弘人: "1987-10-14", "阿部 慎也": "1987-07-03" })
+  })
+
+  it("1つの欄に全員分が並ぶ表は左から順に割り当てる", () => {
+    expect(
+      parseBirths(
+        page(
+          "西川よしや 南部はやと 生年月日 1998年12月3日 1998年8月5日 血液型"
+        ),
+        ["西川よしや", "南部はやと"]
+      )
+    ).toEqual({ 西川よしや: "1998-12-03", 南部はやと: "1998-08-05" })
+  })
+
+  it("食い違う日付や、2人に同じ日付が割り当たるときは採らない", () => {
+    expect(
+      parseBirths(
+        page("A太郎 生年月日 1990年1月1日 生年月日 1991年1月1日 B次郎"),
+        ["A太郎", "B次郎"]
+      )
+    ).toEqual({})
+  })
+})
+
+describe("mergeAgencyBirths", () => {
+  it("出典を持つ芸人のうち生年月日が未登録の人にだけ補う", () => {
+    const t = talent({
+      name: "テストコンビ",
+      members: [
+        { name: "山田", kana: null },
+        { name: "鈴木", kana: null },
+      ],
+    })
+    const dump = { fetched_at: "2026-10-19", talents: [t] }
+    const merged = mergeAgencyBirths(mergeAgencies(db, dump), dump, {
+      fetched_at: "2026-12-14",
+      pages: { [t.url]: { 山田: "1990-01-02" } },
+    })
+    const p = merged.people.find((p) => p.name === "山田")!
+    expect(p.birth_date).toBe("1990-01-02")
+    expect(merged.people.find((p) => p.name === "鈴木")!.birth_date).toBe(null)
   })
 })

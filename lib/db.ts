@@ -10,19 +10,28 @@ import xDump from "@/data/x.json"
 import livesDump from "@/data/lives.json"
 import m1Formation from "@/data/m1-formation.json"
 import m1PrelimsDump from "@/data/m1-prelims.json"
+import m1Members from "@/data/m1-members.json"
+import agencyBirths from "@/data/agency-births.json"
 import {
   mergeM1Formation,
+  mergeM1Members,
   mergeM1Prelims,
   prelimPeers,
   resolver,
   stageRank,
   nodeId as m1NodeId,
   type M1FormationDump,
+  type M1MembersDump,
   type M1PrelimsDump,
 } from "@/lib/m1"
 import { livesIndex, type LivesDump } from "@/lib/lives"
 import { buildVenues, liveRelations } from "@/lib/venues"
-import { mergeAgencies, type AgencyDump } from "@/lib/agencies"
+import {
+  mergeAgencies,
+  mergeAgencyBirths,
+  type AgencyBirthsDump,
+  type AgencyDump,
+} from "@/lib/agencies"
 import { mergeDebuts, type DebutDump } from "@/lib/debuts"
 import { mergeWikiProfiles, type WikiProfileDump } from "@/lib/wiki-profiles"
 import {
@@ -47,9 +56,17 @@ export const db = mergeM1Prelims(
   mergeM1Formation(
     mergeWikiProfiles(
       mergeDebuts(
-        mergeAgencies(
-          mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
-          agencies as AgencyDump
+        // 生年月日は事務所公式、M-1 公式のメンバー欄、Wikipedia の順に採る
+        mergeM1Members(
+          mergeAgencyBirths(
+            mergeAgencies(
+              mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
+              agencies as AgencyDump
+            ),
+            agencies as AgencyDump,
+            agencyBirths as AgencyBirthsDump
+          ),
+          m1Members as M1MembersDump
         ),
         debuts as DebutDump
       ),

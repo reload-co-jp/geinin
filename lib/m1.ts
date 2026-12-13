@@ -170,3 +170,89 @@ export const prelimHref = (year: number, stage: string) =>
   stage in STAGE_SLUGS
     ? `/m1/${year}/${STAGE_SLUGS[stage as PrelimStage]}/`
     : null
+
+// コンビ番号ページのメンバー欄（scripts/collect-m1-members.ts）。null はページなし
+export type M1Member = {
+  name: string
+  kana: string | null
+  birth: string | null
+}
+export type M1MembersDump = {
+  fetched_at: string
+  pages: Record<string, { name: string; members: M1Member[] } | null>
+}
+
+const text = (s: string) =>
+  s
+    .replace(/<[^>]+>/g, "")
+    .replace(/&amp;/g, "&")
+    .replace(/&#0?39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+
+// メンバーごとの <dl> の「名前」「フリガナ」「生年月日（1998年01月18日）」
+export const parseM1Members = (html: string): M1Member[] =>
+  [...html.matchAll(/class="member-list-con">\s*<dl>([\s\S]*?)<\/dl>/g)]
+    .map((m) => {
+      const f = new Map(
+        [...m[1].matchAll(/<dt>([\s\S]*?)<\/dt>\s*<dd>([\s\S]*?)<\/dd>/g)].map(
+          (x) => [text(x[1]), text(x[2])]
+        )
+      )
+      const b = f.get("生年月日")?.match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/)
+      return {
+        name: f.get("名前") ?? "",
+        kana: f.get("フリガナ") || null,
+        birth: b
+          ? `${b[1]}-${b[2].padStart(2, "0")}-${b[3].padStart(2, "0")}`
+          : null,
+      }
+    })
+    .filter((m) => m.name)
+
+const hira = (s: string) =>
+  key(s).replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+
+// 生年月日が未登録の芸人にだけ補う。組のメンバーとは名前（短縮表記も可）か読みが一人だけ一致するときに限る
+export const mergeM1Members = (base: Db, dump: M1MembersDump): Db => {
+  const find = resolver(base)
+  const births = new Map<string, string>()
+  const byId = new Map(base.people.map((p) => [p.id, p]))
+  const membersOf = Map.groupBy(base.memberships, (m) => m.group_id)
+  for (const [url, page] of Object.entries(dump.pages)) {
+    if (!page) continue
+    const e = find(url, page.name)
+    if (!e) continue
+    const people =
+      "group_type" in e
+        ? (membersOf.get(e.id) ?? []).map((m) => byId.get(m.person_id)!)
+        : [e]
+    for (const m of page.members) {
+      if (!m.birth) continue
+      const same = (p: Person) =>
+        key(p.name) === key(m.name) ||
+        (!!m.kana && !!p.reading && hira(p.reading) === hira(m.kana))
+      const short = (p: Person) =>
+        key(p.name).endsWith(key(m.name)) || key(m.name).endsWith(key(p.name))
+      const exact = people.filter(same)
+      const hits = exact.length ? exact : people.filter(short)
+      // 1人で出場した個人のノードなら名前が違っても本人
+      const p =
+        hits.length === 1
+          ? hits[0]
+          : !("group_type" in e) && page.members.length === 1
+            ? e
+            : undefined
+      if (p && !p.birth_date) births.set(p.id, m.birth)
+    }
+  }
+  if (!births.size) return base
+  return {
+    ...base,
+    people: base.people.map((p) =>
+      births.has(p.id) ? { ...p, birth_date: births.get(p.id)! } : p
+    ),
+  }
+}
