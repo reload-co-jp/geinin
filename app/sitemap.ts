@@ -4,6 +4,8 @@ import { races } from "@/app/races/shared"
 import { prelimYears, stagesOf } from "@/app/m1/shared"
 import { STAGE_SLUGS } from "@/lib/m1"
 import { years } from "@/app/doki/shared"
+import { years as ageYears } from "@/app/age/shared"
+import { ageExtraPages } from "@/app/age/[year]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { rankings } from "@/app/ranking/shared"
 import {
@@ -50,6 +52,9 @@ const sitemap = (): MetadataRoute.Sitemap =>
     ...raceIds.map(nodeHref),
     ...years.map(([y]) => `/doki/${y}/`),
     ...dokiExtraPages().map(({ year, n }) => pageHref(`/doki/${year}/`, n)),
+    "/age/",
+    ...ageYears.map(([y]) => `/age/${y}/`),
+    ...ageExtraPages().map(({ year, n }) => pageHref(`/age/${year}/`, n)),
     "/nsc/",
     ...indexedTerms.map((t) => t.href),
     ...termExtraPages().map(({ school, term, n }) =>

@@ -156,6 +156,7 @@ export const NextReads: FC<{
   dokiHref: string | null
   age: Recommendation[]
   birthYear: number | null
+  ageHref?: string | null
 }> = ({
   nodeId,
   name,
@@ -172,6 +173,7 @@ export const NextReads: FC<{
   dokiHref,
   age,
   birthYear,
+  ageHref,
 }) =>
   (near.length > 0 ||
     prelim.length > 0 ||
@@ -244,6 +246,13 @@ export const NextReads: FC<{
         <section>
           <h3 className="pf-section">同い年（{birthYear}年生まれ）の芸人</h3>
           <Cards items={age} source={nodeId} rel="age" />
+          {ageHref && (
+            <p className="nd-more">
+              <Link href={ageHref}>
+                {birthYear}年生まれの芸人をすべて見る →
+              </Link>
+            </p>
+          )}
         </section>
       )}
       <p className="nd-more">
