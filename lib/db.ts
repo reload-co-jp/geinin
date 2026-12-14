@@ -519,10 +519,10 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
 // - 芸人・グループ: M-1 エントリー一覧から取り込んだだけのような、名前・事務所・
 //   コンビのメンバー構成と予選序盤の結果しか無いもの。関係はコンビの所属だけ、
 //   プロフィール項目は種別・事務所・結成・活動状況だけ、賞レースは M-1 の
-//   3回戦以下だけで、ライブ・SNS の情報も無い
+//   2回戦以下だけ（3回戦に出ていれば載せる）で、ライブ・SNS の情報も無い
 const MIN_PROGRAM_CAST = 3
 const LIGHT_FACTS = new Set(["種別", "所属事務所", "結成", "活動状況"])
-const EARLY_STAGES = new Set(["1回戦", "2回戦", "3回戦"])
+const EARLY_STAGES = new Set(["1回戦", "2回戦"])
 const thinCache = new Map<string, boolean>()
 export const isThin = (nodeId: string) => {
   if (nodeId.startsWith("v:"))

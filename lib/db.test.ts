@@ -48,10 +48,13 @@ test("情報の少ないページだけを isThin とする", () => {
 
 test("芸人・コンビとのつながりがあるページは isThin でも noindex にしない", () => {
   // 検索流入のある isThin ページ（Search Console 2026年11月）
-  for (const id of ["p:maseki-m1-30074-1", "g:yoshimoto-m1-41816"]) {
-    expect(isThin(id)).toBe(true)
-    expect(isNoindex(id)).toBe(false)
-  }
+  expect(isThin("p:maseki-m1-30074-1")).toBe(true)
+  expect(isNoindex("p:maseki-m1-30074-1")).toBe(false)
+  // 同じく検索流入のあったコンビ。M-1 の3回戦に出ているので isThin ではない
+  expect(
+    nodeInfo("g:yoshimoto-m1-41816")!.results.map((r) => r.stage)
+  ).toContain("3回戦")
+  expect(isThin("g:yoshimoto-m1-41816")).toBe(false)
   const lonely = db.people.find(
     (p) =>
       isThin(`p:${p.id}`) &&
