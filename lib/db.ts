@@ -52,24 +52,34 @@ import { xIndex, type XDump } from "@/lib/x"
 import { newsStore, relevantNews } from "@/lib/news"
 
 export const m1Prelims = m1PrelimsDump as M1PrelimsDump
+const officialDb = mergeAgencies(
+  mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
+  agencies as AgencyDump
+)
+// 生年月日は事務所公式、M-1 公式のメンバー欄、Wikipedia の順に採る
+const birthDb = mergeM1Members(
+  mergeAgencyBirths(
+    officialDb,
+    agencies as AgencyDump,
+    agencyBirths as AgencyBirthsDump
+  ),
+  m1Members as M1MembersDump
+)
+// 事務所公式の詳細ページ・M-1 公式のメンバー欄でしか分からない生年月日（isThin では情報量に数えない）
+const filledBirths = new Set(
+  birthDb.people
+    .filter(
+      (p, i) =>
+        p.birth_date &&
+        !officialDb.people[i].birth_date &&
+        !(wikiProfiles as WikiProfileDump).nodes[`p:${p.id}`]?.birth_date
+    )
+    .map((p) => `p:${p.id}`)
+)
 export const db = mergeM1Prelims(
   mergeM1Formation(
     mergeWikiProfiles(
-      mergeDebuts(
-        // 生年月日は事務所公式、M-1 公式のメンバー欄、Wikipedia の順に採る
-        mergeM1Members(
-          mergeAgencyBirths(
-            mergeAgencies(
-              mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
-              agencies as AgencyDump
-            ),
-            agencies as AgencyDump,
-            agencyBirths as AgencyBirthsDump
-          ),
-          m1Members as M1MembersDump
-        ),
-        debuts as DebutDump
-      ),
+      mergeDebuts(birthDb, debuts as DebutDump),
       wikiProfiles as WikiProfileDump
     ),
     m1Formation as M1FormationDump
@@ -524,7 +534,11 @@ export const isThin = (nodeId: string) => {
   const thin =
     !!info &&
     info.links.every((l) => l.kind === "member") &&
-    info.facts.every(([k]) => LIGHT_FACTS.has(k)) &&
+    // 事務所公式・M-1 公式から一括で補った生年月日は、それだけでは情報量に数えない
+    info.facts.every(
+      ([k]) =>
+        LIGHT_FACTS.has(k) || (k === "生年月日" && filledBirths.has(nodeId))
+    ) &&
     info.results.every((r) => EARLY_STAGES.has(r.stage)) &&
     !info.lives?.items.length &&
     !info.youtube?.channels.length &&
