@@ -7559,7 +7559,10 @@
     },
     "p:asai-nagareboshi-2": null,
     "p:asai-nakamuraai": null,
-    "p:asai-nirenja": null,
+    "p:asai-nirenja": {
+      "title": "ニレンジャー",
+      "birth_date": "1981-08-11"
+    },
     "p:asai-ochimori-1": null,
     "p:asai-ochimori-2": null,
     "p:asai-oshogatsu-1": null,
@@ -7760,7 +7763,10 @@
     "p:gate-m1-18343-2": null,
     "p:gate-m1-18426-1": null,
     "p:gate-m1-18426-2": null,
-    "p:gate-m1-20133-1": null,
+    "p:gate-m1-20133-1": {
+      "title": "友田オレ",
+      "birth_date": "2001-07-20"
+    },
     "p:gate-m1-20133-2": null,
     "p:gate-m1-26685-1": null,
     "p:gate-m1-26685-2": null,
@@ -7922,7 +7928,9 @@
     },
     "p:grape-tuntukutun": null,
     "p:grape-tyuukenritu": null,
-    "p:grape-ueda": null,
+    "p:grape-ueda": {
+      "title": "上田航平"
+    },
     "p:grape-wanpan-no-nakamatsu": null,
     "p:grape-waters-1": null,
     "p:grape-waters-2": null,
@@ -8538,8 +8546,27 @@
     "p:jinrikisha-m1-42926-2": null,
     "p:jinrikisha-m1-42927-1": null,
     "p:jinrikisha-m1-42927-2": null,
-    "p:jinrikisha-m1-42928-1": null,
-    "p:jinrikisha-m1-42928-2": null,
+    "p:jinrikisha-m1-42928-1": {
+      "title": "永田敬介",
+      "birth_date": "1990-01-20",
+      "groups": [
+        {
+          "title": "スパナペンチ"
+        },
+        {
+          "title": "しんみ"
+        }
+      ]
+    },
+    "p:jinrikisha-m1-42928-2": {
+      "title": "森本しんたろう",
+      "birth_date": "1990-01-09",
+      "groups": [
+        {
+          "title": "しんみ"
+        }
+      ]
+    },
     "p:jinrikisha-m1-43630-1": null,
     "p:jinrikisha-m1-43630-2": null,
     "p:jinrikisha-m1-43631-1": null,
@@ -8868,7 +8895,10 @@
     "p:kdash-guranma-2": null,
     "p:kdash-hamaka-n-1": null,
     "p:kdash-hamaka-n-2": null,
-    "p:kdash-hanawa": null,
+    "p:kdash-hanawa": {
+      "title": "はなわ",
+      "birth_date": "1976-07-20"
+    },
     "p:kdash-harukara-1": null,
     "p:kdash-harukara-2": null,
     "p:kdash-haruyo-1": null,
@@ -10171,8 +10201,12 @@
     "p:raffine-m1-8730-1": null,
     "p:raffine-m1-8730-2": null,
     "p:raijacksontakamoto": null,
-    "p:raygrow-m1-43033-1": null,
-    "p:raygrow-m1-43033-2": null,
+    "p:raygrow-m1-43033-1": {
+      "title": "上田健斗"
+    },
+    "p:raygrow-m1-43033-2": {
+      "title": "ディー亮成"
+    },
     "p:reiji": {
       "title": "礼二",
       "birth_date": "1972-01-19",
