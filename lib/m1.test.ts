@@ -1,7 +1,9 @@
 import { expect, test } from "vitest"
 import {
   mergeM1Formation,
+  mergeM1Members,
   mergeM1Prelims,
+  parseM1Members,
   prelimPeers,
   resolver,
   stageRank,
@@ -117,4 +119,75 @@ test("コンビとメンバーが同じ出典 URL を持つときはコンビを
   } as unknown as Db["people"][number]
   const find = resolver({ ...base, people: [person] })
   expect(find(URL_A, "エー")?.id).toBe("a")
+})
+
+test("parseM1Members はメンバー欄の名前・フリガナ・生年月日を読む", () => {
+  const html = `<div class="member-list-con">
+    <dl><dt>名前</dt><dd>岸大誠</dd><dt>フリガナ</dt><dd>キシタイセイ</dd><dt>生年月日</dt><dd>1998年01月18日</dd></dl>
+  </div><div class="member-list-con">
+    <dl><dt>名前</dt><dd>國澤英二</dd><dt>フリガナ</dt><dd>クニサワエイジ</dd><dt>生年月日</dt><dd></dd></dl>
+  </div>`
+  expect(parseM1Members(html)).toEqual([
+    { name: "岸大誠", kana: "キシタイセイ", birth: "1998-01-18" },
+    { name: "國澤英二", kana: "クニサワエイジ", birth: null },
+  ])
+})
+
+test("mergeM1Members は組のメンバーと名前か読みが一致する未登録の人にだけ補う", () => {
+  const person = (
+    id: string,
+    name: string,
+    reading: string,
+    birth_date: string | null = null
+  ) => ({
+    id,
+    name,
+    reading,
+    aliases: [],
+    agency_id: null,
+    debut_date: null,
+    birth_date,
+    training_school: null,
+    training_school_term: null,
+    biography: null,
+    activity_status: null,
+    source_ids: [],
+  })
+  const member = (person_id: string) => ({
+    person_id,
+    group_id: "a",
+    role: null,
+    start_date: null,
+    end_date: null,
+    status: "current" as const,
+  })
+  const db = mergeM1Members(
+    {
+      ...base,
+      people: [
+        person("x", "岸 大誠", "きしたいせい"),
+        person("y", "くにさわ", "くにさわえいじ"),
+        person("z", "既存", "きぞん", "1980-01-01"),
+      ],
+      memberships: [member("x"), member("y"), member("z")],
+    },
+    {
+      fetched_at: "2026-12-14",
+      pages: {
+        [URL_A]: {
+          name: "エー",
+          members: [
+            { name: "岸大誠", kana: "キシタイセイ", birth: "1998-01-18" },
+            { name: "國澤英二", kana: "クニサワエイジ", birth: "1995-09-23" },
+            { name: "既存", kana: "キゾン", birth: "1999-09-09" },
+          ],
+        },
+      },
+    }
+  )
+  expect(db.people.map((p) => p.birth_date)).toEqual([
+    "1998-01-18",
+    "1995-09-23",
+    "1980-01-01",
+  ])
 })

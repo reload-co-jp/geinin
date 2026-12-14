@@ -30,7 +30,7 @@ const idSlug = (url: string) => {
   const s = slug(url)
   return /^[\w.-]+$/.test(s) ? s : programSlug(decodeURIComponent(s))
 }
-const sourceId = (t: AgencyTalent) => `${t.agency}:${slug(t.url)}`
+export const sourceId = (t: AgencyTalent) => `${t.agency}:${slug(t.url)}`
 
 // 吉本以外の事務所公式サイトの取得結果を統合する。既存レコードは id を保ち、空欄だけ補う
 export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
@@ -154,5 +154,117 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
         checked_at: dump.fetched_at,
       })),
     ],
+  }
+}
+
+// 事務所公式の詳細ページから読み取った生年月日（scripts/collect-agency-births.ts）。
+// キーはページ URL、値は「名前 → YYYY-MM-DD」。null はページなし
+export type AgencyBirthsDump = {
+  fetched_at: string
+  pages: Record<string, Record<string, string> | null>
+}
+
+const DATE =
+  /((?:19|20)\d{2})\s*[年./-]\s*(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?/g
+const pad = (n: string) => n.padStart(2, "0")
+
+// ページ本文から「生年月日」欄の日付を拾い、直前に書かれたメンバー名に割り当てる。
+// 1人に別々の日付が割り当たる名前は捨てる。個人ページ（names が1人）はページ内の生年月日が1つだけのときに限る
+export const parseBirths = (html: string, names: string[]) => {
+  const body = (html.split(/<\/head>/i)[1] ?? html)
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ")
+  const dates: { at: number; date: string }[] = []
+  for (const label of body.matchAll(/生年月日|誕生日/g)) {
+    // 欄名の直後（次の欄名まで）にある日付。グループの表では1つの欄に全員分が並ぶこともある
+    const rest = body.slice(label.index + label[0].length, label.index + 80)
+    const until = rest.search(/[^\d\s年月日./()（）:：■-]/)
+    for (const m of (until < 0 ? rest : rest.slice(0, until)).matchAll(DATE))
+      dates.push({
+        at: label.index,
+        date: `${m[1]}-${pad(m[2])}-${pad(m[3])}`,
+      })
+  }
+  const out: Record<string, string> = {}
+  if (!dates.length) return out
+  if (names.length === 1) {
+    const ds = new Set(dates.map((d) => d.date))
+    if (ds.size === 1) out[names[0]] = [...ds][0]
+    return out
+  }
+  const spots = names.flatMap((name) =>
+    // 「長瀬 弘人」「長瀬弘人」のような空白のゆれを許す
+    [
+      ...body.matchAll(
+        new RegExp([...name.replace(/\s/g, "")].map(escape).join("\\s*"), "g")
+      ),
+    ].map((m) => ({
+      at: m.index,
+      name,
+    }))
+  )
+  const got = new Map<string, Set<string>>()
+  const add = (name: string, date: string) =>
+    got.set(name, (got.get(name) ?? new Set()).add(date))
+  for (const ds of Map.groupBy(dates, (d) => d.at).values()) {
+    // 1つの欄にメンバー全員分の日付が並ぶ表（左から順）
+    if (ds.length > 1) {
+      if (ds.length === names.length)
+        names.forEach((n, i) => add(n, ds[i].date))
+      continue
+    }
+    const near = spots
+      .filter((s) => s.at < ds[0].at)
+      .reduce<(typeof spots)[number] | undefined>(
+        (a, s) => (!a || s.at > a.at ? s : a),
+        undefined
+      )
+    if (near) add(near.name, ds[0].date)
+  }
+  for (const [name, ds] of got) if (ds.size === 1) out[name] = [...ds][0]
+  // 違う2人に同じ日付が割り当たったら取り違えの疑いがあるので両方捨てる
+  const count = Map.groupBy(Object.entries(out), ([, d]) => d)
+  for (const [, xs] of count)
+    if (xs.length > 1) for (const [n] of xs) delete out[n]
+  return out
+}
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+
+// 事務所公式の生年月日を、その出典を持つ芸人のうち未登録の人にだけ補う
+export const mergeAgencyBirths = (
+  base: Db,
+  talents: AgencyDump,
+  dump: AgencyBirthsDump
+): Db => {
+  const byUrl = new Map(talents.talents.map((t) => [t.url, t]))
+  const bySource = new Map<string, Person[]>()
+  for (const p of base.people)
+    for (const s of p.source_ids)
+      bySource.set(s, [...(bySource.get(s) ?? []), p])
+  const births = new Map<string, string>()
+  for (const [url, page] of Object.entries(dump.pages)) {
+    const t = byUrl.get(url)
+    if (!page || !t) continue
+    const people = bySource.get(sourceId(t)) ?? []
+    for (const [name, date] of Object.entries(page)) {
+      const exact = people.filter((p) => key(p.name) === key(name))
+      const hits = exact.length
+        ? exact
+        : people.filter(
+            (p) =>
+              key(p.name).endsWith(key(name)) || key(name).endsWith(key(p.name))
+          )
+      if (hits.length === 1 && !hits[0].birth_date) births.set(hits[0].id, date)
+    }
+  }
+  if (!births.size) return base
+  return {
+    ...base,
+    people: base.people.map((p) =>
+      births.has(p.id) ? { ...p, birth_date: births.get(p.id)! } : p
+    ),
   }
 }

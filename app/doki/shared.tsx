@@ -6,7 +6,7 @@ import { nodeHref, termYear } from "@/lib/graph"
 
 const results = Map.groupBy(db.competitionResults, (r) => r.entrant_id)
 // 賞レース成績（本人とコンビ等の出場）と共演の数
-const score = (id: string) => {
+export const score = (id: string) => {
   const es = edgeIndex.get(id) ?? []
   return (
     [

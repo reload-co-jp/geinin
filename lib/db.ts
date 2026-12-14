@@ -10,19 +10,28 @@ import xDump from "@/data/x.json"
 import livesDump from "@/data/lives.json"
 import m1Formation from "@/data/m1-formation.json"
 import m1PrelimsDump from "@/data/m1-prelims.json"
+import m1Members from "@/data/m1-members.json"
+import agencyBirths from "@/data/agency-births.json"
 import {
   mergeM1Formation,
+  mergeM1Members,
   mergeM1Prelims,
   prelimPeers,
   resolver,
   stageRank,
   nodeId as m1NodeId,
   type M1FormationDump,
+  type M1MembersDump,
   type M1PrelimsDump,
 } from "@/lib/m1"
 import { livesIndex, type LivesDump } from "@/lib/lives"
 import { buildVenues, liveRelations } from "@/lib/venues"
-import { mergeAgencies, type AgencyDump } from "@/lib/agencies"
+import {
+  mergeAgencies,
+  mergeAgencyBirths,
+  type AgencyBirthsDump,
+  type AgencyDump,
+} from "@/lib/agencies"
 import { mergeDebuts, type DebutDump } from "@/lib/debuts"
 import { mergeWikiProfiles, type WikiProfileDump } from "@/lib/wiki-profiles"
 import {
@@ -43,16 +52,34 @@ import { xIndex, type XDump } from "@/lib/x"
 import { newsStore, relevantNews } from "@/lib/news"
 
 export const m1Prelims = m1PrelimsDump as M1PrelimsDump
+const officialDb = mergeAgencies(
+  mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
+  agencies as AgencyDump
+)
+// 生年月日は事務所公式、M-1 公式のメンバー欄、Wikipedia の順に採る
+const birthDb = mergeM1Members(
+  mergeAgencyBirths(
+    officialDb,
+    agencies as AgencyDump,
+    agencyBirths as AgencyBirthsDump
+  ),
+  m1Members as M1MembersDump
+)
+// 事務所公式の詳細ページ・M-1 公式のメンバー欄でしか分からない生年月日（isThin では情報量に数えない）
+const filledBirths = new Set(
+  birthDb.people
+    .filter(
+      (p, i) =>
+        p.birth_date &&
+        !officialDb.people[i].birth_date &&
+        !(wikiProfiles as WikiProfileDump).nodes[`p:${p.id}`]?.birth_date
+    )
+    .map((p) => `p:${p.id}`)
+)
 export const db = mergeM1Prelims(
   mergeM1Formation(
     mergeWikiProfiles(
-      mergeDebuts(
-        mergeAgencies(
-          mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
-          agencies as AgencyDump
-        ),
-        debuts as DebutDump
-      ),
+      mergeDebuts(birthDb, debuts as DebutDump),
       wikiProfiles as WikiProfileDump
     ),
     m1Formation as M1FormationDump
@@ -492,10 +519,10 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
 // - 芸人・グループ: M-1 エントリー一覧から取り込んだだけのような、名前・事務所・
 //   コンビのメンバー構成と予選序盤の結果しか無いもの。関係はコンビの所属だけ、
 //   プロフィール項目は種別・事務所・結成・活動状況だけ、賞レースは M-1 の
-//   3回戦以下だけで、ライブ・SNS の情報も無い
+//   2回戦以下だけ（3回戦に出ていれば載せる）で、ライブ・SNS の情報も無い
 const MIN_PROGRAM_CAST = 3
 const LIGHT_FACTS = new Set(["種別", "所属事務所", "結成", "活動状況"])
-const EARLY_STAGES = new Set(["1回戦", "2回戦", "3回戦"])
+const EARLY_STAGES = new Set(["1回戦", "2回戦"])
 const thinCache = new Map<string, boolean>()
 export const isThin = (nodeId: string) => {
   if (nodeId.startsWith("v:"))
@@ -507,7 +534,11 @@ export const isThin = (nodeId: string) => {
   const thin =
     !!info &&
     info.links.every((l) => l.kind === "member") &&
-    info.facts.every(([k]) => LIGHT_FACTS.has(k)) &&
+    // 事務所公式・M-1 公式から一括で補った生年月日は、それだけでは情報量に数えない
+    info.facts.every(
+      ([k]) =>
+        LIGHT_FACTS.has(k) || (k === "生年月日" && filledBirths.has(nodeId))
+    ) &&
     info.results.every((r) => EARLY_STAGES.has(r.stage)) &&
     !info.lives?.items.length &&
     !info.youtube?.channels.length &&

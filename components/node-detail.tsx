@@ -15,6 +15,7 @@ import {
 import { TrackClicks } from "@/components/track-clicks"
 import { Photo } from "@/components/photo"
 import { years } from "@/app/doki/shared"
+import { years as ageYears } from "@/app/age/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
 import { prelimYears } from "@/app/m1/shared"
@@ -47,6 +48,7 @@ import { nodeHref as nodeHrefLib } from "@/lib/graph"
 import { formatFetchedAt } from "@/lib/news"
 
 const SITE = "https://geinin.reload.co.jp"
+const ageYearSet = new Set(ageYears.map(([y]) => y))
 
 // 芸人・グループ詳細ページ本体（サーバー側で生成）
 export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
@@ -657,6 +659,11 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           agencyName={agencyName(recs.agencyId)}
           group={nodeId.startsWith("g:")}
           dokiHref={dokiYear ? `/doki/${dokiYear}/` : null}
+          ageHref={
+            recs.birthYear && ageYearSet.has(recs.birthYear)
+              ? `/age/${recs.birthYear}/`
+              : null
+          }
         />
       )}
       <p style={{ fontSize: ".8rem", marginTop: "1.5rem" }}>
