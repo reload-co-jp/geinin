@@ -6,7 +6,10 @@
 //   node scripts/localize-photos.mjs data/yoshimoto.json   指定したファイルだけ処理
 //   node scripts/localize-photos.mjs --limit=10            先頭10件だけ処理
 //   node scripts/localize-photos.mjs --no-wayback          Wayback Machine を使わない
-//   node scripts/localize-photos.mjs --wait=3000           リクエスト間の待ち時間（ミリ秒、既定 1000）
+//   node scripts/localize-photos.mjs --wait=3000           元URLへのリクエスト間隔（ミリ秒、既定 1000）
+//   node scripts/localize-photos.mjs --wayback-wait=8000   Wayback へのリクエスト間隔（ミリ秒、既定 5000）
+//
+// Wayback が 429 を返し続けたら処理を中断する（叩き続けると拒否が長引くため）。時間をあけて再実行すれば続きから取る。
 //
 // 保存名: 吉本は yoshimoto-<id>.webp、他事務所は <agency>-<元ファイル名>.webp。
 // 取得できなかったものは photo を元URLのまま残すので、あとで再実行すれば取り直せる。
@@ -30,6 +33,11 @@ const DEFAULT_FILES = ["data/yoshimoto.json", "data/agencies.json"]
 const WAIT_MS =
   Number(process.argv.find((a) => a.startsWith("--wait="))?.split("=")[1]) ||
   1000
+// Wayback Machine へのリクエスト間隔。短いと 429 で IP ごとしばらく拒否される
+const WAYBACK_WAIT_MS =
+  Number(
+    process.argv.find((a) => a.startsWith("--wayback-wait="))?.split("=")[1]
+  ) || 5000
 const WEBP_QUALITY = 80
 const MAX_DIM = 400
 const UA = "geinin-db photo downloader (1 req/s)"
@@ -38,6 +46,16 @@ mkdirSync(PUBLIC_DIR, { recursive: true })
 mkdirSync(TMP_DIR, { recursive: true })
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+
+// レート制限が解けないときに処理全体を止めるための例外。
+// 制限中に叩き続けると拒否される時間が延びるので、残りは次回の実行に回す
+class RateLimited extends Error {}
+
+// Retry-After（秒）があればそれに従い、なければ 1分・2分・3分と延ばす
+const retryAfterMs = (res, i) => {
+  const sec = Number(res.headers.get("retry-after"))
+  return sec > 0 ? Math.min(sec, 600) * 1000 : 60000 * (i + 1)
+}
 
 // 画像を取得する。見つからなければ null（理由をログに出す）。
 // 通信エラーは2回まで、レート制限（429/503）は待ってから3回まで再試行
@@ -53,8 +71,9 @@ const getImage = async (url, { quiet = false } = {}) => {
         signal: AbortSignal.timeout(60000),
       })
       if (res.status === 429 || res.status === 503) {
-        if (i >= 3) return fail(`HTTP ${res.status}`)
-        await sleep(60000 * (i + 1))
+        if (i >= 3) throw new RateLimited(`${url}: HTTP ${res.status}`)
+        console.warn(`  HTTP ${res.status}、待ってから再試行`)
+        await sleep(retryAfterMs(res, i))
         continue
       }
       if (!res.ok) return fail(`HTTP ${res.status}`)
@@ -63,6 +82,7 @@ const getImage = async (url, { quiet = false } = {}) => {
       if (!type.startsWith("image/")) return fail(`画像でない (${type})`)
       return Buffer.from(await res.arrayBuffer())
     } catch (e) {
+      if (e instanceof RateLimited) throw e
       // Wayback は取りすぎると接続ごと拒否するので長めに待つ
       if (i >= 2) return fail(e.cause?.code ?? e.message)
       await sleep(30000 * (i + 1))
@@ -75,14 +95,16 @@ const getImage = async (url, { quiet = false } = {}) => {
 // 404 やお知らせページの版に当たって取れないため。見つからなければ null
 const waybackSnapshot = async (url) => {
   const api = `https://archive.org/wayback/available?url=${encodeURIComponent(url)}`
-  for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < 4; i++) {
     try {
       const res = await fetch(api, {
         headers: { "User-Agent": UA },
         signal: AbortSignal.timeout(60000),
       })
       if (res.status === 429 || res.status === 503) {
-        await sleep(60000 * (i + 1))
+        if (i >= 3) throw new RateLimited(`${api}: HTTP ${res.status}`)
+        console.warn(`  HTTP ${res.status}、待ってから再試行`)
+        await sleep(retryAfterMs(res, i))
         continue
       }
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
@@ -93,6 +115,7 @@ const waybackSnapshot = async (url) => {
       }
       return snap.timestamp
     } catch (e) {
+      if (e instanceof RateLimited) throw e
       if (i >= 2) {
         console.warn(`  Wayback 検索失敗 ${url}: ${e.cause?.code ?? e.message}`)
         return null
@@ -160,6 +183,12 @@ const processFile = async (file, { limit, wayback }) => {
 
   let saved = 0
   let failed = 0
+  let waybackAt = 0
+  // 前回の Wayback へのリクエストから WAYBACK_WAIT_MS 空ける
+  const waybackPace = async () => {
+    await sleep(Math.max(0, waybackAt + WAYBACK_WAIT_MS - Date.now()))
+    waybackAt = Date.now()
+  }
   for (const [i, t] of todo.entries()) {
     const name = outNameOf(t, file)
     let ok = existsSync(`${PUBLIC_DIR}${name}`)
@@ -168,17 +197,28 @@ const processFile = async (file, { limit, wayback }) => {
       const dead = DEAD_PREFIXES.some((p) => t.photo.startsWith(p))
       let buf = dead ? null : await getImage(t.photo, { quiet: wayback })
       via = "元URL"
-      if (!buf && wayback) {
-        if (!dead) await sleep(WAIT_MS)
-        const ts = await waybackSnapshot(t.photo)
-        if (ts) {
-          await sleep(WAIT_MS)
-          buf = await getImage(waybackUrl(t.photo, ts))
-          via = `Wayback ${ts}`
+      try {
+        if (!buf && wayback) {
+          await waybackPace()
+          const ts = await waybackSnapshot(t.photo)
+          if (ts) {
+            await waybackPace()
+            buf = await getImage(waybackUrl(t.photo, ts))
+            via = `Wayback ${ts}`
+          }
         }
+      } catch (e) {
+        if (!(e instanceof RateLimited)) throw e
+        save()
+        console.error(
+          `レート制限が解けないので中断 (${e.message})。\n` +
+            `保存 ${saved}件 / 失敗 ${failed}件 / 未処理 ${todo.length - i}件。` +
+            `1時間以上あけて同じコマンドで続きから再実行する`
+        )
+        process.exit(1)
       }
       ok = !!buf && (await saveWebp(buf, name))
-      await sleep(WAIT_MS)
+      if (!dead) await sleep(WAIT_MS)
     }
     if (ok) {
       replaced.set(t.photo, `/images/photos/${name}`)
