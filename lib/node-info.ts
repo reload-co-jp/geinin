@@ -51,6 +51,8 @@ export type NodeInfo = {
   } | null
   finals?: { count: number; best: number | null } | null
   facts: [string, string][]
+  // 吉本公式プロフィールの関連リンク（SNS・公式サイトなど）
+  officialLinks?: { fetched_at: string; items: { type: string; url: string }[] }
   // 「所属事務所」を事務所ページへリンクするため
   agencyId?: string | null
   // プロフィール本体の出典照合日。null = 未照合、undefined = 対象外（期・開催）

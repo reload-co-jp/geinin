@@ -1,3 +1,4 @@
+import { prefectureOf } from "@/lib/prefectures"
 import type { Db, Group, Person } from "@/lib/types"
 
 // scripts/import-yoshimoto.mjs が出力する data/yoshimoto.json の形
@@ -17,6 +18,33 @@ export type YoshimotoTalent = {
   birth: string | null
   origin: string | null
   photo?: string | null
+  // scripts/collect-yoshimoto-profiles.mjs が取得する詳細プロフィール（リニューアル後の公式サイト）
+  profile?: YoshimotoProfile
+}
+export type YoshimotoDetails = {
+  birth?: string | null
+  origin?: string | null
+  height: number | null
+  weight: number | null
+  blood: string | null
+  birthplace: string | null
+  hobbies: string[]
+  skills: string[]
+  extra?: Record<string, string | null>
+}
+export type YoshimotoProfile = Partial<YoshimotoDetails> & {
+  romaji: string | null
+  // グループページのメンバー欄（個別ページの無いメンバーもここにだけ載る）
+  members?: (YoshimotoDetails & {
+    id: number | null
+    name: string
+    kana: string | null
+    photo_src: string | null
+  })[]
+  links: { type: string; url: string }[]
+  photo_src: string | null
+  photo_count: number
+  fetched_at: string
 }
 export type YoshimotoDump = {
   source: string
@@ -80,6 +108,46 @@ const MASTER_ALIAS: Record<string, string> = {
   四代目林家染丸: "林家染丸",
   二代目笑福亭松之助: "笑福亭松之助",
   亭八方: "月亭八方",
+}
+
+// 入門先として名前だけ作る人物の id。以前は作った時点の人数から付けていたため、
+// 吉本のタレントが増えるとずれて URL や data/*.json のキャッシュが別人を指してしまう。既存分はここで固定する
+const PLACEHOLDER_IDS: Record<string, string> = {
+  中田ボタン: "m4738",
+  タイヘイトリオ: "m4739",
+  "二葉由紀子・羽田たか志": "m4740",
+  "上方柳次・柳太": "m4741",
+  チャンバラトリオ: "m4742",
+  宮川左近: "m4743",
+  "今いくよ・くるよ": "m4744",
+  "五代目 桂文枝": "m4745",
+  平川幸男: "m4746",
+  "島田洋之介・今喜多代": "m4747",
+  三遊亭柳枝: "m4748",
+  六代目笑福亭松鶴: "m4749",
+  月亭可朝: "m4750",
+  石井均: "m4751",
+  河内家菊水: "m4752",
+  上岡龍太郎: "m4753",
+  滝あきら: "m4754",
+  レッツゴー三匹: "m4755",
+  "三代目 林家染丸": "m4756",
+  "若井はんじ・けんじ": "m4757",
+  笑福亭仁鶴: "m4758",
+  島田紳助: "m4759",
+  松旭斎天正: "m4760",
+  川上のぼる: "m4761",
+  "Mr.ボールド": "m4762",
+  山根伸介: "m4763",
+  笑福亭福笑: "m4764",
+  "初代 京山幸枝若": "m4765",
+  海原小浜: "m4766",
+  笑福亭笑瓶: "m4767",
+  桂文福: "m4768",
+  桂ざこば: "m4769",
+  桂あやめ: "m4770",
+  桂三金: "m4771",
+  三遊亭圓丈: "m4772",
 }
 
 // NFKC で全角空白・半角中黒も通常の空白・中黒になる
@@ -152,6 +220,7 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
     const existing = peopleByName.get(key(t.name)) ?? manualMemberOf(t)
     if (existing) {
       existing.birth_date ??= t.birth
+      existing.birthplace ??= prefectureOf(t.profile?.birthplace)
       existing.career_note ??= t.origin
       existing.photo_url ??= t.photo
       existing.training_school ??= o.school
@@ -170,6 +239,7 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
       agency_id: "yoshimoto",
       debut_date: o.year,
       birth_date: t.birth,
+      birthplace: prefectureOf(t.profile?.birthplace),
       training_school: o.school,
       training_school_term: o.term,
       biography: null,
@@ -210,8 +280,15 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
     relationships.map((r) => `${r.source_person_id}:${r.target_person_id}`)
   )
   const placeholder = (name: string, t: YoshimotoTalent): Person => {
+    let id = PLACEHOLDER_IDS[name]
+    if (!id) {
+      const used = new Set(Object.values(PLACEHOLDER_IDS))
+      let n = people.length
+      while (used.has(`m${n}`) || people.some((x) => x.id === `m${n}`)) n++
+      id = `m${n}`
+    }
     const p: Person = {
-      id: `m${people.length}`,
+      id,
       name,
       reading: "",
       aliases: [],

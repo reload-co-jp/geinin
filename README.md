@@ -99,6 +99,12 @@ ISC
 - 吉本興業 公式プロフィール: `node scripts/import-yoshimoto.mjs` で未取得分を取得（`--all` で全件再取得、1秒1リクエスト、約2時間）。結果は `data/yoshimoto.json`
   - 取り込むのは芸名・読み・結成年月・メンバー・生年月日・出身/入門（NSC期・師匠）の事実項目のみ
   - 手入力データとは名前で統合し、空欄だけを補う（`lib/yoshimoto.ts`）
+  - 公式サイトは 2026年12月にリニューアルされ（URL が `/talent/<id>` に変更）、このスクリプトの解析は旧サイト向け
+- 吉本興業 公式プロフィール（リニューアル後）の宣材写真と詳細プロフィール: `node scripts/collect-yoshimoto-profiles.mjs`（`--all` で全件再取得、`--id=26,27` で指定分、1秒1リクエスト、約40分）。要 cwebp
+  - 詳細項目（身長・体重・血液型・出身地・趣味・特技・関連リンク、グループページのメンバー欄）は `data/yoshimoto.json` の `profile` に保存する。経歴・代表作の文章は転載しない
+  - 既存の名前・読み・生年月日・出身/入門などは空欄のときだけ補う
+  - 宣材写真は長辺 400px の WebP にして `public/images/photos/yoshimoto-<id>.webp` に保存する。元画像の URL（`profile.photo_src`）が変わったときだけ取り直す
+  - 詳細ページでは身長・体重・血液型・趣味・特技・市区町村までの出身地をプロフィール欄に、関連リンクを「公式プロフィール掲載のリンク」に出す（`lib/db.ts` の `nodeInfo`）。出身地の都道府県が未登録なら公式の出身地から補う
 - その他事務所（松竹芸能・ワタナベ・太田プロ・人力舎・SMA・グレープ・タイタン・マセキ・浅井企画・プライム・サンミュージック・ホリプロコム・ケイダッシュステージ）の公式サイト: `node scripts/import-agencies.mjs [事務所id...]`（`--all` で全件再取得、事務所ごとに1秒1リクエスト、約4分）。結果は `data/agencies.json`
   - 取り込むのは芸名・読み・メンバー名のみ。吉本統合後のデータと名前で統合する（`lib/agencies.ts`）
 - Wikipedia 日本語版の基礎情報（Infobox）: `npx tsx scripts/collect-wiki-profiles.ts [--limit 件数]` で未調査の芸人・グループを調べる（50件ずつ、2秒1リクエスト）。結果は `data/wiki-profiles.json`
