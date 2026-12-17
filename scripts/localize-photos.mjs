@@ -6,6 +6,7 @@
 //   node scripts/localize-photos.mjs data/yoshimoto.json   指定したファイルだけ処理
 //   node scripts/localize-photos.mjs --limit=10            先頭10件だけ処理
 //   node scripts/localize-photos.mjs --no-wayback          Wayback Machine を使わない
+//   node scripts/localize-photos.mjs --wait=3000           リクエスト間の待ち時間（ミリ秒、既定 1000）
 //
 // 保存名: 吉本は yoshimoto-<id>.webp、他事務所は <agency>-<元ファイル名>.webp。
 // 取得できなかったものは photo を元URLのまま残すので、あとで再実行すれば取り直せる。
@@ -26,7 +27,9 @@ const PUBLIC_DIR = fileURLToPath(
 )
 const TMP_DIR = fileURLToPath(new URL("../tmp/photos/", import.meta.url))
 const DEFAULT_FILES = ["data/yoshimoto.json", "data/agencies.json"]
-const WAIT_MS = 1000
+const WAIT_MS =
+  Number(process.argv.find((a) => a.startsWith("--wait="))?.split("=")[1]) ||
+  1000
 const WEBP_QUALITY = 80
 const MAX_DIM = 400
 const UA = "geinin-db photo downloader (1 req/s)"
@@ -36,33 +39,76 @@ mkdirSync(TMP_DIR, { recursive: true })
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
-// 画像を取得する。見つからなければ null、通信エラーは2回まで再試行
-const getImage = async (url) => {
-  for (let i = 0; i < 3; i++) {
+// 画像を取得する。見つからなければ null（理由をログに出す）。
+// 通信エラーは2回まで、レート制限（429/503）は待ってから3回まで再試行
+const getImage = async (url, { quiet = false } = {}) => {
+  const fail = (why) => {
+    if (!quiet) console.warn(`  取得失敗 ${url}: ${why}`)
+    return null
+  }
+  for (let i = 0; ; i++) {
     try {
       const res = await fetch(url, {
         headers: { "User-Agent": UA },
-        signal: AbortSignal.timeout(30000),
+        signal: AbortSignal.timeout(60000),
       })
-      if (res.status === 404 || res.status === 410) return null
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      if (res.status === 429 || res.status === 503) {
+        if (i >= 3) return fail(`HTTP ${res.status}`)
+        await sleep(60000 * (i + 1))
+        continue
+      }
+      if (!res.ok) return fail(`HTTP ${res.status}`)
       // 停止中のサイトは画像URLでも HTML のお知らせページへ転送するので弾く
       const type = res.headers.get("content-type") ?? ""
-      if (!type.startsWith("image/")) return null
+      if (!type.startsWith("image/")) return fail(`画像でない (${type})`)
       return Buffer.from(await res.arrayBuffer())
     } catch (e) {
-      if (i >= 2) {
-        console.warn(`  取得失敗 ${url}: ${e.message}`)
+      // Wayback は取りすぎると接続ごと拒否するので長めに待つ
+      if (i >= 2) return fail(e.cause?.code ?? e.message)
+      await sleep(30000 * (i + 1))
+    }
+  }
+}
+
+// Wayback Machine で、画像として正常に保存された版（status 200）の時刻を引く。
+// 「web/2id_/」で最新版を取ると、元サイトの停止・リニューアル後に記録された
+// 404 やお知らせページの版に当たって取れないため。見つからなければ null
+const waybackSnapshot = async (url) => {
+  const api = `https://archive.org/wayback/available?url=${encodeURIComponent(url)}`
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(api, {
+        headers: { "User-Agent": UA },
+        signal: AbortSignal.timeout(60000),
+      })
+      if (res.status === 429 || res.status === 503) {
+        await sleep(60000 * (i + 1))
+        continue
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const snap = (await res.json()).archived_snapshots?.closest
+      if (!snap?.available || snap.status !== "200") {
+        console.warn(`  Wayback に保存なし ${url}`)
         return null
       }
-      await sleep(5000)
+      return snap.timestamp
+    } catch (e) {
+      if (i >= 2) {
+        console.warn(`  Wayback 検索失敗 ${url}: ${e.cause?.code ?? e.message}`)
+        return null
+      }
+      await sleep(30000 * (i + 1))
     }
   }
   return null
 }
 
-// Wayback Machine に残っている一番新しい版の画像そのもの（id_ で枠なし）
-const waybackUrl = (url) => `https://web.archive.org/web/2id_/${url}`
+// 指定した版の画像そのもの（id_ で枠なし）
+const waybackUrl = (url, timestamp) =>
+  `https://web.archive.org/web/${timestamp}id_/${url}`
+
+// 停止・リニューアルで旧URLが確実に無いサイト。元URLへの問い合わせを省く
+const DEAD_PREFIXES = ["https://profile.yoshimoto.co.jp/assets/data/"]
 
 const slugFromUrl = (url) => {
   const segments = new URL(url).pathname.split("/").filter(Boolean)
@@ -119,12 +165,17 @@ const processFile = async (file, { limit, wayback }) => {
     let ok = existsSync(`${PUBLIC_DIR}${name}`)
     let via = "保存済み"
     if (!ok) {
-      let buf = await getImage(t.photo)
+      const dead = DEAD_PREFIXES.some((p) => t.photo.startsWith(p))
+      let buf = dead ? null : await getImage(t.photo, { quiet: wayback })
       via = "元URL"
       if (!buf && wayback) {
-        await sleep(WAIT_MS)
-        buf = await getImage(waybackUrl(t.photo))
-        via = "Wayback"
+        if (!dead) await sleep(WAIT_MS)
+        const ts = await waybackSnapshot(t.photo)
+        if (ts) {
+          await sleep(WAIT_MS)
+          buf = await getImage(waybackUrl(t.photo, ts))
+          via = `Wayback ${ts}`
+        }
       }
       ok = !!buf && (await saveWebp(buf, name))
       await sleep(WAIT_MS)
