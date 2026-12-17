@@ -17,6 +17,33 @@ export type YoshimotoTalent = {
   birth: string | null
   origin: string | null
   photo?: string | null
+  // scripts/collect-yoshimoto-profiles.mjs が取得する詳細プロフィール（リニューアル後の公式サイト）
+  profile?: YoshimotoProfile
+}
+export type YoshimotoDetails = {
+  birth?: string | null
+  origin?: string | null
+  height: number | null
+  weight: number | null
+  blood: string | null
+  birthplace: string | null
+  hobbies: string[]
+  skills: string[]
+  extra?: Record<string, string | null>
+}
+export type YoshimotoProfile = Partial<YoshimotoDetails> & {
+  romaji: string | null
+  // グループページのメンバー欄（個別ページの無いメンバーもここにだけ載る）
+  members?: (YoshimotoDetails & {
+    id: number | null
+    name: string
+    kana: string | null
+    photo_src: string | null
+  })[]
+  links: { type: string; url: string }[]
+  photo_src: string | null
+  photo_count: number
+  fetched_at: string
 }
 export type YoshimotoDump = {
   source: string
