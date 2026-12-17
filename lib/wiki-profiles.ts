@@ -1,4 +1,5 @@
 import type { Db, Group, Person, Source } from "@/lib/types"
+import { prefectureOf } from "@/lib/prefectures"
 import { parseOrigin } from "@/lib/yoshimoto"
 
 // scripts/collect-wiki-profiles.ts が日本語版 Wikipedia の基礎情報（Infobox）から取り出した事実。
@@ -8,6 +9,8 @@ export type WikiProfile = {
   title: string
   birth_date?: string
   death_date?: string
+  // 出身地欄の都道府県
+  birthplace?: string
   school?: string
   term?: number
   // 師匠欄にリンクされた記事名
@@ -150,6 +153,7 @@ export const extractProfile = (
     set("members", memberNames(f.get("メンバー")))
   } else {
     set("birth_date", parseDate(f.get("生年月日")))
+    set("birthplace", prefectureOf(f.get("出身地")))
     // 死亡年月日テンプレートは生年月日・没年月日の順に6つ並ぶ
     const death = f.get("没年月日")
     set("death_date", parseDate(death, /\{\{/.test(death ?? "") ? 1 : 0))
@@ -232,6 +236,7 @@ export const mergeWikiProfiles = (base: Db, dump: WikiProfileDump): Db => {
       e,
       {
         birth_date: p.birth_date,
+        birthplace: p.birthplace,
         // 養成所と期は組で補う
         ...(e.training_school == null && e.training_school_term == null
           ? { training_school: p.school, training_school_term: p.term }

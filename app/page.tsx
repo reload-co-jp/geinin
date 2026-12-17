@@ -376,6 +376,9 @@ const Page: FC = () => (
           <Link className="chip" href="/age/">
             同い年の芸人
           </Link>
+          <Link className="chip" href="/from/">
+            同郷の芸人
+          </Link>
           {changed && (
             <Link className="chip" href={nodeHref(`g:${changed.id}`)}>
               コンビの変遷

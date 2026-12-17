@@ -54,6 +54,7 @@ test("個人記事から生年月日・師匠・養成所を取り出す", () =>
   expect(extractProfile(sanma, "明石家さんま", false)).toEqual({
     title: "明石家さんま",
     birth_date: "1955-07-01",
+    birthplace: "奈良県",
     masters: ["笑福亭松之助"],
   })
   const nsc = `{{Infobox お笑い芸人

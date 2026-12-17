@@ -1,3 +1,4 @@
+import { prefectureOf } from "@/lib/prefectures"
 import type { CompetitionResult, Db, Group, Person } from "@/lib/types"
 
 // M-1グランプリ公式サイトから集めた、結成年（scripts/import-m1-formation.mjs）と予選の結果を統合する
@@ -176,6 +177,8 @@ export type M1Member = {
   name: string
   kana: string | null
   birth: string | null
+  // 「出身」欄の都道府県。読み取れない（海外等）・空欄は null。未取得（出身欄を読む前の取得分）は undefined
+  from?: string | null
 }
 export type M1MembersDump = {
   fetched_at: string
@@ -192,7 +195,7 @@ const text = (s: string) =>
     .replace(/\s+/g, " ")
     .trim()
 
-// メンバーごとの <dl> の「名前」「フリガナ」「生年月日（1998年01月18日）」
+// メンバーごとの <dl> の「名前」「フリガナ」「生年月日（1998年01月18日）」「出身（福井県）」
 export const parseM1Members = (html: string): M1Member[] =>
   [...html.matchAll(/class="member-list-con">\s*<dl>([\s\S]*?)<\/dl>/g)]
     .map((m) => {
@@ -208,6 +211,7 @@ export const parseM1Members = (html: string): M1Member[] =>
         birth: b
           ? `${b[1]}-${b[2].padStart(2, "0")}-${b[3].padStart(2, "0")}`
           : null,
+        from: prefectureOf(f.get("出身")),
       }
     })
     .filter((m) => m.name)
@@ -215,10 +219,11 @@ export const parseM1Members = (html: string): M1Member[] =>
 const hira = (s: string) =>
   key(s).replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
 
-// 生年月日が未登録の芸人にだけ補う。組のメンバーとは名前（短縮表記も可）か読みが一人だけ一致するときに限る
+// 生年月日・出身地が未登録の芸人にだけ補う。組のメンバーとは名前（短縮表記も可）か読みが一人だけ一致するときに限る
 export const mergeM1Members = (base: Db, dump: M1MembersDump): Db => {
   const find = resolver(base)
   const births = new Map<string, string>()
+  const places = new Map<string, string>()
   const byId = new Map(base.people.map((p) => [p.id, p]))
   const membersOf = Map.groupBy(base.memberships, (m) => m.group_id)
   for (const [url, page] of Object.entries(dump.pages)) {
@@ -230,7 +235,7 @@ export const mergeM1Members = (base: Db, dump: M1MembersDump): Db => {
         ? (membersOf.get(e.id) ?? []).map((m) => byId.get(m.person_id)!)
         : [e]
     for (const m of page.members) {
-      if (!m.birth) continue
+      if (!m.birth && !m.from) continue
       const same = (p: Person) =>
         key(p.name) === key(m.name) ||
         (!!m.kana && !!p.reading && hira(p.reading) === hira(m.kana))
@@ -245,14 +250,22 @@ export const mergeM1Members = (base: Db, dump: M1MembersDump): Db => {
           : !("group_type" in e) && page.members.length === 1
             ? e
             : undefined
-      if (p && !p.birth_date) births.set(p.id, m.birth)
+      if (!p) continue
+      if (m.birth && !p.birth_date) births.set(p.id, m.birth)
+      if (m.from && !p.birthplace) places.set(p.id, m.from)
     }
   }
-  if (!births.size) return base
+  if (!births.size && !places.size) return base
   return {
     ...base,
     people: base.people.map((p) =>
-      births.has(p.id) ? { ...p, birth_date: births.get(p.id)! } : p
+      births.has(p.id) || places.has(p.id)
+        ? {
+            ...p,
+            ...(births.has(p.id) && { birth_date: births.get(p.id)! }),
+            ...(places.has(p.id) && { birthplace: places.get(p.id)! }),
+          }
+        : p
     ),
   }
 }

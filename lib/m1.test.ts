@@ -121,15 +121,20 @@ test("コンビとメンバーが同じ出典 URL を持つときはコンビを
   expect(find(URL_A, "エー")?.id).toBe("a")
 })
 
-test("parseM1Members はメンバー欄の名前・フリガナ・生年月日を読む", () => {
+test("parseM1Members はメンバー欄の名前・フリガナ・生年月日・出身を読む", () => {
   const html = `<div class="member-list-con">
-    <dl><dt>名前</dt><dd>岸大誠</dd><dt>フリガナ</dt><dd>キシタイセイ</dd><dt>生年月日</dt><dd>1998年01月18日</dd></dl>
+    <dl><dt>名前</dt><dd>岸大誠</dd><dt>フリガナ</dt><dd>キシタイセイ</dd><dt>生年月日</dt><dd>1998年01月18日</dd><dt>出身</dt><dd>福井県</dd></dl>
   </div><div class="member-list-con">
-    <dl><dt>名前</dt><dd>國澤英二</dd><dt>フリガナ</dt><dd>クニサワエイジ</dd><dt>生年月日</dt><dd></dd></dl>
+    <dl><dt>名前</dt><dd>國澤英二</dd><dt>フリガナ</dt><dd>クニサワエイジ</dd><dt>生年月日</dt><dd></dd><dt>出身</dt><dd>アメリカ</dd></dl>
   </div>`
   expect(parseM1Members(html)).toEqual([
-    { name: "岸大誠", kana: "キシタイセイ", birth: "1998-01-18" },
-    { name: "國澤英二", kana: "クニサワエイジ", birth: null },
+    {
+      name: "岸大誠",
+      kana: "キシタイセイ",
+      birth: "1998-01-18",
+      from: "福井県",
+    },
+    { name: "國澤英二", kana: "クニサワエイジ", birth: null, from: null },
   ])
 })
 

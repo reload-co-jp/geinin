@@ -6,6 +6,8 @@ import { STAGE_SLUGS } from "@/lib/m1"
 import { years } from "@/app/doki/shared"
 import { years as ageYears } from "@/app/age/shared"
 import { ageExtraPages } from "@/app/age/[year]/view"
+import { prefectures } from "@/app/from/shared"
+import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { rankings } from "@/app/ranking/shared"
 import {
@@ -55,6 +57,9 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/age/",
     ...ageYears.map(([y]) => `/age/${y}/`),
     ...ageExtraPages().map(({ year, n }) => pageHref(`/age/${year}/`, n)),
+    "/from/",
+    ...prefectures.map((p) => `/from/${p.slug}/`),
+    ...fromExtraPages().map(({ pref, n }) => pageHref(`/from/${pref}/`, n)),
     "/nsc/",
     ...indexedTerms.map((t) => t.href),
     ...termExtraPages().map(({ school, term, n }) =>
