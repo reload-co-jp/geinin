@@ -96,6 +96,8 @@ const SNS = [
 const KNOWN = new Set([
   "生年月日",
   "身長/体重",
+  "身長",
+  "体重",
   "血液型",
   "出身地",
   "趣味",
@@ -115,7 +117,9 @@ const dlFields = (dl) => {
 
 // 項目名ごとの値を保存用の形にする
 const details = (fields) => {
-  const { height, weight } = heightWeight(fields["身長/体重"])
+  const hw = heightWeight(fields["身長/体重"])
+  const height = hw.height ?? num(fields["身長"])
+  const weight = hw.weight ?? num(fields["体重"])
   const extra = Object.fromEntries(
     Object.entries(fields).filter(([k]) => !KNOWN.has(k))
   )
