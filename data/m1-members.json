@@ -8321,12 +8321,14 @@
         {
           "name": "俺はゴミじゃない",
           "kana": "オレハゴミジャナイ",
-          "birth": "1986-05-01"
+          "birth": "1986-05-01",
+          "from": "長野県"
         },
         {
           "name": "ザクマシンガン山田",
           "kana": "ザクマシンガンヤマダ",
-          "birth": "1979-04-28"
+          "birth": "1979-04-28",
+          "from": "愛知県"
         }
       ]
     },
@@ -28054,12 +28056,14 @@
         {
           "name": "ミネ",
           "kana": "ミネ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "絹村",
           "kana": "キヌムラ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -28069,12 +28073,14 @@
         {
           "name": "柴田祐希",
           "kana": "シバタユウキ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "グレーメン洋平",
           "kana": "グレーメンヨウヘイ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -37717,12 +37723,14 @@
         {
           "name": "内野道夫",
           "kana": "ウチノミチオ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "島田拓実",
           "kana": "シマダタクミ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -37732,12 +37740,14 @@
         {
           "name": "谷本莉輝",
           "kana": "タニモトリキ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "みわみなみ",
           "kana": "ミワミナミ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -37747,12 +37757,14 @@
         {
           "name": "はっしーはっぴー",
           "kana": "ハッシーハッピー",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "きついゆうき",
           "kana": "キツイユウキ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -37762,12 +37774,14 @@
         {
           "name": "杉山拓朗",
           "kana": "スギヤマタクロウ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "ジュリー高橋",
           "kana": "ジュリータカハシ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -37777,12 +37791,14 @@
         {
           "name": "夏金時",
           "kana": "ナツキントキ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "豆田あゆり",
           "kana": "マメタアユリ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -39135,12 +39151,14 @@
         {
           "name": "サノライブ",
           "kana": "サノライブ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "田中北砂店",
           "kana": "タナカキタスナテン",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -41303,12 +41321,14 @@
         {
           "name": "吉田",
           "kana": "ヨシダ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "汗ながしカットマン",
           "kana": "アセナガシカットマン",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -41620,12 +41640,14 @@
         {
           "name": "谷地ねぎま",
           "kana": "ヤチネギマ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "イイダ",
           "kana": "イイダ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -42114,12 +42136,14 @@
         {
           "name": "ブティックあゆみ",
           "kana": "ブティックアユミ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "高木払い",
           "kana": "タカギバライ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -42174,12 +42198,14 @@
         {
           "name": "ヨリー",
           "kana": "ヨリー",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "惑星ニライ",
           "kana": "ワクセイニライ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -42234,12 +42260,14 @@
         {
           "name": "コネケン",
           "kana": "コネケン",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "イイダ",
           "kana": "イイダ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -42279,12 +42307,14 @@
         {
           "name": "椿坂康之助",
           "kana": "ツバキザカコウノスケ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "ベイビー澤田",
           "kana": "ベイビーサワダ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -42309,12 +42339,14 @@
         {
           "name": "つむぎ麦",
           "kana": "ツムギムギ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "森林子",
           "kana": "モリリンコ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -44134,12 +44166,14 @@
         {
           "name": "長谷川たんべえ",
           "kana": "ハセガワタンベエ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "西條",
           "kana": "サイジョウ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -44149,12 +44183,14 @@
         {
           "name": "長谷川たんべえ",
           "kana": "ハセガワタンベエ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "折笠プロパガンダ",
           "kana": "オリカサプロパガンダ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -44837,12 +44873,14 @@
         {
           "name": "ケンジロウ",
           "kana": "ケンジロウ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "池田健一",
           "kana": "イケダケンイチ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -44916,12 +44954,14 @@
         {
           "name": "万代",
           "kana": "マンダイ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "取口",
           "kana": "トリグチ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -45842,12 +45882,14 @@
         {
           "name": "べべべ",
           "kana": "ベベベ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "佐藤太刀魚",
           "kana": "サトウタチウオ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -45857,12 +45899,14 @@
         {
           "name": "わのけ",
           "kana": "ワノケ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "内田クレメンス",
           "kana": "ウチダクレメンス",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -46589,12 +46633,14 @@
         {
           "name": "花崎",
           "kana": "ハナザキ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "木又",
           "kana": "キマタ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -46829,12 +46875,14 @@
         {
           "name": "コネケン",
           "kana": "コネケン",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "菅野響",
           "kana": "カンノヒビキ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -47051,12 +47099,14 @@
         {
           "name": "コージチュー加納",
           "kana": "コージチューカノウ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "島田千恵美",
           "kana": "シマダチエミ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48096,12 +48146,14 @@
         {
           "name": "だいじろう",
           "kana": "ダイジロウ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "木又",
           "kana": "キマタ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48131,12 +48183,14 @@
         {
           "name": "大門与作",
           "kana": "ダイモンヨサク",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "森一丁",
           "kana": "モリイッチョウ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48391,12 +48445,14 @@
         {
           "name": "たばた",
           "kana": "タバタ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "きいち",
           "kana": "キイチ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48406,12 +48462,14 @@
         {
           "name": "良介",
           "kana": "リョウスケ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "惑星ニライ",
           "kana": "ワクセイニライ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48421,12 +48479,14 @@
         {
           "name": "おやま",
           "kana": "オヤマ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "たばた",
           "kana": "タバタ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48436,12 +48496,14 @@
         {
           "name": "おやま",
           "kana": "オヤマ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "きいち",
           "kana": "キイチ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48466,12 +48528,14 @@
         {
           "name": "髙科龍騎",
           "kana": "タカシナリュウキ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "清水雄生",
           "kana": "シミズユウキ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48481,12 +48545,14 @@
         {
           "name": "おいら",
           "kana": "オイラ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "いわたまあり",
           "kana": "イワタマアリ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48601,12 +48667,14 @@
         {
           "name": "高松勇磨",
           "kana": "タカマツユウマ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "斎田勇大",
           "kana": "サイダユウダイ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48616,12 +48684,14 @@
         {
           "name": "佐藤",
           "kana": "サトウ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "山口",
           "kana": "ヤマグチ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48803,12 +48873,14 @@
         {
           "name": "阿南ハイパードライ",
           "kana": "アナンハイパードライ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "電気武田",
           "kana": "デンキタケダ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48818,12 +48890,14 @@
         {
           "name": "イイダ",
           "kana": "イイダ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "イワサ",
           "kana": "イワサ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -48948,12 +49022,14 @@
         {
           "name": "田中無双",
           "kana": "タナカムソウ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "こいけろ",
           "kana": "コイケロ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -49398,12 +49474,14 @@
         {
           "name": "今里たくと",
           "kana": "イマザトタクト",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "ゆきボーイ",
           "kana": "ユキボーイ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -50587,12 +50665,14 @@
         {
           "name": "キタガワタカヒロ",
           "kana": "キタガワタカヒロ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "飯谷",
           "kana": "イイタニ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -51450,12 +51530,14 @@
         {
           "name": "六本木皓太",
           "kana": "ロッポンギコウタ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "月おんぶ",
           "kana": "ツキオンブ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -52034,12 +52116,14 @@
         {
           "name": "JP",
           "kana": "ジェーピー",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "レッツゴーよしまさ",
           "kana": "レッツゴーヨシマサ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -52591,12 +52675,14 @@
         {
           "name": "小林メイロ",
           "kana": "コバヤシメイロ",
-          "birth": "1989-06-24"
+          "birth": "1989-06-24",
+          "from": "京都府"
         },
         {
           "name": "長峰悠也",
           "kana": "ナガミネユウヤ",
-          "birth": "1995-01-20"
+          "birth": "1995-01-20",
+          "from": "大阪府"
         }
       ]
     },
@@ -52958,17 +53044,20 @@
         {
           "name": "ゆい松",
           "kana": "ユイマツ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "松尾侑治",
           "kana": "マツオユウジ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "シェイク・ヒロシ",
           "kana": "シェイクヒロシ",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -53294,12 +53383,14 @@
         {
           "name": "サディスファクション渋谷",
           "kana": "サディスファクションシブヤ",
-          "birth": null
+          "birth": null,
+          "from": null
         },
         {
           "name": "1円",
           "kana": "イチエン",
-          "birth": null
+          "birth": null,
+          "from": null
         }
       ]
     },
@@ -54157,12 +54248,14 @@
         {
           "name": "森翔梧",
           "kana": "モリショウゴ",
-          "birth": "1995-07-10"
+          "birth": "1995-07-10",
+          "from": "愛知県"
         },
         {
           "name": "松永尚",
           "kana": "マツナガショウ",
-          "birth": "1993-08-18"
+          "birth": "1993-08-18",
+          "from": "福岡県"
         }
       ]
     },
@@ -54187,12 +54280,14 @@
         {
           "name": "今泉響",
           "kana": "イマイズミキョウ",
-          "birth": "1997-07-16"
+          "birth": "1997-07-16",
+          "from": "北海道"
         },
         {
           "name": "コダマ",
           "kana": "コダマ",
-          "birth": "1997-07-04"
+          "birth": "1997-07-04",
+          "from": "北海道"
         }
       ]
     },
@@ -54855,12 +54950,14 @@
         {
           "name": "松本侑将",
           "kana": "マツモトユウスケ",
-          "birth": "1998-12-10"
+          "birth": "1998-12-10",
+          "from": "沖縄県"
         },
         {
           "name": "妻田恭兵",
           "kana": "ツマダキョウヘイ",
-          "birth": "1998-11-03"
+          "birth": "1998-11-03",
+          "from": "広島県"
         }
       ]
     },
@@ -55644,12 +55741,14 @@
         {
           "name": "のせいんこーす",
           "kana": "ノセインコース",
-          "birth": "1991-03-26"
+          "birth": "1991-03-26",
+          "from": "福岡県"
         },
         {
           "name": "翁長一貴",
           "kana": "オナガカズキ",
-          "birth": "1991-03-02"
+          "birth": "1991-03-02",
+          "from": "沖縄県"
         }
       ]
     },
@@ -55704,12 +55803,14 @@
         {
           "name": "貫佳作",
           "kana": "ヌキカサク",
-          "birth": "1995-05-17"
+          "birth": "1995-05-17",
+          "from": "福岡県"
         },
         {
           "name": "駒井きょうと",
           "kana": "コマイキョウト",
-          "birth": "1987-08-27"
+          "birth": "1987-08-27",
+          "from": "京都府"
         }
       ]
     },
