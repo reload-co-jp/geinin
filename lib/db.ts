@@ -46,7 +46,11 @@ import {
 import { linkInfos, termInfo, type NodeInfo } from "@/lib/node-info"
 import type { Confidence } from "@/lib/types"
 import { programDescription, type ProgramsDump } from "@/lib/programs"
-import { mergeYoshimoto, type YoshimotoDump } from "@/lib/yoshimoto"
+import {
+  mergeYoshimoto,
+  type YoshimotoDump,
+  type YoshimotoProfile,
+} from "@/lib/yoshimoto"
 import { youtubeIndex, type YoutubeDump } from "@/lib/youtube"
 import { xIndex, type XDump } from "@/lib/x"
 import { newsStore, relevantNews } from "@/lib/news"
@@ -326,6 +330,17 @@ export const raceIds = [
   ),
 ]
 
+// 吉本公式プロフィールの詳細項目（身長・趣味など）。出典 id から引く
+const yoshimotoProfiles = new Map<string, YoshimotoProfile>(
+  (yoshimoto as YoshimotoDump).talents.flatMap((t) =>
+    t.profile
+      ? [[`yoshimoto:${t.id}`, t.profile] as [string, YoshimotoProfile]]
+      : []
+  )
+)
+const yoshimotoProfileOf = (sourceIds: string[]) =>
+  sourceIds.map((s) => yoshimotoProfiles.get(s)).find(Boolean)
+
 export const nodeInfo = (nodeId: string): NodeInfo | null => {
   const [kind, id] = nodeId.split(":")
   if (kind === "t") return termInfo(graph, edgeIndex, nodeId)
@@ -364,6 +379,14 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
     ),
     ...results.flatMap((r) => r.source_ids),
   ])
+  const official = yoshimotoProfileOf(e.source_ids)
+  // 身長・趣味などは個人の項目。グループページには載らない
+  const yp = person ? official : undefined
+  // 公式の出身地（「大阪府 寝屋川市」）が登録済みの都道府県と合うときは市区町村まで出す
+  const birthplace =
+    person?.birthplace && yp?.birthplace?.startsWith(person.birthplace)
+      ? yp.birthplace
+      : person?.birthplace
   const facts: [string, string | null | undefined][] = [
     [
       "種別",
@@ -377,7 +400,12 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
     ["活動状況", e.activity_status && STATUS_LABEL[e.activity_status]],
     ["デビュー", person?.debut_date],
     ["生年月日", person?.birth_date],
-    ["出身地", person?.birthplace],
+    ["出身地", birthplace],
+    ["身長", yp?.height && `${yp.height}cm`],
+    ["体重", yp?.weight && `${yp.weight}kg`],
+    ["血液型", yp?.blood && `${yp.blood}型`],
+    ["趣味", yp?.hobbies?.join("、")],
+    ["特技", yp?.skills?.join("、")],
     [
       "養成所",
       person?.training_school &&
@@ -454,6 +482,9 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
         }
       : null,
     facts: facts.filter((f): f is [string, string] => !!f[1]),
+    officialLinks: official?.links.length
+      ? { fetched_at: official.fetched_at, items: official.links }
+      : undefined,
     agencyId: e.agency_id,
     profileChecked:
       e.source_ids

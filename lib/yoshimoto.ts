@@ -1,3 +1,4 @@
+import { prefectureOf } from "@/lib/prefectures"
 import type { Db, Group, Person } from "@/lib/types"
 
 // scripts/import-yoshimoto.mjs が出力する data/yoshimoto.json の形
@@ -219,6 +220,7 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
     const existing = peopleByName.get(key(t.name)) ?? manualMemberOf(t)
     if (existing) {
       existing.birth_date ??= t.birth
+      existing.birthplace ??= prefectureOf(t.profile?.birthplace)
       existing.career_note ??= t.origin
       existing.photo_url ??= t.photo
       existing.training_school ??= o.school
@@ -237,6 +239,7 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
       agency_id: "yoshimoto",
       debut_date: o.year,
       birth_date: t.birth,
+      birthplace: prefectureOf(t.profile?.birthplace),
       training_school: o.school,
       training_school_term: o.term,
       biography: null,

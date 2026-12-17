@@ -466,6 +466,46 @@ export const XAccounts: FC<{ info: NodeInfo }> = ({ info }) =>
     </ul>
   )
 
+const LINK_LABEL: Record<string, string> = {
+  x: "X（旧Twitter）",
+  instagram: "Instagram",
+  youtube: "YouTube",
+  tiktok: "TikTok",
+  threads: "Threads",
+  facebook: "Facebook",
+  note: "note",
+  line: "LINE",
+}
+
+// 「x.com/soshi1319」→「@soshi1319」。それ以外はドメイン以降を短く見せる
+const linkText = (type: string, url: string) => {
+  const u = new URL(url)
+  const path = decodeURIComponent(u.pathname).replace(/\/$/, "")
+  if (["x", "instagram", "tiktok", "threads"].includes(type))
+    return `@${path.replace(/^\/@?/, "").split("/")[0]}`
+  return `${u.hostname.replace(/^www\./, "")}${path}`
+}
+
+// 所属事務所の公式プロフィールに載っている本人の SNS・サイト
+export const OfficialLinks: FC<{ info: NodeInfo }> = ({ info }) =>
+  info.officialLinks && (
+    <>
+      <h3 className="pf-section pf-x">公式プロフィール掲載のリンク</h3>
+      <ul className="pf-list">
+        {info.officialLinks.items.map(({ type, url }) => (
+          <li key={url}>
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              {LINK_LABEL[type] ?? "Webサイト"} {linkText(type, url)}
+            </a>
+          </li>
+        ))}
+        <li className="pf-muted pf-small">
+          吉本興業 公式プロフィール（{info.officialLinks.fetched_at}時点）より
+        </li>
+      </ul>
+    </>
+  )
+
 // 劇場の定期公演に多数出る芸人もいるので直近だけ出し、残りは FANY の検索へ送る
 const LIVES_SHOWN = 20
 const weekday = new Intl.DateTimeFormat("ja-JP", {
@@ -616,6 +656,7 @@ export const Profile: FC<{
         )}
         <Facts info={info} hrefs={factHrefs} />
         <XAccounts info={info} />
+        <OfficialLinks info={info} />
         {info.profileChecked !== undefined && (
           <p className="pf-checked">
             {info.profileChecked ? (
