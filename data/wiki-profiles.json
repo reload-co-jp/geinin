@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14",
+  "fetched_at": "2026-12-17",
   "nodes": {
     "g:100company-m1-16336": null,
     "g:100company-m1-19937": null,
@@ -7344,7 +7344,8 @@
     "p:100company-m1-9772-1": null,
     "p:100company-m1-9772-2": {
       "title": "堀川ランプ",
-      "birth_date": "1992-04-02"
+      "birth_date": "1992-04-02",
+      "birthplace": "新潟県"
     },
     "p:3peace-m1-33923-1": null,
     "p:3peace-m1-33923-2": null,
@@ -7359,7 +7360,8 @@
     "p:a-un-m1-39707-2": null,
     "p:abarerukun": {
       "title": "あばれる君",
-      "birth_date": "1986-09-25"
+      "birth_date": "1986-09-25",
+      "birthplace": "福島県"
     },
     "p:ai-grace-m1-33900-1": null,
     "p:ai-grace-m1-33900-2": null,
@@ -7371,7 +7373,8 @@
           "title": "タンバリン (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:always-m1-28812-1": {
       "title": "佐藤佳奈子"
@@ -7389,20 +7392,24 @@
           "title": "ノンストップバス",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:amuse-m1-40380-1": null,
     "p:amuse-m1-40380-2": {
       "title": "どくさいスイッチ企画",
-      "birth_date": "1987-09-08"
+      "birth_date": "1987-09-08",
+      "birthplace": "神奈川県"
     },
     "p:analogtaro": {
       "title": "アナログタロウ",
-      "birth_date": "1973-08-28"
+      "birth_date": "1973-08-28",
+      "birthplace": "東京都"
     },
     "p:andohideaki": {
       "title": "アンドーひであき",
-      "birth_date": "1984-06-20"
+      "birth_date": "1984-06-20",
+      "birthplace": "静岡県"
     },
     "p:aoi-kikaku-m1-31675-1": null,
     "p:aoi-kikaku-m1-31675-2": null,
@@ -7416,7 +7423,8 @@
         {
           "title": "くりぃむしちゅー"
         }
-      ]
+      ],
+      "birthplace": "熊本県"
     },
     "p:ariyoshi": {
       "title": "有吉弘行",
@@ -7428,7 +7436,8 @@
         {
           "title": "猿岩石"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:artemis-m1-25056-1": null,
     "p:artemis-m1-25056-2": null,
@@ -7440,7 +7449,8 @@
     "p:asai-ammon-2": null,
     "p:asai-anko": {
       "title": "あんこ (お笑い芸人)",
-      "birth_date": "1987-06-16"
+      "birth_date": "1987-06-16",
+      "birthplace": "熊本県"
     },
     "p:asai-anntagonisuto-1": null,
     "p:asai-anntagonisuto-2": null,
@@ -7454,7 +7464,8 @@
           "title": "ANZEN漫才",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:asai-babecomb-1": null,
     "p:asai-babecomb-2": null,
@@ -7481,11 +7492,13 @@
           "title": "上木恋愛研究所",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "鹿児島県"
     },
     "p:asai-deienoboru": {
       "title": "デイエノボル",
-      "birth_date": "1980-05-16"
+      "birth_date": "1980-05-16",
+      "birthplace": "沖縄県"
     },
     "p:asai-devi": null,
     "p:asai-doburock-1": null,
@@ -7507,7 +7520,8 @@
     "p:asai-iwaigawa-2": null,
     "p:asai-jungo": {
       "title": "じゅんご",
-      "birth_date": "1977-05-27"
+      "birth_date": "1977-05-27",
+      "birthplace": "埼玉県"
     },
     "p:asai-kamatakickpanchi-1": null,
     "p:asai-kamatakickpanchi-2": null,
@@ -7520,7 +7534,8 @@
         {
           "title": "キャイ〜ン"
         }
-      ]
+      ],
+      "birthplace": "山形県"
     },
     "p:asai-kyaeen-2": null,
     "p:asai-m1-36651-1": null,
@@ -7534,7 +7549,8 @@
     "p:asai-m1-5412-1": null,
     "p:asai-m1-5412-2": {
       "title": "牧野ステテコ",
-      "birth_date": "1979-10-14"
+      "birth_date": "1979-10-14",
+      "birthplace": "富山県"
     },
     "p:asai-majimenimuffin-1": null,
     "p:asai-majimenimuffin-2": null,
@@ -7555,13 +7571,15 @@
         {
           "title": "流れ星☆ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岐阜県"
     },
     "p:asai-nagareboshi-2": null,
     "p:asai-nakamuraai": null,
     "p:asai-nirenja": {
       "title": "ニレンジャー",
-      "birth_date": "1981-08-11"
+      "birth_date": "1981-08-11",
+      "birthplace": "神奈川県"
     },
     "p:asai-ochimori-1": null,
     "p:asai-ochimori-2": null,
@@ -7609,7 +7627,8 @@
     "p:ayilla-m1-41656-2": null,
     "p:bakarhythm": {
       "title": "バカリズム",
-      "birth_date": "1975-11-28"
+      "birth_date": "1975-11-28",
+      "birthplace": "福岡県"
     },
     "p:basashi-m1-25879-1": null,
     "p:basashi-m1-25879-2": null,
@@ -7637,11 +7656,13 @@
         {
           "title": "ザ☆健康ボーイズ"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:captainwatanabe": {
       "title": "キャプテン渡辺",
-      "birth_date": "1975-10-20"
+      "birth_date": "1975-10-20",
+      "birthplace": "静岡県"
     },
     "p:castpower-m1-2503-1": null,
     "p:castpower-m1-2503-2": null,
@@ -7651,13 +7672,15 @@
     "p:ccstation-m1-27063-2": null,
     "p:chorikiko": {
       "title": "長州小力",
-      "birth_date": "1972-02-05"
+      "birth_date": "1972-02-05",
+      "birthplace": "東京都"
     },
     "p:cyclonez": {
       "title": "サイクロンZ (お笑い芸人)",
       "birth_date": "1977-05-22",
       "school": "NSC東京",
-      "term": 3
+      "term": 3,
+      "birthplace": "北海道"
     },
     "p:dairinkyoju": {
       "title": "大輪教授",
@@ -7667,7 +7690,8 @@
           "title": "粋なり",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:date": {
       "title": "伊達みきお",
@@ -7676,7 +7700,8 @@
         {
           "title": "サンドウィッチマン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "宮城県"
     },
     "p:dokkan-m1-24453-1": null,
     "p:dokkan-m1-24453-2": null,
@@ -7689,7 +7714,8 @@
     "p:dokkan-m1-6115-2": null,
     "p:dokusaiswitch": {
       "title": "どくさいスイッチ企画",
-      "birth_date": "1987-09-08"
+      "birth_date": "1987-09-08",
+      "birthplace": "神奈川県"
     },
     "p:dormitream-m1-37387-1": null,
     "p:dormitream-m1-37387-2": null,
@@ -7716,7 +7742,8 @@
       "title": "エハラマサヒロ",
       "birth_date": "1982-05-29",
       "school": "NSC大阪",
-      "term": 24
+      "term": 24,
+      "birthplace": "大阪府"
     },
     "p:fec-m1-23100-1": null,
     "p:fec-m1-23100-2": null,
@@ -7738,7 +7765,8 @@
     "p:franpone-m1-9912-2": null,
     "p:fujiwarashiori": {
       "title": "藤原しおり",
-      "birth_date": "1990-08-03"
+      "birth_date": "1990-08-03",
+      "birthplace": "岡山県"
     },
     "p:fukami": {
       "title": "深見千三郎"
@@ -7753,7 +7781,8 @@
     "p:funbest-m1-45834-2": null,
     "p:gajinshota": {
       "title": "我人祥太",
-      "birth_date": "1983-10-29"
+      "birth_date": "1983-10-29",
+      "birthplace": "東京都"
     },
     "p:gate-m1-11964-1": null,
     "p:gate-m1-11964-2": null,
@@ -7765,7 +7794,8 @@
     "p:gate-m1-18426-2": null,
     "p:gate-m1-20133-1": {
       "title": "友田オレ",
-      "birth_date": "2001-07-20"
+      "birth_date": "2001-07-20",
+      "birthplace": "福岡県"
     },
     "p:gate-m1-20133-2": null,
     "p:gate-m1-26685-1": null,
@@ -7790,7 +7820,8 @@
       "birth_date": "1976-11-21",
       "masters": [
         "サンドウィッチマン (お笑いコンビ)"
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:grape-ahoguard": null,
     "p:grape-chikatopride": null,
@@ -7804,17 +7835,20 @@
       "title": "浜辺のウルフ",
       "birth_date": "1977-02-12",
       "school": "NSC大阪",
-      "term": 18
+      "term": 18,
+      "birthplace": "兵庫県"
     },
     "p:grape-hikimekagibana": {
       "title": "惹女香花",
-      "birth_date": "2001-12-07"
+      "birth_date": "2001-12-07",
+      "birthplace": "千葉県"
     },
     "p:grape-hondaswimmingschool": {
       "title": "本多スイミングスクール",
       "birth_date": "1989-05-10",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "愛媛県"
     },
     "p:grape-kakaroni-1": null,
     "p:grape-kakaroni-2": null,
@@ -7824,19 +7858,22 @@
       "title": "片倉ブリザード",
       "birth_date": "1989-08-28",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "長野県"
     },
     "p:grape-kuchibuenaruo": null,
     "p:grape-m1-17348-1": {
       "title": "本多スイミングスクール",
       "birth_date": "1989-05-10",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "愛媛県"
     },
     "p:grape-m1-17348-2": null,
     "p:grape-m1-17348-3": {
       "title": "森本サイダー",
-      "birth_date": "1989-04-01"
+      "birth_date": "1989-04-01",
+      "birthplace": "京都府"
     },
     "p:grape-m1-17348-4": null,
     "p:grape-m1-17348-5": null,
@@ -7847,7 +7884,8 @@
     },
     "p:grape-m1-26482-2": {
       "title": "惹女香花",
-      "birth_date": "2001-12-07"
+      "birth_date": "2001-12-07",
+      "birthplace": "千葉県"
     },
     "p:grape-m1-30799-1": null,
     "p:grape-m1-30799-2": null,
@@ -7855,11 +7893,13 @@
     "p:grape-m1-32821-1": null,
     "p:grape-m1-32821-2": {
       "title": "惹女香花",
-      "birth_date": "2001-12-07"
+      "birth_date": "2001-12-07",
+      "birthplace": "千葉県"
     },
     "p:grape-m1-38634-1": {
       "title": "惹女香花",
-      "birth_date": "2001-12-07"
+      "birth_date": "2001-12-07",
+      "birthplace": "千葉県"
     },
     "p:grape-m1-38634-2": null,
     "p:grape-m1-42337-1": null,
@@ -7871,12 +7911,14 @@
     "p:grape-magodash-1": null,
     "p:grape-magodash-2": {
       "title": "土屋 (お笑い芸人)",
-      "birth_date": "1992-12-10"
+      "birth_date": "1992-12-10",
+      "birthplace": "山形県"
     },
     "p:grape-muscle-opera-chan": null,
     "p:grape-nagano": {
       "title": "永野 (お笑い芸人)",
-      "birth_date": "1974-09-02"
+      "birth_date": "1974-09-02",
+      "birthplace": "宮崎県"
     },
     "p:grape-nirubase-saito": null,
     "p:grape-rainmans": null,
@@ -7891,7 +7933,8 @@
       "title": "シオマリアッチ",
       "birth_date": "1982-09-04",
       "school": "NSC大阪",
-      "term": 26
+      "term": 26,
+      "birthplace": "神奈川県"
     },
     "p:grape-tanaka-hikaru": null,
     "p:grape-tanakaueno-1": {
@@ -7899,7 +7942,8 @@
       "birth_date": "1985-04-21",
       "masters": [
         "吉村崇"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:grape-tanakaueno-2": null,
     "p:grape-tc-klaxon-1": {
@@ -7911,7 +7955,8 @@
         {
           "title": "TCクラクション"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:grape-tc-klaxon-2": null,
     "p:grape-teruterumusume-1": null,
@@ -7924,7 +7969,8 @@
     "p:grape-tokyo-hoteison-2": null,
     "p:grape-tomidokoro": {
       "title": "トミドコロ",
-      "birth_date": "1982-05-09"
+      "birth_date": "1982-05-09",
+      "birthplace": "千葉県"
     },
     "p:grape-tuntukutun": null,
     "p:grape-tyuukenritu": null,
@@ -7936,13 +7982,15 @@
     "p:grape-waters-2": null,
     "p:grape-yahata-kaoru": {
       "title": "八幡カオル",
-      "birth_date": "1975-05-20"
+      "birth_date": "1975-05-20",
+      "birthplace": "静岡県"
     },
     "p:grape-yuruemon": {
       "title": "ゆるえもん",
       "birth_date": "1976-03-21",
       "school": "NSC岡山",
-      "term": 1
+      "term": 1,
+      "birthplace": "岡山県"
     },
     "p:grove-m1-41653-1": null,
     "p:grove-m1-41653-2": null,
@@ -7953,7 +8001,8 @@
     "p:grove-m1-7866-2": null,
     "p:gtakashi": {
       "title": "Gたかし",
-      "birth_date": "1978-09-30"
+      "birth_date": "1978-09-30",
+      "birthplace": "茨城県"
     },
     "p:haginolizardman": {
       "title": "ハギノリザードマン",
@@ -7968,7 +8017,8 @@
         {
           "title": "ベルナルド (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:hakase": {
       "title": "水道橋博士",
@@ -7980,7 +8030,8 @@
         {
           "title": "浅草キッド (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:hamada": {
       "title": "浜田雅功",
@@ -7991,7 +8042,8 @@
         {
           "title": "ダウンタウン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:hanawa": {
       "title": "塙宣之",
@@ -8000,7 +8052,8 @@
         {
           "title": "ナイツ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:hanshin": null,
     "p:hatahideyuki": null,
@@ -8010,7 +8063,8 @@
       "title": "ヒガ2000",
       "birth_date": "1987-07-19",
       "school": "NSC東京",
-      "term": 13
+      "term": 13,
+      "birthplace": "東京都"
     },
     "p:higashi": {
       "title": "東国原英夫",
@@ -8022,7 +8076,8 @@
         {
           "title": "ツーツーレロレロ"
         }
-      ]
+      ],
+      "birthplace": "宮崎県"
     },
     "p:higashimura-m1-12351-1": null,
     "p:higashimura-m1-12351-2": null,
@@ -8034,11 +8089,13 @@
     "p:higashimura-m1-45689-2": null,
     "p:hirookumura": {
       "title": "ヒロ・オクムラ",
-      "birth_date": "1989-07-13"
+      "birth_date": "1989-07-13",
+      "birthplace": "奈良県"
     },
     "p:hiroshi": {
       "title": "ヒロシ",
-      "birth_date": "1972-01-23"
+      "birth_date": "1972-01-23",
+      "birthplace": "熊本県"
     },
     "p:hit-m1-31763-1": null,
     "p:hit-m1-31763-2": null,
@@ -8070,11 +8127,13 @@
     "p:horipro-com-gyuki-2": null,
     "p:horipro-com-hariurisa": {
       "title": "ハリウリサ",
-      "birth_date": "1993-07-25"
+      "birth_date": "1993-07-25",
+      "birthplace": "東京都"
     },
     "p:horipro-com-hori": {
       "title": "ホリ (タレント)",
-      "birth_date": "1977-02-11"
+      "birth_date": "1977-02-11",
+      "birthplace": "千葉県"
     },
     "p:horipro-com-hyakuju-madam-1": null,
     "p:horipro-com-hyakuju-madam-2": null,
@@ -8085,7 +8144,8 @@
         {
           "title": "HENHEN事変"
         }
-      ]
+      ],
+      "birthplace": "福島県"
     },
     "p:horipro-com-imaniyasuhisa": {
       "title": "イマニヤスヒサ",
@@ -8095,7 +8155,8 @@
           "title": "ビーム (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:horipro-com-jishaku-1": null,
     "p:horipro-com-jishaku-2": null,
@@ -8123,7 +8184,8 @@
     "p:horipro-com-m1-27188-2": null,
     "p:horipro-com-m1-36824-1": {
       "title": "ザクマシンガン山田",
-      "birth_date": "1979-04-28"
+      "birth_date": "1979-04-28",
+      "birthplace": "愛知県"
     },
     "p:horipro-com-m1-36824-2": null,
     "p:horipro-com-m1-39698-1": null,
@@ -8172,7 +8234,8 @@
     "p:horipro-com-nomurakoji": null,
     "p:horipro-com-ohka": {
       "title": "桜花 (お笑い芸人)",
-      "birth_date": "1986-04-10"
+      "birth_date": "1986-04-10",
+      "birthplace": "埼玉県"
     },
     "p:horipro-com-oobanburumai-1": null,
     "p:horipro-com-oobanburumai-2": null,
@@ -8210,7 +8273,8 @@
         {
           "title": "号泣 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "長野県"
     },
     "p:horipro-com-speed_wagon-1": null,
     "p:horipro-com-speed_wagon-2": null,
@@ -8245,7 +8309,8 @@
           "title": "チュパチャップス",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:hoshinodisco": null,
     "p:iizuka": {
@@ -8256,11 +8321,13 @@
           "title": "アルファルファ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:ikezaki": {
       "title": "サンシャイン池崎",
-      "birth_date": "1981-10-09"
+      "birth_date": "1981-10-09",
+      "birthplace": "鹿児島県"
     },
     "p:imilimi-m1-31525-1": null,
     "p:imilimi-m1-31525-2": null,
@@ -8271,7 +8338,8 @@
         {
           "title": "テンション (お笑い)"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:inadanaoki": null,
     "p:inoue": {
@@ -8281,7 +8349,8 @@
         {
           "title": "NON STYLE"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:is-field-m1-35757-1": {
       "title": "東坂みゆ"
@@ -8296,17 +8365,20 @@
         {
           "title": "NON STYLE"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:ishidenanako": {
       "title": "石出奈々子",
-      "birth_date": "1984-09-30"
+      "birth_date": "1984-09-30",
+      "birthplace": "千葉県"
     },
     "p:island-m1-29380-1": null,
     "p:island-m1-29380-2": null,
     "p:itoasako": {
       "title": "いとうあさこ",
-      "birth_date": "1970-06-10"
+      "birth_date": "1970-06-10",
+      "birthplace": "東京都"
     },
     "p:iwahashi": null,
     "p:j-kikaku-m1-19935-1": null,
@@ -8387,11 +8459,13 @@
           "title": "イベリコ（解散）",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "山口県"
     },
     "p:jinrikisha-ikedatetsuya": {
       "title": "いけだてつや",
-      "birth_date": "1982-11-20"
+      "birth_date": "1982-11-20",
+      "birthplace": "熊本県"
     },
     "p:jinrikisha-inouegakitazo": null,
     "p:jinrikisha-izumiharuka": null,
@@ -8419,12 +8493,14 @@
         {
           "title": "キズナ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:jinrikisha-kizuna-2": null,
     "p:jinrikisha-kojimakanko": {
       "title": "こじま観光",
-      "birth_date": "1982-11-09"
+      "birth_date": "1982-11-09",
+      "birthplace": "埼玉県"
     },
     "p:jinrikisha-konnohiroki": null,
     "p:jinrikisha-kuboyuuki": null,
@@ -8447,7 +8523,8 @@
         {
           "title": "スパナペンチ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:jinrikisha-m1-19062-1": null,
     "p:jinrikisha-m1-19062-2": null,
@@ -8556,7 +8633,8 @@
         {
           "title": "しんみ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:jinrikisha-m1-42928-2": {
       "title": "森本しんたろう",
@@ -8565,7 +8643,8 @@
         {
           "title": "しんみ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:jinrikisha-m1-43630-1": null,
     "p:jinrikisha-m1-43630-2": null,
@@ -8623,7 +8702,8 @@
     "p:jinrikisha-mindsteal-2": null,
     "p:jinrikisha-morimotoshintaro": {
       "title": "森本しんたろう",
-      "birth_date": "1990-01-09"
+      "birth_date": "1990-01-09",
+      "birthplace": "東京都"
     },
     "p:jinrikisha-nagatakeisuke": {
       "title": "永田敬介",
@@ -8632,7 +8712,8 @@
         {
           "title": "スパナペンチ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:jinrikisha-nakayoshi-1": {
       "title": "パフ (お笑い芸人)",
@@ -8641,7 +8722,8 @@
         {
           "title": "なかよし (2015年結成のお笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "宮城県"
     },
     "p:jinrikisha-nakayoshi-2": null,
     "p:jinrikisha-narahara": null,
@@ -8687,19 +8769,22 @@
         {
           "title": "埼京パンダース"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:jinrikisha-saikyopandas-2": null,
     "p:jinrikisha-sakipon": {
       "title": "さきぽん",
-      "birth_date": "1992-04-15"
+      "birth_date": "1992-04-15",
+      "birthplace": "福岡県"
     },
     "p:jinrikisha-sakuradatasuku": null,
     "p:jinrikisha-saltlake-1": null,
     "p:jinrikisha-saltlake-2": null,
     "p:jinrikisha-sensebakuhatsuonna": {
       "title": "センス爆発女",
-      "birth_date": "1986-06-21"
+      "birth_date": "1986-06-21",
+      "birthplace": "神奈川県"
     },
     "p:jinrikisha-servicearea-1": null,
     "p:jinrikisha-servicearea-2": null,
@@ -8715,19 +8800,22 @@
         {
           "title": "ニッケルバック (お笑い)"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:jinrikisha-spicygarlic-1": null,
     "p:jinrikisha-spicygarlic-2": null,
     "p:jinrikisha-sumitatakashi": null,
     "p:jinrikisha-suzukigeronimo": {
       "title": "鈴木ジェロニモ",
-      "birth_date": "1994-04-27"
+      "birth_date": "1994-04-27",
+      "birthplace": "栃木県"
     },
     "p:jinrikisha-takeokakei": null,
     "p:jinrikisha-takkano": {
       "title": "タッカーノ",
-      "birth_date": "1988-03-01"
+      "birth_date": "1988-03-01",
+      "birthplace": "東京都"
     },
     "p:jinrikisha-tamashizu-1": null,
     "p:jinrikisha-tansansui-1": null,
@@ -8749,7 +8837,8 @@
           "title": "マンブルゴッチ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:jinrikisha-tomodachi-punch-1": null,
     "p:jinrikisha-tomodachi-punch-2": null,
@@ -8774,7 +8863,8 @@
     "p:jinrikisha-yaoyorozu-2": null,
     "p:jinrikisha-yumechan": {
       "title": "ゆめちゃん",
-      "birth_date": "1993-07-02"
+      "birth_date": "1993-07-02",
+      "birthplace": "東京都"
     },
     "p:jinrikisha-yumura": null,
     "p:jinrikisha-zackscene": null,
@@ -8788,18 +8878,21 @@
           "title": "ミスマッチグルメ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:ka-pro-m1-41919-1": null,
     "p:ka-pro-m1-41919-2": null,
     "p:kahunarock-m1-2874-1": {
       "title": "岸英明",
-      "birth_date": "1987-02-14"
+      "birth_date": "1987-02-14",
+      "birthplace": "静岡県"
     },
     "p:kahunarock-m1-2874-2": null,
     "p:kakuta": {
       "title": "角田晃広",
-      "birth_date": "1973-12-13"
+      "birth_date": "1973-12-13",
+      "birthplace": "東京都"
     },
     "p:kaleidoscope-m1-43827-1": null,
     "p:kaleidoscope-m1-43827-2": null,
@@ -8813,11 +8906,13 @@
         {
           "title": "☆ルリヲ☆"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:kanazawatkc": {
       "title": "金澤TKCファクトリー",
-      "birth_date": "1985-03-14"
+      "birth_date": "1985-03-14",
+      "birthplace": "東京都"
     },
     "p:kanibubble-m1-24075-1": {
       "title": "蓮見翔",
@@ -8826,7 +8921,8 @@
         {
           "title": "ダウ90000"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:kanibubble-m1-24075-2": null,
     "p:kanibubble-m1-35885-1": {
@@ -8836,14 +8932,16 @@
         {
           "title": "ダウ90000"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:kanibubble-m1-35885-2": null,
     "p:kanibubble-m1-42356-1": null,
     "p:kanibubble-m1-42356-2": null,
     "p:kanisasareayako": {
       "title": "カニササレアヤコ",
-      "birth_date": "1994-01-26"
+      "birth_date": "1994-01-26",
+      "birthplace": "神奈川県"
     },
     "p:kasuga": {
       "title": "春日俊彰",
@@ -8852,15 +8950,18 @@
         {
           "title": "オードリー (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:kawamuramiku": {
       "title": "河邑ミク",
-      "birth_date": "1994-08-08"
+      "birth_date": "1994-08-08",
+      "birthplace": "大阪府"
     },
     "p:kdash-akimasa-haraguchi": {
       "title": "原口あきまさ",
-      "birth_date": "1975-11-03"
+      "birth_date": "1975-11-03",
+      "birthplace": "福岡県"
     },
     "p:kdash-boat-yacht-canoe-1": null,
     "p:kdash-boat-yacht-canoe-2": null,
@@ -8873,11 +8974,13 @@
         {
           "title": "Aランチ"
         }
-      ]
+      ],
+      "birthplace": "群馬県"
     },
     "p:kdash-deyama": {
       "title": "出山",
-      "birth_date": "1998-02-20"
+      "birth_date": "1998-02-20",
+      "birthplace": "千葉県"
     },
     "p:kdash-doki-doki-camp-1": null,
     "p:kdash-doki-doki-camp-2": null,
@@ -8885,7 +8988,8 @@
     "p:kdash-donata-2": null,
     "p:kdash-donguri-takeshi": {
       "title": "どんぐりたけし",
-      "birth_date": "1992-08-27"
+      "birth_date": "1992-08-27",
+      "birthplace": "茨城県"
     },
     "p:kdash-elk-cedar-1": null,
     "p:kdash-elk-cedar-2": null,
@@ -8897,7 +9001,8 @@
     "p:kdash-hamaka-n-2": null,
     "p:kdash-hanawa": {
       "title": "はなわ",
-      "birth_date": "1976-07-20"
+      "birth_date": "1976-07-20",
+      "birthplace": "佐賀県"
     },
     "p:kdash-harukara-1": null,
     "p:kdash-harukara-2": null,
@@ -8940,7 +9045,8 @@
     "p:kdash-ryuta-urushiyama": null,
     "p:kdash-sakurako-arimoto": {
       "title": "有元さくら子",
-      "birth_date": "2001-08-18"
+      "birth_date": "2001-08-18",
+      "birthplace": "東京都"
     },
     "p:kdash-shagara-1": null,
     "p:kdash-shagara-2": null,
@@ -8959,12 +9065,14 @@
     "p:kdash-yotaro-2": null,
     "p:kintaro": {
       "title": "キンタロー。",
-      "birth_date": "1981-10-24"
+      "birth_date": "1981-10-24",
+      "birthplace": "愛知県"
     },
     "p:kishimanabu": null,
     "p:kitoshinya": {
       "title": "鬼頭真也",
-      "birth_date": "1978-05-08"
+      "birth_date": "1978-05-08",
+      "birthplace": "東京都"
     },
     "p:kiyoshi": {
       "title": "ビートきよし",
@@ -8979,20 +9087,24 @@
         {
           "title": "ツービート"
         }
-      ]
+      ],
+      "birthplace": "山形県"
     },
     "p:koide": null,
     "p:kojimayoshio": {
       "title": "小島よしお",
-      "birth_date": "1980-11-16"
+      "birth_date": "1980-11-16",
+      "birthplace": "沖縄県"
     },
     "p:konnoburuma": {
       "title": "紺野ぶるま",
-      "birth_date": "1986-09-30"
+      "birth_date": "1986-09-30",
+      "birthplace": "東京都"
     },
     "p:kotakeseigikan": {
       "title": "こたけ正義感",
-      "birth_date": "1986-05-12"
+      "birth_date": "1986-05-12",
+      "birthplace": "京都府"
     },
     "p:kpro-m1-10625-1": null,
     "p:kpro-m1-10625-2": null,
@@ -9031,7 +9143,8 @@
     "p:kpro-m1-34873-1": null,
     "p:kpro-m1-34873-2": null,
     "p:kpro-m1-36179-1": {
-      "title": "吉田サブ"
+      "title": "吉田サブ",
+      "birthplace": "青森県"
     },
     "p:kpro-m1-36179-2": null,
     "p:kpro-m1-36894-1": null,
@@ -9074,7 +9187,8 @@
         {
           "title": "オール阪神・巨人"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:lotstaff-m1-18954-1": null,
     "p:lotstaff-m1-18954-2": {
@@ -9082,7 +9196,8 @@
     },
     "p:luciferyoshioka": {
       "title": "ルシファー吉岡",
-      "birth_date": "1979-10-13"
+      "birth_date": "1979-10-13",
+      "birthplace": "島根県"
     },
     "p:m4738": null,
     "p:m4739": {
@@ -9107,10 +9222,12 @@
       "death_date": "1985-07-20",
       "masters": [
         "島陽之助・堀江洋子"
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:m4748": {
-      "title": "三遊亭柳枝"
+      "title": "三遊亭柳枝",
+      "birthplace": "大阪府"
     },
     "p:m4749": null,
     "p:m4750": {
@@ -9121,7 +9238,8 @@
     "p:m4753": {
       "title": "上岡龍太郎",
       "birth_date": "1942-03-20",
-      "death_date": "2023-05-19"
+      "death_date": "2023-05-19",
+      "birthplace": "京都府"
     },
     "p:m4754": {
       "title": "滝あきら"
@@ -9142,7 +9260,8 @@
         {
           "title": "島田紳助・松本竜介"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:m4760": {
       "title": "松旭斎天正"
@@ -9153,7 +9272,8 @@
     "p:m4762": {
       "title": "Mr.ボールド",
       "birth_date": "1941-05-28",
-      "death_date": "2003-10-27"
+      "death_date": "2003-10-27",
+      "birthplace": "岡山県"
     },
     "p:m4763": null,
     "p:m4764": {
@@ -9175,7 +9295,8 @@
     "p:m4772": null,
     "p:machiurapink": {
       "title": "街裏ぴんく",
-      "birth_date": "1985-02-06"
+      "birth_date": "1985-02-06",
+      "birthplace": "大阪府"
     },
     "p:maenoyusuke": null,
     "p:maimu-m1-39575-1": null,
@@ -9188,7 +9309,8 @@
           "title": "ハレルヤ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:maseki-120-1": {
       "title": "岸大将",
@@ -9197,7 +9319,8 @@
         {
           "title": "きしたかの"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:maseki-120-2": {
       "title": "高野正成",
@@ -9206,7 +9329,8 @@
         {
           "title": "きしたかの"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:maseki-124-1": null,
     "p:maseki-124-2": null,
@@ -9224,15 +9348,18 @@
           "title": "ブラット (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:maseki-18": {
       "title": "パッション屋良",
-      "birth_date": "1976-07-23"
+      "birth_date": "1976-07-23",
+      "birthplace": "沖縄県"
     },
     "p:maseki-19": {
       "title": "狩野英孝",
-      "birth_date": "1982-02-22"
+      "birth_date": "1982-02-22",
+      "birthplace": "宮城県"
     },
     "p:maseki-2": {
       "title": "大空遊平"
@@ -9263,7 +9390,8 @@
         {
           "title": "ベルナルド (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:maseki-364-2": null,
     "p:maseki-4-1": {
@@ -9273,7 +9401,8 @@
         {
           "title": "ウッチャンナンチャン"
         }
-      ]
+      ],
+      "birthplace": "熊本県"
     },
     "p:maseki-4-2": {
       "title": "南原清隆",
@@ -9282,7 +9411,8 @@
         {
           "title": "ウッチャンナンチャン"
         }
-      ]
+      ],
+      "birthplace": "香川県"
     },
     "p:maseki-42-1": {
       "title": "相田周二",
@@ -9291,13 +9421,15 @@
         {
           "title": "三四郎 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:maseki-46-1": null,
     "p:maseki-46-2": null,
     "p:maseki-5": {
       "title": "出川哲朗",
-      "birth_date": "1964-02-13"
+      "birth_date": "1964-02-13",
+      "birthplace": "神奈川県"
     },
     "p:maseki-6": {
       "title": "ドロンズ石本",
@@ -9315,7 +9447,8 @@
       "birth_date": "1979-09-19",
       "masters": [
         "鯉川のぼる"
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:maseki-m1-11902-1": null,
     "p:maseki-m1-11902-2": null,
@@ -9350,7 +9483,8 @@
     "p:maseki-m1-27959-1": null,
     "p:maseki-m1-27959-2": {
       "title": "高田ぽる子",
-      "birth_date": "1999-01-26"
+      "birth_date": "1999-01-26",
+      "birthplace": "北海道"
     },
     "p:maseki-m1-27968-1": null,
     "p:maseki-m1-27968-2": null,
@@ -9362,7 +9496,8 @@
     "p:maseki-m1-30253-1": null,
     "p:maseki-m1-30253-2": {
       "title": "大久保八億",
-      "birth_date": "1996-05-10"
+      "birth_date": "1996-05-10",
+      "birthplace": "神奈川県"
     },
     "p:maseki-m1-33581-1": null,
     "p:maseki-m1-33581-2": null,
@@ -9429,11 +9564,13 @@
         {
           "title": "ダウンタウン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:matsumotoclub": {
       "title": "マツモトクラブ",
-      "birth_date": "1976-06-08"
+      "birth_date": "1976-06-08",
+      "birthplace": "東京都"
     },
     "p:matsumotorinsu": null,
     "p:matsunosuke": {
@@ -9445,13 +9582,15 @@
     "p:megumi-m1-44405-2": null,
     "p:merhensunaga": {
       "title": "メルヘン須長",
-      "birth_date": "1986-01-07"
+      "birth_date": "1986-01-07",
+      "birthplace": "埼玉県"
     },
     "p:miki-pro-m1-42343-1": null,
     "p:miki-pro-m1-42343-2": null,
     "p:minaminoyaji": {
       "title": "南野やじ",
-      "birth_date": "1976-08-30"
+      "birth_date": "1976-08-30",
+      "birthplace": "長崎県"
     },
     "p:miyashitagaku": {
       "title": "ミヤシタガク",
@@ -9463,7 +9602,8 @@
           "title": "デニッシュ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "岩手県"
     },
     "p:momoko": {
       "title": "モモコ (お笑い芸人)",
@@ -9472,11 +9612,13 @@
         {
           "title": "ハイヒール (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:morimotocider": {
       "title": "森本サイダー",
-      "birth_date": "1989-04-01"
+      "birth_date": "1989-04-01",
+      "birthplace": "京都府"
     },
     "p:moriwaki": {
       "title": "森脇和成",
@@ -9485,7 +9627,8 @@
         {
           "title": "猿岩石"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:nakatakazunobu": null,
     "p:nakatanaoki": {
@@ -9493,7 +9636,8 @@
       "birth_date": "1966-03-13",
       "masters": [
         "中田カウス"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:namara-m1-29438-1": null,
     "p:namara-m1-29438-2": null,
@@ -9508,7 +9652,8 @@
       "birth_date": "1966-12-29",
       "masters": [
         "笑福亭鶴光"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:navy-m1-41823-1": null,
     "p:navy-m1-41823-2": null,
@@ -9555,7 +9700,8 @@
         {
           "title": "チャイム (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "茨城県"
     },
     "p:ohtapro-alcoandpeace-1": null,
     "p:ohtapro-alcoandpeace-2": null,
@@ -9583,7 +9729,8 @@
         {
           "title": "チャイム (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "茨城県"
     },
     "p:ohtapro-dachouclub": null,
     "p:ohtapro-daimonyosaku": null,
@@ -9607,11 +9754,13 @@
     },
     "p:ohtapro-honjituwaseitennari": {
       "title": "本日は晴天なり (お笑い芸人)",
-      "birth_date": "1983-01-11"
+      "birth_date": "1983-01-11",
+      "birthplace": "静岡県"
     },
     "p:ohtapro-hoshinoyuki": {
       "title": "ホシノユキ",
-      "birth_date": "1989-09-03"
+      "birth_date": "1989-09-03",
+      "birthplace": "長野県"
     },
     "p:ohtapro-identity-1": null,
     "p:ohtapro-identity-2": null,
@@ -9626,7 +9775,8 @@
         {
           "title": "どてちんレンジャー"
         }
-      ]
+      ],
+      "birthplace": "鳥取県"
     },
     "p:ohtapro-jingujishishimaru": null,
     "p:ohtapro-kagawakuronosuke": null,
@@ -9636,7 +9786,8 @@
       "birth_date": "1965-11-03",
       "masters": [
         "佐々木つとむ"
-      ]
+      ],
+      "birthplace": "岐阜県"
     },
     "p:ohtapro-kasaihochiki-1": null,
     "p:ohtapro-kasaihochiki-2": null,
@@ -9881,7 +10032,8 @@
     "p:ohtapro-machineguns-2": null,
     "p:ohtapro-matobayou": {
       "title": "まとばゆう",
-      "birth_date": "1985-10-18"
+      "birth_date": "1985-10-18",
+      "birthplace": "神奈川県"
     },
     "p:ohtapro-matsumurakunihiro": null,
     "p:ohtapro-matsuokaemiko": null,
@@ -9902,7 +10054,8 @@
     "p:ohtapro-moshimoshi-3": null,
     "p:ohtapro-murase": {
       "title": "むらせ",
-      "birth_date": "1986-05-11"
+      "birth_date": "1986-05-11",
+      "birthplace": "岐阜県"
     },
     "p:ohtapro-nadjagrandiva": {
       "title": "ナジャ・グランディーバ"
@@ -9919,7 +10072,8 @@
           "title": "スペードの3",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "長野県"
     },
     "p:ohtapro-nakashimadaisuke": null,
     "p:ohtapro-nasusaya": null,
@@ -9936,7 +10090,8 @@
     "p:ohtapro-paninikisaka": null,
     "p:ohtapro-permtaisa": {
       "title": "パーマ大佐",
-      "birth_date": "1993-08-26"
+      "birth_date": "1993-08-26",
+      "birthplace": "埼玉県"
     },
     "p:ohtapro-rokurokusanjyuroku-1": null,
     "p:ohtapro-rokurokusanjyuroku-2": null,
@@ -9948,7 +10103,8 @@
           "title": "360°モンキーズ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:ohtapro-saitokeiko": null,
     "p:ohtapro-sanjyurokugousen-1": null,
@@ -9963,7 +10119,8 @@
     "p:ohtapro-shirasunokougeki": null,
     "p:ohtapro-smilykikuchi": {
       "title": "スマイリーキクチ",
-      "birth_date": "1972-01-16"
+      "birth_date": "1972-01-16",
+      "birthplace": "東京都"
     },
     "p:ohtapro-sonobekotoko": null,
     "p:ohtapro-stretchees-1": null,
@@ -10001,7 +10158,8 @@
           "title": "くらげライダー",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:ohtapro-yamazakitoru": null,
     "p:ohtapro-yanagiharakanako": null,
@@ -10017,23 +10175,27 @@
         {
           "title": "最高の人間"
         }
-      ]
+      ],
+      "birthplace": "福井県"
     },
     "p:okawa-m1-25891-1": null,
     "p:okawa-m1-25891-2": {
       "title": "ザクマシンガン山田",
-      "birth_date": "1979-04-28"
+      "birth_date": "1979-04-28",
+      "birthplace": "愛知県"
     },
     "p:omaccha": {
       "title": "お抹茶",
-      "birth_date": "1989-09-26"
+      "birth_date": "1989-09-26",
+      "birthplace": "埼玉県"
     },
     "p:omiokurishinichi": {
       "title": "お見送り芸人しんいち",
       "birth_date": "1985-04-21",
       "masters": [
         "吉村崇"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:onewish-m1-31540-1": null,
     "p:onewish-m1-31540-2": null,
@@ -10044,7 +10206,8 @@
         {
           "title": "しんとすけ"
         }
-      ]
+      ],
+      "birthplace": "沖縄県"
     },
     "p:originlil-m1-2038-2": null,
     "p:originlil-m1-24018-1": null,
@@ -10069,13 +10232,15 @@
         {
           "title": "爆笑問題"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:otona-gakugeikai-m1-25405-1": null,
     "p:otona-gakugeikai-m1-25405-2": null,
     "p:pacchune-m1-35991-1": {
       "title": "谷口つばさ",
-      "birth_date": "1993-03-07"
+      "birth_date": "1993-03-07",
+      "birthplace": "福井県"
     },
     "p:pacchune-m1-35991-2": null,
     "p:pacchune-m1-45671-1": null,
@@ -10132,7 +10297,8 @@
         {
           "title": "ゆずの花"
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:raffine-m1-18742-2": null,
     "p:raffine-m1-19518-1": null,
@@ -10143,7 +10309,8 @@
     "p:raffine-m1-20821-4": null,
     "p:raffine-m1-24606-1": {
       "title": "マザー・テラサワ",
-      "birth_date": "1982-06-23"
+      "birth_date": "1982-06-23",
+      "birthplace": "北海道"
     },
     "p:raffine-m1-24606-2": null,
     "p:raffine-m1-2577-1": null,
@@ -10216,7 +10383,8 @@
         {
           "title": "中川家"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:ringo": {
       "title": "リンゴ (お笑い芸人)",
@@ -10227,7 +10395,8 @@
         {
           "title": "ハイヒール (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:risingup-m1-14050-1": null,
     "p:risingup-m1-14050-2": null,
@@ -10277,21 +10446,24 @@
     "p:saki-next-m1-44676-2": null,
     "p:sakurai": {
       "title": "SAKURAI",
-      "birth_date": "1978-10-26"
+      "birth_date": "1978-10-26",
+      "birthplace": "徳島県"
     },
     "p:sanma": {
       "title": "明石家さんま",
       "birth_date": "1955-07-01",
       "masters": [
         "笑福亭松之助"
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:sanyuteikomori": {
       "title": "錦笑亭満堂"
     },
     "p:satsumakawa": {
       "title": "サツマカワRPG",
-      "birth_date": "1991-01-26"
+      "birth_date": "1991-01-26",
+      "birthplace": "山梨県"
     },
     "p:seiya": {
       "title": "せいや",
@@ -10300,7 +10472,8 @@
         {
           "title": "霜降り明星"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:sendai-t-rise-m1-40836-1": null,
     "p:sendai-t-rise-m1-40836-2": null,
@@ -10336,7 +10509,8 @@
           "title": "アメリカンコミックス (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:shochiku-battamon-1": null,
     "p:shochiku-battamon-2": null,
@@ -10371,11 +10545,13 @@
     "p:shochiku-daiginjo-2": null,
     "p:shochiku-dainagonmitsuko": {
       "title": "大納言光子",
-      "birth_date": "1985-07-29"
+      "birth_date": "1985-07-29",
+      "birthplace": "東京都"
     },
     "p:shochiku-daisoumitsukuni": {
       "title": "代走みつくに",
-      "birth_date": "1974-06-02"
+      "birth_date": "1974-06-02",
+      "birthplace": "兵庫県"
     },
     "p:shochiku-dendorobi-mu": {
       "title": "カモシダせぶん",
@@ -10388,7 +10564,8 @@
           "title": "ウルトラトウフ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:shochiku-dongurikyodai-1": null,
     "p:shochiku-dongurikyodai-2": null,
@@ -10411,15 +10588,18 @@
     },
     "p:shochiku-hanainitohei": {
       "title": "華井二等兵",
-      "birth_date": "1977-08-31"
+      "birth_date": "1977-08-31",
+      "birthplace": "大阪府"
     },
     "p:shochiku-happichan": {
       "title": "はっぴちゃん。",
-      "birth_date": "2005-09-20"
+      "birth_date": "2005-09-20",
+      "birthplace": "大阪府"
     },
     "p:shochiku-harutakazuyuki": {
       "title": "春田和幸",
-      "birth_date": "1982-08-28"
+      "birth_date": "1982-08-28",
+      "birthplace": "鹿児島県"
     },
     "p:shochiku-haseerina": null,
     "p:shochiku-hasukipouse-1": null,
@@ -10432,14 +10612,16 @@
     "p:shochiku-hijikatakyodai-2": null,
     "p:shochiku-hikorohi": {
       "title": "ヒコロヒー",
-      "birth_date": "1989-10-15"
+      "birth_date": "1989-10-15",
+      "birthplace": "愛媛県"
     },
     "p:shochiku-horinunoko": null,
     "p:shochiku-hyoudouyutaka": null,
     "p:shochiku-ichikawazaurusu": null,
     "p:shochiku-ikeshirodongushi": {
       "title": "池城どんぐし",
-      "birth_date": "1983-03-16"
+      "birth_date": "1983-03-16",
+      "birthplace": "沖縄県"
     },
     "p:shochiku-imakandai": null,
     "p:shochiku-inuda": null,
@@ -10464,7 +10646,8 @@
           "title": "ロビンス (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:shochiku-kaminarijackson-1": null,
     "p:shochiku-kaminarijackson-2": null,
@@ -10475,7 +10658,8 @@
         {
           "title": "タイーク"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:shochiku-kaneko": null,
     "p:shochiku-kaneshigekiyoshi": null,
@@ -10499,11 +10683,13 @@
         {
           "title": "遥"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:shochiku-kitanomakoto": {
       "title": "北野誠 (タレント)",
-      "birth_date": "1959-01-25"
+      "birth_date": "1959-01-25",
+      "birthplace": "大阪府"
     },
     "p:shochiku-kobayashisyaneru": null,
     "p:shochiku-koinuman-1": null,
@@ -10515,7 +10701,8 @@
     "p:shochiku-kuminjueru-2": null,
     "p:shochiku-kuwagatakokoro": {
       "title": "くわがた心",
-      "birth_date": "2001-05-22"
+      "birth_date": "2001-05-22",
+      "birthplace": "大阪府"
     },
     "p:shochiku-kyohansha-1": null,
     "p:shochiku-kyohansha-2": null,
@@ -10526,16 +10713,19 @@
         {
           "title": "遥"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:shochiku-m1-12343-2": null,
     "p:shochiku-m1-13297-1": {
       "title": "森本サイダー",
-      "birth_date": "1989-04-01"
+      "birth_date": "1989-04-01",
+      "birthplace": "京都府"
     },
     "p:shochiku-m1-13297-2": {
       "title": "河邑ミク",
-      "birth_date": "1994-08-08"
+      "birth_date": "1994-08-08",
+      "birthplace": "大阪府"
     },
     "p:shochiku-m1-15229-1": null,
     "p:shochiku-m1-15229-2": null,
@@ -10641,7 +10831,8 @@
           "title": "ウルトラトウフ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:shochiku-m1-42510-2": {
       "title": "印度の林檎",
@@ -10681,7 +10872,8 @@
         {
           "title": "タイーク"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:shochiku-m1-43283-1": null,
     "p:shochiku-m1-43283-2": null,
@@ -10739,7 +10931,8 @@
           "title": "ウルトラトウフ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:shochiku-masudaokada-1": null,
     "p:shochiku-masudaokada-2": {
@@ -10749,18 +10942,21 @@
         {
           "title": "ますだおかだ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:shochiku-matsubaratanishi": {
       "title": "松原タニシ",
-      "birth_date": "1982-04-28"
+      "birth_date": "1982-04-28",
+      "birthplace": "兵庫県"
     },
     "p:shochiku-mikaduki-manhattan-1": null,
     "p:shochiku-mikaduki-manhattan-2": null,
     "p:shochiku-miwayusuke": null,
     "p:shochiku-miyazakigenki": {
       "title": "宮崎げんき",
-      "birth_date": "1967-01-10"
+      "birth_date": "1967-01-10",
+      "birthplace": "兵庫県"
     },
     "p:shochiku-momiballoon": null,
     "p:shochiku-momojiributai-1": null,
@@ -10772,14 +10968,16 @@
         {
           "title": "ガール座"
         }
-      ]
+      ],
+      "birthplace": "長野県"
     },
     "p:shochiku-moriwakikenji": {
       "title": "森脇健児",
       "birth_date": "1967-02-05",
       "masters": [
         "若井ぼん・はやと"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:shochiku-mutonitou": null,
     "p:shochiku-myochan": {
@@ -10790,7 +10988,8 @@
           "title": "荒波部屋",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "鳥取県"
     },
     "p:shochiku-nakagomiyuta": null,
     "p:shochiku-nakanousagi": null,
@@ -10804,12 +11003,14 @@
     "p:shochiku-nikudawara-2": null,
     "p:shochiku-nishinethetiger": {
       "title": "にしね・ザ・タイガー",
-      "birth_date": "1988-04-17"
+      "birth_date": "1988-04-17",
+      "birthplace": "三重県"
     },
     "p:shochiku-nobuoyasuminashi": null,
     "p:shochiku-numacchi": {
       "title": "ぬまっち (お笑い芸人)",
-      "birth_date": "1972-02-22"
+      "birth_date": "1972-02-22",
+      "birthplace": "大阪府"
     },
     "p:shochiku-nuranura": null,
     "p:shochiku-o-kei-1": null,
@@ -10832,7 +11033,8 @@
           "title": "Over Drive (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:shochiku-omatsuriboy": null,
     "p:shochiku-omukainohappayoushokuten-1": null,
@@ -10858,7 +11060,8 @@
         {
           "title": "シャンゼリーゼ"
         }
-      ]
+      ],
+      "birthplace": "大分県"
     },
     "p:shochiku-sakaitoru": null,
     "p:shochiku-samuraiasaokitarou": null,
@@ -10886,7 +11089,8 @@
           "title": "オジンオズボーン",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:shochiku-shinzatotakahiro-2": null,
     "p:shochiku-shiojimadan": null,
@@ -10919,7 +11123,8 @@
         {
           "title": "ダブルダッチ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:shochiku-tarachine-1": null,
     "p:shochiku-tarachine-2": null,
@@ -10937,19 +11142,22 @@
           "title": "友池中林",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:shochiku-toyodakouzou": null,
     "p:shochiku-triangle-1": null,
     "p:shochiku-triangle-2": null,
     "p:shochiku-triothethree-1": {
       "title": "華井二等兵",
-      "birth_date": "1977-08-31"
+      "birth_date": "1977-08-31",
+      "birthplace": "大阪府"
     },
     "p:shochiku-triothethree-2": null,
     "p:shochiku-triothethree-3": {
       "title": "にしね・ザ・タイガー",
-      "birth_date": "1988-04-17"
+      "birth_date": "1988-04-17",
+      "birthplace": "三重県"
     },
     "p:shochiku-tsubamedaihyo-1": null,
     "p:shochiku-tsubamedaihyo-2": null,
@@ -10978,12 +11186,14 @@
           "title": "ワイルドピッチ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "山口県"
     },
     "p:shochiku-wkeiji-1": null,
     "p:shochiku-wkeiji-2": {
       "title": "華井二等兵",
-      "birth_date": "1977-08-31"
+      "birth_date": "1977-08-31",
+      "birthplace": "大阪府"
     },
     "p:shochiku-yagiyagi": null,
     "p:shochiku-yamadabody": null,
@@ -10994,19 +11204,23 @@
     "p:shochiku-yangpain-2": null,
     "p:shochiku-yanopan": {
       "title": "やのぱん",
-      "birth_date": "1974-11-03"
+      "birth_date": "1974-11-03",
+      "birthplace": "京都府"
     },
     "p:shochiku-yasudadaicircus-1": {
       "title": "HIRO (お笑い芸人)",
-      "birth_date": "1977-04-20"
+      "birth_date": "1977-04-20",
+      "birthplace": "和歌山県"
     },
     "p:shochiku-yasudadaicircus-2": {
       "title": "団長安田",
-      "birth_date": "1974-04-26"
+      "birth_date": "1974-04-26",
+      "birthplace": "兵庫県"
     },
     "p:shochiku-yasudadaicircus-3": {
       "title": "クロちゃん (お笑い芸人)",
-      "birth_date": "1976-12-10"
+      "birth_date": "1976-12-10",
+      "birthplace": "広島県"
     },
     "p:shochiku-yofukashiyellow-1": null,
     "p:shochiku-yofukashiyellow-2": null,
@@ -11031,7 +11245,8 @@
     "p:shubiduba-m1-44740-2": null,
     "p:shukugawaatom": {
       "title": "夙川アトム",
-      "birth_date": "1979-12-22"
+      "birth_date": "1979-12-22",
+      "birthplace": "兵庫県"
     },
     "p:sma-10004-1": null,
     "p:sma-10004-2": null,
@@ -11088,7 +11303,8 @@
           "title": "プラッチック (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:sma-10055-1": null,
     "p:sma-10055-2": null,
@@ -11103,7 +11319,8 @@
         {
           "title": "チャーミング (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:sma-10059-1": null,
     "p:sma-10059-2": null,
@@ -11154,11 +11371,13 @@
     "p:sma-h025-2": null,
     "p:sma-h032": {
       "title": "小仲くん",
-      "birth_date": "1984-12-22"
+      "birth_date": "1984-12-22",
+      "birthplace": "大分県"
     },
     "p:sma-h039": {
       "title": "やす子",
-      "birth_date": "1998-09-02"
+      "birth_date": "1998-09-02",
+      "birthplace": "山口県"
     },
     "p:sma-h040": null,
     "p:sma-h044": null,
@@ -11209,7 +11428,8 @@
           "title": "浜口浜村",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:sma-m1-33249-1": null,
     "p:sma-m1-33249-2": null,
@@ -11221,7 +11441,8 @@
           "title": "プラッチック_(お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:sma-m1-33289-2": null,
     "p:sma-m1-33905-1": null,
@@ -11252,15 +11473,18 @@
     "p:sma-m1-38664-2": null,
     "p:sma-m1-39442-1": {
       "title": "もじゃ (お笑い芸人)",
-      "birth_date": "1981-04-19"
+      "birth_date": "1981-04-19",
+      "birthplace": "岩手県"
     },
     "p:sma-m1-39442-2": {
       "title": "マツモトクラブ",
-      "birth_date": "1976-06-08"
+      "birth_date": "1976-06-08",
+      "birthplace": "東京都"
     },
     "p:sma-m1-39442-3": {
       "title": "しゃばぞう",
-      "birth_date": "1974-07-07"
+      "birth_date": "1974-07-07",
+      "birthplace": "埼玉県"
     },
     "p:sma-m1-39562-1": null,
     "p:sma-m1-39562-2": null,
@@ -11345,7 +11569,8 @@
     "p:sma-n012-2": null,
     "p:sma-n016": {
       "title": "桐野安生",
-      "birth_date": "1978-10-02"
+      "birth_date": "1978-10-02",
+      "birthplace": "東京都"
     },
     "p:sma-n017-1": null,
     "p:sma-n017-2": null,
@@ -11357,21 +11582,25 @@
         {
           "title": "ツインクル (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:sma-n022": null,
     "p:sma-n023": {
       "title": "コウメ太夫",
-      "birth_date": "1972-04-20"
+      "birth_date": "1972-04-20",
+      "birthplace": "東京都"
     },
     "p:sma-n029": {
       "title": "しゃばぞう",
-      "birth_date": "1974-07-07"
+      "birth_date": "1974-07-07",
+      "birthplace": "埼玉県"
     },
     "p:sma-n030": null,
     "p:sma-n031": {
       "title": "Jaaたけや",
-      "birth_date": "1981-04-22"
+      "birth_date": "1981-04-22",
+      "birthplace": "愛知県"
     },
     "p:sma-n032-1": null,
     "p:sma-n032-2": null,
@@ -11384,7 +11613,8 @@
     "p:sma-n036-2": null,
     "p:sma-n037": {
       "title": "ちぇく田",
-      "birth_date": "1985-12-22"
+      "birth_date": "1985-12-22",
+      "birthplace": "兵庫県"
     },
     "p:sma-n039-1": null,
     "p:sma-n039-2": {
@@ -11393,7 +11623,8 @@
         {
           "title": "ツインクル (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:sma-n042-1": null,
     "p:sma-n042-2": null,
@@ -11409,7 +11640,8 @@
         {
           "title": "バイきんぐ"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:sma-n049-2": {
       "title": "西村瑞樹",
@@ -11420,7 +11652,8 @@
         {
           "title": "バイきんぐ"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:sma-n054-1": null,
     "p:sma-n054-2": null,
@@ -11430,7 +11663,8 @@
     "p:sma-n058-2": null,
     "p:sma-n059": {
       "title": "もじゃ (お笑い芸人)",
-      "birth_date": "1981-04-19"
+      "birth_date": "1981-04-19",
+      "birthplace": "岩手県"
     },
     "p:sma-n062-1": null,
     "p:sma-n062-2": null,
@@ -11477,7 +11711,8 @@
         {
           "title": "メカドッグ"
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:sunmusic-Shibamoa_gen": null,
     "p:sunmusic-aishowaiiyone-1": null,
@@ -11491,7 +11726,8 @@
         {
           "title": "相性はいいよね"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:sunmusic-arakitomoe": null,
     "p:sunmusic-butcher_brothers-1": null,
@@ -11502,7 +11738,8 @@
         {
           "title": "ブッチャーブラザーズ"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:sunmusic-chanson_nesan": {
       "title": "シャンソン姉さん"
@@ -11517,14 +11754,16 @@
           "title": "カンニング (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:sunmusic-dandy_sakano": {
       "title": "ダンディ坂野",
       "birth_date": "1967-01-16",
       "masters": [
         "ブッチャーブラザーズ"
-      ]
+      ],
+      "birthplace": "石川県"
     },
     "p:sunmusic-elshalakarni-1": null,
     "p:sunmusic-elshalakarni-2": null,
@@ -11537,12 +11776,14 @@
           "title": "ガリベンズ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "香川県"
     },
     "p:sunmusic-genki_morita": null,
     "p:sunmusic-gorgeous": {
       "title": "ゴー☆ジャス",
-      "birth_date": "1978-11-10"
+      "birth_date": "1978-11-10",
+      "birthplace": "福島県"
     },
     "p:sunmusic-gout_temps_moriyama": null,
     "p:sunmusic-higedanshaku-1": null,
@@ -11557,7 +11798,8 @@
         {
           "title": "さくらんぼブービー"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:sunmusic-kamomental-1": {
       "title": "岩崎う大",
@@ -11568,7 +11810,8 @@
         {
           "title": "かもめんたる"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:sunmusic-kamomental-2": {
       "title": "槙尾ユウスケ",
@@ -11577,7 +11820,8 @@
         {
           "title": "かもめんたる"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:sunmusic-kaniswitch-1": null,
     "p:sunmusic-kaniswitch-2": null,
@@ -11590,7 +11834,8 @@
           "title": "どーよ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "静岡県"
     },
     "p:sunmusic-kittan": {
       "title": "きったん",
@@ -11602,11 +11847,13 @@
         {
           "title": "キャロパン"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:sunmusic-kobayashiana": {
       "title": "小林アナ",
-      "birth_date": "1981-12-18"
+      "birth_date": "1981-12-18",
+      "birthplace": "長野県"
     },
     "p:sunmusic-koide_akari": null,
     "p:sunmusic-koniwa": {
@@ -11616,17 +11863,20 @@
         {
           "title": "ぼれろ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:sunmusic-love_morinaga": {
       "title": "ラブ守永",
-      "birth_date": "1979-09-07"
+      "birth_date": "1979-09-07",
+      "birthplace": "山口県"
     },
     "p:sunmusic-m1-10137-1": null,
     "p:sunmusic-m1-10137-2": null,
     "p:sunmusic-m1-11221-1": {
       "title": "おいなり達也",
-      "birth_date": "1994-12-16"
+      "birth_date": "1994-12-16",
+      "birthplace": "北海道"
     },
     "p:sunmusic-m1-11221-2": null,
     "p:sunmusic-m1-11630-1": null,
@@ -11637,11 +11887,13 @@
       "title": "ヒガ2000",
       "birth_date": "1987-07-19",
       "school": "NSC東京",
-      "term": 13
+      "term": 13,
+      "birthplace": "東京都"
     },
     "p:sunmusic-m1-12158-2": {
       "title": "村民代表南川",
-      "birth_date": "1994-03-28"
+      "birth_date": "1994-03-28",
+      "birthplace": "岩手県"
     },
     "p:sunmusic-m1-12249-1": null,
     "p:sunmusic-m1-12249-2": null,
@@ -11653,7 +11905,8 @@
         {
           "title": "モラリスト (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:sunmusic-m1-13611-1": null,
     "p:sunmusic-m1-13611-2": null,
@@ -11728,7 +11981,8 @@
         {
           "title": "キャロパン"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:sunmusic-m1-33675-2": null,
     "p:sunmusic-m1-35630-1": null,
@@ -11738,7 +11992,8 @@
     "p:sunmusic-m1-36797-3": null,
     "p:sunmusic-m1-37081-1": {
       "title": "鳥谷尾だいき",
-      "birth_date": "1990-06-16"
+      "birth_date": "1990-06-16",
+      "birthplace": "島根県"
     },
     "p:sunmusic-m1-37081-2": null,
     "p:sunmusic-m1-38165-1": null,
@@ -11788,7 +12043,8 @@
         {
           "title": "サツキ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "三重県"
     },
     "p:sunmusic-m1-44128-1": null,
     "p:sunmusic-m1-44128-2": null,
@@ -11829,7 +12085,8 @@
         {
           "title": "メイプル超合金"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:sunmusic-maple_chogoukin-2": {
       "title": "カズレーザー",
@@ -11838,7 +12095,8 @@
         {
           "title": "メイプル超合金"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:sunmusic-maria-1": {
       "title": "イーちゃん",
@@ -11847,7 +12105,8 @@
         {
           "title": "マリア (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:sunmusic-maria-2": {
       "title": "サラマンダーゆみみ",
@@ -11856,7 +12115,8 @@
         {
           "title": "マリア (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:sunmusic-matsumotokick": {
       "title": "松本キック",
@@ -11865,20 +12125,24 @@
         {
           "title": "松本ハウス"
         }
-      ]
+      ],
+      "birthplace": "三重県"
     },
     "p:sunmusic-misakitemma_temma": null,
     "p:sunmusic-mitchy": {
       "title": "みっちー",
-      "birth_date": "1976-09-26"
+      "birth_date": "1976-09-26",
+      "birthplace": "福井県"
     },
     "p:sunmusic-mizuka_riho": null,
     "p:sunmusic-orie": {
       "title": "ORIE",
-      "birth_date": "1982-08-05"
+      "birth_date": "1982-08-05",
+      "birthplace": "佐賀県"
     },
     "p:sunmusic-osamurai_chan": {
-      "title": "お侍ちゃん"
+      "title": "お侍ちゃん",
+      "birthplace": "岩手県"
     },
     "p:sunmusic-pekopa-1": {
       "title": "シュウペイ",
@@ -11887,7 +12151,8 @@
         {
           "title": "ぺこぱ"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:sunmusic-pekopa-2": null,
     "p:sunmusic-penguins-1": null,
@@ -11896,7 +12161,8 @@
     "p:sunmusic-porkchop-2": null,
     "p:sunmusic-purima_rie": {
       "title": "プリマ・リエ",
-      "birth_date": "1980-09-21"
+      "birth_date": "1980-09-21",
+      "birthplace": "京都府"
     },
     "p:sunmusic-rocky_ishii": null,
     "p:sunmusic-sacchii": null,
@@ -11914,7 +12180,8 @@
       "title": "梅木一仁",
       "birth_date": "1983-08-24",
       "school": "NSC大阪",
-      "term": 25
+      "term": 25,
+      "birthplace": "大阪府"
     },
     "p:sunmusic-shinshishukujo_club-2": null,
     "p:sunmusic-simple-1": {
@@ -11924,12 +12191,14 @@
         {
           "title": "シンプル (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:sunmusic-simple-2": null,
     "p:sunmusic-sonmindaihyo_minamikawa": {
       "title": "村民代表南川",
-      "birth_date": "1994-03-28"
+      "birth_date": "1994-03-28",
+      "birthplace": "岩手県"
     },
     "p:sunmusic-taki_tatsuko": null,
     "p:sunmusic-teru": {
@@ -11940,7 +12209,8 @@
           "title": "どーよ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "愛媛県"
     },
     "p:sunmusic-the_perfect-1": null,
     "p:sunmusic-the_perfect-2": null,
@@ -11961,7 +12231,8 @@
       "birth_date": "1979-03-18",
       "masters": [
         "桂歌春"
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:susumu-m1-45659-1": null,
     "p:susumu-m1-45659-2": null,
@@ -11969,19 +12240,23 @@
     "p:t-rise-m1-1010-2": null,
     "p:tagamiyoshie": {
       "title": "田上よしえ",
-      "birth_date": "1972-12-24"
+      "birth_date": "1972-12-24",
+      "birthplace": "東京都"
     },
     "p:taiga": {
       "title": "TAIGA",
-      "birth_date": "1975-11-20"
+      "birth_date": "1975-11-20",
+      "birthplace": "神奈川県"
     },
     "p:takadaporuko": {
       "title": "高田ぽる子",
-      "birth_date": "1999-01-26"
+      "birth_date": "1999-01-26",
+      "birthplace": "北海道"
     },
     "p:takamatsunana": {
       "title": "たかまつなな",
-      "birth_date": "1993-07-05"
+      "birth_date": "1993-07-05",
+      "birthplace": "神奈川県"
     },
     "p:takeshi": {
       "title": "ビートたけし",
@@ -11994,7 +12269,8 @@
         {
           "title": "ツービート"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:tamabukuro": {
       "title": "玉袋筋太郎",
@@ -12006,7 +12282,8 @@
         {
           "title": "浅草キッド (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:tanaka": {
       "title": "田中裕二 (お笑い芸人)",
@@ -12015,7 +12292,8 @@
         {
           "title": "爆笑問題"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:tap-m1-20027-1": null,
     "p:tap-m1-20027-2": null,
@@ -12046,7 +12324,8 @@
     "p:tenjin-makugeki-m1-41424-2": null,
     "p:teradahiroaki": {
       "title": "寺田寛明",
-      "birth_date": "1990-10-06"
+      "birth_date": "1990-10-06",
+      "birthplace": "埼玉県"
     },
     "p:thinkbank-m1-39581-1": null,
     "p:thinkbank-m1-39581-2": null,
@@ -12164,7 +12443,8 @@
     "p:titan-manjudaiteikoku-2": null,
     "p:titan-matsuoatom": {
       "title": "松尾アトム前派出所",
-      "birth_date": "1978-05-01"
+      "birth_date": "1978-05-01",
+      "birthplace": "長野県"
     },
     "p:titan-miyachi-daisuke": {
       "title": "宮地大介"
@@ -12173,7 +12453,8 @@
     "p:titan-nekonisuzu-2": null,
     "p:titan-noumisoo": {
       "title": "脳みそ夫",
-      "birth_date": "1980-01-22"
+      "birth_date": "1980-01-22",
+      "birthplace": "千葉県"
     },
     "p:titan-raisindynamite-2": null,
     "p:titan-shunkanmetal-1": null,
@@ -12186,7 +12467,8 @@
         {
           "title": "ウエストランド"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:titan-westland-2": {
       "title": "河本太",
@@ -12195,7 +12477,8 @@
         {
           "title": "ウエストランド"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:titan-xxclub-1": null,
     "p:titan-yuria-riku": null,
@@ -12203,7 +12486,8 @@
     "p:tnx-m1-45918-2": null,
     "p:tokuhararyoko": {
       "title": "徳原旅行",
-      "birth_date": "1995-12-25"
+      "birth_date": "1995-12-25",
+      "birthplace": "大阪府"
     },
     "p:tomizawa": {
       "title": "富澤たけし",
@@ -12212,7 +12496,8 @@
         {
           "title": "サンドウィッチマン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:tomizu-ken": null,
     "p:tomizu-masa": {
@@ -12224,11 +12509,13 @@
         {
           "title": "トミーズ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:tomodaore": {
       "title": "友田オレ",
-      "birth_date": "2001-07-20"
+      "birth_date": "2001-07-20",
+      "birthplace": "福岡県"
     },
     "p:tonitetsu-m1-25399-1": null,
     "p:tonitetsu-m1-25399-2": null,
@@ -12237,7 +12524,8 @@
       "birth_date": "1981-03-18",
       "masters": [
         "松竹梅 (お笑い)"
-      ]
+      ],
+      "birthplace": "秋田県"
     },
     "p:totonou-m1-12260-1": null,
     "p:totonou-m1-12260-2": null,
@@ -12251,7 +12539,8 @@
           "title": "アルファルファ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:tsuchiya": {
       "title": "土屋伸之",
@@ -12260,11 +12549,13 @@
         {
           "title": "ナイツ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:tsuchiya2": {
       "title": "土屋 (お笑い芸人)",
-      "birth_date": "1992-12-10"
+      "birth_date": "1992-12-10",
+      "birthplace": "山形県"
     },
     "p:tsurutakuya": {
       "title": "都留拓也",
@@ -12273,7 +12564,8 @@
         {
           "title": "ラパルフェ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:tsuyoshi": {
       "title": "剛 (お笑い芸人)",
@@ -12284,7 +12576,8 @@
         {
           "title": "中川家"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:twinkle-m1-12552-1": null,
     "p:twinkle-m1-12552-2": null,
@@ -12376,13 +12669,15 @@
         {
           "title": "くりぃむしちゅー"
         }
-      ]
+      ],
+      "birthplace": "熊本県"
     },
     "p:umatosakana": {
       "title": "トニーフランク",
       "birth_date": "1990-03-20",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "兵庫県"
     },
     "p:ume": {
       "title": "ウメ"
@@ -12464,12 +12759,14 @@
         {
           "title": "オードリー (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:warai-genshogaku-m1-3139-1": null,
     "p:warai-genshogaku-m1-3139-2": {
       "title": "マザー・テラサワ",
-      "birth_date": "1982-06-23"
+      "birth_date": "1982-06-23",
+      "birthplace": "北海道"
     },
     "p:watanabe-30000007": {
       "title": "ビビる大木",
@@ -12487,7 +12784,8 @@
         {
           "title": "ホンジャマカ"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:watanabe-3000001-2": {
       "title": "恵俊彰",
@@ -12496,7 +12794,8 @@
         {
           "title": "ホンジャマカ"
         }
-      ]
+      ],
+      "birthplace": "鹿児島県"
     },
     "p:watanabe-30000016": {
       "title": "イモトアヤコ",
@@ -12505,23 +12804,28 @@
         {
           "title": "東京ホルモン娘"
         }
-      ]
+      ],
+      "birthplace": "鳥取県"
     },
     "p:watanabe-30000019": {
       "title": "やしろ優",
-      "birth_date": "1987-07-09"
+      "birth_date": "1987-07-09",
+      "birthplace": "神奈川県"
     },
     "p:watanabe-3000002-1": {
       "title": "原田泰造",
-      "birth_date": "1970-03-24"
+      "birth_date": "1970-03-24",
+      "birthplace": "東京都"
     },
     "p:watanabe-3000002-2": {
       "title": "名倉潤",
-      "birth_date": "1968-11-04"
+      "birth_date": "1968-11-04",
+      "birthplace": "兵庫県"
     },
     "p:watanabe-3000002-3": {
       "title": "堀内健",
-      "birth_date": "1969-11-28"
+      "birth_date": "1969-11-28",
+      "birthplace": "神奈川県"
     },
     "p:watanabe-3000003-1": {
       "title": "レッド吉田",
@@ -12530,7 +12834,8 @@
         {
           "title": "TIM (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:watanabe-3000003-2": {
       "title": "ゴルゴ松本",
@@ -12539,7 +12844,8 @@
         {
           "title": "TIM (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:watanabe-3000004-1": {
       "title": "山根良顕",
@@ -12548,7 +12854,8 @@
         {
           "title": "アンガールズ"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:watanabe-3000004-2": {
       "title": "田中卓志",
@@ -12557,19 +12864,23 @@
         {
           "title": "アンガールズ"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:watanabe-3000005-1": {
       "title": "坪倉由幸",
-      "birth_date": "1977-09-09"
+      "birth_date": "1977-09-09",
+      "birthplace": "神奈川県"
     },
     "p:watanabe-3000005-2": {
       "title": "杉山裕之",
-      "birth_date": "1977-04-23"
+      "birth_date": "1977-04-23",
+      "birthplace": "埼玉県"
     },
     "p:watanabe-3000005-3": {
       "title": "谷田部俊",
-      "birth_date": "1977-12-14"
+      "birth_date": "1977-12-14",
+      "birthplace": "埼玉県"
     },
     "p:watanabe-3000006-1": {
       "title": "コカドケンタロウ",
@@ -12580,7 +12891,8 @@
         {
           "title": "ロッチ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:watanabe-3000006-2": {
       "title": "中岡創一",
@@ -12591,7 +12903,8 @@
         {
           "title": "ロッチ"
         }
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:watanabe-3000007-1": {
       "title": "岩井勇気",
@@ -12600,7 +12913,8 @@
         {
           "title": "ハライチ"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:watanabe-3000007-2": {
       "title": "澤部佑",
@@ -12609,14 +12923,16 @@
         {
           "title": "ハライチ"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:watanabe-40000008": null,
     "p:watanabe-4000001-1": null,
     "p:watanabe-4000001-2": null,
     "p:watanabe-40000010": {
       "title": "波田陽区",
-      "birth_date": "1975-06-05"
+      "birth_date": "1975-06-05",
+      "birthplace": "山口県"
     },
     "p:watanabe-40000018": {
       "title": "アイクぬわら",
@@ -12634,7 +12950,8 @@
       "birth_date": "1974-11-18",
       "masters": [
         "春風亭小朝"
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:watanabe-40000029": {
       "title": "THE石原",
@@ -12643,7 +12960,8 @@
         "ネプチューン (お笑いトリオ)",
         "堀内健",
         "原田泰造"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:watanabe-4000003": {
       "title": "シャカ大熊",
@@ -12652,7 +12970,8 @@
         {
           "title": "シャカ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "香川県"
     },
     "p:watanabe-40000030": null,
     "p:watanabe-40000047": {
@@ -12679,7 +12998,8 @@
     },
     "p:watanabe-40000073": {
       "title": "石井てる美",
-      "birth_date": "1983-07-04"
+      "birth_date": "1983-07-04",
+      "birthplace": "東京都"
     },
     "p:watanabe-4000008-1": null,
     "p:watanabe-4000008-2": null,
@@ -12687,32 +13007,38 @@
       "title": "加藤誉子",
       "birth_date": "1977-08-07",
       "school": "NSC大阪",
-      "term": 26
+      "term": 26,
+      "birthplace": "大阪府"
     },
     "p:watanabe-4000009-1": null,
     "p:watanabe-4000009-2": null,
     "p:watanabe-40000090": {
       "title": "あしべ",
-      "birth_date": "1989-01-28"
+      "birth_date": "1989-01-28",
+      "birthplace": "神奈川県"
     },
     "p:watanabe-40000136": {
       "title": "平野ノラ",
-      "birth_date": "1978-10-20"
+      "birth_date": "1978-10-20",
+      "birthplace": "東京都"
     },
     "p:watanabe-4000014-1": null,
     "p:watanabe-4000014-2": null,
     "p:watanabe-40000190": {
       "title": "丸山礼",
-      "birth_date": "1997-04-01"
+      "birth_date": "1997-04-01",
+      "birthplace": "北海道"
     },
     "p:watanabe-40000204": null,
     "p:watanabe-40000209": {
       "title": "谷+1。",
-      "birth_date": "1981-04-02"
+      "birth_date": "1981-04-02",
+      "birthplace": "東京都"
     },
     "p:watanabe-40000217": {
       "title": "アユチャンネル",
-      "birth_date": "1996-04-02"
+      "birth_date": "1996-04-02",
+      "birthplace": "愛知県"
     },
     "p:watanabe-40000222": {
       "title": "プチ鹿島",
@@ -12725,12 +13051,14 @@
     },
     "p:watanabe-40000249": {
       "title": "D兄さん",
-      "birth_date": "1994-04-20"
+      "birth_date": "1994-04-20",
+      "birthplace": "福岡県"
     },
     "p:watanabe-40000259": null,
     "p:watanabe-40000270": {
       "title": "まいあんつ",
-      "birth_date": "1989-04-03"
+      "birth_date": "1989-04-03",
+      "birthplace": "東京都"
     },
     "p:watanabe-40000286": null,
     "p:watanabe-4000030-1": null,
@@ -12753,19 +13081,23 @@
         {
           "title": "Aマッソ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:watanabe-4000074-1": {
       "title": "菊田竜大",
-      "birth_date": "1987-06-12"
+      "birth_date": "1987-06-12",
+      "birthplace": "千葉県"
     },
     "p:watanabe-4000074-2": {
       "title": "秋山寛貴",
-      "birth_date": "1991-09-20"
+      "birth_date": "1991-09-20",
+      "birthplace": "岡山県"
     },
     "p:watanabe-4000074-3": {
       "title": "岡部大",
-      "birth_date": "1989-05-30"
+      "birth_date": "1989-05-30",
+      "birthplace": "秋田県"
     },
     "p:watanabe-4000081-1": null,
     "p:watanabe-4000081-2": null,
@@ -12785,7 +13117,8 @@
         {
           "title": "米粒写経"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:watanabe-4000093-2": {
       "title": "居島一平",
@@ -12794,7 +13127,8 @@
         {
           "title": "米粒写経"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:watanabe-4000094-1": null,
     "p:watanabe-4000094-2": null,
@@ -12816,7 +13150,8 @@
         {
           "title": "ラパルフェ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:watanabe-4000101-2": {
       "title": "尾身智志",
@@ -12825,7 +13160,8 @@
         {
           "title": "ラパルフェ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:watanabe-4000104-1": null,
     "p:watanabe-4000104-2": null,
@@ -12850,7 +13186,8 @@
     "p:watanabe-4000117-3": null,
     "p:watanabe-4000118-1": {
       "title": "サブロー",
-      "birth_date": "1976-06-01"
+      "birth_date": "1976-06-01",
+      "birthplace": "岡山県"
     },
     "p:watanabe-4000118-2": {
       "title": "にしむら"
@@ -12880,18 +13217,21 @@
       "title": "ゴリけん",
       "birth_date": "1973-10-24",
       "school": "NSC大阪",
-      "term": 17
+      "term": 17,
+      "birthplace": "熊本県"
     },
     "p:watanabe-80000008": null,
     "p:watanabe-8000001-1": null,
     "p:watanabe-8000001-2": null,
     "p:watanabe-80000010": {
       "title": "おほしんたろう",
-      "birth_date": "1985-06-16"
+      "birth_date": "1985-06-16",
+      "birthplace": "佐賀県"
     },
     "p:watanabe-80000011": {
       "title": "ノボせもんなべ",
-      "birth_date": "1985-08-14"
+      "birth_date": "1985-08-14",
+      "birthplace": "福岡県"
     },
     "p:watanabe-80000014": null,
     "p:watanabe-8000002-1": null,
@@ -13096,7 +13436,8 @@
         {
           "title": "キラキラ関係"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y10001": null,
     "p:y10004": {
@@ -13108,7 +13449,8 @@
         {
           "title": "てのりタイガー"
         }
-      ]
+      ],
+      "birthplace": "長野県"
     },
     "p:y10014": null,
     "p:y10015": null,
@@ -13128,7 +13470,8 @@
         {
           "title": "シモリュウ"
         }
-      ]
+      ],
+      "birthplace": "鹿児島県"
     },
     "p:y10063": {
       "title": "九条ジョー",
@@ -13140,14 +13483,16 @@
           "title": "コウテイ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y10065": null,
     "p:y10131": {
       "title": "エアコンぶんぶんお姉さん",
       "birth_date": "2000-03-13",
       "school": "NSC東京",
-      "term": 26
+      "term": 26,
+      "birthplace": "山梨県"
     },
     "p:y10171": null,
     "p:y10173": null,
@@ -13443,7 +13788,8 @@
       "title": "ポニー福元",
       "birth_date": "1989-08-26",
       "school": "NSC東京",
-      "term": 17
+      "term": 17,
+      "birthplace": "愛知県"
     },
     "p:y10738": null,
     "p:y10744": null,
@@ -13484,7 +13830,8 @@
       "title": "あとむ (お笑い芸人)",
       "birth_date": "1993-02-10",
       "school": "NSC東京",
-      "term": 20
+      "term": 20,
+      "birthplace": "北海道"
     },
     "p:y10847": null,
     "p:y10850": null,
@@ -13517,7 +13864,8 @@
         {
           "title": "バッファロー吾郎"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y10903": null,
     "p:y10904": null,
@@ -13557,7 +13905,8 @@
           "title": "ゲオルギー (お笑い芸人)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y11035": null,
     "p:y11036": null,
@@ -13573,7 +13922,8 @@
       "title": "ゆずさん",
       "birth_date": "1998-09-14",
       "school": "NSC東京",
-      "term": 26
+      "term": 26,
+      "birthplace": "宮城県"
     },
     "p:y11074": null,
     "p:y11076": null,
@@ -13593,7 +13943,8 @@
         {
           "title": "シャンプーハット (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y11100": null,
     "p:y11103": null,
@@ -13662,7 +14013,8 @@
         {
           "title": "シャンプーハット (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y11200": null,
     "p:y11203": null,
@@ -13793,7 +14145,8 @@
           "title": "ランディーズ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y11402": null,
     "p:y11403": null,
@@ -13862,7 +14215,8 @@
           "title": "ランディーズ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:y11500": null,
     "p:y11501": null,
@@ -13907,7 +14261,8 @@
     "p:y11581": null,
     "p:y11582": {
       "title": "アイリスガワ",
-      "birth_date": "2004-09-06"
+      "birth_date": "2004-09-06",
+      "birthplace": "神奈川県"
     },
     "p:y11589": null,
     "p:y11591": null,
@@ -13945,7 +14300,8 @@
         {
           "title": "ロザン"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y11720": null,
     "p:y11722": null,
@@ -13985,7 +14341,8 @@
         {
           "title": "ロザン"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y11800": null,
     "p:y11801": null,
@@ -14003,7 +14360,8 @@
     "p:y11834": null,
     "p:y11835": {
       "title": "立花えこ",
-      "birth_date": "2006-06-09"
+      "birth_date": "2006-06-09",
+      "birthplace": "大阪府"
     },
     "p:y11841": null,
     "p:y11842": {
@@ -14025,7 +14383,8 @@
     "p:y11870": null,
     "p:y11872": {
       "title": "沖ひなた",
-      "birth_date": "2005-05-27"
+      "birth_date": "2005-05-27",
+      "birthplace": "大阪府"
     },
     "p:y11873": null,
     "p:y11874": null,
@@ -14111,7 +14470,8 @@
         {
           "title": "チュートリアル (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y12306": null,
     "p:y12307": null,
@@ -14138,7 +14498,8 @@
         {
           "title": "チュートリアル (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y12403": null,
     "p:y12404": null,
@@ -14260,7 +14621,8 @@
         {
           "title": "ブラックマヨネーズ"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y12600": null,
     "p:y12601": null,
@@ -14327,7 +14689,8 @@
         {
           "title": "ブラックマヨネーズ"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y12702": null,
     "p:y12706": null,
@@ -14366,7 +14729,8 @@
       "title": "わたるれぼりゅーしょん",
       "birth_date": "1995-11-28",
       "school": "NSC東京",
-      "term": 25
+      "term": 25,
+      "birthplace": "東京都"
     },
     "p:y12770": null,
     "p:y12772": null,
@@ -14694,7 +15058,8 @@
         {
           "title": "ぴっかり高木といしいそうたろう"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y13348": {
       "title": "かずみん",
@@ -14707,13 +15072,15 @@
           "title": "スウィング (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y13350": {
       "title": "ランス39号",
       "birth_date": "1979-11-08",
       "school": "NSC広島",
-      "term": 1
+      "term": 1,
+      "birthplace": "広島県"
     },
     "p:y13352": null,
     "p:y13353": null,
@@ -14734,7 +15101,8 @@
       "title": "昼メシくん",
       "birth_date": "1973-06-04",
       "school": "NSC東京",
-      "term": 9
+      "term": 9,
+      "birthplace": "岐阜県"
     },
     "p:y13371": null,
     "p:y13374": null,
@@ -14770,7 +15138,8 @@
         {
           "title": "オドるキネマ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y13470": null,
     "p:y13473": null,
@@ -14795,7 +15164,8 @@
         {
           "title": "南海キャンディーズ"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y13500": null,
     "p:y13501": null,
@@ -15104,7 +15474,8 @@
         {
           "title": "次長課長"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:y14101": null,
     "p:y14107": null,
@@ -15145,7 +15516,8 @@
         {
           "title": "次長課長"
         }
-      ]
+      ],
+      "birthplace": "熊本県"
     },
     "p:y14200": null,
     "p:y14202": null,
@@ -15186,7 +15558,8 @@
           "title": "すごい論",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:y14268": null,
     "p:y14270": null,
@@ -15692,7 +16065,8 @@
         {
           "title": "サバンナ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y154": {
       "title": "高橋茂雄",
@@ -15701,7 +16075,8 @@
         {
           "title": "サバンナ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y156": null,
     "p:y157": {
@@ -15713,7 +16088,8 @@
         {
           "title": "野性爆弾"
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y159": null,
     "p:y1608": null,
@@ -15730,7 +16106,8 @@
           "title": "ベイブルース",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y168": {
       "title": "木村卓寛",
@@ -15741,7 +16118,8 @@
         {
           "title": "天津 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y169": {
       "title": "天津飯大郎",
@@ -15752,7 +16130,8 @@
         {
           "title": "天津 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:y17": null,
     "p:y174": {
@@ -15764,7 +16143,8 @@
         {
           "title": "ダイアン"
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y175": {
       "title": "津田篤宏",
@@ -15775,7 +16155,8 @@
         {
           "title": "ダイアン"
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y178": null,
     "p:y18": null,
@@ -15788,7 +16169,8 @@
         {
           "title": "ジャルジャル"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y181": {
       "title": "福徳秀介",
@@ -15799,7 +16181,8 @@
         {
           "title": "ジャルジャル"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y183": {
       "title": "ハラダ",
@@ -15810,7 +16193,8 @@
         {
           "title": "ファミリーレストラン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y184": {
       "title": "しもばやし",
@@ -15821,7 +16205,8 @@
         {
           "title": "ファミリーレストラン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y186": {
       "title": "岩部彰",
@@ -15832,7 +16217,8 @@
         {
           "title": "ミサイルマン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "佐賀県"
     },
     "p:y187": {
       "title": "西代洋",
@@ -15843,7 +16229,8 @@
         {
           "title": "ミサイルマン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y192": null,
     "p:y193": {
@@ -15855,7 +16242,8 @@
         {
           "title": "COWCOW"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y195": null,
     "p:y198": null,
@@ -15869,7 +16257,8 @@
         {
           "title": "千原兄弟"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y201": {
       "title": "タカ (お笑い芸人)",
@@ -15878,7 +16267,8 @@
         {
           "title": "タカアンドトシ"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y202": {
       "title": "トシ",
@@ -15887,7 +16277,8 @@
         {
           "title": "タカアンドトシ"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y204": {
       "title": "藤田憲右",
@@ -15898,7 +16289,8 @@
         {
           "title": "トータルテンボス"
         }
-      ]
+      ],
+      "birthplace": "静岡県"
     },
     "p:y205": {
       "title": "大村朋宏",
@@ -15909,7 +16301,8 @@
         {
           "title": "トータルテンボス"
         }
-      ]
+      ],
+      "birthplace": "静岡県"
     },
     "p:y208": null,
     "p:y209": null,
@@ -15922,7 +16315,8 @@
         {
           "title": "千原兄弟"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y211": null,
     "p:y212": null,
@@ -15933,7 +16327,8 @@
         {
           "title": "博多華丸・大吉"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y215": {
       "title": "博多大吉",
@@ -15942,7 +16337,8 @@
         {
           "title": "博多華丸・大吉"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y217": null,
     "p:y218": {
@@ -15952,7 +16348,8 @@
         {
           "title": "バッドボーイズ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y220": {
       "title": "前田登",
@@ -15961,7 +16358,8 @@
         {
           "title": "はりけ〜んず"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y221": null,
     "p:y227": {
@@ -15972,11 +16370,13 @@
           "title": "Bコース",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y228": {
       "title": "歩子",
-      "birth_date": "1976-08-19"
+      "birth_date": "1976-08-19",
+      "birthplace": "東京都"
     },
     "p:y233": {
       "title": "阿部智則",
@@ -15988,7 +16388,8 @@
           "title": "POISON GIRL BAND",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "宮城県"
     },
     "p:y234": {
       "title": "吉田大吾",
@@ -16000,7 +16401,8 @@
           "title": "POISON GIRL BAND",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y236": {
       "title": "アキ (お笑い芸人)",
@@ -16009,7 +16411,8 @@
         {
           "title": "水玉れっぷう隊"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y237": null,
     "p:y239": null,
@@ -16029,7 +16432,8 @@
         {
           "title": "西川のりお・上方よしお"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y263": {
       "title": "西川のりお",
@@ -16041,7 +16445,8 @@
         {
           "title": "西川のりお・上方よしお"
         }
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:y2638": null,
     "p:y2640": null,
@@ -16054,7 +16459,8 @@
         {
           "title": "サルゴリラ"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y2642": null,
     "p:y2648": {
@@ -16071,7 +16477,8 @@
           "title": "ギンナナ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y265": null,
     "p:y2655": null,
@@ -16079,7 +16486,8 @@
       "title": "しんじ",
       "birth_date": "1974-09-08",
       "school": "NSC東京",
-      "term": 2
+      "term": 2,
+      "birthplace": "熊本県"
     },
     "p:y2659": null,
     "p:y266": null,
@@ -16094,7 +16502,8 @@
         {
           "title": "チョコレートプラネット"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y2669": {
       "title": "松尾駿",
@@ -16105,7 +16514,8 @@
         {
           "title": "チョコレートプラネット"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:y268": {
       "title": "矢部浩之",
@@ -16116,7 +16526,8 @@
         {
           "title": "ナインティナイン"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y269": {
       "title": "岡村隆史",
@@ -16127,14 +16538,16 @@
         {
           "title": "ナインティナイン"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y27": null,
     "p:y2710": {
       "title": "渡辺直美",
       "birth_date": "1987-10-23",
       "school": "NSC東京",
-      "term": 12
+      "term": 12,
+      "birthplace": "茨城県"
     },
     "p:y272": null,
     "p:y2722": null,
@@ -16156,7 +16569,8 @@
         {
           "title": "シソンヌ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "青森県"
     },
     "p:y2737": {
       "title": "長谷川忍",
@@ -16167,7 +16581,8 @@
         {
           "title": "シソンヌ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "静岡県"
     },
     "p:y274": null,
     "p:y2742": null,
@@ -16182,26 +16597,30 @@
         {
           "title": "トレンディエンジェル"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:y275": null,
     "p:y2756": {
       "title": "菅良太郎",
       "birth_date": "1982-04-07",
       "school": "NSC東京",
-      "term": 9
+      "term": 9,
+      "birthplace": "東京都"
     },
     "p:y2757": {
       "title": "向井慧",
       "birth_date": "1985-12-16",
       "school": "NSC東京",
-      "term": 11
+      "term": 11,
+      "birthplace": "愛知県"
     },
     "p:y2758": {
       "title": "尾形貴弘",
       "birth_date": "1977-04-27",
       "school": "NSC東京",
-      "term": 8
+      "term": 8,
+      "birthplace": "宮城県"
     },
     "p:y2762": null,
     "p:y2773": {
@@ -16214,7 +16633,8 @@
         {
           "title": "マヂカルラブリー"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:y2774": null,
     "p:y2779": null,
@@ -16236,7 +16656,8 @@
           "title": "東京ダイナマイト",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "岐阜県"
     },
     "p:y2805": {
       "title": "ハチミツ二郎",
@@ -16247,7 +16668,8 @@
         {
           "title": "東京ダイナマイト"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:y283": null,
     "p:y2832": null,
@@ -16261,7 +16683,8 @@
         {
           "title": "コマンダンテ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y2836": {
       "title": "石井輝明",
@@ -16275,7 +16698,8 @@
         {
           "title": "CITY (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y284": null,
     "p:y2841": null,
@@ -16287,7 +16711,8 @@
         {
           "title": "ミルクボーイ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y2847": null,
     "p:y2848": null,
@@ -16298,7 +16723,8 @@
         {
           "title": "ウーマンラッシュアワー"
         }
-      ]
+      ],
+      "birthplace": "福井県"
     },
     "p:y2852": {
       "title": "中川パラダイス",
@@ -16323,7 +16749,8 @@
         {
           "title": "ガクテンソク"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y2874": null,
     "p:y2875": null,
@@ -16336,7 +16763,8 @@
         {
           "title": "見取り図 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y2878": {
       "title": "リリー (お笑い芸人)",
@@ -16347,7 +16775,8 @@
         {
           "title": "見取り図 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:y2883": {
       "title": "水田信二",
@@ -16357,7 +16786,8 @@
           "title": "和牛 (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "愛媛県"
     },
     "p:y2884": {
       "title": "川西賢志郎",
@@ -16367,7 +16797,8 @@
           "title": "和牛 (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y2885": null,
     "p:y2886": {
@@ -16379,13 +16810,15 @@
         {
           "title": "アインシュタイン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y2887": {
       "title": "ガリガリガリクソン",
       "birth_date": "1986-02-19",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "兵庫県"
     },
     "p:y2894": null,
     "p:y29": null,
@@ -16410,7 +16843,8 @@
           "title": "アイスクリーム (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y2983": null,
     "p:y2984": null,
@@ -16433,7 +16867,8 @@
           "title": "カナリア (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y3071": {
       "title": "笑福亭笑助"
@@ -16451,7 +16886,8 @@
         {
           "title": "ニューヨーク (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "山梨県"
     },
     "p:y3155": {
       "title": "屋敷裕政",
@@ -16462,7 +16898,8 @@
         {
           "title": "ニューヨーク (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "三重県"
     },
     "p:y3158": {
       "title": "桂まめだ"
@@ -16492,7 +16929,8 @@
         {
           "title": "ザ・ぼんち"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y3203": null,
     "p:y3204": null,
@@ -16514,7 +16952,8 @@
           "title": "ドラゴゲリオンZ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y3245": {
       "title": "清水けんじ",
@@ -16525,13 +16964,15 @@
         {
           "title": "フロントストーリー"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y3247": {
       "title": "もりやすバンバンビガロ",
       "birth_date": "1984-03-16",
       "school": "NSC大阪",
-      "term": 25
+      "term": 25,
+      "birthplace": "京都府"
     },
     "p:y3255": {
       "title": "植野行雄",
@@ -16540,7 +16981,8 @@
         {
           "title": "デニス (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y3256": {
       "title": "松下宣夫",
@@ -16549,7 +16991,8 @@
         {
           "title": "デニス (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "徳島県"
     },
     "p:y3257": {
       "title": "西川かの子"
@@ -16566,7 +17009,8 @@
         {
           "title": "アインシュタイン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y3269": null,
     "p:y327": null,
@@ -16584,7 +17028,8 @@
       "title": "上原チョー",
       "birth_date": "1981-10-10",
       "school": "NSC東京",
-      "term": 11
+      "term": 11,
+      "birthplace": "栃木県"
     },
     "p:y3289": null,
     "p:y3290": null,
@@ -16606,7 +17051,8 @@
         {
           "title": "ぴっかり高木といしいそうたろう"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y3304": null,
     "p:y3305": null,
@@ -16625,7 +17071,8 @@
         {
           "title": "CITY (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "山口県"
     },
     "p:y3310": null,
     "p:y3311": null,
@@ -16637,7 +17084,8 @@
       "title": "長崎亭キヨちゃんぽん",
       "birth_date": "1980-01-15",
       "school": "NSC東京",
-      "term": 8
+      "term": 8,
+      "birthplace": "長崎県"
     },
     "p:y3343": null,
     "p:y3345": null,
@@ -16648,18 +17096,21 @@
       "title": "岡田直子",
       "birth_date": "1984-04-30",
       "school": "NSC大阪",
-      "term": 28
+      "term": 28,
+      "birthplace": "岡山県"
     },
     "p:y3353": {
       "title": "奥重敦史"
     },
     "p:y3355": {
       "title": "金原早苗",
-      "birth_date": "1987-03-19"
+      "birth_date": "1987-03-19",
+      "birthplace": "大阪府"
     },
     "p:y3356": {
       "title": "酒井藍",
-      "birth_date": "1986-09-10"
+      "birth_date": "1986-09-10",
+      "birthplace": "奈良県"
     },
     "p:y3357": {
       "title": "桜井雅斗"
@@ -16668,11 +17119,13 @@
       "title": "信濃岳夫",
       "birth_date": "1981-06-21",
       "school": "NSC大阪",
-      "term": 25
+      "term": 25,
+      "birthplace": "兵庫県"
     },
     "p:y3359": {
       "title": "清水啓之",
-      "birth_date": "1983-12-26"
+      "birth_date": "1983-12-26",
+      "birthplace": "兵庫県"
     },
     "p:y336": null,
     "p:y3361": {
@@ -16685,14 +17138,16 @@
           "title": "ダ・ヴィンチ (お笑い)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y3362": {
       "title": "服部ひで子"
     },
     "p:y3363": {
       "title": "前田まみ",
-      "birth_date": "1982-02-04"
+      "birth_date": "1982-02-04",
+      "birthplace": "大阪府"
     },
     "p:y3364": {
       "title": "森田まりこ"
@@ -16701,14 +17156,16 @@
       "title": "安井政史",
       "birth_date": "1982-01-28",
       "school": "NSC大阪",
-      "term": 25
+      "term": 25,
+      "birthplace": "熊本県"
     },
     "p:y3367": {
       "title": "レイチェル (お笑い芸人)"
     },
     "p:y3368": {
       "title": "帯谷孝史",
-      "birth_date": "1950-03-16"
+      "birth_date": "1950-03-16",
+      "birthplace": "大阪府"
     },
     "p:y3369": {
       "title": "音羽一憲"
@@ -16723,13 +17180,15 @@
       "title": "おいでやす小田",
       "birth_date": "1978-07-25",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "京都府"
     },
     "p:y3374": {
       "title": "ヒューマン中村",
       "birth_date": "1983-09-08",
       "school": "NSC大阪",
-      "term": 25
+      "term": 25,
+      "birthplace": "石川県"
     },
     "p:y339": null,
     "p:y3390": {
@@ -16750,7 +17209,8 @@
       "title": "横澤夏子",
       "birth_date": "1990-07-20",
       "school": "NSC東京",
-      "term": 15
+      "term": 15,
+      "birthplace": "新潟県"
     },
     "p:y3402": null,
     "p:y3409": null,
@@ -16767,7 +17227,8 @@
       "title": "光永",
       "birth_date": "1991-10-06",
       "school": "NSC大阪",
-      "term": 30
+      "term": 30,
+      "birthplace": "大阪府"
     },
     "p:y3434": null,
     "p:y3472": null,
@@ -16777,7 +17238,8 @@
       "title": "中澤本鮪",
       "birth_date": "1984-01-06",
       "school": "NSC東京",
-      "term": 10
+      "term": 10,
+      "birthplace": "東京都"
     },
     "p:y3483": null,
     "p:y3484": null,
@@ -16791,13 +17253,15 @@
       "title": "西村ヒロチョ",
       "birth_date": "1987-02-09",
       "school": "NSC東京",
-      "term": 15
+      "term": 15,
+      "birthplace": "東京都"
     },
     "p:y3494": {
       "title": "三浦マイルド",
       "birth_date": "1977-10-18",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "広島県"
     },
     "p:y35": {
       "title": "前田勝",
@@ -16826,7 +17290,8 @@
       "title": "とくこ",
       "birth_date": "1979-04-01",
       "school": "NSC東京",
-      "term": 5
+      "term": 5,
+      "birthplace": "東京都"
     },
     "p:y3587": {
       "title": "リロイ太郎",
@@ -16847,13 +17312,15 @@
     },
     "p:y3623": {
       "title": "鮫島幸恵",
-      "birth_date": "1989-12-02"
+      "birth_date": "1989-12-02",
+      "birthplace": "大阪府"
     },
     "p:y3625": {
       "title": "バイク川崎バイク",
       "birth_date": "1979-12-17",
       "school": "NSC大阪",
-      "term": 26
+      "term": 26,
+      "birthplace": "兵庫県"
     },
     "p:y3633": null,
     "p:y364": null,
@@ -16867,7 +17334,8 @@
         {
           "title": "からくりタンバリン"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:y3654": null,
     "p:y3657": {
@@ -16900,7 +17368,8 @@
           "title": "ハム (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "沖縄県"
     },
     "p:y3739": null,
     "p:y3740": null,
@@ -16921,7 +17390,8 @@
         {
           "title": "フットボールアワー"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y380": null,
     "p:y3813": null,
@@ -16938,7 +17408,8 @@
     },
     "p:y3843": {
       "title": "小寺真理",
-      "birth_date": "1991-08-31"
+      "birth_date": "1991-08-31",
+      "birthplace": "大阪府"
     },
     "p:y385": null,
     "p:y3856": null,
@@ -16963,12 +17434,14 @@
         {
           "title": "フットボールアワー"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y3900": {
       "title": "暗黒天使",
       "school": "NSC東京",
-      "term": 10
+      "term": 10,
+      "birthplace": "愛知県"
     },
     "p:y391": {
       "title": "本坊元児",
@@ -16979,7 +17452,8 @@
         {
           "title": "ソラシド (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "愛媛県"
     },
     "p:y392": null,
     "p:y3921": null,
@@ -16987,7 +17461,8 @@
       "title": "たかくら引越センター",
       "birth_date": "1982-04-27",
       "school": "NSC東京",
-      "term": 11
+      "term": 11,
+      "birthplace": "福岡県"
     },
     "p:y3944": {
       "title": "解散したお笑いグループ一覧"
@@ -17008,7 +17483,8 @@
       "title": "スタジオカドタ (お笑い芸人)",
       "birth_date": "1985-07-07",
       "school": "NSC東京",
-      "term": 13
+      "term": 13,
+      "birthplace": "大阪府"
     },
     "p:y4079": null,
     "p:y4082": null,
@@ -17017,7 +17493,8 @@
       "title": "黒沢かずこ",
       "birth_date": "1978-10-17",
       "school": "NSC東京",
-      "term": 4
+      "term": 4,
+      "birthplace": "茨城県"
     },
     "p:y4108": null,
     "p:y4140": null,
@@ -17028,14 +17505,16 @@
         {
           "title": "犬の心"
         }
-      ]
+      ],
+      "birthplace": "新潟県"
     },
     "p:y417": null,
     "p:y4174": {
       "title": "あいすけ",
       "birth_date": "1987-04-23",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "神奈川県"
     },
     "p:y4188": null,
     "p:y4189": null,
@@ -17051,7 +17530,8 @@
         {
           "title": "平成ノブシコブシ"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y4195": null,
     "p:y4196": null,
@@ -17061,7 +17541,8 @@
       "title": "村上知子",
       "birth_date": "1980-01-02",
       "school": "NSC東京",
-      "term": 4
+      "term": 4,
+      "birthplace": "神奈川県"
     },
     "p:y420": {
       "title": "徳井健太",
@@ -17072,19 +17553,22 @@
         {
           "title": "平成ノブシコブシ"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y4203": {
       "title": "守谷日和",
       "birth_date": "1980-10-26",
       "school": "NSC大阪",
-      "term": 26
+      "term": 26,
+      "birthplace": "大阪府"
     },
     "p:y4205": {
       "title": "中山女子短期大学",
       "birth_date": "1986-10-06",
       "school": "NSC大阪",
-      "term": 28
+      "term": 28,
+      "birthplace": "徳島県"
     },
     "p:y4216": null,
     "p:y422": null,
@@ -17109,13 +17593,15 @@
           "title": "アームストロング (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y4286": {
       "title": "さんきゅう倉田",
       "birth_date": "1985-02-11",
       "school": "NSC東京",
-      "term": 15
+      "term": 15,
+      "birthplace": "神奈川県"
     },
     "p:y4293": null,
     "p:y4294": null,
@@ -17123,7 +17609,8 @@
       "title": "大島美幸",
       "birth_date": "1980-01-13",
       "school": "NSC東京",
-      "term": 4
+      "term": 4,
+      "birthplace": "栃木県"
     },
     "p:y434": null,
     "p:y437": null,
@@ -17151,7 +17638,8 @@
         {
           "title": "ガリットチュウ"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:y45": {
       "title": "堤下敦",
@@ -17162,7 +17650,8 @@
         {
           "title": "インパルス (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "神奈川県"
     },
     "p:y450": {
       "title": "福島善成",
@@ -17173,7 +17662,8 @@
         {
           "title": "ガリットチュウ"
         }
-      ]
+      ],
+      "birthplace": "熊本県"
     },
     "p:y4503": null,
     "p:y455": null,
@@ -17181,7 +17671,8 @@
       "title": "遠山大輔",
       "birth_date": "1979-05-10",
       "school": "NSC東京",
-      "term": 5
+      "term": 5,
+      "birthplace": "北海道"
     },
     "p:y457": null,
     "p:y4571": null,
@@ -17197,7 +17688,8 @@
         {
           "title": "インパルス (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:y460": null,
     "p:y4608": null,
@@ -17219,7 +17711,8 @@
         {
           "title": "しずる"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:y4719": null,
     "p:y472": {
@@ -17231,7 +17724,8 @@
         {
           "title": "しずる"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y474": null,
     "p:y475": null,
@@ -17261,7 +17755,8 @@
         {
           "title": "ひので (お笑い)"
         }
-      ]
+      ],
+      "birthplace": "新潟県"
     },
     "p:y5": {
       "title": "遠藤章造",
@@ -17270,7 +17765,8 @@
         {
           "title": "ココリコ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y501": {
       "title": "佐藤哲夫 (お笑い芸人)",
@@ -17279,7 +17775,8 @@
         {
           "title": "パンクブーブー"
         }
-      ]
+      ],
+      "birthplace": "大分県"
     },
     "p:y502": {
       "title": "黒瀬純",
@@ -17288,7 +17785,8 @@
         {
           "title": "パンクブーブー"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y504": {
       "title": "又吉直樹",
@@ -17299,7 +17797,8 @@
         {
           "title": "ピース (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y505": {
       "title": "綾部祐二",
@@ -17310,7 +17809,8 @@
         {
           "title": "ピース (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "茨城県"
     },
     "p:y5064": null,
     "p:y5065": null,
@@ -17334,7 +17834,8 @@
         {
           "title": "コロコロチキチキペッパーズ"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y5095": {
       "title": "西野創人",
@@ -17345,7 +17846,8 @@
         {
           "title": "コロコロチキチキペッパーズ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y5097": null,
     "p:y51": {
@@ -17357,7 +17859,8 @@
         {
           "title": "ロバート (お笑いトリオ)"
         }
-      ]
+      ],
+      "birthplace": "群馬県"
     },
     "p:y510": null,
     "p:y5100": {
@@ -17370,14 +17873,16 @@
           "title": "吉本坂46",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:y511": null,
     "p:y5110": {
       "title": "Kento fukaya",
       "birth_date": "1989-09-10",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "愛知県"
     },
     "p:y5115": null,
     "p:y5116": null,
@@ -17385,7 +17890,8 @@
     "p:y5137": null,
     "p:y514": {
       "title": "キクチウソツカナイ。",
-      "birth_date": "1973-07-24"
+      "birth_date": "1973-07-24",
+      "birthplace": "神奈川県"
     },
     "p:y5140": null,
     "p:y5142": {
@@ -17394,7 +17900,8 @@
     "p:y5143": null,
     "p:y5146": {
       "title": "小森園ひろし",
-      "birth_date": "1982-09-06"
+      "birth_date": "1982-09-06",
+      "birthplace": "大阪府"
     },
     "p:y5148": null,
     "p:y5151": null,
@@ -17427,7 +17934,8 @@
       "title": "秋山竜次",
       "birth_date": "1978-08-15",
       "school": "NSC東京",
-      "term": 4
+      "term": 4,
+      "birthplace": "福岡県"
     },
     "p:y5205": {
       "title": "きむ"
@@ -17447,7 +17955,8 @@
       "title": "トニーフランク",
       "birth_date": "1990-03-20",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "兵庫県"
     },
     "p:y5244": null,
     "p:y529": null,
@@ -17455,7 +17964,8 @@
       "title": "馬場裕之",
       "birth_date": "1979-03-22",
       "school": "NSC東京",
-      "term": 4
+      "term": 4,
+      "birthplace": "福岡県"
     },
     "p:y530": null,
     "p:y5307": null,
@@ -17477,7 +17987,8 @@
         {
           "title": "メガモッツ"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y55": {
       "title": "品川祐",
@@ -17488,7 +17999,8 @@
         {
           "title": "品川庄司"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y550": null,
     "p:y5509": null,
@@ -17508,7 +18020,8 @@
         {
           "title": "品川庄司"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y5611": null,
     "p:y5616": null,
@@ -17524,7 +18037,8 @@
       "title": "シゲカズです",
       "birth_date": "1982-04-06",
       "school": "NSC大阪",
-      "term": 31
+      "term": 31,
+      "birthplace": "大阪府"
     },
     "p:y5756": null,
     "p:y5757": null,
@@ -17568,7 +18082,8 @@
       "title": "岡本りん",
       "birth_date": "1993-01-05",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "埼玉県"
     },
     "p:y5857": {
       "title": "明石家のんき"
@@ -17581,7 +18096,8 @@
       "title": "ぶるぼん",
       "birth_date": "1981-05-19",
       "school": "NSC大阪",
-      "term": 28
+      "term": 28,
+      "birthplace": "山口県"
     },
     "p:y589": {
       "title": "オジョー",
@@ -17593,7 +18109,8 @@
           "title": "上海ドール",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y5895": null,
     "p:y5896": null,
@@ -17643,7 +18160,8 @@
         {
           "title": "ココリコ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6003": {
       "title": "関田将人",
@@ -17654,7 +18172,8 @@
         {
           "title": "猫デココ"
         }
-      ]
+      ],
+      "birthplace": "新潟県"
     },
     "p:y601": null,
     "p:y6017": null,
@@ -17670,7 +18189,8 @@
         {
           "title": "コットン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "広島県"
     },
     "p:y6042": {
       "title": "きょん",
@@ -17681,13 +18201,15 @@
         {
           "title": "コットン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:y6045": {
       "title": "飯めしあがれこにお",
       "birth_date": "1989-12-04",
       "school": "NSC大阪",
-      "term": 31
+      "term": 31,
+      "birthplace": "福井県"
     },
     "p:y6047": null,
     "p:y6048": null,
@@ -17697,7 +18219,8 @@
     },
     "p:y6073": {
       "title": "松浦景子",
-      "birth_date": "1994-04-20"
+      "birth_date": "1994-04-20",
+      "birthplace": "兵庫県"
     },
     "p:y6074": null,
     "p:y6075": {
@@ -17728,13 +18251,15 @@
     "p:y6133": null,
     "p:y6138": {
       "title": "メグちゃん",
-      "birth_date": "1976-03-19"
+      "birth_date": "1976-03-19",
+      "birthplace": "茨城県"
     },
     "p:y6139": {
       "title": "奥村隼也",
       "birth_date": "1985-03-16",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "福井県"
     },
     "p:y614": null,
     "p:y6148": null,
@@ -17750,7 +18275,8 @@
         {
           "title": "シモリュウ"
         }
-      ]
+      ],
+      "birthplace": "愛媛県"
     },
     "p:y616": {
       "title": "川島章良",
@@ -17761,7 +18287,8 @@
         {
           "title": "はんにゃ."
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y6161": {
       "title": "桂文五郎"
@@ -17775,7 +18302,8 @@
         {
           "title": "はんにゃ."
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:y6189": null,
     "p:y619": null,
@@ -17792,7 +18320,8 @@
         {
           "title": "フルーツポンチ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "茨城県"
     },
     "p:y6203": null,
     "p:y6204": null,
@@ -17809,7 +18338,8 @@
         {
           "title": "千鳥 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:y6222": {
       "title": "ノブ (お笑い芸人)",
@@ -17818,7 +18348,8 @@
         {
           "title": "千鳥 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:y6223": null,
     "p:y6224": {
@@ -17830,7 +18361,8 @@
         {
           "title": "チュパチャップス"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y6226": null,
     "p:y6227": null,
@@ -17839,7 +18371,8 @@
       "title": "さこリッチ",
       "birth_date": "1983-06-09",
       "school": "NSC広島",
-      "term": 1
+      "term": 1,
+      "birthplace": "広島県"
     },
     "p:y6255": null,
     "p:y6256": null,
@@ -17861,7 +18394,8 @@
           "title": "きんめ鯛",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6283": null,
     "p:y6284": null,
@@ -17871,14 +18405,16 @@
       "title": "田津原理音",
       "birth_date": "1993-05-25",
       "school": "NSC大阪",
-      "term": 35
+      "term": 35,
+      "birthplace": "奈良県"
     },
     "p:y629": null,
     "p:y6293": {
       "title": "濱田祐太郎",
       "birth_date": "1989-09-08",
       "school": "NSC大阪",
-      "term": 35
+      "term": 35,
+      "birthplace": "兵庫県"
     },
     "p:y6300": {
       "title": "重谷ほたる"
@@ -17915,7 +18451,8 @@
         {
           "title": "かまいたち (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "島根県"
     },
     "p:y638": {
       "title": "濱家隆一",
@@ -17926,7 +18463,8 @@
         {
           "title": "かまいたち (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6383": null,
     "p:y6384": null,
@@ -17939,7 +18477,8 @@
       "title": "川筋ライラ",
       "birth_date": "1998-07-04",
       "school": "NSC大阪",
-      "term": 37
+      "term": 37,
+      "birthplace": "大阪府"
     },
     "p:y6392": null,
     "p:y6393": null,
@@ -17954,25 +18493,29 @@
         {
           "title": "ブレーメン (お笑い)"
         }
-      ]
+      ],
+      "birthplace": "福島県"
     },
     "p:y6401": {
       "title": "小林ゆう"
     },
     "p:y6404": {
       "title": "大塚澪",
-      "birth_date": "1997-03-12"
+      "birth_date": "1997-03-12",
+      "birthplace": "埼玉県"
     },
     "p:y6405": {
       "title": "谷川友梨",
-      "birth_date": "1983-05-23"
+      "birth_date": "1983-05-23",
+      "birthplace": "愛知県"
     },
     "p:y6406": null,
     "p:y6407": null,
     "p:y6408": null,
     "p:y642": {
       "title": "藤井隆",
-      "birth_date": "1972-03-10"
+      "birth_date": "1972-03-10",
+      "birthplace": "大阪府"
     },
     "p:y6422": {
       "title": "しゅんしゅんクリニックP",
@@ -17984,14 +18527,16 @@
           "title": "フレミング (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "群馬県"
     },
     "p:y6425": null,
     "p:y6426": null,
     "p:y6429": null,
     "p:y643": {
       "title": "Mr.オクレ",
-      "birth_date": "1953-04-30"
+      "birth_date": "1953-04-30",
+      "birthplace": "兵庫県"
     },
     "p:y6438": null,
     "p:y6439": null,
@@ -18016,7 +18561,8 @@
         {
           "title": "ひので (お笑い)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y645": {
       "title": "桂小枝"
@@ -18025,7 +18571,8 @@
       "title": "ひょっこりはん",
       "birth_date": "1987-04-28",
       "school": "NSC東京",
-      "term": 18
+      "term": 18,
+      "birthplace": "滋賀県"
     },
     "p:y646": {
       "title": "陣内智則",
@@ -18037,14 +18584,16 @@
           "title": "リミテッド",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y6477": null,
     "p:y648": {
       "title": "英雄 (お笑い芸人)",
       "birth_date": "1970-07-23",
       "school": "NSC大阪",
-      "term": 8
+      "term": 8,
+      "birthplace": "兵庫県"
     },
     "p:y6480": null,
     "p:y6485": null,
@@ -18057,7 +18606,8 @@
         {
           "title": "オールディーズ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y6491": null,
     "p:y6493": null,
@@ -18066,14 +18616,16 @@
       "title": "三瓶",
       "birth_date": "1976-11-23",
       "school": "NSC東京",
-      "term": 5
+      "term": 5,
+      "birthplace": "福島県"
     },
     "p:y6500": null,
     "p:y6504": {
       "title": "ZAZY",
       "birth_date": "1988-06-27",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "大阪府"
     },
     "p:y651": {
       "title": "ケンドーコバヤシ",
@@ -18089,17 +18641,20 @@
           "title": "モストデンジャラスコンビ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6517": {
       "title": "チャンス大城",
       "birth_date": "1975-01-22",
       "school": "NSC大阪",
-      "term": 8
+      "term": 8,
+      "birthplace": "兵庫県"
     },
     "p:y652": {
       "title": "長原成樹",
-      "birth_date": "1964-04-18"
+      "birth_date": "1964-04-18",
+      "birthplace": "大阪府"
     },
     "p:y6524": null,
     "p:y6530": null,
@@ -18109,7 +18664,8 @@
       "title": "かじがや卓哉",
       "birth_date": "1982-10-08",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "神奈川県"
     },
     "p:y6538": {
       "title": "アイパー滝沢",
@@ -18121,11 +18677,13 @@
           "title": "えんにち",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:y654": {
       "title": "鉄拳 (お笑い芸人)",
-      "birth_date": "1972-05-12"
+      "birth_date": "1972-05-12",
+      "birthplace": "長野県"
     },
     "p:y6540": {
       "title": "幹てつや",
@@ -18137,7 +18695,8 @@
         {
           "title": "かりすま〜ず"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6541": null,
     "p:y6542": {
@@ -18150,13 +18709,15 @@
           "title": "エリートヤンキー",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "茨城県"
     },
     "p:y6543": {
       "title": "しあつ野郎",
       "birth_date": "1977-12-23",
       "school": "NSC東京",
-      "term": 6
+      "term": 6,
+      "birthplace": "愛知県"
     },
     "p:y6545": null,
     "p:y6546": null,
@@ -18173,7 +18734,8 @@
         {
           "title": "EXIT (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "静岡県"
     },
     "p:y6549": {
       "title": "兼近大樹",
@@ -18188,7 +18750,8 @@
         {
           "title": "EXIT (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y655": {
       "title": "桂三若"
@@ -18209,7 +18772,8 @@
           "title": "山田カントリー",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:y656": {
       "title": "桂かい枝"
@@ -18220,7 +18784,8 @@
       "title": "ネゴシックス",
       "birth_date": "1978-06-28",
       "school": "NSC大阪",
-      "term": 22
+      "term": 22,
+      "birthplace": "島根県"
     },
     "p:y6570": null,
     "p:y6572": null,
@@ -18229,7 +18794,8 @@
       "title": "ゲラゲラ星人",
       "birth_date": "1991-02-12",
       "school": "NSC大阪",
-      "term": 32
+      "term": 32,
+      "birthplace": "岡山県"
     },
     "p:y6575": {
       "title": "三中元克",
@@ -18239,37 +18805,43 @@
           "title": "dボタン (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y658": {
       "title": "中山功太",
       "birth_date": "1980-06-24",
       "school": "NSC大阪",
-      "term": 22
+      "term": 22,
+      "birthplace": "大阪府"
     },
     "p:y6580": {
       "title": "ゆめっち",
       "birth_date": "1994-11-17",
       "school": "NSC大阪",
-      "term": 36
+      "term": 36,
+      "birthplace": "熊本県"
     },
     "p:y6581": null,
     "p:y6582": {
       "title": "かなで",
       "birth_date": "1992-06-10",
       "school": "NSC東京",
-      "term": 20
+      "term": 20,
+      "birthplace": "東京都"
     },
     "p:y6585": null,
     "p:y6586": {
       "title": "イチキップリン",
-      "birth_date": "1982-02-28"
+      "birth_date": "1982-02-28",
+      "birthplace": "福岡県"
     },
     "p:y6587": {
       "title": "ハロー植田",
       "birth_date": "1980-11-30",
       "school": "NSC大阪",
-      "term": 24
+      "term": 24,
+      "birthplace": "岡山県"
     },
     "p:y6588": null,
     "p:y659": {
@@ -18284,7 +18856,8 @@
         {
           "title": "ありがとう (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "埼玉県"
     },
     "p:y660": {
       "title": "たむらけんじ",
@@ -18296,7 +18869,8 @@
           "title": "LaLaLa",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6601": null,
     "p:y6603": null,
@@ -18304,7 +18878,8 @@
     "p:y6608": null,
     "p:y661": {
       "title": "あべこうじ",
-      "birth_date": "1975-02-19"
+      "birth_date": "1975-02-19",
+      "birthplace": "神奈川県"
     },
     "p:y6614": null,
     "p:y6616": null,
@@ -18322,7 +18897,8 @@
           "title": "ビリジアン (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6637": null,
     "p:y6638": null,
@@ -18330,13 +18906,15 @@
       "title": "ウエスP",
       "birth_date": "1987-11-15",
       "school": "NSC東京",
-      "term": 12
+      "term": 12,
+      "birthplace": "埼玉県"
     },
     "p:y664": {
       "title": "川畑泰史",
       "birth_date": "1967-06-22",
       "school": "NSC大阪",
-      "term": 9
+      "term": 9,
+      "birthplace": "京都府"
     },
     "p:y6645": null,
     "p:y6648": null,
@@ -18344,7 +18922,8 @@
       "title": "烏川耕一",
       "birth_date": "1973-01-24",
       "school": "NSC大阪",
-      "term": 11
+      "term": 11,
+      "birthplace": "大阪府"
     },
     "p:y6650": null,
     "p:y6651": null,
@@ -18361,7 +18940,8 @@
       "title": "あっぱれコイズミ",
       "birth_date": "1979-07-13",
       "school": "NSC東京",
-      "term": 4
+      "term": 4,
+      "birthplace": "神奈川県"
     },
     "p:y6673": null,
     "p:y668": {
@@ -18378,7 +18958,8 @@
       "birth_date": "1950-05-08",
       "masters": [
         "島田洋之介・今喜多代"
-      ]
+      ],
+      "birthplace": "愛媛県"
     },
     "p:y6690": null,
     "p:y6693": null,
@@ -18392,7 +18973,8 @@
       "birth_date": "1942-04-26",
       "masters": [
         "三遊亭柳枝"
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y6700": null,
     "p:y6702": null,
@@ -18407,7 +18989,8 @@
         {
           "title": "おいでやすこが"
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y671": {
       "title": "青野敏行"
@@ -18420,7 +19003,8 @@
         {
           "title": "オズワルド (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y6715": null,
     "p:y6717": {
@@ -18431,7 +19015,8 @@
       "birth_date": "1965-03-17",
       "masters": [
         "桂文枝 (6代目)"
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y6721": null,
     "p:y6723": null,
@@ -18445,7 +19030,8 @@
       "title": "三戸キャップ",
       "birth_date": "1989-12-19",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "東京都"
     },
     "p:y6738": null,
     "p:y6739": null,
@@ -18461,7 +19047,8 @@
     "p:y6764": null,
     "p:y6766": {
       "title": "カイラ (お笑い芸人)",
-      "birth_date": "1992-11-06"
+      "birth_date": "1992-11-06",
+      "birthplace": "福岡県"
     },
     "p:y6768": null,
     "p:y677": null,
@@ -18477,13 +19064,15 @@
       "title": "若井おさむ",
       "birth_date": "1973-01-09",
       "school": "NSC大阪",
-      "term": 24
+      "term": 24,
+      "birthplace": "京都府"
     },
     "p:y6781": {
       "title": "多和田上人",
       "birth_date": "1987-06-23",
       "school": "NSC大阪",
-      "term": 29
+      "term": 29,
+      "birthplace": "沖縄県"
     },
     "p:y6782": null,
     "p:y6786": null,
@@ -18491,11 +19080,13 @@
       "title": "キャツミ",
       "birth_date": "1999-05-20",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "兵庫県"
     },
     "p:y679": {
       "title": "井上マー",
-      "birth_date": "1976-02-08"
+      "birth_date": "1976-02-08",
+      "birthplace": "栃木県"
     },
     "p:y6793": null,
     "p:y6794": null,
@@ -18506,7 +19097,8 @@
       "title": "大西ライオン",
       "birth_date": "1979-11-13",
       "school": "NSC東京",
-      "term": 5
+      "term": 5,
+      "birthplace": "大阪府"
     },
     "p:y6801": null,
     "p:y6806": null,
@@ -18515,14 +19107,16 @@
       "title": "くまだまさし",
       "birth_date": "1973-07-26",
       "school": "NSC東京",
-      "term": 2
+      "term": 2,
+      "birthplace": "東京都"
     },
     "p:y6814": null,
     "p:y6815": {
       "title": "ゆでたかの",
       "birth_date": "1990-08-03",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "大阪府"
     },
     "p:y6817": null,
     "p:y6818": null,
@@ -18534,7 +19128,8 @@
       "title": "佐久間一行",
       "birth_date": "1977-09-03",
       "school": "NSC東京",
-      "term": 2
+      "term": 2,
+      "birthplace": "茨城県"
     },
     "p:y6831": null,
     "p:y6832": null,
@@ -18544,7 +19139,8 @@
       "birth_date": "1964-05-24",
       "masters": [
         "間寛平"
-      ]
+      ],
+      "birthplace": "福井県"
     },
     "p:y6842": null,
     "p:y6843": null,
@@ -18565,11 +19161,13 @@
         {
           "title": "とろサーモン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "宮崎県"
     },
     "p:y687": {
       "title": "ハローケイスケ",
-      "birth_date": "1970-09-24"
+      "birth_date": "1970-09-24",
+      "birthplace": "大阪府"
     },
     "p:y6870": {
       "title": "久保田かずのぶ",
@@ -18580,7 +19178,8 @@
         {
           "title": "とろサーモン (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "宮崎県"
     },
     "p:y6879": null,
     "p:y688": {
@@ -18590,7 +19189,8 @@
         {
           "title": "DonDokoDon"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6884": {
       "title": "大谷健太",
@@ -18600,7 +19200,8 @@
           "title": "桃組",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "福岡県"
     },
     "p:y6887": null,
     "p:y6888": null,
@@ -18618,7 +19219,8 @@
           "title": "猫塾",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y6898": null,
     "p:y690": {
@@ -18628,7 +19230,8 @@
         {
           "title": "DonDokoDon"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6901": {
       "title": "内海崇",
@@ -18637,7 +19240,8 @@
         {
           "title": "ミルクボーイ"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y6903": null,
     "p:y6904": null,
@@ -18648,26 +19252,30 @@
       "birth_date": "1943-07-03",
       "masters": [
         "海原お浜・小浜"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y6927": null,
     "p:y6928": {
       "title": "橋山メイデン",
       "birth_date": "1987-03-14",
       "school": "NSC東京",
-      "term": 12
+      "term": 12,
+      "birthplace": "神奈川県"
     },
     "p:y693": {
       "title": "今田耕司",
       "birth_date": "1966-03-13",
       "school": "NSC大阪",
-      "term": 4
+      "term": 4,
+      "birthplace": "大阪府"
     },
     "p:y6931": {
       "title": "TEAM近藤",
       "birth_date": "1983-05-05",
       "school": "NSC東京",
-      "term": 15
+      "term": 15,
+      "birthplace": "東京都"
     },
     "p:y694": {
       "title": "桂文枝"
@@ -18681,7 +19289,8 @@
       "title": "雨野宮将明",
       "birth_date": "1992-09-03",
       "school": "NSC東京",
-      "term": 17
+      "term": 17,
+      "birthplace": "東京都"
     },
     "p:y6957": null,
     "p:y6959": null,
@@ -18689,7 +19298,8 @@
       "title": "たつろう",
       "birth_date": "1984-05-26",
       "school": "NSC東京",
-      "term": 13
+      "term": 13,
+      "birthplace": "富山県"
     },
     "p:y6995": null,
     "p:y6996": null,
@@ -18700,7 +19310,8 @@
         {
           "title": "リットン調査団 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7005": null,
     "p:y7006": null,
@@ -18719,7 +19330,8 @@
           "title": "横山やすし・西川きよし",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "高知県"
     },
     "p:y7020": null,
     "p:y7021": null,
@@ -18733,7 +19345,8 @@
       "birth_date": "1949-07-20",
       "masters": [
         "花紀京"
-      ]
+      ],
+      "birthplace": "高知県"
     },
     "p:y7030": null,
     "p:y7032": null,
@@ -18745,11 +19358,13 @@
       "title": "グリフォン國松",
       "birth_date": "1988-05-19",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "大阪府"
     },
     "p:y705": {
       "title": "東野幸治",
-      "birth_date": "1967-08-08"
+      "birth_date": "1967-08-08",
+      "birthplace": "兵庫県"
     },
     "p:y7052": null,
     "p:y706": {
@@ -18757,7 +19372,8 @@
       "birth_date": "1963-02-14",
       "masters": [
         "河内家菊水"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7070": null,
     "p:y7079": null,
@@ -18774,10 +19390,12 @@
           "title": "TEAM-0",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y7082": {
-      "title": "黒ラブ教授"
+      "title": "黒ラブ教授",
+      "birthplace": "東京都"
     },
     "p:y709": {
       "title": "ぜんじろう",
@@ -18790,7 +19408,8 @@
           "title": "月亭かなめ・ぜんじろう",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y7090": null,
     "p:y7092": null,
@@ -18802,11 +19421,13 @@
         {
           "title": "リットン調査団 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y710": {
       "title": "石田靖",
-      "birth_date": "1965-12-10"
+      "birth_date": "1965-12-10",
+      "birthplace": "兵庫県"
     },
     "p:y7107": {
       "title": "シークエンスはやとも",
@@ -18817,14 +19438,16 @@
         {
           "title": "ウォーリーズジャパン"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y711": {
       "title": "村上ショージ",
       "birth_date": "1955-05-28",
       "masters": [
         "滝あきら"
-      ]
+      ],
+      "birthplace": "愛媛県"
     },
     "p:y7114": null,
     "p:y7115": null,
@@ -18848,7 +19471,8 @@
           "title": "太平サブロー・シロー",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7135": null,
     "p:y7136": null,
@@ -18858,7 +19482,8 @@
       "title": "辻本茂雄",
       "birth_date": "1964-10-08",
       "school": "NSC大阪",
-      "term": 5
+      "term": 5,
+      "birthplace": "大阪府"
     },
     "p:y7142": null,
     "p:y7143": null,
@@ -18876,7 +19501,8 @@
         {
           "title": "ミキ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y7155": {
       "title": "亜生",
@@ -18885,7 +19511,8 @@
         {
           "title": "ミキ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y716": {
       "title": "吉田ヒロ",
@@ -18903,7 +19530,8 @@
         {
           "title": "角孝人"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y7160": null,
     "p:y7161": null,
@@ -18916,7 +19544,8 @@
         {
           "title": "カバと爆ノ介"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y7169": null,
     "p:y717": {
@@ -18929,7 +19558,8 @@
           "title": "トゥナイト (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7175": null,
     "p:y7176": null,
@@ -18937,19 +19567,22 @@
       "title": "友近",
       "birth_date": "1973-08-02",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "愛媛県"
     },
     "p:y7182": null,
     "p:y7183": null,
     "p:y719": {
       "title": "だいたひかる",
-      "birth_date": "1975-05-25"
+      "birth_date": "1975-05-25",
+      "birthplace": "埼玉県"
     },
     "p:y7193": null,
     "p:y7198": null,
     "p:y720": {
       "title": "野沢直子",
-      "birth_date": "1963-03-29"
+      "birth_date": "1963-03-29",
+      "birthplace": "東京都"
     },
     "p:y7203": null,
     "p:y7205": null,
@@ -18960,7 +19593,8 @@
         {
           "title": "やすえ・やすよ"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7216": null,
     "p:y7220": null,
@@ -18969,11 +19603,13 @@
       "title": "そのこ",
       "birth_date": "1981-04-23",
       "school": "NSC東京",
-      "term": 24
+      "term": 24,
+      "birthplace": "北海道"
     },
     "p:y723": {
       "title": "まちゃまちゃ",
-      "birth_date": "1976-05-07"
+      "birth_date": "1976-05-07",
+      "birthplace": "千葉県"
     },
     "p:y7230": null,
     "p:y7231": null,
@@ -18986,7 +19622,8 @@
         {
           "title": "非常階段 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y725": {
       "title": "高橋靖子"
@@ -19006,7 +19643,8 @@
     "p:y7269": {
       "title": "似関本賢太郎",
       "school": "NSC大阪",
-      "term": 40
+      "term": 40,
+      "birthplace": "埼玉県"
     },
     "p:y727": {
       "title": "若井小づえ・みどり"
@@ -19016,13 +19654,15 @@
     "p:y7278": null,
     "p:y728": {
       "title": "めぐまりこ",
-      "birth_date": "1968-10-18"
+      "birth_date": "1968-10-18",
+      "birthplace": "和歌山県"
     },
     "p:y7282": {
       "title": "ゴスケ",
       "birth_date": "1985-05-16",
       "school": "NSC東京",
-      "term": 18
+      "term": 18,
+      "birthplace": "宮城県"
     },
     "p:y7284": null,
     "p:y7285": null,
@@ -19035,7 +19675,8 @@
       "title": "思わず触れたくなるよぴぴ",
       "birth_date": "1991-08-17",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "兵庫県"
     },
     "p:y7296": null,
     "p:y7298": null,
@@ -19053,7 +19694,8 @@
         {
           "title": "BODY (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y7311": null,
     "p:y7312": {
@@ -19071,7 +19713,8 @@
         {
           "title": "ドンデコルテ"
         }
-      ]
+      ],
+      "birthplace": "山口県"
     },
     "p:y7317": null,
     "p:y7318": null,
@@ -19090,7 +19733,8 @@
     "p:y7348": null,
     "p:y735": {
       "title": "末成映薫",
-      "birth_date": "1947-03-01"
+      "birth_date": "1947-03-01",
+      "birthplace": "山口県"
     },
     "p:y7350": null,
     "p:y7351": null,
@@ -19104,7 +19748,8 @@
     "p:y7359": null,
     "p:y736": {
       "title": "島田珠代",
-      "birth_date": "1970-05-10"
+      "birth_date": "1970-05-10",
+      "birthplace": "大阪府"
     },
     "p:y7360": null,
     "p:y7361": null,
@@ -19114,7 +19759,8 @@
     "p:y7369": null,
     "p:y737": {
       "title": "山田花子 (タレント)",
-      "birth_date": "1975-03-10"
+      "birth_date": "1975-03-10",
+      "birthplace": "大阪府"
     },
     "p:y7370": null,
     "p:y7372": null,
@@ -19157,7 +19803,8 @@
       "title": "いがわゆり蚊",
       "birth_date": "1982-09-05",
       "school": "NSC大阪",
-      "term": 27
+      "term": 27,
+      "birthplace": "大阪府"
     },
     "p:y7441": null,
     "p:y7442": null,
@@ -19166,7 +19813,8 @@
       "title": "カイちゃん",
       "birth_date": "1981-08-28",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "兵庫県"
     },
     "p:y7446": null,
     "p:y745": {
@@ -19174,7 +19822,8 @@
       "birth_date": "1981-12-26",
       "masters": [
         "Wヤング"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7450": null,
     "p:y7453": null,
@@ -19196,7 +19845,8 @@
           "title": "ビッキーズ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7470": null,
     "p:y7471": null,
@@ -19222,7 +19872,8 @@
       "masters": [
         "ぼんちおさむ",
         "明石家さんま"
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y7490": null,
     "p:y7492": null,
@@ -19307,7 +19958,8 @@
       "title": "さとゆり",
       "birth_date": "1994-09-08",
       "school": "NSC大阪",
-      "term": 42
+      "term": 42,
+      "birthplace": "兵庫県"
     },
     "p:y7605": null,
     "p:y7606": null,
@@ -19321,7 +19973,8 @@
       "title": "ソマオ・ミートボール",
       "birth_date": "1997-12-19",
       "school": "NSC大阪",
-      "term": 39
+      "term": 39,
+      "birthplace": "京都府"
     },
     "p:y7618": null,
     "p:y762": {
@@ -19343,7 +19996,8 @@
       "title": "ちっぴぃちゃんズ",
       "birth_date": "1987-06-05",
       "school": "NSC大阪",
-      "term": 40
+      "term": 40,
+      "birthplace": "高知県"
     },
     "p:y7647": null,
     "p:y7648": null,
@@ -19382,7 +20036,8 @@
         {
           "title": "ニューカリカ"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y7701": null,
     "p:y7703": null,
@@ -19482,7 +20137,8 @@
         "村上ショージ"
       ],
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "山形県"
     },
     "p:y7848": null,
     "p:y7851": null,
@@ -19494,7 +20150,8 @@
       "title": "太田芳伸",
       "birth_date": "1981-07-05",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "兵庫県"
     },
     "p:y7861": null,
     "p:y7862": null,
@@ -19506,7 +20163,8 @@
     "p:y7869": null,
     "p:y787": {
       "title": "佐藤太一郎",
-      "birth_date": "1978-02-25"
+      "birth_date": "1978-02-25",
+      "birthplace": "大阪府"
     },
     "p:y7871": null,
     "p:y7872": null,
@@ -19514,7 +20172,8 @@
     "p:y7879": null,
     "p:y788": {
       "title": "松浦真也",
-      "birth_date": "1976-07-18"
+      "birth_date": "1976-07-18",
+      "birthplace": "京都府"
     },
     "p:y7880": null,
     "p:y7886": null,
@@ -19533,13 +20192,15 @@
         {
           "title": "ペナルティ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "千葉県"
     },
     "p:y790": {
       "title": "吉田裕 (お笑い芸人)",
       "birth_date": "1979-03-29",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "兵庫県"
     },
     "p:y7901": null,
     "p:y7903": null,
@@ -19572,7 +20233,8 @@
     "p:y7957": null,
     "p:y796": {
       "title": "前田真希",
-      "birth_date": "1979-07-28"
+      "birth_date": "1979-07-28",
+      "birthplace": "大阪府"
     },
     "p:y7960": null,
     "p:y7963": null,
@@ -19603,7 +20265,8 @@
         {
           "title": "ペナルティ (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "北海道"
     },
     "p:y800": null,
     "p:y8000": null,
@@ -19644,7 +20307,8 @@
       "title": "苺ちゃん",
       "birth_date": "1988-03-22",
       "school": "NSC大阪",
-      "term": 32
+      "term": 32,
+      "birthplace": "鳥取県"
     },
     "p:y8068": null,
     "p:y807": {
@@ -19712,7 +20376,8 @@
       "title": "山田きっく",
       "birth_date": "1986-11-09",
       "school": "NSC大阪",
-      "term": 34
+      "term": 34,
+      "birthplace": "奈良県"
     },
     "p:y8159": null,
     "p:y816": {
@@ -19762,7 +20427,8 @@
       "title": "ツジカオルコ",
       "birth_date": "1982-08-04",
       "school": "NSC大阪",
-      "term": 27
+      "term": 27,
+      "birthplace": "福岡県"
     },
     "p:y8240": null,
     "p:y8241": null,
@@ -19781,13 +20447,15 @@
       "title": "らぶおじさん",
       "birth_date": "1988-08-15",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "大阪府"
     },
     "p:y826": {
       "title": "今別府直之",
       "birth_date": "1972-05-01",
       "school": "NSC大阪",
-      "term": 23
+      "term": 23,
+      "birthplace": "兵庫県"
     },
     "p:y8261": null,
     "p:y8262": null,
@@ -19830,7 +20498,8 @@
         {
           "title": "ジャリズム"
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y830": {
       "title": "五十嵐サキ"
@@ -19852,7 +20521,8 @@
     "p:y8321": null,
     "p:y8322": {
       "title": "浜ユウキ",
-      "birth_date": "1994-09-29"
+      "birth_date": "1994-09-29",
+      "birthplace": "大阪府"
     },
     "p:y8324": null,
     "p:y8325": {
@@ -19873,7 +20543,8 @@
       "title": "ですよ。",
       "birth_date": "1976-02-12",
       "school": "NSC東京",
-      "term": 7
+      "term": 7,
+      "birthplace": "東京都"
     },
     "p:y8350": null,
     "p:y8354": null,
@@ -19885,7 +20556,8 @@
       "title": "もう中学生",
       "birth_date": "1983-02-14",
       "school": "NSC東京",
-      "term": 7
+      "term": 7,
+      "birthplace": "長野県"
     },
     "p:y8361": null,
     "p:y8362": null,
@@ -19907,7 +20579,8 @@
           "title": "ヒガシ逢ウサカ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:y8397": null,
     "p:y8400": null,
@@ -19916,7 +20589,8 @@
       "title": "ムラジュン (お笑い芸人)",
       "birth_date": "1986-06-05",
       "school": "NSC東京",
-      "term": 15
+      "term": 15,
+      "birthplace": "富山県"
     },
     "p:y841": null,
     "p:y8412": null,
@@ -19971,7 +20645,8 @@
         {
           "title": "ディラン&キャサリン"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y8501": null,
     "p:y8502": null,
@@ -20006,7 +20681,8 @@
       "title": "ひのひかり智",
       "birth_date": "1975-06-01",
       "school": "NSC大阪",
-      "term": 22
+      "term": 22,
+      "birthplace": "福岡県"
     },
     "p:y8560": null,
     "p:y8562": null,
@@ -20033,7 +20709,8 @@
         {
           "title": "ザ・プラン9"
         }
-      ]
+      ],
+      "birthplace": "岡山県"
     },
     "p:y8602": null,
     "p:y8603": null,
@@ -20042,7 +20719,8 @@
       "title": "やました",
       "birth_date": "1997-07-21",
       "school": "NSC大阪",
-      "term": 43
+      "term": 43,
+      "birthplace": "兵庫県"
     },
     "p:y861": {
       "title": "たかおみゆき"
@@ -20076,13 +20754,15 @@
       "title": "はいじぃ",
       "birth_date": "1975-08-26",
       "school": "NSC東京",
-      "term": 3
+      "term": 3,
+      "birthplace": "東京都"
     },
     "p:y8670": {
       "title": "清川雄司",
       "birth_date": "2000-10-25",
       "school": "NSC大阪",
-      "term": 43
+      "term": 43,
+      "birthplace": "大阪府"
     },
     "p:y8674": null,
     "p:y8675": null,
@@ -20090,7 +20770,8 @@
       "title": "シューレスジョー (お笑い芸人)",
       "birth_date": "1975-01-18",
       "school": "NSC東京",
-      "term": 8
+      "term": 8,
+      "birthplace": "神奈川県"
     },
     "p:y8681": null,
     "p:y8686": null,
@@ -20101,7 +20782,8 @@
       "title": "チカコホンマ",
       "birth_date": "1994-05-04",
       "school": "NSC大阪",
-      "term": 36
+      "term": 36,
+      "birthplace": "千葉県"
     },
     "p:y8699": null,
     "p:y87": null,
@@ -20114,7 +20796,8 @@
         {
           "title": "BODY (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "東京都"
     },
     "p:y8701": null,
     "p:y8702": null,
@@ -20147,7 +20830,8 @@
         "花紀京"
       ],
       "school": "NSC大阪",
-      "term": 1
+      "term": 1,
+      "birthplace": "大阪府"
     },
     "p:y8748": null,
     "p:y875": {
@@ -20160,13 +20844,15 @@
           "title": "スキヤキ (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y8753": {
       "title": "しんや",
       "birth_date": "1990-05-21",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "大阪府"
     },
     "p:y8755": null,
     "p:y8756": null,
@@ -20188,7 +20874,8 @@
       "title": "山本期日前",
       "birth_date": "1993-01-01",
       "school": "NSC東京",
-      "term": 22
+      "term": 22,
+      "birthplace": "千葉県"
     },
     "p:y8786": null,
     "p:y8788": null,
@@ -20199,7 +20886,8 @@
       "title": "ヤナギブソン",
       "birth_date": "1976-03-25",
       "school": "NSC大阪",
-      "term": 17
+      "term": 17,
+      "birthplace": "大阪府"
     },
     "p:y8804": null,
     "p:y8805": null,
@@ -20242,7 +20930,8 @@
           "title": "エクステンション (お笑いコンビ)",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y8878": null,
     "p:y8879": null,
@@ -20263,7 +20952,8 @@
       "title": "アンチエイジ徳泉",
       "birth_date": "1989-04-23",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "北海道"
     },
     "p:y8914": null,
     "p:y8915": null,
@@ -20283,7 +20973,8 @@
       "title": "赤嶺総理",
       "birth_date": "1991-03-01",
       "school": "NSC東京",
-      "term": 19
+      "term": 19,
+      "birthplace": "沖縄県"
     },
     "p:y8968": null,
     "p:y8977": null,
@@ -20309,7 +21000,8 @@
         {
           "title": "レギュラー (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y9007": null,
     "p:y9008": null,
@@ -20335,7 +21027,8 @@
     "p:y9065": null,
     "p:y9067": {
       "title": "ピストジャム",
-      "birth_date": "1978-09-10"
+      "birth_date": "1978-09-10",
+      "birthplace": "京都府"
     },
     "p:y9072": null,
     "p:y9073": null,
@@ -20349,7 +21042,8 @@
     "p:y9094": null,
     "p:y9096": {
       "title": "ひろたあきら",
-      "birth_date": "1989-05-08"
+      "birth_date": "1989-05-08",
+      "birthplace": "愛知県"
     },
     "p:y9098": null,
     "p:y9099": null,
@@ -20362,11 +21056,13 @@
         {
           "title": "レギュラー (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y9100": {
       "title": "ウッチィ",
-      "birth_date": "1979-04-23"
+      "birth_date": "1979-04-23",
+      "birthplace": "愛知県"
     },
     "p:y9101": {
       "title": "蛍原徹",
@@ -20378,7 +21074,8 @@
           "title": "雨上がり決死隊",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y9105": null,
     "p:y9108": null,
@@ -20392,7 +21089,8 @@
     "p:y9145": {
       "title": "茶々 (お笑い芸人)",
       "school": "NSC東京",
-      "term": 25
+      "term": 25,
+      "birthplace": "福岡県"
     },
     "p:y9148": null,
     "p:y9149": null,
@@ -20452,7 +21150,8 @@
         {
           "title": "麒麟 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:y9304": null,
     "p:y9307": null,
@@ -20519,7 +21218,8 @@
         {
           "title": "麒麟 (お笑いコンビ)"
         }
-      ]
+      ],
+      "birthplace": "京都府"
     },
     "p:y9402": null,
     "p:y9403": null,
@@ -20540,7 +21240,8 @@
         {
           "title": "TOKYO COOL"
         }
-      ]
+      ],
+      "birthplace": "兵庫県"
     },
     "p:y9434": null,
     "p:y9436": null,
@@ -20630,7 +21331,8 @@
         {
           "title": "笑い飯"
         }
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:y9600": null,
     "p:y9606": null,
@@ -20676,13 +21378,15 @@
         {
           "title": "笑い飯"
         }
-      ]
+      ],
+      "birthplace": "奈良県"
     },
     "p:y9703": {
       "title": "CRAZY COCO",
       "birth_date": "1986-09-06",
       "school": "NSC東京",
-      "term": 27
+      "term": 27,
+      "birthplace": "大阪府"
     },
     "p:y9706": null,
     "p:y9707": null,
@@ -20783,7 +21487,8 @@
         {
           "title": "かけおち"
         }
-      ]
+      ],
+      "birthplace": "愛知県"
     },
     "p:y9964": null,
     "p:y9977": null,
@@ -20799,15 +21504,18 @@
         {
           "title": "COWCOW"
         }
-      ]
+      ],
+      "birthplace": "大阪府"
     },
     "p:yamamotomasami": {
       "title": "やまもとまさみ",
-      "birth_date": "1974-02-21"
+      "birth_date": "1974-02-21",
+      "birthplace": "愛知県"
     },
     "p:yesakito": {
       "title": "Yes!アキト",
-      "birth_date": "1990-06-11"
+      "birth_date": "1990-06-11",
+      "birthplace": "北海道"
     },
     "p:yoshimoto-m1-10001-1": null,
     "p:yoshimoto-m1-10001-2": null,
@@ -20818,7 +21526,8 @@
       "title": "思わず触れたくなるよぴぴ",
       "birth_date": "1991-08-17",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "兵庫県"
     },
     "p:yoshimoto-m1-15180-1": null,
     "p:yoshimoto-m1-15180-2": null,
@@ -20830,13 +21539,15 @@
       "title": "思わず触れたくなるよぴぴ",
       "birth_date": "1991-08-17",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "兵庫県"
     },
     "p:yoshimoto-m1-15460-2": {
       "title": "シゲカズです",
       "birth_date": "1982-04-06",
       "school": "NSC大阪",
-      "term": 31
+      "term": 31,
+      "birthplace": "大阪府"
     },
     "p:yoshimoto-m1-15489-1": null,
     "p:yoshimoto-m1-15489-2": null,
@@ -20866,13 +21577,15 @@
           "title": "ヒガシ逢ウサカ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:yoshimoto-m1-17260-2": {
       "title": "Kento fukaya",
       "birth_date": "1989-09-10",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "愛知県"
     },
     "p:yoshimoto-m1-17371-1": null,
     "p:yoshimoto-m1-17371-2": null,
@@ -20974,7 +21687,8 @@
       "title": "エアコンぶんぶんお姉さん",
       "birth_date": "2000-03-13",
       "school": "NSC東京",
-      "term": 26
+      "term": 26,
+      "birthplace": "山梨県"
     },
     "p:yoshimoto-m1-23066-1": null,
     "p:yoshimoto-m1-23066-2": null,
@@ -21026,19 +21740,22 @@
           "title": "ヒガシ逢ウサカ",
           "former": true
         }
-      ]
+      ],
+      "birthplace": "滋賀県"
     },
     "p:yoshimoto-m1-25086-2": {
       "title": "Kento fukaya",
       "birth_date": "1989-09-10",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "愛知県"
     },
     "p:yoshimoto-m1-25086-3": {
       "title": "らぶおじさん",
       "birth_date": "1988-08-15",
       "school": "NSC大阪",
-      "term": 33
+      "term": 33,
+      "birthplace": "大阪府"
     },
     "p:yoshimoto-m1-25210-1": null,
     "p:yoshimoto-m1-25210-2": null,
@@ -21255,7 +21972,8 @@
       "title": "三戸キャップ",
       "birth_date": "1989-12-19",
       "school": "NSC東京",
-      "term": 14
+      "term": 14,
+      "birthplace": "東京都"
     },
     "p:yoshimoto-m1-28544-1": null,
     "p:yoshimoto-m1-28544-2": null,
@@ -22711,7 +23429,8 @@
       "title": "苺ちゃん",
       "birth_date": "1988-03-22",
       "school": "NSC大阪",
-      "term": 32
+      "term": 32,
+      "birthplace": "鳥取県"
     },
     "p:yoshimoto-m1-40525-1": null,
     "p:yoshimoto-m1-40525-2": null,
@@ -24972,7 +25691,8 @@
       "title": "苺ちゃん",
       "birth_date": "1988-03-22",
       "school": "NSC大阪",
-      "term": 32
+      "term": 32,
+      "birthplace": "鳥取県"
     },
     "p:yoshimoto-m1-45203-2": null,
     "p:yoshimoto-m1-45206-1": null,
@@ -25315,7 +26035,8 @@
     "p:yoshimoto-m1-7492-1": null,
     "p:yoshimoto-m1-7492-2": {
       "title": "浜ユウキ",
-      "birth_date": "1994-09-29"
+      "birth_date": "1994-09-29",
+      "birthplace": "大阪府"
     },
     "p:yoshimoto-m1-7775-1": null,
     "p:yoshimoto-m1-7775-2": null,
@@ -25326,7 +26047,8 @@
       "title": "思わず触れたくなるよぴぴ",
       "birth_date": "1991-08-17",
       "school": "NSC大阪",
-      "term": 41
+      "term": 41,
+      "birthplace": "兵庫県"
     },
     "p:yoshimoto-m1-9115-1": null,
     "p:yoshimoto-m1-9115-2": null,
@@ -25346,13 +26068,15 @@
     "p:yoshimoto-m1-9978-2": null,
     "p:yoshizumi": {
       "title": "吉住 (お笑い芸人)",
-      "birth_date": "1989-11-12"
+      "birth_date": "1989-11-12",
+      "birthplace": "福岡県"
     },
     "p:ys-company-m1-43697-1": null,
     "p:ys-company-m1-43697-2": null,
     "p:yumeyamasaru": {
       "title": "夢屋まさる",
-      "birth_date": "1998-04-02"
+      "birth_date": "1998-04-02",
+      "birthplace": "東京都"
     },
     "p:zakoshisho": {
       "title": "ハリウッドザコシショウ",
@@ -25363,7 +26087,8 @@
         {
           "title": "G★MENS"
         }
-      ]
+      ],
+      "birthplace": "静岡県"
     }
   }
 }

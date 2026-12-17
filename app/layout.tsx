@@ -53,6 +53,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             <Link href="/list/">芸人一覧</Link>
             <Link href="/doki/">同期</Link>
             <Link href="/age/">年齢別</Link>
+            <Link href="/from/">出身地別</Link>
             <Link href="/races/">賞レース</Link>
             <Link href="/ranking/">ランキング</Link>
             <Link href="/shitei/">師弟</Link>

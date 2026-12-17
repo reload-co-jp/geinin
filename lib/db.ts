@@ -377,6 +377,7 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
     ["活動状況", e.activity_status && STATUS_LABEL[e.activity_status]],
     ["デビュー", person?.debut_date],
     ["生年月日", person?.birth_date],
+    ["出身地", person?.birthplace],
     [
       "養成所",
       person?.training_school &&
@@ -395,7 +396,15 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
   // biography が未登録のときに登録データから組み立てる紹介文（関係は relationSummary）
   const summary = [
     `${e.name}は、${agency ? `${agency}所属の` : ""}お笑い${person ? "芸人" : kindLabel}。`,
-    person?.birth_date && `${jaDate(person.birth_date)}生まれ。`,
+    // 「大阪府出身、1990年1月1日生まれ。」
+    person &&
+      (person.birthplace || person.birth_date) &&
+      `${[
+        person.birthplace && `${person.birthplace}出身`,
+        person.birth_date && `${jaDate(person.birth_date)}生まれ`,
+      ]
+        .filter(Boolean)
+        .join("、")}。`,
     person?.training_school &&
       `${person.training_school}${person.training_school_term ? `${person.training_school_term}期` : ""}出身。`,
     person?.debut_date && `${jaDate(person.debut_date)}デビュー。`,
@@ -521,7 +530,14 @@ export const nodeInfo = (nodeId: string): NodeInfo | null => {
 //   プロフィール項目は種別・事務所・結成・活動状況だけ、賞レースは M-1 の
 //   2回戦以下だけ（3回戦に出ていれば載せる）で、ライブ・SNS の情報も無い
 const MIN_PROGRAM_CAST = 3
-const LIGHT_FACTS = new Set(["種別", "所属事務所", "結成", "活動状況"])
+// 出身地は M-1 公式・Wikipedia から一括で補ったもので、それだけでは情報量に数えない
+const LIGHT_FACTS = new Set([
+  "種別",
+  "所属事務所",
+  "結成",
+  "活動状況",
+  "出身地",
+])
 const EARLY_STAGES = new Set(["1回戦", "2回戦"])
 const thinCache = new Map<string, boolean>()
 export const isThin = (nodeId: string) => {

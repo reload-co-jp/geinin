@@ -40,6 +40,8 @@ export type Person = {
   birth_date: PartialDate
   training_school: string | null
   training_school_term: number | null
+  // 出身地の都道府県（「大阪府」）。海外・不明は null
+  birthplace?: string | null
   biography: string | null
   // 公式プロフィールの経歴欄（原文）
   career_note?: string | null
