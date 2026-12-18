@@ -13,7 +13,7 @@
 //
 // 保存名: 吉本は yoshimoto-<id>.webp、他事務所は <agency>-<元ファイル名>.webp。
 // 取得できなかったものは photo を元URLのまま残すので、あとで再実行すれば取り直せる。
-// 要 cwebp（apt install webp / brew install webp）。
+// 要 cwebp（apt install webp / brew install webp）と curl（Wayback の取得に使う）。
 import {
   existsSync,
   readFileSync,
@@ -22,6 +22,8 @@ import {
   rmSync,
 } from "node:fs"
 import { Buffer } from "node:buffer"
+import { execFile } from "node:child_process"
+import { promisify } from "node:util"
 import { fileURLToPath } from "node:url"
 import { toWebp } from "./to-webp.mjs"
 
@@ -57,6 +59,58 @@ const retryAfterMs = (res, i) => {
   return sec > 0 ? Math.min(sec, 600) * 1000 : 60000 * (i + 1)
 }
 
+const execFileAsync = promisify(execFile)
+
+// Wayback Machine（archive.org）は Node の fetch からのリクエストに 429 を返し続ける
+// （同じ環境の curl なら 200 が返る）ので、archive.org だけ curl で取る。
+// 戻り値は fetch と同じ Response
+let curlSeq = 0
+const curlGet = async (url) => {
+  const base = `${TMP_DIR}curl-${process.pid}-${curlSeq++}`
+  try {
+    await execFileAsync("curl", [
+      "-sS",
+      "-L",
+      "--max-time",
+      "60",
+      "-A",
+      UA,
+      "-D",
+      `${base}.hdr`,
+      "-o",
+      `${base}.body`,
+      url,
+    ])
+    // 転送があればヘッダが複数並ぶので最後のものを使う
+    const blocks = readFileSync(`${base}.hdr`, "latin1")
+      .split(/\r?\n\r?\n/)
+      .filter((b) => /^HTTP\//.test(b))
+    const lines = blocks.at(-1).split(/\r?\n/)
+    const status = Number(lines[0].split(" ")[1])
+    const headers = new Headers()
+    for (const line of lines.slice(1)) {
+      const i = line.indexOf(":")
+      if (i > 0)
+        headers.append(line.slice(0, i).trim(), line.slice(i + 1).trim())
+    }
+    const body = existsSync(`${base}.body`)
+      ? readFileSync(`${base}.body`)
+      : null
+    return new Response(body, { status, headers })
+  } finally {
+    rmSync(`${base}.hdr`, { force: true })
+    rmSync(`${base}.body`, { force: true })
+  }
+}
+
+const httpGet = (url) =>
+  /(^|\.)archive\.org$/.test(new URL(url).hostname)
+    ? curlGet(url)
+    : fetch(url, {
+        headers: { "User-Agent": UA },
+        signal: AbortSignal.timeout(60000),
+      })
+
 // 画像を取得する。見つからなければ null（理由をログに出す）。
 // 通信エラーは2回まで、レート制限（429/503）は待ってから3回まで再試行
 const getImage = async (url, { quiet = false } = {}) => {
@@ -66,14 +120,11 @@ const getImage = async (url, { quiet = false } = {}) => {
   }
   for (let i = 0; ; i++) {
     try {
-      const res = await fetch(url, {
-        headers: { "User-Agent": UA },
-        signal: AbortSignal.timeout(60000),
-      })
+      const res = await httpGet(url)
       if (res.status === 429 || res.status === 503) {
         if (i >= 3) throw new RateLimited(`${url}: HTTP ${res.status}`)
         console.warn(
-          `  HTTP ${res.status}、待ってから再試行 (${new URL(res.url).host}, Retry-After: ${res.headers.get("retry-after") ?? "なし"})`
+          `  HTTP ${res.status}、待ってから再試行 (${new URL(url).host}, Retry-After: ${res.headers.get("retry-after") ?? "なし"})`
         )
         await sleep(retryAfterMs(res, i))
         continue
@@ -99,14 +150,11 @@ const waybackSnapshot = async (url) => {
   const api = `https://archive.org/wayback/available?url=${encodeURIComponent(url)}`
   for (let i = 0; i < 4; i++) {
     try {
-      const res = await fetch(api, {
-        headers: { "User-Agent": UA },
-        signal: AbortSignal.timeout(60000),
-      })
+      const res = await httpGet(api)
       if (res.status === 429 || res.status === 503) {
         if (i >= 3) throw new RateLimited(`${api}: HTTP ${res.status}`)
         console.warn(
-          `  HTTP ${res.status}、待ってから再試行 (${new URL(res.url).host}, Retry-After: ${res.headers.get("retry-after") ?? "なし"})`
+          `  HTTP ${res.status}、待ってから再試行 (${new URL(api).host}, Retry-After: ${res.headers.get("retry-after") ?? "なし"})`
         )
         await sleep(retryAfterMs(res, i))
         continue
