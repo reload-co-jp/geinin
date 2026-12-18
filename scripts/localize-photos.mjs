@@ -72,7 +72,9 @@ const getImage = async (url, { quiet = false } = {}) => {
       })
       if (res.status === 429 || res.status === 503) {
         if (i >= 3) throw new RateLimited(`${url}: HTTP ${res.status}`)
-        console.warn(`  HTTP ${res.status}、待ってから再試行`)
+        console.warn(
+          `  HTTP ${res.status}、待ってから再試行 (${new URL(res.url).host}, Retry-After: ${res.headers.get("retry-after") ?? "なし"})`
+        )
         await sleep(retryAfterMs(res, i))
         continue
       }
@@ -103,7 +105,9 @@ const waybackSnapshot = async (url) => {
       })
       if (res.status === 429 || res.status === 503) {
         if (i >= 3) throw new RateLimited(`${api}: HTTP ${res.status}`)
-        console.warn(`  HTTP ${res.status}、待ってから再試行`)
+        console.warn(
+          `  HTTP ${res.status}、待ってから再試行 (${new URL(res.url).host}, Retry-After: ${res.headers.get("retry-after") ?? "なし"})`
+        )
         await sleep(retryAfterMs(res, i))
         continue
       }
