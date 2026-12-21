@@ -26,12 +26,12 @@ export const M1TokushuBanner: FC<{ nodeId?: string }> = ({ nodeId }) => {
         <span className="sticker" data-tone="red">
           特集
         </span>{" "}
-        <small>M-1グランプリ2026 決勝 12月20日（日）</small>
+        <small>M-1グランプリ2026 結果</small>
       </span>
       <strong style={{ fontSize: "1.05rem" }}>
         {f
-          ? `${f.name}の優勝確率は？ M-1 2026 優勝予想・決勝進出者9組の戦績比較 →`
-          : "【M-1 2026 優勝予想】決勝進出者9組の優勝確率ランキング →"}
+          ? `${f.name}は何位？ M-1 2026 決勝の結果と優勝予想の答え合わせ →`
+          : "【M-1 2026 結果】優勝は豪快キャプテン｜決勝10組の順位・得点 →"}
       </strong>
     </Link>
   )

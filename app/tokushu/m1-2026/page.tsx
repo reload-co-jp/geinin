@@ -6,7 +6,7 @@ import { JsonLd } from "@/components/json-ld"
 import { Photo } from "@/components/photo"
 import { db, graph, groupById } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
-import { EVENT, finalists, SOURCES } from "./data"
+import { EVENT, finalists, RESULT, SOURCES } from "./data"
 import {
   champions,
   estimate,
@@ -27,13 +27,31 @@ const nameOf = (nodeId: string) =>
 const favorite = nameOf(estimates[0].nodeId)
 const rival = nameOf(estimates[1].nodeId)
 
-// 検索で狙う語（M-1 2026・優勝予想・決勝進出者・優勝確率）をタイトルの前半に置く
-const TITLE = `【M-1 2026 優勝予想】決勝進出者9組の優勝確率ランキング｜本命${favorite}か、勢いの${rival}か`
-const DESCRIPTION = `12月20日（日）18:30生放送のM-1グランプリ2026を徹底予想。6年連続の真空ジェシカ、ラストイヤーのヤーレンズ、NHK新人お笑い大賞王者の豪快キャプテン、結成4か月のしんみ…決勝進出者9組の優勝確率を戦績データで算出。歴代王者の傾向・敗者復活戦・放送時間もまとめて解説`
+const champion = graph.nodes.get(RESULT.champion)?.label ?? RESULT.champion
+// 決勝の順位（1〜3位は最終決戦、4位以下はファーストラウンドの得点順）
+const finalRanks = rs
+  .filter(
+    (r) =>
+      r.competition_name === "M-1グランプリ" &&
+      r.year === YEAR &&
+      r.stage === "決勝" &&
+      r.rank
+  )
+  .toSorted((a, b) => a.rank! - b.rank!)
+const scoreOf = new Map(
+  RESULT.firstRound.map((r, i) => [r.nodeId, { ...r, order: i + 1 }])
+)
+const votesOf = new Map(RESULT.finalVotes.map((v) => [v.nodeId, v.votes]))
+const forecastRank = (nodeId: string) =>
+  estimates.findIndex((e) => e.nodeId === nodeId) + 1
+
+// 検索で狙う語（M-1 2026・結果・優勝・優勝予想）をタイトルの前半に置く
+const TITLE = `【M-1 2026 結果】優勝は${champion}｜決勝10組の順位・得点と優勝予想の答え合わせ`
+const DESCRIPTION = `M-1グランプリ2026（12月20日決勝）は${champion}が最終決戦で6票を集めて優勝。準優勝は真空ジェシカ、3位は敗者復活のちゃんぴおんず。決勝10組の順位とファーストラウンドの得点、最終決戦の票に加え、決勝前に戦績データで算出した9組の優勝確率と歴代王者の傾向もまとめて解説`
 const PATH = `/tokushu/m1-${YEAR}/`
 const SITE = "https://geinin.reload.co.jp"
 const PUBLISHED = "2026-12-04"
-const MODIFIED = "2026-12-04"
+const MODIFIED = "2026-12-21"
 
 export const metadata = {
   title: TITLE,
@@ -60,11 +78,13 @@ const pct = (p: number) => `${(p * 100).toFixed(1)}%`
 
 const estimateOf = new Map(estimates.map((e) => [e.nodeId, e]))
 const maxProb = Math.max(...estimates.map((e) => e.prob), REVIVAL_SHARE)
-const champs = champions(rs, formedYear)
-const history = historyStats(rs)
+// 歴代の傾向は予想を出した時点（決勝の前）のデータで数える
+const prior = rs.filter((r) => r.year < YEAR)
+const champs = champions(prior, formedYear)
+const history = historyStats(prior)
 const bestRank = (nodeId: string) =>
   Math.min(
-    ...rs
+    ...prior
       .filter(
         (r) =>
           r.competition_name === "M-1グランプリ" &&
@@ -78,21 +98,25 @@ const bestRank = (nodeId: string) =>
 // よくある質問。本文と FAQPage の構造化データの両方に使う
 const FAQ: [string, string][] = [
   [
-    `M-1グランプリ${YEAR}の決勝はいつ？何時から？`,
-    `決勝は${EVENT.final}。敗者復活戦は${EVENT.revival}で、決勝の直前に行われます。`,
+    `M-1グランプリ${YEAR}の優勝は？`,
+    `${champion}。最終決戦で審査員9人のうち6票を集め、真空ジェシカ（3票）、ちゃんぴおんず（0票）を破りました。ファーストラウンドは${scoreOf.get(RESULT.champion)!.score}点の3位通過でした。`,
+  ],
+  [
+    `M-1グランプリ${YEAR}の決勝はいつだった？`,
+    `決勝は${EVENT.final}。敗者復活戦は${EVENT.revival}で、決勝の直前に行われました。`,
   ],
   [
     `M-1グランプリ${YEAR}の決勝進出者は？`,
-    `${finalists.map((f) => f.name).join("、")}の9組（発表順）。これに敗者復活戦を勝ち上がった1組が加わり、計10組で優勝を争います。`,
+    `${finalists.map((f) => f.name).join("、")}の9組（発表順）と、敗者復活戦を勝ち上がった${RESULT.revival.name}の計10組です。`,
   ],
   [
-    `M-1グランプリ${YEAR}の優勝予想は？`,
-    `当サイトの試算では${estimates
+    `M-1グランプリ${YEAR}の優勝予想は当たった？`,
+    `決勝前の当サイトの試算では${estimates
       .slice(0, 3)
       .map((e) => `${nameOf(e.nodeId)}（${pct(e.prob)}）`)
       .join(
         "、"
-      )}が上位。ただし2015年以降の決勝では、初めて決勝に進んだ組と経験のある組の優勝率はほぼ同じで、どの組にも優勝の可能性があります。`,
+      )}が上位でした。優勝した${champion}は試算${forecastRank(RESULT.champion)}位（対抗）、本命の${favorite}は準優勝でした。`,
   ],
   [
     `初めて決勝に進んだのは？`,
@@ -208,7 +232,7 @@ const Page = () => (
         ["トップ", "/"],
         ["賞レース", "/races/"],
         ["M-1グランプリ", "/races/m1/"],
-        [`M-1グランプリ${YEAR} 優勝予想・戦績考察`, PATH],
+        [`M-1グランプリ${YEAR} 結果・優勝予想`, PATH],
       ]}
     />
 
@@ -217,10 +241,10 @@ const Page = () => (
         <span className="sticker" data-tone="red">
           特集
         </span>{" "}
-        決勝 12月20日（日）18:30〜 生放送
+        結果: {champion}が優勝（12月20日決勝）
       </p>
       <h1 className={s.heroTitle}>
-        M-1グランプリ{YEAR} 優勝予想
+        M-1グランプリ{YEAR} 結果と優勝予想
         <br />
         <span className={s.heroSub}>
           決勝進出者9組の優勝確率を、戦績データで丸裸にする
@@ -264,6 +288,9 @@ const Page = () => (
         </div>
       </dl>
       <nav aria-label="目次" className={s.toc}>
+        <a className="chip" href="#result">
+          決勝の結果
+        </a>
         <a className="chip" href="#odds">
           優勝確率ランキング
         </a>
@@ -281,6 +308,71 @@ const Page = () => (
         </a>
       </nav>
     </header>
+
+    <section id="result" className={s.section}>
+      <h2 className={s.h2}>
+        M-1グランプリ{YEAR} 決勝の結果：優勝は{champion}
+      </h2>
+      <p className="lead">
+        12月20日の決勝は、ファーストラウンドを3位で通過した{champion}
+        が最終決戦で審査員9人のうち6票を集め、第22代王者になりました。準優勝は6年連続決勝の真空ジェシカ（3票）。敗者復活戦を勝ち上がった
+        {RESULT.revival.name}
+        はファーストラウンドで最高の{scoreOf.get(RESULT.revival.nodeId)!.score}
+        点を出し、3位でした。決勝前の当サイトの試算では、{champion}は
+        {forecastRank(RESULT.champion)}位（対抗）、本命の{favorite}が1位でした。
+      </p>
+      <div className={s.tableWrap}>
+        <table className={s.table}>
+          <caption className="lead">
+            1〜3位は最終決戦の票、4位以下はファーストラウンドの得点順。得点は審査員9人の合計
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">順位</th>
+              <th scope="col">コンビ</th>
+              <th scope="col">出番</th>
+              <th scope="col">1本目</th>
+              <th scope="col">最終決戦</th>
+              <th scope="col">試算</th>
+            </tr>
+          </thead>
+          <tbody>
+            {finalRanks.map((r) => {
+              const sc = scoreOf.get(r.entrant_id)
+              const v = votesOf.get(r.entrant_id)
+              const fr = forecastRank(r.entrant_id)
+              return (
+                <tr key={r.entrant_id}>
+                  <td className={s.numCell}>
+                    {r.rank === 1 ? "優勝" : `${r.rank}位`}
+                  </td>
+                  <th scope="row">
+                    {fr ? (
+                      <a href={`#${r.entrant_id.slice(2)}`}>
+                        {label(r.entrant_id)}
+                      </a>
+                    ) : (
+                      <Link href={nodeHref(r.entrant_id)}>
+                        {label(r.entrant_id)}
+                      </Link>
+                    )}
+                  </th>
+                  <td className={s.numCell}>{sc ? sc.order : "–"}</td>
+                  <td className={s.numCell}>{sc ? `${sc.score}点` : "–"}</td>
+                  <td className={s.numCell}>
+                    {v === undefined ? "" : `${v}票`}
+                  </td>
+                  <td className={s.numCell}>{fr ? `${fr}位` : "敗者復活"}</td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p className="lead">
+        以下は決勝前（決勝進出者の発表時点）に書いた予想と戦績の考察です。
+      </p>
+    </section>
 
     <section id="odds" className={s.section}>
       <h2 className={s.h2}>【結論】M-1 2026 優勝確率ランキング</h2>

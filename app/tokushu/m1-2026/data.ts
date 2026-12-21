@@ -1,6 +1,7 @@
 // M-1グランプリ2026 特集ページの手入力データ。
 // M-1 の予選・決勝の戦績は登録データ（db.competitionResults）から引き、ここには
-// M-1 以外の賞レースと、決勝進出者発表（2026年12月3日）時点の報道の事実だけを置く。
+// M-1 以外の賞レースと、決勝進出者発表（2026年12月3日）時点の報道の事実、
+// 決勝（2026年12月20日）の得点・最終決戦の票だけを置く。
 
 export type AwardResult = "優勝" | "準優勝" | "決勝" | "本選"
 
@@ -274,7 +275,45 @@ export const finalists: Finalist[] = [
   },
 ]
 
+// 決勝（2026年12月20日）の結果。順位は db.competitionResults にも入れてある
+export const RESULT = {
+  champion: "g:y7235",
+  // 敗者復活戦を勝ち上がった組（準決勝で敗れた21組から1組）
+  revival: {
+    nodeId: "g:watanabe-4000111",
+    name: "ちゃんぴおんず",
+    agency: "ワタナベエンターテインメント",
+  },
+  // ファーストラウンド。出番順、審査員9人の合計点
+  firstRound: [
+    { nodeId: "g:y8101", score: 833 },
+    { nodeId: "g:jinrikisha-m1-42928", score: 813 },
+    { nodeId: "g:shinkujessica", score: 862 },
+    { nodeId: "g:y3262", score: 849 },
+    { nodeId: "g:y9272", score: 822 },
+    { nodeId: "g:y5104", score: 840 },
+    { nodeId: "g:y7235", score: 858 },
+    { nodeId: "g:y4459", score: 827 },
+    { nodeId: "g:yarlens", score: 841 },
+    { nodeId: "g:watanabe-4000111", score: 867 },
+  ],
+  // 最終決戦（審査員9人の投票）
+  finalVotes: [
+    { nodeId: "g:y7235", votes: 6 },
+    { nodeId: "g:shinkujessica", votes: 3 },
+    { nodeId: "g:watanabe-4000111", votes: 0 },
+  ],
+}
+
 export const SOURCES: [string, string][] = [
+  [
+    "『M-1グランプリ2026』優勝は豪快キャプテン【採点＆結果まとめ】（QJWeb）",
+    "https://news.yahoo.co.jp/articles/504412eba21e76ba51ea21625961c137be6f336f",
+  ],
+  [
+    "「M-1グランプリ2026」ちゃんぴおんずが敗者復活戦を制して決勝へ（お笑いナタリー）",
+    "https://natalie.mu/owarai/news/703884",
+  ],
   [
     "M-1グランプリ2026決勝進出者9組が決定（MediaDogs）",
     "https://mediadogs.jp/2026/12/03/m1-grandprix-2026-finalists/",
