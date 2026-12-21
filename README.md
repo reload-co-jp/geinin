@@ -1,93 +1,58 @@
-# Next.js Static Site Template
+# 芸人データベース
 
-Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテンプレートリポジトリです。GitHub Pages へのデプロイが自動化されています。
+お笑い芸人の師弟・同期・コンビ変遷・共演・賞レースの関係をネットワークグラフでたどるデータベース。
+
+https://geinin.reload.co.jp
 
 ## 技術スタック
 
-- **Next.js** 16 - App Router / Static Export
-- **React** 19
-- **TypeScript** 5
-- **ESLint** 9 - Flat Config
-- **Prettier** 3
+- **Next.js** 16（App Router / Static Export）
+- **React** 19 / **TypeScript**
+- **Cytoscape.js** - 関係グラフの描画
+- **Vitest** + Testing Library - テスト
+- **ESLint** / **Prettier**
 
-## このテンプレートの使い方
+## 開発
 
-1. **「Use this template」ボタン**をクリックして新しいリポジトリを作成
-2. リポジトリをクローン
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
-   ```
-3. 依存関係をインストール
-   ```bash
-   pnpm install
-   ```
-4. 開発サーバーを起動
-   ```bash
-   pnpm dev
-   ```
-
-## セットアップ後にやること
-
-### 1. `next.config.js` の修正
-
-`basePath` をリポジトリ名に変更してください：
-
-```js
-basePath: process.env.NODE_ENV === "production" ? "/YOUR_REPO_NAME" : "",
+```bash
+pnpm install
+pnpm dev
 ```
 
-### 2. `app/layout.tsx` の修正
+| コマンド         | 説明                                 |
+| ---------------- | ------------------------------------ |
+| `pnpm dev`       | 開発サーバーを起動                   |
+| `pnpm build`     | 静的サイトをビルド（`/out` に出力）  |
+| `pnpm test`      | テスト（データの参照切れ検出を含む） |
+| `pnpm lint`      | ESLint を実行                        |
+| `pnpm format`    | Prettier でコードをフォーマット      |
+| `pnpm typecheck` | TypeScript の型チェック              |
 
-メタデータとサイト情報を更新してください：
+## 主なページ
 
-```tsx
-export const metadata: Metadata = {
-  title: "Your Site Title",
-  description: "Your site description",
-}
-```
-
-### 3. GitHub Pages の設定
-
-1. リポジトリの **Settings** → **Pages** へ移動
-2. **Source** を「GitHub Actions」に設定
+- `/graph/` 関係グラフ / `/search/` 検索
+- `/people/<id>/`・`/groups/<id>/` 芸人・コンビ詳細
+- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/from/`（出身地）
+- `/races/`・`/finals/`・`/m1/<年>/`・`/ranking/` 賞レース
+- `/shitei/` 師弟関係 / `/programs/` 番組 / `/schedule/`・`/venues/` 劇場・ライブの出演予定 / `/tokushu/` 特集
 
 ## ディレクトリ構成
 
 ```
 .
-├── app/
-│   ├── layout.tsx      # ルートレイアウト
-│   ├── page.tsx        # ホームページ
-│   └── reset.css       # CSSリセット
-├── .github/
-│   └── workflows/
-│       ├── lint.yml    # リント自動実行
-│       └── deploy.yml  # GitHub Pages 自動デプロイ
-├── next.config.js      # Next.js 設定
-├── tsconfig.json       # TypeScript 設定
-├── eslint.config.mjs   # ESLint 設定
-└── .prettierrc.json    # Prettier 設定
+├── app/         # ページ（ルートごと）
+├── components/  # UI コンポーネント（graph/ はグラフ表示）
+├── lib/         # データ統合・グラフ組み立て・メタ情報など
+├── data/        # 手入力データ（db.ts）と収集データ（*.json, news/）
+├── scripts/     # 公式サイト・Wikipedia などからの収集スクリプト
+└── public/      # 宣材写真（images/photos/）など
 ```
 
-## スクリプト
+## デプロイ
 
-| コマンド         | 説明                                |
-| ---------------- | ----------------------------------- |
-| `pnpm dev`       | 開発サーバーを起動                  |
-| `pnpm build`     | 静的サイトをビルド（`/out` に出力） |
-| `pnpm lint`      | ESLint を実行                       |
-| `pnpm format`    | Prettier でコードをフォーマット     |
-| `pnpm typecheck` | TypeScript の型チェック             |
-
-## 機能
-
-- **静的サイト生成** - `next build` で `/out` に HTML を出力
-- **自動デプロイ** - main ブランチへの push で GitHub Pages に自動デプロイ
-- **自動リント** - push 時に ESLint / Prettier チェックを実行
-- **依存関係の自動更新** - Dependabot による週次チェック
-- **エディタ設定** - VS Code での自動フォーマット設定済み
+- main への push と毎日 6:00 JST に GitHub Actions（`.github/workflows/deploy.yml`）で GitHub Pages へデプロイ
+  - 定期実行では劇場・ライブの出演予定（`scripts/collect-lives.ts`）を取り直してからビルド
+- push 時に ESLint / Prettier チェック（`.github/workflows/lint.yml`）
 
 ## ライセンス
 
