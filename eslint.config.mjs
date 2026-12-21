@@ -21,6 +21,8 @@ export default [
           "URL",
           "URLSearchParams",
           "AbortSignal",
+          "Headers",
+          "Response",
         ].map((g) => [g, "readonly"])
       ),
     },
