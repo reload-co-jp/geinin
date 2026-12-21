@@ -93,7 +93,9 @@ test("本文の歴代データの記述と登録データが合う", () => {
     Number(
       String(groupById.get(id.slice(2))?.formation_date ?? "").slice(0, 4)
     ) || null
-  const cs = champions(rs, fy)
+  // 本文は決勝の前に書いたもの。2026年の結果は含めない
+  const prior = rs.filter((r) => r.year < 2026)
+  const cs = champions(prior, fy)
   // 敗者復活の確率の根拠（2002〜2025年の20大会）
   expect(cs.filter((c) => c.year >= 2002 && c.year <= 2025)).toHaveLength(20)
   // 決勝5回以上で優勝したのは笑い飯だけ
@@ -102,7 +104,7 @@ test("本文の歴代データの記述と登録データが合う", () => {
   ])
   // 結成からの年数がいちばん短い王者は4年（2003年フットボールアワー）
   expect(Math.min(...cs.map((c) => c.yearsSinceFormed ?? 99))).toBe(4)
-  const h = historyStats(rs)
+  const h = historyStats(prior)
   expect(h.years).toBe(11)
   expect(h.groups.first.wins).toBe(6)
 })
