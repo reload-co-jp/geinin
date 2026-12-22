@@ -21,6 +21,8 @@ import {
 const WAIT_MS = 1000
 // 1回の取得で足す件数（新しい順）。画面に出すのは最大5件
 const MAX_ARTICLES = 5
+// 429（アクセス過多）が返ったら、この時間だけ間を空けて取り直す
+const RETRY_WAITS_MS = [30_000, 60_000, 120_000]
 const REFRESH_DAYS = 7 // 最終取得からこの日数が経ったら取り直す
 const HEADERS = {
   "User-Agent": "geinin-db importer (news collection, 1 req/s)",
@@ -41,15 +43,23 @@ const save = () => {
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
-const get = async (url: string) => {
+const get = async (url: string, attempt = 0): Promise<string | null> => {
+  let limited = false
+  const startedAt = Date.now()
   try {
     const res = await fetch(url, { headers: HEADERS })
     if (res.ok) return await res.text()
+    limited = res.status === 429
     console.warn(`${url} HTTP ${res.status}`)
   } catch (e) {
     console.warn(`${url} ${(e as Error).message}`)
   } finally {
-    await sleep(WAIT_MS)
+    // 応答にかかった時間を差し引き、リクエストの開始間隔を WAIT_MS に保つ
+    await sleep(Math.max(0, WAIT_MS - (Date.now() - startedAt)))
+  }
+  if (limited && attempt < RETRY_WAITS_MS.length) {
+    await sleep(RETRY_WAITS_MS[attempt])
+    return get(url, attempt + 1)
   }
   return null
 }
