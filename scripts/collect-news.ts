@@ -42,6 +42,7 @@ const save = () => {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 const get = async (url: string) => {
+  const startedAt = Date.now()
   try {
     const res = await fetch(url, { headers: HEADERS })
     if (res.ok) return await res.text()
@@ -49,7 +50,8 @@ const get = async (url: string) => {
   } catch (e) {
     console.warn(`${url} ${(e as Error).message}`)
   } finally {
-    await sleep(WAIT_MS)
+    // 応答にかかった時間を差し引き、リクエストの開始間隔を WAIT_MS に保つ
+    await sleep(Math.max(0, WAIT_MS - (Date.now() - startedAt)))
   }
   return null
 }
