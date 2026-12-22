@@ -5,6 +5,7 @@ import { score } from "@/app/doki/shared"
 import { db, graph, today } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
 import { ageOn } from "@/lib/latest"
+import { raceStats, type RaceStats } from "@/lib/race-stats"
 
 export const SHOWN = 5
 
@@ -50,6 +51,22 @@ export const years = [
       ),
     ] as const
   })
+
+// 賞レース成績・ニュースのまとめ
+export const ageSummaryHref = (year: number) => `/age/${year}/summary/`
+
+// 名前も生年月日も同じ登録は、M-1 の出場単位ごとに登録された同一人物とみなしてまとめる
+export const samePersonIds = (ps: readonly AgePerson[]) =>
+  [...Map.groupBy(ps, (p) => `${p.label} ${p.birth}`).values()].map((s) =>
+    s.map((p) => p.id)
+  )
+
+const statsCache = new Map<number, RaceStats>()
+export const ageStats = (year: number, ps: readonly AgePerson[]) => {
+  const stats = statsCache.get(year) ?? raceStats(samePersonIds(ps))
+  statsCache.set(year, stats)
+  return stats
+}
 
 // 今年の誕生日を迎えた時点の年齢
 export const ageOf = (year: number) => thisYear - year

@@ -1,9 +1,18 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { css, FROM_NOTE, fromHref, Names, prefectures } from "@/app/from/shared"
+import {
+  css,
+  FROM_NOTE,
+  fromHref,
+  fromStats,
+  fromSummaryHref,
+  Names,
+  prefectures,
+} from "@/app/from/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Pager } from "@/components/pager"
+import { SummaryLink } from "@/components/race-summary"
 import { extraPages, pageHref, pageSlice, pageTitle } from "@/lib/paging"
 
 export const FROM_PAGE_SIZE = 300
@@ -81,6 +90,11 @@ export const FromView = ({ slug, page }: { slug: string; page: number }) => {
       <p className="lead">
         賞レース成績や共演の多い順に並べています。{FROM_NOTE}
       </p>
+      <SummaryLink
+        stats={fromStats(pref)}
+        href={fromSummaryHref(slug)}
+        name={`${pref.name}出身の芸人`}
+      />
       <InArticleAd />
       {pager}
       <Names ps={pageSlice(ps, FROM_PAGE_SIZE, page)} />

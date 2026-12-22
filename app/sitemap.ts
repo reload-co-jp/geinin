@@ -4,9 +4,9 @@ import { races } from "@/app/races/shared"
 import { prelimYears, stagesOf } from "@/app/m1/shared"
 import { STAGE_SLUGS } from "@/lib/m1"
 import { years } from "@/app/doki/shared"
-import { years as ageYears } from "@/app/age/shared"
+import { ageStats, ageSummaryHref, years as ageYears } from "@/app/age/shared"
 import { ageExtraPages } from "@/app/age/[year]/view"
-import { prefectures } from "@/app/from/shared"
+import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { rankings } from "@/app/ranking/shared"
@@ -57,9 +57,16 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/age/",
     ...ageYears.map(([y]) => `/age/${y}/`),
     ...ageExtraPages().map(({ year, n }) => pageHref(`/age/${year}/`, n)),
+    // 決勝進出者のいないまとめページは noindex なので載せない
+    ...ageYears
+      .filter(([y, ps]) => ageStats(y, ps).finalists > 0)
+      .map(([y]) => ageSummaryHref(y)),
     "/from/",
     ...prefectures.map((p) => `/from/${p.slug}/`),
     ...fromExtraPages().map(({ pref, n }) => pageHref(`/from/${pref}/`, n)),
+    ...prefectures
+      .filter((p) => fromStats(p).finalists > 0)
+      .map((p) => fromSummaryHref(p.slug)),
     "/nsc/",
     ...indexedTerms.map((t) => t.href),
     ...termExtraPages().map(({ school, term, n }) =>

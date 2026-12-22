@@ -5,6 +5,7 @@ import { score } from "@/app/doki/shared"
 import { agencyName, db, graph } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
 import { PREFECTURES } from "@/lib/prefectures"
+import { raceStats, type RaceStats } from "@/lib/race-stats"
 
 export const SHOWN = 5
 
@@ -27,11 +28,13 @@ export const prefectures = PREFECTURES.flatMap((pref) => {
   const sorted = ps.toSorted(
     (a, b) => scores.get(b.id)! - scores.get(a.id)! || (a.id < b.id ? -1 : 1)
   )
-  const seen = new Set<string>()
+  const samePerson = [...Map.groupBy(sorted, (p) => p.label).values()]
   return [
     {
       ...pref,
-      people: sorted.filter((p) => !seen.has(p.label) && !!seen.add(p.label)),
+      people: samePerson.map((s) => s[0]),
+      // 同一人物の登録をまとめた id（賞レース成績の集計用）
+      personIds: samePerson.map((s) => s.map((p) => p.id)),
     },
   ]
 })
@@ -42,6 +45,15 @@ export type FromPrefecture = (typeof prefectures)[number]
 export const regions = [...Map.groupBy(prefectures, (p) => p.region)]
 
 export const fromHref = (slug: string) => `/from/${slug}/`
+// 賞レース成績・ニュースのまとめ
+export const fromSummaryHref = (slug: string) => `/from/${slug}/summary/`
+
+const statsCache = new Map<string, RaceStats>()
+export const fromStats = (pref: FromPrefecture) => {
+  const stats = statsCache.get(pref.slug) ?? raceStats(pref.personIds)
+  statsCache.set(pref.slug, stats)
+  return stats
+}
 
 export const FROM_NOTE =
   "出身地は M-1グランプリ公式サイトのメンバー欄、Wikipedia の基礎情報から都道府県だけを採っています。出身地が分かる芸人のみ載せています。"

@@ -7,6 +7,7 @@ import {
   mergeNews,
   shortDate,
   strictNews,
+  surelyAbout,
   upcomingLives,
 } from "@/lib/latest"
 import type { Live } from "@/lib/lives"
@@ -39,6 +40,43 @@ describe("strictNews", () => {
       "しましょうがM-1準決勝へ - ナタリー",
       "しましょうと相棒Xがライブ - ナタリー",
     ])
+  })
+})
+
+describe("surelyAbout", () => {
+  const solo = { partners: [], inGroup: false, known: true }
+  const member = { inGroup: true, known: true }
+  it("別の語の一部や、お笑いと分からない記事の短い名前は認めない", () => {
+    expect(surelyAbout("堂安律とコンビ、吉本", { name: "律", ...solo })).toBe(
+      false
+    )
+    expect(surelyAbout("柿ピーを超えるコンビ", { name: "柿", ...solo })).toBe(
+      false
+    )
+    expect(
+      surelyAbout("大学サッカーの漫才", {
+        name: "サッカー",
+        ...solo,
+        known: false,
+      })
+    ).toBe(false)
+  })
+  it("知られた名義が単独の語として出ていれば認める", () => {
+    expect(surelyAbout("錦鯉がM-1を語る", { name: "錦鯉", ...solo })).toBe(true)
+  })
+  it("コンビの一員の短い名前は、コンビ名か相方の名前があるときだけ認める", () => {
+    const who = { name: "粗品", partners: ["霜降り明星", "せいや"], ...member }
+    expect(surelyAbout("霜降り明星粗品が登場", who)).toBe(true)
+    expect(surelyAbout("粗品をプレゼント、お笑いライブ", who)).toBe(false)
+  })
+  it("5文字以上の名前は見出しにあれば認める", () => {
+    expect(
+      surelyAbout("ミルクボーイ駒場が語る", {
+        name: "ミルクボーイ",
+        ...solo,
+        known: false,
+      })
+    ).toBe(true)
   })
 })
 
