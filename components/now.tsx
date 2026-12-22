@@ -1,26 +1,19 @@
-import { readdirSync } from "node:fs"
 import Link from "next/link"
 import { FC } from "react"
 import { Photo } from "@/components/photo"
 import livesDump from "@/data/lives.json"
-import { db, edgeIndex, graph, sameName, today } from "@/lib/db"
-import { linksOf, nodeHref } from "@/lib/graph"
+import { db, edgeIndex, graph, today } from "@/lib/db"
+import { nodeHref } from "@/lib/graph"
 import {
   ageOn,
   birthdaysOn,
   buzzing,
-  mergeNews,
   shortDate,
-  strictNews,
   upcomingLives,
 } from "@/lib/latest"
 import type { LivesDump } from "@/lib/lives"
-import {
-  formatFetchedAt,
-  NEWS_DIR,
-  readNewsShard,
-  type NewsEntry,
-} from "@/lib/news"
+import { formatFetchedAt } from "@/lib/news"
+import { newsTimeline, onePerCast } from "@/lib/news-timeline"
 
 // トップの「いまの芸人」: 最新ニュース・話題の芸人・直近のライブ・今日が誕生日の芸人。
 // 静的書き出しなので、毎日のデプロイ（6:00 JST）時点の情報になる
@@ -29,41 +22,12 @@ const node = (id: string) => graph.nodes.get(id)
 const name = (id: string) => node(id)?.label ?? id
 const hasPhoto = (id: string) => Boolean(node(id)?.photo)
 
-// 全シャードを順に読み、本人の記事だけを 1 本のタイムラインにまとめる
-let newsFetchedAt = ""
-function* newsEntries(): Generator<[string, NewsEntry]> {
-  for (const file of readdirSync(NEWS_DIR).filter((f) => f.endsWith(".json")))
-    for (const [id, entry] of Object.entries(
-      readNewsShard(NEWS_DIR, file.slice(0, -5))
-    )) {
-      const k = node(id)?.kind
-      if (k !== "person" && k !== "group") continue
-      // 同名の芸人がいると、記事がどちらのものか分からないので外す
-      if (sameName(id).length) continue
-      if (entry.fetched_at > newsFetchedAt) newsFetchedAt = entry.fetched_at
-      yield [id, entry]
-    }
-}
-const articles = mergeNews(newsEntries(), (id, items) =>
-  strictNews(
-    items,
-    name(id),
-    // 相方・コンビ名・師弟など関係者の名前が見出しにあれば本人の記事とみなす
-    linksOf(edgeIndex, id)
-      .filter((l) => /^[pg]:/.test(l.other) && l.edge.kind !== "doki")
-      .map((l) => name(l.other))
-  )
-)
+const { articles, fetchedAt: newsFetchedAt } = newsTimeline()
 const newsCount = new Map<string, number>()
 const buzz = buzzing(articles, { days: 30, hasPhoto })
 for (const b of buzz) newsCount.set(b.id, b.count)
 const trending = buzz.slice(0, 12)
-// 同じ顔ぶれの記事は似た話題なので 1 件だけ出す
-const latest = articles
-  .filter(
-    (a, i) => articles.findIndex((x) => x.nodes.join() === a.nodes.join()) === i
-  )
-  .slice(0, 8)
+const latest = onePerCast(articles).slice(0, 8)
 
 // 話題・写真・関係の多さで「知られた出演者」を点数化し、注目の公演を選ぶ
 const fame = (id: string) =>

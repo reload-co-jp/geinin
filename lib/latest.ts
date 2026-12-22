@@ -53,6 +53,64 @@ export const strictNews = (
   })
 }
 
+// 文字種。名前の前後が同じ文字種で続いていれば別の語の一部とみなす
+// （「堂安律」の「律」、「みやぞん」の「みや」）
+const scriptOf = (c: string | undefined) =>
+  !c
+    ? null
+    : /[ァ-ヺー]/.test(c)
+      ? "katakana"
+      : /[ぁ-ゖ]/.test(c)
+        ? "hiragana"
+        : /[\p{Script=Han}々]/u.test(c)
+          ? "kanji"
+          : /[A-Za-z]/.test(c)
+            ? "latin"
+            : null
+const standsAlone = (title: string, name: string) => {
+  for (let i = title.indexOf(name); i >= 0; i = title.indexOf(name, i + 1)) {
+    const before = scriptOf(title[i - 1])
+    const after = scriptOf(title[i + name.length])
+    if (
+      (!before || before !== scriptOf(name[0])) &&
+      (!after || after !== scriptOf(name.at(-1)))
+    )
+      return true
+  }
+  return false
+}
+// これ以上の長さの名前は、ほかの語と紛れにくい
+const DISTINCT_LENGTH = 5
+// 「コンビ」「トリオ」はスポーツや音楽の記事にも出るので、短い名前の根拠にはしない
+const COMEDY_ONLY = STRONG_WORDS.filter((w) => w !== "コンビ" && w !== "トリオ")
+
+// 出身地・生まれ年のまとめに載せる記事の判定。strictNews を通った記事にも「サッカー」
+// 「ともだち」のような一般語と同じ名前の芸人が混ざるので、短い名前はさらに根拠を求める
+// - 相方・コンビ名が見出しに一緒にある
+// - または、単独の語として出ていて、お笑いの語があり、知られた名義（known）である。
+//   コンビの一員（inGroup）は、名字や下の名前だけの芸名が多いのでこちらでは認めない
+export const surelyAbout = (
+  title: string,
+  who: { name: string; partners: string[]; inGroup: boolean; known: boolean }
+) => {
+  const t = title.normalize("NFKC")
+  const name = who.name.normalize("NFKC")
+  if (!t.includes(name)) return false
+  if ([...name].length >= DISTINCT_LENGTH) return true
+  const partners = who.partners
+    .map((p) => p.normalize("NFKC"))
+    .filter((p) => [...p].length >= 2 && !p.includes(name) && !name.includes(p))
+  // 「霜降り明星粗品」のように続けて書かれていても名前を切り出せるようにする
+  const rest = partners.reduce((s, p) => s.replaceAll(p, " "), t)
+  if (!standsAlone(rest, name)) return false
+  return (
+    partners.some((p) =>
+      [...p].length >= DISTINCT_LENGTH ? t.includes(p) : standsAlone(t, p)
+    ) ||
+    (who.known && !who.inGroup && COMEDY_ONLY.some((w) => t.includes(w)))
+  )
+}
+
 // 転載先で末尾に「（お笑いナタリー）」などが付いた同じ記事もまとめる
 const dedupKey = (title: string) =>
   title

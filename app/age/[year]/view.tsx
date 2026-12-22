@@ -1,9 +1,18 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { AGE_NOTE, ageOf, css, Names, years } from "@/app/age/shared"
+import {
+  AGE_NOTE,
+  ageOf,
+  ageStats,
+  ageSummaryHref,
+  css,
+  Names,
+  years,
+} from "@/app/age/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Pager } from "@/components/pager"
+import { SummaryLink } from "@/components/race-summary"
 import { extraPages, pageHref, pageSlice, pageTitle } from "@/lib/paging"
 
 export const AGE_PAGE_SIZE = 300
@@ -76,6 +85,11 @@ export const AgeView = ({ year, page }: { year: string; page: number }) => {
       <p className="lead">
         賞レース成績や共演の多い順に並べています。{AGE_NOTE}
       </p>
+      <SummaryLink
+        stats={ageStats(y, ps)}
+        href={ageSummaryHref(y)}
+        name={`${y}年生まれの芸人`}
+      />
       <InArticleAd />
       {pager}
       <Names ps={pageSlice(ps, AGE_PAGE_SIZE, page)} />
