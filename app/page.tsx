@@ -17,6 +17,7 @@ import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
+import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { Now } from "@/components/now"
 
 // トップの特集はすべて登録データから組み立てる。該当データがなければ節ごと出さない
@@ -543,6 +544,7 @@ const Page: FC = () => (
           lead="同じ年の決勝を戦った芸人同士"
           more={["賞レース一覧", "/races/"]}
         />
+        <OmoshirosoLink />
         <div className="races">
           {races.map((race) => (
             <article className="race" key={race.title}>

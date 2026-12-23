@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import { FinalsTable } from "@/app/races/client"
 import { races, RaceStats, Records, Years } from "@/app/races/shared"
 import { SemifinalArticleLink } from "@/app/tokushu/[slug]/link"
+import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 
@@ -40,6 +41,7 @@ const Page = async ({ params }: Props) => {
       />
       <h1 className="page-title">{race.name} 歴代決勝</h1>
       <SemifinalArticleLink race={slug} />
+      {slug === "omoshiroso" && <OmoshirosoLink />}
       <RaceStats race={race} />
       <Records race={race} />
       <h3 style={{ fontSize: "1rem" }}>歴代王者</h3>
