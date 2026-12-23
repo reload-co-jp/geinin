@@ -84,3 +84,9 @@ test("存在しないIDは null", () => {
   expect(personMeta("__none__")).toBeNull()
   expect(groupMeta("__none__")).toBeNull()
 })
+
+test("M-1 以外の準決勝だけの芸人の title を「M-1戦績」にしない", () => {
+  // 猫ひろしは R-1 の準決勝だけ
+  expect(personMeta(person("猫ひろし"))!.title).toContain("賞レース成績")
+  expect(personMeta(person("猫ひろし"))!.title).not.toContain("M-1戦績")
+})

@@ -1,4 +1,10 @@
-import type { CompetitionResult, Db, Group, Person } from "@/lib/types"
+import type {
+  CompetitionResult,
+  Db,
+  Group,
+  Membership,
+  Person,
+} from "@/lib/types"
 
 // お笑いナタリーの大会ページから集めた準決勝進出者（scripts/collect-semifinals.ts）を
 // 賞レース成績に統合する。名前だけの記録なので、登録済みの芸人・グループと一意に対応するものだけを足す
@@ -13,6 +19,59 @@ export type SemifinalsDump = {
   fetched_at: string | null
   events: SemifinalEvent[]
 }
+
+// 準決勝進出者のうち事務所公式・M-1 公式に載っていない芸人（data/semifinal-entrants.json）。
+// Wikipedia の記事で確かめた名前・よみと所属だけを持ち、日付などは wiki-profiles.json で補う
+export type EntrantsDump = {
+  people: (Pick<Person, "id" | "name" | "reading"> & Partial<Person>)[]
+  groups: (Pick<Group, "id" | "name" | "reading" | "group_type"> &
+    Partial<Group>)[]
+  // [芸人の id, 組の id, 所属の状態]
+  members: [string, string, Membership["status"]][]
+}
+
+// 同名の組を取り違えないよう、事務所公式などとの統合が済んだ後に足す
+export const mergeEntrants = (base: Db, dump: EntrantsDump): Db => ({
+  ...base,
+  people: [
+    ...base.people,
+    ...dump.people.map((p) => ({
+      aliases: [],
+      agency_id: null,
+      debut_date: null,
+      birth_date: null,
+      training_school: null,
+      training_school_term: null,
+      biography: null,
+      activity_status: null,
+      source_ids: ["wiki"],
+      ...p,
+    })),
+  ],
+  groups: [
+    ...base.groups,
+    ...dump.groups.map((g) => ({
+      aliases: [],
+      formation_date: null,
+      dissolution_date: null,
+      agency_id: null,
+      activity_status: null,
+      source_ids: ["wiki"],
+      ...g,
+    })),
+  ],
+  memberships: [
+    ...base.memberships,
+    ...dump.members.map(([person_id, group_id, status]) => ({
+      person_id,
+      group_id,
+      role: null,
+      start_date: null,
+      end_date: null,
+      status,
+    })),
+  ],
+})
 
 const decode = (s: string) =>
   s
@@ -65,6 +124,34 @@ export const SEMIFINAL_ALIASES: Record<string, string> = {
   トンツカタンお抹茶: "p:omaccha",
   さすらいラビー中田: "p:nakatakazunobu",
   赤プル: "p:ohtapro-akaplu",
+  // 2026年結成の同名の組がある
+  フラミンゴ: "g:furamingo",
+  // 個人名義・旧芸名・表記ゆれ
+  "桜 稲垣早希": "p:y2885",
+  カートヤング: "p:y833",
+  どくろ団: "p:y833",
+  長江もみ: "p:shochiku-momiballoon",
+  柳原可奈子: "p:ohtapro-yanagiharakanako",
+  メンソールライト: "p:ohtapro-tatekawatadashirou",
+  ストリーク山田: "p:y159",
+  代打屋中川: "p:y114",
+  ランディーズ中川: "p:y114",
+  "ポテト少年団・菊地": "p:y514",
+  "天津・向": "p:y169",
+  GAG宮戸: "p:y404",
+  "祇園・木崎": "p:y2847",
+  "祗園・木崎": "p:y2847",
+  "飛石連休・藤井ペイジ": "p:sunmusic-tobiishirenkyu-2",
+  "あぁ～しらき": "p:grape-aa-shiraki",
+  田崎ソムリエ佑一: "p:y295",
+  たかのピエロ: "p:maseki-120-2",
+  桂三風: "p:y676",
+  印度の林檎: "p:shochiku-m1-42510-2",
+  MORIYAMA: "p:raffine-m1-18742-1",
+  トンツカタン森本: "p:jinrikisha-morimotoshintaro",
+  "にゅ～くれ～ぷ": "g:newcrepe",
+  アーリアン: "g:y6329",
+  伝書鳩: "g:y11645",
   島田秀平: "p:horipro-com-shimada_shuhei",
 }
 

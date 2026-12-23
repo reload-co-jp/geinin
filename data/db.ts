@@ -424,7 +424,9 @@ export const db: Db = {
     person("chorikiko", "長州小力", "ちょうしゅうこりき"),
     person("bakarhythm", "バカリズム", "ばかりずむ"),
     person("kishimanabu", "岸学", "きしまなぶ"),
-    person("captainbomber", "キャプテン☆ボンバー", "きゃぷてんぼんばー"),
+    person("captainbomber", "キャプテン☆ボンバー", "きゃぷてんぼんばー", {
+      aliases: ["なかやまきんに君"],
+    }),
     person("yamamotomasami", "やまもとまさみ", "やまもとまさみ"),
     person("ume", "ウメ", "うめ"),
     person("dairinkyoju", "大輪教授", "だいりんきょうじゅ"),

@@ -11,6 +11,7 @@ import livesDump from "@/data/lives.json"
 import m1Formation from "@/data/m1-formation.json"
 import m1PrelimsDump from "@/data/m1-prelims.json"
 import m1Members from "@/data/m1-members.json"
+import entrants from "@/data/semifinal-entrants.json"
 import semifinals from "@/data/semifinals.json"
 import agencyBirths from "@/data/agency-births.json"
 import {
@@ -28,8 +29,10 @@ import {
 } from "@/lib/m1"
 import { livesIndex, type LivesDump } from "@/lib/lives"
 import {
+  mergeEntrants,
   mergeSemifinals,
   unlinkedSemifinals,
+  type EntrantsDump,
   type SemifinalsDump,
 } from "@/lib/semifinals"
 import { buildVenues, liveRelations } from "@/lib/venues"
@@ -63,9 +66,12 @@ import { xIndex, type XDump } from "@/lib/x"
 import { newsStore, relevantNews } from "@/lib/news"
 
 export const m1Prelims = m1PrelimsDump as M1PrelimsDump
-const officialDb = mergeAgencies(
-  mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
-  agencies as AgencyDump
+const officialDb = mergeEntrants(
+  mergeAgencies(
+    mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
+    agencies as AgencyDump
+  ),
+  entrants as unknown as EntrantsDump
 )
 // 生年月日は事務所公式、M-1 公式のメンバー欄、Wikipedia の順に採る
 const birthDb = mergeM1Members(

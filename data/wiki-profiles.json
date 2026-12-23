@@ -59,14 +59,56 @@
     },
     "g:amezari": null,
     "g:amuse-m1-40380": null,
+    "g:amusutorongu": {
+      "title": "アームストロング (お笑いコンビ)",
+      "formation_date": "2000",
+      "dissolution_date": "2014",
+      "members": [
+        "くり (タレント)",
+        "とにかく明るい安村"
+      ]
+    },
+    "g:anakuronisutikku": {
+      "title": "アナクロニスティック",
+      "formation_date": "2014",
+      "dissolution_date": "2022",
+      "members": [
+        "長谷川巧貴",
+        "ホビー"
+      ]
+    },
     "g:angirls": {
       "title": "アンガールズ",
       "formation_date": "2000"
     },
     "g:aoi-kikaku-m1-31675": null,
     "g:aoiro1": null,
+    "g:aozora": {
+      "title": "青空 (お笑いコンビ)",
+      "formation_date": "1997",
+      "members": [
+        "須藤理恵",
+        "岡友美"
+      ]
+    },
+    "g:appudaun": {
+      "title": "アップダウン",
+      "formation_date": "1996-04",
+      "members": [
+        "阿部浩貴",
+        "竹森 巧"
+      ]
+    },
     "g:artemis-m1-25056": null,
     "g:artemis-m1-31364": null,
+    "g:asagayashimai": {
+      "title": "阿佐ヶ谷姉妹",
+      "formation_date": "2007-10",
+      "members": [
+        "渡辺江里子",
+        "木村美穂"
+      ]
+    },
     "g:asai-ahirutaitan": null,
     "g:asai-ammon": {
       "title": "アモーン",
@@ -145,6 +187,15 @@
       "title": "ゆめまなこ",
       "formation_date": "2014"
     },
+    "g:asakurakomatsuzaki": {
+      "title": "朝倉小松崎",
+      "formation_date": "2007",
+      "dissolution_date": "2011",
+      "members": [
+        "朝倉隼人",
+        "小松崎和也"
+      ]
+    },
     "g:asakusakid": {
       "title": "浅草キッド (お笑いコンビ)",
       "formation_date": "1987"
@@ -200,12 +251,69 @@
     "g:basashi-m1-40981": null,
     "g:batten-arakawa-m1-1365": null,
     "g:batten-arakawa-m1-28931": null,
+    "g:beriberi": {
+      "title": "ベリー・ベリー",
+      "formation_date": "2002",
+      "dissolution_date": "2008",
+      "members": [
+        "河中美二",
+        "上田歩武"
+      ]
+    },
     "g:bernardo": {
       "title": "ベルナルド (お笑いコンビ)",
       "formation_date": "2025"
     },
+    "g:bifukeki": {
+      "title": "ビーフケーキ",
+      "formation_date": "2005",
+      "dissolution_date": "2017",
+      "members": [
+        "近藤貴嗣",
+        "松尾充駿"
+      ]
+    },
+    "g:bigurusanjuuhachi": {
+      "title": "ビーグル38",
+      "formation_date": "2008",
+      "dissolution_date": "2013",
+      "members": [
+        "能勢ヒロシ",
+        "加藤統士",
+        "中屋卓",
+        "吉本英和"
+      ]
+    },
+    "g:bikkizu": {
+      "title": "ビッキーズ",
+      "formation_date": "1996",
+      "dissolution_date": "2007",
+      "members": [
+        "木部信彦",
+        "すっちー"
+      ]
+    },
+    "g:bikosu": {
+      "title": "Bコース",
+      "formation_date": "1996",
+      "dissolution_date": "2012",
+      "members": [
+        "タケト",
+        "ナベ",
+        "歩子"
+      ]
+    },
     "g:bm-m1-25855": null,
     "g:bugaisha-m1-3112": null,
+    "g:burazasu": {
+      "title": "ブラザース",
+      "formation_date": "1994",
+      "dissolution_date": "2009",
+      "members": [
+        "谷口 聡",
+        "石割博之"
+      ]
+    },
     "g:canaria": {
       "title": "カナリア (お笑いコンビ)",
       "formation_date": "2003",
@@ -227,11 +335,62 @@
     "g:castpower-m1-2503": null,
     "g:castpower-next-m1-45023": null,
     "g:ccstation-m1-27063": null,
+    "g:chairudomashin": {
+      "title": "チャイルドマシーン",
+      "formation_date": "1995",
+      "dissolution_date": "2004",
+      "members": [
+        "樅野太紀",
+        "山本吉貴"
+      ]
+    },
+    "g:chimonchochuu": {
+      "title": "チーモンチョーチュウ",
+      "formation_date": "2001",
+      "dissolution_date": "2025",
+      "members": [
+        "白井鉄也",
+        "菊地浩輔"
+      ]
+    },
+    "g:choppurin": {
+      "title": "チョップリン",
+      "formation_date": "1999",
+      "members": [
+        "小林幸太郎",
+        "西野恭之介"
+      ]
+    },
     "g:cityhotel": {
       "title": "シティホテル3号室",
       "formation_date": "2011"
     },
     "g:crocop": null,
+    "g:daburubukkingu": {
+      "title": "ダブルブッキング (お笑いコンビ)",
+      "formation_date": "1998",
+      "members": [
+        "川元文太",
+        "黒田俊幸"
+      ]
+    },
+    "g:daburunemu": {
+      "title": "ダブルネーム",
+      "formation_date": "2003",
+      "members": [
+        "カオル",
+        "ジョー"
+      ]
+    },
+    "g:dada": {
+      "title": "DA-DA",
+      "formation_date": "1989",
+      "dissolution_date": "2009",
+      "members": [
+        "春名和昭",
+        "植村茂浩"
+      ]
+    },
     "g:daishizen": {
       "title": "大自然 (お笑いコンビ)",
       "formation_date": "2015",
@@ -239,6 +398,15 @@
       "members": [
         "しんちゃん",
         "ロジャー"
+      ]
+    },
+    "g:danganjakki": {
+      "title": "弾丸ジャッキー",
+      "formation_date": "2003",
+      "dissolution_date": "2016",
+      "members": [
+        "テキサス (お笑い芸人)",
+        "オラキオ"
       ]
     },
     "g:daniels": {
@@ -275,6 +443,15 @@
       "members": [
         "野澤輸出",
         "小野竜輔"
+      ]
+    },
+    "g:dienue": {
+      "title": "D・N・A (お笑いコンビ)",
+      "formation_date": "2007",
+      "dissolution_date": "2013",
+      "members": [
+        "芝山大補",
+        "山川将宏"
       ]
     },
     "g:doburock": {
@@ -323,6 +500,24 @@
         "今立進"
       ]
     },
+    "g:enerugi": {
+      "title": "エネルギー (お笑いコンビ)",
+      "formation_date": "1996",
+      "dissolution_date": "2016",
+      "members": [
+        "森一弥",
+        "平子悟"
+      ]
+    },
+    "g:ennichi": {
+      "title": "えんにち",
+      "formation_date": "2005",
+      "dissolution_date": "2017",
+      "members": [
+        "アイパー滝沢",
+        "望月リョーマ"
+      ]
+    },
     "g:fec-m1-23100": null,
     "g:fec-m1-26929": null,
     "g:fec-m1-40143": null,
@@ -347,9 +542,36 @@
     "g:funbest-m1-2509": null,
     "g:funbest-m1-29654": null,
     "g:funbest-m1-45834": null,
+    "g:furamingo": {
+      "title": "フラミンゴ (お笑いトリオ)",
+      "formation_date": "2002",
+      "members": [
+        "辻本耕志",
+        "吉田ウーロン太",
+        "竹森千人"
+      ]
+    },
+    "g:gabuandopichi": {
+      "title": "ガブ&ぴーち",
+      "formation_date": "2003",
+      "dissolution_date": "2010",
+      "members": [
+        "伊勢崎泰啓",
+        "三好秀典"
+      ]
+    },
     "g:gansoichigochan": {
       "title": "元祖いちごちゃん",
       "formation_date": "2014"
+    },
+    "g:gasumasukugaru": {
+      "title": "ガスマスクガール",
+      "formation_date": "2008",
+      "dissolution_date": "2011",
+      "members": [
+        "畠山達也",
+        "ネコニスズ"
+      ]
     },
     "g:gate-m1-11964": null,
     "g:gate-m1-17969": {
@@ -373,6 +595,24 @@
       "members": [
         "かーしゃ",
         "こまたつ"
+      ]
+    },
+    "g:gingayumeyume": {
+      "title": "銀河ゆめゆめ",
+      "formation_date": "2011",
+      "dissolution_date": "2026",
+      "members": [
+        "坂田光",
+        "のぶきよ"
+      ]
+    },
+    "g:gobanrokuban": {
+      "title": "5番6番",
+      "formation_date": "1998",
+      "dissolution_date": "2010",
+      "members": [
+        "樋口和之",
+        "猿橋英之"
       ]
     },
     "g:gorou-shoten-m1-18309": null,
@@ -430,12 +670,48 @@
         "福田 ミルセン"
       ]
     },
+    "g:guruvirabisshu": {
+      "title": "Groovy Rubbish",
+      "formation_date": "2017",
+      "dissolution_date": "2022",
+      "members": [
+        "類家大地",
+        "真野5.1ch"
+      ]
+    },
+    "g:hadakadenkyuu": {
+      "title": "はだか電球 (お笑いコンビ)",
+      "formation_date": "2004",
+      "dissolution_date": "2010",
+      "members": [
+        "月亭太遊",
+        "山下吉宗"
+      ]
+    },
     "g:hamanotohenmi": {
       "title": "ハマノとヘンミ",
       "formation_date": "2018",
       "members": [
         "濵野将大",
         "へんみ亮介"
+      ]
+    },
+    "g:hamu": {
+      "title": "ハム (お笑いコンビ)",
+      "formation_date": "2004",
+      "dissolution_date": "2011",
+      "members": [
+        "川見直通",
+        "諸見里大介"
+      ]
+    },
+    "g:hanaenjin": {
+      "title": "鼻エンジン",
+      "formation_date": "2005",
+      "dissolution_date": "2006",
+      "members": [
+        "松丘慎吾",
+        "村田渚"
       ]
     },
     "g:hanako": {
@@ -498,17 +774,43 @@
       ]
     },
     "g:herringbone-m1-30222": null,
+    "g:hibiki": {
+      "title": "響 (お笑い)",
+      "formation_date": "2000",
+      "members": [
+        "長友光弘",
+        "小林優介"
+      ]
+    },
     "g:higashimura-m1-12351": null,
     "g:higashimura-m1-42569": null,
     "g:higashimura-m1-43698": null,
     "g:higashimura-m1-45689": null,
     "g:highheel": null,
+    "g:hikarigoke": {
+      "title": "ヒカリゴケ (お笑いコンビ)",
+      "formation_date": "2005",
+      "dissolution_date": "2014",
+      "members": [
+        "笑福亭茶光",
+        "国沢一誠"
+      ]
+    },
     "g:hit-m1-31763": null,
     "g:hit-m1-379": {
       "title": "すいたんすいこう",
       "formation_date": "2011"
     },
     "g:hit-m1-45821": null,
+    "g:homuchimu": {
+      "title": "ホーム・チーム (お笑いコンビ)",
+      "formation_date": "1996",
+      "dissolution_date": "2010",
+      "members": [
+        "与座よしあき",
+        "檜山豊"
+      ]
+    },
     "g:horipro-com-6nenkigumi": null,
     "g:horipro-com-akarandoseru": null,
     "g:horipro-com-bankenpomeranian": null,
@@ -581,6 +883,33 @@
       "title": "東京ホテイソン",
       "formation_date": "2015"
     },
+    "g:ibunka": {
+      "title": "イブンカ",
+      "formation_date": "2014",
+      "dissolution_date": "2017",
+      "members": [
+        "小橋川隆太",
+        "松間雄亮",
+        "プ・テジュ"
+      ]
+    },
+    "g:iesuman": {
+      "title": "Yes-man",
+      "formation_date": "2004",
+      "dissolution_date": "2019",
+      "members": [
+        "越田 裕",
+        "村山武蔵"
+      ]
+    },
+    "g:ikasuzejonasan": {
+      "title": "いかすぜジョナサン",
+      "formation_date": "2014",
+      "members": [
+        "川村優太",
+        "小俣勇二"
+      ]
+    },
     "g:imilimi-m1-31525": null,
     "g:indians": {
       "title": "ちょんまげラーメン",
@@ -590,10 +919,63 @@
         "きむ"
       ]
     },
+    "g:inoshitayoshii": {
+      "title": "井下好井",
+      "formation_date": "2007",
+      "dissolution_date": "2022",
+      "members": [
+        "井下大活躍",
+        "好井まさお"
+      ]
+    },
+    "g:iryan": {
+      "title": "イー☆リャン",
+      "formation_date": "2001-05",
+      "dissolution_date": "2008-12-23",
+      "members": [
+        "イーちゃん（鬼塚和未）",
+        "リャン（兼重泰子）"
+      ]
+    },
     "g:is-field-m1-35757": null,
+    "g:ishikuranoono": {
+      "title": "いきるゆうき",
+      "formation_date": "2007",
+      "dissolution_date": "2016",
+      "members": [
+        "石倉竜馬",
+        "小野大樹 (お笑い芸人)"
+      ]
+    },
     "g:island-m1-29380": null,
+    "g:izaberutobene": {
+      "title": "イザベルとベネ",
+      "formation_date": "1999",
+      "dissolution_date": "2011",
+      "members": [
+        "マサボ・イザベル・ナオミ",
+        "ディア・ベネディクト"
+      ]
+    },
     "g:j-kikaku-m1-19935": null,
     "g:jam-m1-42360": null,
+    "g:jarizumu": {
+      "title": "ジャリズム",
+      "formation_date": "1991-11-03",
+      "dissolution_date": "2011-03-02",
+      "members": [
+        "桂三度",
+        "インタビューマン山下"
+      ]
+    },
+    "g:jinkazu": {
+      "title": "ジンカーズ",
+      "formation_date": "2003",
+      "members": [
+        "馬場聡",
+        "樋口大輔"
+      ]
+    },
     "g:jinrikisha-akushuminasikisaifrog": null,
     "g:jinrikisha-amagasa": null,
     "g:jinrikisha-aoichan": {
@@ -799,6 +1181,32 @@
     "g:jinrikisha-yamanobench": null,
     "g:jinrikisha-yaoyorozu": null,
     "g:jinrikisha-zaramemoyou": null,
+    "g:jipushidansu": {
+      "title": "ジプシーダンス",
+      "formation_date": "2006",
+      "dissolution_date": "2014",
+      "members": [
+        "篠田俊",
+        "前田涼"
+      ]
+    },
+    "g:jisonshin": {
+      "title": "ジソンシン",
+      "formation_date": "2013",
+      "dissolution_date": "2022",
+      "members": [
+        "酒井孝太",
+        "下村啓太"
+      ]
+    },
+    "g:joujougundan": {
+      "title": "上々軍団",
+      "formation_date": "2003",
+      "members": [
+        "さわやか五郎（岡見時秀）",
+        "鈴木啓太"
+      ]
+    },
     "g:juokuen": {
       "title": "10億円",
       "formation_date": "2021",
@@ -808,12 +1216,56 @@
         "永見諒太"
       ]
     },
+    "g:jurietta": {
+      "title": "ジュリエッタ (お笑いコンビ)",
+      "formation_date": "2013",
+      "dissolution_date": "2023",
+      "members": [
+        "井尻貫太郎",
+        "藤本聖"
+      ]
+    },
+    "g:jushizu": {
+      "title": "サルゴリラ",
+      "formation_date": "2006",
+      "dissolution_date": "2015-12-27",
+      "members": [
+        "赤羽健壱",
+        "児玉智洋"
+      ]
+    },
+    "g:juuhachikin": {
+      "title": "18KIN",
+      "formation_date": "1997",
+      "members": [
+        "大滝裕一",
+        "今泉稔"
+      ]
+    },
     "g:ka-pro-m1-41919": null,
+    "g:kabatobakunosuke": {
+      "title": "カバと爆ノ介",
+      "formation_date": "2007",
+      "dissolution_date": "2016",
+      "members": [
+        "カバ",
+        "爆ノ介"
+      ]
+    },
     "g:kagaya": {
       "title": "かが屋",
       "formation_date": "2015"
     },
     "g:kahunarock-m1-2874": null,
+    "g:kaitenhassuru": {
+      "title": "回転ハッスル",
+      "formation_date": "2008",
+      "dissolution_date": "2016",
+      "members": [
+        "しのはらちっく",
+        "石村一也"
+      ]
+    },
     "g:kakenuketekeitora": {
       "title": "駆け抜けて軽トラ",
       "formation_date": "2017",
@@ -833,6 +1285,41 @@
     "g:kanibubble-m1-24075": null,
     "g:kanibubble-m1-35885": null,
     "g:kanibubble-m1-42356": null,
+    "g:karaagedisuko": {
+      "title": "からあげディスコ",
+      "formation_date": "2009",
+      "dissolution_date": "2014",
+      "members": [
+        "かえちゃーの",
+        "要田佑介"
+      ]
+    },
+    "g:karika": {
+      "title": "ニューカリカ",
+      "formation_date": "1997-03-17",
+      "members": [
+        "林よしはる",
+        "マンボウやしろ"
+      ]
+    },
+    "g:karintou": {
+      "title": "かりんとう (お笑いコンビ)",
+      "formation_date": "2003",
+      "dissolution_date": "2024",
+      "members": [
+        "かわばたくん",
+        "宮本昌彦"
+      ]
+    },
+    "g:katsuyamakaji": {
+      "title": "アイスクリーム (お笑いコンビ)",
+      "formation_date": "2005",
+      "dissolution_date": "2010",
+      "members": [
+        "ムーディ勝山",
+        "梶つよし"
+      ]
+    },
     "g:kazokuchahan": {
       "title": "家族チャーハン",
       "formation_date": "2023",
@@ -892,6 +1379,23 @@
     "g:kdash-talent-a6153993": null,
     "g:kdash-warudie": null,
     "g:kdash-yotaro": null,
+    "g:kechindakochin": {
+      "title": "ケチン・ダ・コチン",
+      "formation_date": "2007-04",
+      "dissolution_date": "2016-03",
+      "members": [
+        "吉田幸市",
+        "けいたまん"
+      ]
+    },
+    "g:ketsukacchin": {
+      "title": "ケツカッチン (お笑いコンビ)",
+      "formation_date": "2001",
+      "members": [
+        "和泉修",
+        "高山トモヒロ"
+      ]
+    },
     "g:kingkong": {
       "title": "キングコング (お笑いコンビ)",
       "formation_date": "1999",
@@ -921,6 +1425,15 @@
     "g:knights": {
       "title": "ナイツ (お笑いコンビ)",
       "formation_date": "2000"
+    },
+    "g:komandante": {
+      "title": "コマンダンテ (お笑いコンビ)",
+      "formation_date": "2008",
+      "dissolution_date": "2023",
+      "members": [
+        "安田ファニー",
+        "石井輝明"
+      ]
     },
     "g:konyamohoshigakirei": {
       "title": "今夜も星が綺麗",
@@ -976,6 +1489,32 @@
       "title": "くりぃむしちゅー",
       "formation_date": "1991"
     },
+    "g:kuronmoron": {
+      "title": "クロンモロン",
+      "formation_date": "2004",
+      "dissolution_date": "2011",
+      "members": [
+        "高垣雄海",
+        "渡邉星"
+      ]
+    },
+    "g:kurosubachokugeki": {
+      "title": "クロスバー直撃",
+      "formation_date": "2004",
+      "dissolution_date": "2026",
+      "members": [
+        "前野悠介",
+        "渡邊センス"
+      ]
+    },
+    "g:kyankyan": {
+      "title": "キャン×キャン",
+      "formation_date": "1999",
+      "members": [
+        "ゆっきー",
+        "玉城俊幸"
+      ]
+    },
     "g:kyosho": {
       "title": "巨匠 (お笑いコンビ)",
       "formation_date": "2008",
@@ -1024,6 +1563,14 @@
       "members": [
         "さかまき",
         "ガン太さん"
+      ]
+    },
+    "g:maedamaeda": {
+      "title": "まえだまえだ",
+      "formation_date": "2007",
+      "members": [
+        "前田航基",
+        "前田旺志郎"
       ]
     },
     "g:maimu-m1-39575": null,
@@ -1127,13 +1674,39 @@
     },
     "g:megumi-m1-1653": null,
     "g:megumi-m1-44405": null,
+    "g:meme": {
+      "title": "メメ",
+      "formation_date": "2007",
+      "dissolution_date": "2011",
+      "members": [
+        "高橋八代枝",
+        "堀幸代"
+      ]
+    },
     "g:miki-pro-m1-42343": null,
+    "g:mirukukuraun": {
+      "title": "ミルククラウン (お笑いコンビ)",
+      "formation_date": "2001",
+      "dissolution_date": "2013-03-17",
+      "members": [
+        "ジェントル",
+        "竹内健人"
+      ]
+    },
     "g:miyashitakusanagi": {
       "title": "宮下草薙",
       "formation_date": "2016",
       "members": [
         "草薙航基",
         "宮下兼史鷹"
+      ]
+    },
+    "g:modantaimusu": {
+      "title": "モダンタイムス (お笑いコンビ)",
+      "formation_date": "2001",
+      "members": [
+        "としみつ",
+        "川崎誠"
       ]
     },
     "g:moglider": {
@@ -1151,6 +1724,15 @@
     "g:namara-m1-29438": null,
     "g:nanairo-m1-33462": null,
     "g:nanakuro-m1-31633": null,
+    "g:nanbayokoyama": {
+      "title": "なんばよこやま",
+      "formation_date": "2002",
+      "dissolution_date": "2010",
+      "members": [
+        "なんばあさと",
+        "よこやまともかつ"
+      ]
+    },
     "g:nankyoku-m1-42254": null,
     "g:navy-m1-41823": null,
     "g:negigorilla": {
@@ -1160,6 +1742,14 @@
       "members": [
         "酒井駿",
         "細野祐作"
+      ]
+    },
+    "g:neji": {
+      "title": "ねじ (お笑いコンビ)",
+      "formation_date": "2010",
+      "members": [
+        "せじも",
+        "ササキユーキ"
       ]
     },
     "g:newcrepe": {
@@ -1181,12 +1771,39 @@
     "g:newstaff-m1-43699": null,
     "g:newstaff-m1-44227": null,
     "g:newstaff-m1-9459": null,
+    "g:nibunnogo": {
+      "title": "ニブンノゴ!",
+      "formation_date": "1997",
+      "members": [
+        "森本英樹",
+        "宮地謙典"
+      ]
+    },
     "g:niche": {
       "title": "ニッチェ (お笑いコンビ)",
       "formation_date": "2005",
       "members": [
         "江上敬子",
         "近藤くみこ"
+      ]
+    },
+    "g:nikkannansensu": {
+      "title": "日刊ナンセンス",
+      "formation_date": "2003",
+      "dissolution_date": "2006",
+      "members": [
+        "工村友臣",
+        "村野井学"
+      ]
+    },
+    "g:ninourago": {
+      "title": "にのうらご",
+      "formation_date": "2003",
+      "dissolution_date": "2007",
+      "members": [
+        "西森洋一",
+        "大林健二",
+        "荒牧周平"
       ]
     },
     "g:nishiguchi-m1-13643": null,
@@ -1196,16 +1813,43 @@
       "title": "NON STYLE",
       "formation_date": "2000"
     },
+    "g:nonsumokin": {
+      "title": "ノンスモーキン",
+      "formation_date": "1999",
+      "dissolution_date": "2015",
+      "members": [
+        "菊池大助",
+        "中尾伸吾"
+      ]
+    },
     "g:novai-m1-39705": null,
     "g:nyankostar": {
       "title": "にゃんこスター",
       "formation_date": "2017"
+    },
+    "g:obadoraibu": {
+      "title": "Over Drive (お笑いコンビ)",
+      "formation_date": "1996",
+      "dissolution_date": "2007",
+      "members": [
+        "石野敦士",
+        "オキャディー"
+      ]
     },
     "g:office-me-m1-1814": null,
     "g:ogi-next-m1-40444": null,
     "g:ogiyahagi": {
       "title": "おぎやはぎ",
       "formation_date": "1995"
+    },
+    "g:ohayou": {
+      "title": "おはよう。",
+      "formation_date": "1994",
+      "dissolution_date": "2005",
+      "members": [
+        "芦澤和哉",
+        "功力富士彦"
+      ]
     },
     "g:ohtapro-alongisland": null,
     "g:ohtapro-axolotl": {
@@ -1397,6 +2041,15 @@
         "こがけん"
       ]
     },
+    "g:ojinozubon": {
+      "title": "オジンオズボーン",
+      "formation_date": "1999",
+      "dissolution_date": "2022",
+      "members": [
+        "篠宮暁",
+        "高松新一"
+      ]
+    },
     "g:okawa-m1-25891": null,
     "g:onewish-m1-31540": null,
     "g:onigashima": {
@@ -1407,6 +2060,19 @@
         "おおかわら",
         "アイアム和田"
       ]
+    },
+    "g:oowakisatomurazeminaru": {
+      "title": "大脇里村ゼミナール",
+      "formation_date": "2004-01",
+      "dissolution_date": "2008-12",
+      "members": [
+        "大脇拓平",
+        "里村仁志"
+      ]
+    },
+    "g:orientarurajio": {
+      "title": "オリエンタルラジオ",
+      "formation_date": "2003-08-01"
     },
     "g:originlil-m1-2038": {
       "title": "しんとすけ",
@@ -1422,6 +2088,15 @@
     "g:otona-gakugeikai-m1-25405": null,
     "g:pacchune-m1-35991": null,
     "g:pacchune-m1-45671": null,
+    "g:panini": {
+      "title": "パニーニ (お笑いコンビ)",
+      "formation_date": "2007",
+      "dissolution_date": "2023",
+      "members": [
+        "木坂哲平",
+        "飯沼博貴"
+      ]
+    },
     "g:paper": {
       "title": "パーパー",
       "formation_date": "2014"
@@ -1484,6 +2159,16 @@
       "members": [
         "コモダドラゴン",
         "きよ"
+      ]
+    },
+    "g:potetoshounendan": {
+      "title": "ポテト少年団",
+      "formation_date": "1999",
+      "dissolution_date": "2015",
+      "members": [
+        "中谷貴寛",
+        "キクチウソツカナイ。",
+        "内藤輝彦"
       ]
     },
     "g:prime-111dgpg": null,
@@ -1556,6 +2241,15 @@
       "title": "孝行球児",
       "formation_date": "2016"
     },
+    "g:randizu": {
+      "title": "ランディーズ",
+      "formation_date": "1995",
+      "dissolution_date": "2017",
+      "members": [
+        "中川貴志",
+        "高井俊彦"
+      ]
+    },
     "g:ranjatai": {
       "title": "ランジャタイ",
       "formation_date": "2007"
@@ -1570,6 +2264,14 @@
         "ゆうき"
       ]
     },
+    "g:rearea": {
+      "title": "レアレア",
+      "formation_date": "2003",
+      "members": [
+        "大浜真介",
+        "おかわり正之"
+      ]
+    },
     "g:reiwakitaminami": {
       "title": "令和喜多みな実",
       "formation_date": "2008",
@@ -1582,6 +2284,15 @@
     "g:reiwaroman": {
       "title": "令和ロマン",
       "formation_date": "2018"
+    },
+    "g:remuiro": {
+      "title": "レム色",
+      "formation_date": "2003-01",
+      "dissolution_date": "2008-03",
+      "members": [
+        "渡辺剛太",
+        "ぐたく"
+      ]
     },
     "g:risingup-m1-14050": null,
     "g:risingup-m1-16079": null,
@@ -1610,9 +2321,44 @@
       "title": "ロッチ",
       "formation_date": "2005"
     },
+    "g:romantouge": {
+      "title": "ロマン峠",
+      "formation_date": "2014",
+      "dissolution_date": "2021",
+      "members": [
+        "井上正太",
+        "平岡隼馬"
+      ]
+    },
+    "g:roshianmonki": {
+      "title": "ロシアンモンキー",
+      "formation_date": "2000",
+      "dissolution_date": "2014",
+      "members": [
+        "川口清行",
+        "すーなか"
+      ]
+    },
     "g:rubbergirl": {
       "title": "ラバーガール",
       "formation_date": "2001"
+    },
+    "g:rusanchiman": {
+      "title": "ルサンチマン (お笑いコンビ)",
+      "formation_date": "2004",
+      "dissolution_date": "2014",
+      "members": [
+        "パジャマお兄さん",
+        "よしお"
+      ]
+    },
+    "g:rutosanjuusan": {
+      "title": "ルート33",
+      "formation_date": "1995",
+      "members": [
+        "堂土貴",
+        "マスダヒロユキ"
+      ]
     },
     "g:sadakichi-m1-45433": null,
     "g:saikononingen": {
@@ -1623,9 +2369,26 @@
         "岡野陽一"
       ]
     },
+    "g:sakanadibuidi": {
+      "title": "さかなDVD",
+      "formation_date": "2005",
+      "dissolution_date": "2011",
+      "members": [
+        "中西洋一",
+        "花岡翔"
+      ]
+    },
     "g:saki-next-m1-29754": null,
     "g:saki-next-m1-38274": null,
     "g:saki-next-m1-44676": null,
+    "g:sakuranbobubi": {
+      "title": "さくらんぼブービー",
+      "formation_date": "1999",
+      "members": [
+        "カジ (お笑い芸人)",
+        "木村圭太"
+      ]
+    },
     "g:salbase": {
       "title": "サルベース",
       "formation_date": "2020",
@@ -1637,6 +2400,16 @@
     },
     "g:sandaru": null,
     "g:sandwichman": null,
+    "g:sanfuranshisuko": {
+      "title": "3フランシスコ",
+      "formation_date": "2010",
+      "dissolution_date": "2014",
+      "members": [
+        "林田竜次",
+        "小橋太っ太（橋口登志雄）",
+        "小高山善廣（田口海）"
+      ]
+    },
     "g:saraba": {
       "title": "さらば青春の光 (お笑いコンビ)",
       "formation_date": "2008",
@@ -1669,6 +2442,14 @@
         "大誠"
       ]
     },
+    "g:shaka": {
+      "title": "シャカ (お笑いコンビ)",
+      "formation_date": "1997",
+      "members": [
+        "シャカ大熊",
+        "植松俊介"
+      ]
+    },
     "g:share-emotions-m1-43624": null,
     "g:shimofuri": {
       "title": "霜降り明星",
@@ -1679,6 +2460,14 @@
       "formation_date": "2011"
     },
     "g:shinrensai": null,
+    "g:shirohata": {
+      "title": "シロハタ",
+      "formation_date": "2009",
+      "members": [
+        "福田寛",
+        "森下貴司"
+      ]
+    },
     "g:shochiku-132816": null,
     "g:shochiku-akatsukitrio": null,
     "g:shochiku-arajio": {
@@ -1924,6 +2713,15 @@
     "g:shochiku-yokoyamahiroshiharukeiko": null,
     "g:shochiku-zeikomi": null,
     "g:shochiku-zukuynzukyun": null,
+    "g:shougekisentai": {
+      "title": "笑撃戦隊",
+      "formation_date": "2007",
+      "dissolution_date": "2022",
+      "members": [
+        "野村辰二",
+        "柴田アイスピック"
+      ]
+    },
     "g:shu-m1-14052": null,
     "g:shu-m1-45703": {
       "title": "モッツァレラ気分",
@@ -1931,6 +2729,15 @@
     },
     "g:shubiduba-m1-40095": null,
     "g:shubiduba-m1-44740": null,
+    "g:shugaraifu": {
+      "title": "シュガーライフ",
+      "formation_date": "1998",
+      "dissolution_date": "2003",
+      "members": [
+        "安達健太郎",
+        "植松哲平"
+      ]
+    },
     "g:sma-10004": null,
     "g:sma-10010": null,
     "g:sma-10011": null,
@@ -2245,6 +3052,23 @@
       "formation_date": "2006"
     },
     "g:sunmusic-tobiishirenkyu": null,
+    "g:supanyuunyuu": {
+      "title": "スーパーニュウニュウ",
+      "formation_date": "2012",
+      "dissolution_date": "2024",
+      "members": [
+        "大将",
+        "ふるやいなや"
+      ]
+    },
+    "g:suparozu": {
+      "title": "スパローズ",
+      "formation_date": "1995",
+      "members": [
+        "森田悟",
+        "大和一孝"
+      ]
+    },
     "g:suspenders": {
       "title": "サスペンダーズ",
       "formation_date": "2013",
@@ -2254,6 +3078,15 @@
       ]
     },
     "g:susumu-m1-45659": null,
+    "g:sutoriku": {
+      "title": "ストリーク",
+      "formation_date": "1995",
+      "dissolution_date": "2012",
+      "members": [
+        "山田大介",
+        "吉本峰之"
+      ]
+    },
     "g:synclock": {
       "title": "シンクロック",
       "formation_date": "2011",
@@ -2304,6 +3137,15 @@
       ]
     },
     "g:tenjin-makugeki-m1-41424": null,
+    "g:tenshitoakuma": {
+      "title": "てんしとあくま",
+      "formation_date": "2008",
+      "dissolution_date": "2024",
+      "members": [
+        "かんざき",
+        "川口敦典"
+      ]
+    },
     "g:tetsutomo": {
       "title": "テツandトモ",
       "formation_date": "1998",
@@ -2439,6 +3281,15 @@
         "新妻悠太"
       ]
     },
+    "g:totomu": {
+      "title": "都トム",
+      "formation_date": "2022",
+      "dissolution_date": "2024",
+      "members": [
+        "可児正",
+        "高木払い"
+      ]
+    },
     "g:totonou-m1-12260": {
       "title": "やすと横澤さん",
       "formation_date": "2020-04"
@@ -2446,6 +3297,23 @@
     "g:totonou-m1-29585": {
       "title": "爆裂お玉",
       "formation_date": "2023-10"
+    },
+    "g:tsinteru": {
+      "title": "ツィンテル",
+      "formation_date": "2008",
+      "dissolution_date": "2015",
+      "members": [
+        "倉沢学",
+        "勢登健雄"
+      ]
+    },
+    "g:tsuinzu": {
+      "title": "ツインズ (お笑いコンビ)",
+      "formation_date": "2002",
+      "members": [
+        "長塚 崇宏",
+        "長塚 啓佑"
+      ]
     },
     "g:twinkle-m1-12552": null,
     "g:twinkle-m1-12779": null,
@@ -2541,6 +3409,14 @@
     "g:victor-m1-46155": null,
     "g:victor-m1-5436": null,
     "g:victor-m1-6171": null,
+    "g:wachuwanadu": {
+      "title": "ワチュワナドゥ",
+      "formation_date": "2008",
+      "members": [
+        "あだち (お笑い芸人)",
+        "よしこさん"
+      ]
+    },
     "g:wagyu": {
       "title": "和牛 (お笑いコンビ)",
       "formation_date": "2006",
@@ -2564,6 +3440,15 @@
       ]
     },
     "g:warai-genshogaku-m1-3139": null,
+    "g:warusuterudamu": {
+      "title": "ワルステルダム",
+      "formation_date": "2008",
+      "dissolution_date": "2014",
+      "members": [
+        "松尾美梨亜",
+        "大久保真生"
+      ]
+    },
     "g:watanabe-3000001": {
       "title": "ホンジャマカ",
       "formation_date": "1988"
@@ -5093,6 +5978,15 @@
       "title": "ヤーレンズ",
       "formation_date": "2011"
     },
+    "g:yasashiiame": {
+      "title": "やさしい雨 (お笑いコンビ)",
+      "formation_date": "2004",
+      "dissolution_date": "2020",
+      "members": [
+        "松崎克俊",
+        "吉本純"
+      ]
+    },
     "g:yofukashi": {
       "title": "夜ふかしの会",
       "formation_date": "2000-12",
@@ -5102,6 +5996,15 @@
         "砂川禎一郎",
         "岡田幸生",
         "内田崇文"
+      ]
+    },
+    "g:yojigennaifu": {
+      "title": "四次元ナイフ",
+      "formation_date": "1997",
+      "dissolution_date": "2011",
+      "members": [
+        "山内祥聖",
+        "山本大介 (お笑い芸人)"
       ]
     },
     "g:yoshimoto-m1-10001": null,
@@ -7287,6 +8190,23 @@
       ]
     },
     "g:ys-company-m1-43697": null,
+    "g:yunbodanpu": {
+      "title": "ゆんぼだんぷ",
+      "formation_date": "2008-01",
+      "members": [
+        "カシューナッツ",
+        "藤原大輔"
+      ]
+    },
+    "g:yuttarikan": {
+      "title": "ゆったり感",
+      "formation_date": "2004-06",
+      "dissolution_date": "2023-04-14",
+      "members": [
+        "江崎ばもん",
+        "中村英将"
+      ]
+    },
     "g:zabungle": {
       "title": "ザブングル (お笑いコンビ)",
       "formation_date": "1999",
@@ -7294,6 +8214,44 @@
       "members": [
         "松尾陽介",
         "加藤歩"
+      ]
+    },
+    "g:zagorudengoruden": {
+      "title": "ザ・ゴールデンゴールデン",
+      "formation_date": "2003-02",
+      "dissolution_date": "2012",
+      "members": [
+        "山崎昇",
+        "きたざわひとし",
+        "吉勝"
+      ]
+    },
+    "g:zakenkouboizu": {
+      "title": "ザ☆健康ボーイズ",
+      "formation_date": "2007",
+      "members": [
+        "ザ☆健康ボーイズ",
+        "八木真澄（サバンナ (お笑いコンビ)）",
+        "八木真澄",
+        "レイザーラモンHG"
+      ]
+    },
+    "g:zanzenji": {
+      "title": "ザンゼンジ",
+      "formation_date": "2008",
+      "dissolution_date": "2015",
+      "members": [
+        "三福エンターテイメント",
+        "キズナ (お笑いコンビ)"
+      ]
+    },
+    "g:zeminarukicchin": {
+      "title": "ゼミナールキッチン",
+      "formation_date": "2001",
+      "dissolution_date": "2010",
+      "members": [
+        "田中光 (漫画家)",
+        "渡辺竜介"
       ]
     },
     "g:zenmonkey": {
@@ -7363,6 +8321,31 @@
       "birth_date": "1986-09-25",
       "birthplace": "福島県"
     },
+    "p:adachi": {
+      "title": "あだち (お笑い芸人)",
+      "birth_date": "1977-04-14",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "ワチュワナドゥ"
+        }
+      ]
+    },
+    "p:adachikentarou": {
+      "title": "安達健太郎",
+      "birth_date": "1979-05-14",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "シュガーライフ"
+        },
+        {
+          "title": "カナリア (お笑いコンビ)"
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 21
+    },
     "p:ai-grace-m1-33900-1": null,
     "p:ai-grace-m1-33900-2": null,
     "p:akira100": {
@@ -7410,6 +8393,11 @@
       "title": "アンドーひであき",
       "birth_date": "1984-06-20",
       "birthplace": "静岡県"
+    },
+    "p:antokinoinoki": {
+      "title": "アントキの猪木",
+      "birth_date": "1973-06-08",
+      "birthplace": "茨城県"
     },
     "p:aoi-kikaku-m1-31675-1": null,
     "p:aoi-kikaku-m1-31675-2": null,
@@ -7600,7 +8588,16 @@
     "p:asai-shonandestrade-2": null,
     "p:asai-sleemy-1": null,
     "p:asai-sleemy-2": null,
-    "p:asai-sparrows": null,
+    "p:asai-sparrows": {
+      "title": "森田悟",
+      "birth_date": "1976-12-14",
+      "birthplace": "福岡県",
+      "groups": [
+        {
+          "title": "スパローズ"
+        }
+      ]
+    },
     "p:asai-tontact-1": null,
     "p:asai-tontact-2": null,
     "p:asai-village-1": null,
@@ -7613,6 +8610,9 @@
     "p:ashd-m1-24766-3": null,
     "p:ashd-m1-8192-1": null,
     "p:ashd-m1-8192-2": null,
+    "p:ashizawakyouju": {
+      "title": "芦沢教授"
+    },
     "p:atsugirijason": {
       "title": "厚切りジェイソン",
       "birth_date": "1986-04-09"
@@ -7645,8 +8645,16 @@
     "p:batten-arakawa-m1-28931-3": null,
     "p:bm-m1-25855-1": null,
     "p:bm-m1-25855-2": null,
+    "p:boushiyaomatsu": {
+      "title": "帽子屋お松"
+    },
     "p:bugaisha-m1-3112-1": null,
     "p:bugaisha-m1-3112-2": null,
+    "p:burakkusamurai": {
+      "title": "ぶらっくさむらい",
+      "birth_date": "1980-11-16",
+      "birthplace": "愛知県"
+    },
     "p:captainbomber": {
       "title": "なかやまきんに君",
       "birth_date": "1978-09-17",
@@ -7692,6 +8700,13 @@
         }
       ],
       "birthplace": "埼玉県"
+    },
+    "p:daisu": {
+      "title": "ダイス (お笑い芸人)",
+      "birth_date": "1984-01-21",
+      "birthplace": "宮崎県",
+      "school": "NSC東京",
+      "term": 13
     },
     "p:date": {
       "title": "伊達みきお",
@@ -7763,6 +8778,28 @@
     "p:fm-lupinus-m1-22244-2": null,
     "p:franpone-m1-9912-1": null,
     "p:franpone-m1-9912-2": null,
+    "p:fujimorishingo": {
+      "title": "藤森慎吾",
+      "birth_date": "1983-03-17",
+      "birthplace": "長野県",
+      "groups": [
+        {
+          "title": "オリエンタルラジオ"
+        }
+      ],
+      "school": "NSC東京",
+      "term": 10
+    },
+    "p:fujiwarakazuhiro": {
+      "title": "藤原一裕",
+      "birth_date": "1977-09-20",
+      "birthplace": "奈良県",
+      "groups": [
+        {
+          "title": "ライセンス (お笑いコンビ)"
+        }
+      ]
+    },
     "p:fujiwarashiori": {
       "title": "藤原しおり",
       "birth_date": "1990-08-03",
@@ -7770,6 +8807,11 @@
     },
     "p:fukami": {
       "title": "深見千三郎"
+    },
+    "p:fukawaryou": {
+      "title": "ふかわりょう",
+      "birth_date": "1974-08-19",
+      "birthplace": "神奈川県"
     },
     "p:funbest-m1-2509-1": {
       "title": "野村眞之介"
@@ -7783,6 +8825,9 @@
       "title": "我人祥太",
       "birth_date": "1983-10-29",
       "birthplace": "東京都"
+    },
+    "p:gansookamoto": {
+      "title": "元祖おかもと"
     },
     "p:gate-m1-11964-1": null,
     "p:gate-m1-11964-2": null,
@@ -7813,8 +8858,26 @@
     "p:gayasoya": null,
     "p:genshijin-m1-40520-1": null,
     "p:genshijin-m1-40520-2": null,
+    "p:gifutoyano": {
+      "title": "ギフト☆矢野",
+      "birth_date": "1980-06-05",
+      "birthplace": "岐阜県"
+    },
     "p:gorou-shoten-m1-18309-1": null,
     "p:gorou-shoten-m1-18309-2": null,
+    "p:gotouhideki": {
+      "title": "後藤秀樹",
+      "birth_date": "1972-01-21",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "シェイクダウン (お笑い)",
+          "former": true
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 10
+    },
     "p:grape-aa-shiraki": {
       "title": "あぁ〜しらき",
       "birth_date": "1976-11-21",
@@ -8004,6 +9067,17 @@
       "birth_date": "1978-09-30",
       "birthplace": "茨城県"
     },
+    "p:gutaku": {
+      "title": "ぐたく",
+      "birth_date": "1981-03-15",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "レム色",
+          "former": true
+        }
+      ]
+    },
     "p:haginolizardman": {
       "title": "ハギノリザードマン",
       "birth_date": "1984-04-15",
@@ -8045,6 +9119,19 @@
       ],
       "birthplace": "大阪府"
     },
+    "p:hamaron": {
+      "title": "浜ロン",
+      "birth_date": "1973-09-18",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "サードメン",
+          "former": true
+        }
+      ],
+      "school": "NSC東京",
+      "term": 1
+    },
     "p:hanawa": {
       "title": "塙宣之",
       "birth_date": "1978-03-27",
@@ -8057,6 +9144,20 @@
     },
     "p:hanshin": null,
     "p:hatahideyuki": null,
+    "p:hayashidaryuuji": {
+      "title": "林田竜次",
+      "birth_date": "1975-01-04",
+      "birthplace": "福岡県",
+      "groups": [
+        {
+          "title": "ヒットマン (お笑い)",
+          "former": true
+        },
+        {
+          "title": "3フランシスコ"
+        }
+      ]
+    },
     "p:herringbone-m1-30222-1": null,
     "p:herringbone-m1-30222-2": null,
     "p:higa2000": {
@@ -8103,6 +9204,17 @@
     "p:hit-m1-379-2": null,
     "p:hit-m1-45821-1": null,
     "p:hit-m1-45821-2": null,
+    "p:hiyamayutaka": {
+      "title": "檜山豊",
+      "birth_date": "1976-10-16",
+      "birthplace": "茨城県",
+      "groups": [
+        {
+          "title": "ホーム・チーム (お笑いコンビ)",
+          "former": true
+        }
+      ]
+    },
     "p:horipro-com-6nenkigumi-1": null,
     "p:horipro-com-6nenkigumi-2": null,
     "p:horipro-com-aida_asuka": {
@@ -8313,6 +9425,11 @@
       "birthplace": "大阪府"
     },
     "p:hoshinodisco": null,
+    "p:hoshinotakuya": {
+      "title": "星野卓也",
+      "birth_date": "1977-03-04",
+      "birthplace": "東京都"
+    },
     "p:iizuka": {
       "title": "飯塚悟志",
       "birth_date": "1973-05-27",
@@ -8352,6 +9469,19 @@
       ],
       "birthplace": "大阪府"
     },
+    "p:intabyumanyamashita": {
+      "title": "インタビューマン山下",
+      "birth_date": "1968-10-29",
+      "birthplace": "香川県",
+      "groups": [
+        {
+          "title": "ジャリズム",
+          "former": true
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 10
+    },
     "p:is-field-m1-35757-1": {
       "title": "東坂みゆ"
     },
@@ -8381,6 +9511,28 @@
       "birthplace": "東京都"
     },
     "p:iwahashi": null,
+    "p:iwamayoiko": {
+      "title": "岩間よいこ",
+      "birth_date": "1985-04-10",
+      "birthplace": "愛知県"
+    },
+    "p:izumishuu": {
+      "title": "和泉修",
+      "birth_date": "1962-06-14",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "ケツカッチン (お笑いコンビ)"
+        },
+        {
+          "title": "清水圭・和泉修",
+          "former": true
+        }
+      ]
+    },
+    "p:izumonookuni": {
+      "title": "出雲阿国 (お笑い芸人)"
+    },
     "p:j-kikaku-m1-19935-1": null,
     "p:j-kikaku-m1-19935-2": null,
     "p:jam-m1-42360-1": null,
@@ -8870,6 +10022,16 @@
     "p:jinrikisha-zackscene": null,
     "p:jinrikisha-zaramemoyou-1": null,
     "p:jinrikisha-zaramemoyou-2": null,
+    "p:jokutougou": {
+      "title": "ジョーク東郷",
+      "birthplace": "福岡県",
+      "groups": [
+        {
+          "title": "庵。",
+          "former": true
+        }
+      ]
+    },
     "p:junichidavidson": {
       "title": "じゅんいちダビッドソン",
       "birth_date": "1975-02-04",
@@ -8908,6 +10070,9 @@
         }
       ],
       "birthplace": "埼玉県"
+    },
+    "p:kanayahideyuki": {
+      "title": "金谷ヒデユキ"
     },
     "p:kanazawatkc": {
       "title": "金澤TKCファクトリー",
@@ -8957,6 +10122,9 @@
       "title": "河邑ミク",
       "birth_date": "1994-08-08",
       "birthplace": "大阪府"
+    },
+    "p:kawayanagitsukushi": {
+      "title": "川柳つくし"
     },
     "p:kdash-akimasa-haraguchi": {
       "title": "原口あきまさ",
@@ -9063,10 +10231,41 @@
     "p:kdash-yarlens-2": null,
     "p:kdash-yotaro-1": null,
     "p:kdash-yotaro-2": null,
+    "p:kibenobuhiko": {
+      "title": "木部信彦",
+      "birth_date": "1972-02-24",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "ビッキーズ",
+          "former": true
+        }
+      ]
+    },
+    "p:kikku": {
+      "title": "キック (タレント)",
+      "birth_date": "1979-11-13",
+      "birthplace": "東京都"
+    },
+    "p:kimuramiho": {
+      "title": "木村美穂",
+      "birth_date": "1973-11-15",
+      "birthplace": "神奈川県",
+      "groups": [
+        {
+          "title": "阿佐ヶ谷姉妹"
+        }
+      ]
+    },
     "p:kintaro": {
       "title": "キンタロー。",
       "birth_date": "1981-10-24",
       "birthplace": "愛知県"
+    },
+    "p:kipon": {
+      "title": "きーぽん",
+      "birth_date": "1976-09-18",
+      "birthplace": "栃木県"
     },
     "p:kishimanabu": null,
     "p:kitoshinya": {
@@ -9089,6 +10288,20 @@
         }
       ],
       "birthplace": "山形県"
+    },
+    "p:kobayashikenta": {
+      "title": "こばやしけん太",
+      "birth_date": "1978-02-21",
+      "birthplace": "群馬県",
+      "masters": [
+        "林家三平_(2代目)"
+      ],
+      "groups": [
+        {
+          "title": "きぐるみピエロ",
+          "former": true
+        }
+      ]
     },
     "p:koide": null,
     "p:kojimayoshio": {
@@ -9177,6 +10390,34 @@
     "p:kpro-m1-8058-2": null,
     "p:kpro-m1-9544-1": null,
     "p:kpro-m1-9544-2": null,
+    "p:kujira": {
+      "title": "くじら (タレント)"
+    },
+    "p:kunisakiemi": {
+      "title": "国崎恵美",
+      "birth_date": "1976-12-24",
+      "birthplace": "大阪府",
+      "school": "NSC大阪",
+      "term": 14
+    },
+    "p:kuri": {
+      "title": "くり (タレント)",
+      "birth_date": "1981-08-04",
+      "birthplace": "北海道",
+      "groups": [
+        {
+          "title": "アームストロング (お笑いコンビ)",
+          "former": true
+        }
+      ],
+      "school": "NSC東京",
+      "term": 6
+    },
+    "p:kuriomari": {
+      "title": "栗尾真理",
+      "birth_date": "1971-12-21",
+      "birthplace": "兵庫県"
+    },
     "p:kyojin": {
       "title": "オール巨人",
       "birth_date": "1951-11-16",
@@ -9293,14 +10534,38 @@
       "title": "桂三金"
     },
     "p:m4772": null,
+    "p:machidahayato": {
+      "title": "町田隼人",
+      "birth_date": "1985-02-06",
+      "birthplace": "福岡県"
+    },
     "p:machiurapink": {
       "title": "街裏ぴんく",
       "birth_date": "1985-02-06",
       "birthplace": "大阪府"
     },
+    "p:maedaken": {
+      "title": "前田健 (タレント)",
+      "birth_date": "1971-06-14",
+      "birthplace": "東京都",
+      "death_date": "2016-04-26"
+    },
     "p:maenoyusuke": null,
+    "p:maguo": {
+      "title": "鮪男"
+    },
     "p:maimu-m1-39575-1": null,
     "p:maimu-m1-39575-2": null,
+    "p:makitasupotsu": {
+      "title": "マキタスポーツ",
+      "birth_date": "1970-01-25",
+      "birthplace": "山梨県"
+    },
+    "p:marinka": {
+      "title": "まりんか (お笑い芸人)",
+      "birth_date": "1991-03-08",
+      "birthplace": "島根県"
+    },
     "p:maseki-11": {
       "title": "カトゥー",
       "birth_date": "1976-01-24",
@@ -9572,14 +10837,52 @@
       "birth_date": "1976-06-08",
       "birthplace": "東京都"
     },
+    "p:matsumotomika": {
+      "title": "松本美香",
+      "birth_date": "1970-07-13",
+      "birthplace": "兵庫県",
+      "groups": [
+        {
+          "title": "-4℃",
+          "former": true
+        }
+      ]
+    },
     "p:matsumotorinsu": null,
     "p:matsunosuke": {
       "title": "笑福亭松之助"
+    },
+    "p:matsuokashingo": {
+      "title": "松丘慎吾",
+      "birth_date": "1970-02-19",
+      "birthplace": "京都府",
+      "groups": [
+        {
+          "title": "坂道コロンブス",
+          "former": true
+        },
+        {
+          "title": "鼻エンジン",
+          "former": true
+        },
+        {
+          "title": "くらげライダー",
+          "former": true
+        },
+        {
+          "title": "チャイム (お笑いコンビ)"
+        }
+      ]
     },
     "p:megumi-m1-1653-1": null,
     "p:megumi-m1-1653-2": null,
     "p:megumi-m1-44405-1": null,
     "p:megumi-m1-44405-2": null,
+    "p:meitounagatsuka": {
+      "title": "名刀長塚",
+      "birth_date": "1975-05-24",
+      "birthplace": "茨城県"
+    },
     "p:merhensunaga": {
       "title": "メルヘン須長",
       "birth_date": "1986-01-07",
@@ -9587,10 +10890,42 @@
     },
     "p:miki-pro-m1-42343-1": null,
     "p:miki-pro-m1-42343-2": null,
+    "p:mimatamatazou": {
+      "title": "三又又三",
+      "birth_date": "1967-05-27",
+      "birthplace": "岩手県",
+      "masters": [
+        "ビートたけし",
+        "コロッケ (タレント)",
+        "上島龍平",
+        "志村康徳"
+      ],
+      "groups": [
+        {
+          "title": "ジョーダンズ",
+          "former": true
+        }
+      ]
+    },
+    "p:minamikawa": {
+      "title": "みなみかわ",
+      "birth_date": "1982-09-28",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "ピーマンズスタンダード"
+        }
+      ]
+    },
     "p:minaminoyaji": {
       "title": "南野やじ",
       "birth_date": "1976-08-30",
       "birthplace": "長崎県"
+    },
+    "p:misawadaifuku": {
+      "title": "みさわ大福",
+      "birth_date": "1986-07-01",
+      "birthplace": "栃木県"
     },
     "p:miyashitagaku": {
       "title": "ミヤシタガク",
@@ -9620,6 +10955,23 @@
       "birth_date": "1989-04-01",
       "birthplace": "京都府"
     },
+    "p:moripurojekuto": {
+      "title": "森プロジェクト",
+      "birth_date": "1978-10-10",
+      "birthplace": "大阪府",
+      "school": "NSC大阪",
+      "term": 26
+    },
+    "p:moriseiju": {
+      "title": "もりせいじゅ",
+      "birth_date": "1994-03-31",
+      "birthplace": "愛知県"
+    },
+    "p:morishitahideya": {
+      "title": "森下英矢",
+      "birth_date": "1981-01-22",
+      "birthplace": "新潟県"
+    },
     "p:moriwaki": {
       "title": "森脇和成",
       "birth_date": "1974-08-01",
@@ -9629,6 +10981,68 @@
         }
       ],
       "birthplace": "広島県"
+    },
+    "p:murakoshishuuji": {
+      "title": "村越周司",
+      "birth_date": "1972-10-13",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "モストデンジャラスコンビ"
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 11
+    },
+    "p:muratanagisa": {
+      "title": "村田渚",
+      "birth_date": "1971-07-29",
+      "birthplace": "大阪府",
+      "death_date": "2006-11-11",
+      "groups": [
+        {
+          "title": "フォークダンスDE成子坂",
+          "former": true
+        },
+        {
+          "title": "鼻エンジン",
+          "former": true
+        }
+      ]
+    },
+    "p:nagaiyuuichirou": {
+      "title": "永井佑一郎",
+      "birth_date": "1977-11-06",
+      "birthplace": "埼玉県",
+      "school": "NSC東京",
+      "term": 3
+    },
+    "p:nakamuraryouko": {
+      "title": "中村涼子",
+      "birth_date": "1986-05-06",
+      "birthplace": "福岡県",
+      "groups": [
+        {
+          "title": "あんいーぶん",
+          "former": true
+        },
+        {
+          "title": "パルフェ (お笑いコンビ)",
+          "former": true
+        }
+      ]
+    },
+    "p:nakataatsuhiko": {
+      "title": "中田敦彦",
+      "birth_date": "1982-09-27",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "オリエンタルラジオ"
+        }
+      ],
+      "school": "NSC東京",
+      "term": 10
     },
     "p:nakatakazunobu": null,
     "p:nakatanaoki": {
@@ -9657,6 +11071,14 @@
     },
     "p:navy-m1-41823-1": null,
     "p:navy-m1-41823-2": null,
+    "p:nekohiroshi": {
+      "title": "猫ひろし",
+      "birth_date": "1977-08-08",
+      "birthplace": "千葉県",
+      "masters": [
+        "ハチミツ二郎"
+      ]
+    },
     "p:newstaff-m1-21464-1": null,
     "p:newstaff-m1-21464-2": null,
     "p:newstaff-m1-21464-3": null,
@@ -9680,6 +11102,20 @@
     "p:newstaff-m1-9459-1": null,
     "p:newstaff-m1-9459-2": null,
     "p:newstaff-m1-9459-3": null,
+    "p:nezucchi": {
+      "title": "ねづっち",
+      "birth_date": "1975-02-18",
+      "birthplace": "東京都",
+      "masters": [
+        "Wエース"
+      ],
+      "groups": [
+        {
+          "title": "Wコロン",
+          "former": true
+        }
+      ]
+    },
     "p:nishiguchi-m1-13643-1": null,
     "p:nishiguchi-m1-13643-2": null,
     "p:noir-m1-30929-1": {
@@ -10037,7 +11473,16 @@
     },
     "p:ohtapro-matsumurakunihiro": null,
     "p:ohtapro-matsuokaemiko": null,
-    "p:ohtapro-matsuzakikatsutoshi": null,
+    "p:ohtapro-matsuzakikatsutoshi": {
+      "title": "松崎克俊",
+      "birth_date": "1983-09-02",
+      "birthplace": "福岡県",
+      "groups": [
+        {
+          "title": "やさしい雨 (お笑いコンビ)"
+        }
+      ]
+    },
     "p:ohtapro-memuchisato": null,
     "p:ohtapro-minaminohana": null,
     "p:ohtapro-miyashitakusanagi-1": null,
@@ -10132,7 +11577,16 @@
     "p:ohtapro-takashimareiko": null,
     "p:ohtapro-takemotosatoko": null,
     "p:ohtapro-taniguchifumi": null,
-    "p:ohtapro-tatekawatadashirou": null,
+    "p:ohtapro-tatekawatadashirou": {
+      "title": "立川只四楼",
+      "birth_date": "1979-06-18",
+      "birthplace": "神奈川県",
+      "masters": [
+        "立川談四楼"
+      ],
+      "school": "NSC東京",
+      "term": 8
+    },
     "p:ohtapro-timemachinesangou-1": null,
     "p:ohtapro-timemachinesangou-2": null,
     "p:ohtapro-tomoya": null,
@@ -10162,7 +11616,11 @@
       "birthplace": "滋賀県"
     },
     "p:ohtapro-yamazakitoru": null,
-    "p:ohtapro-yanagiharakanako": null,
+    "p:ohtapro-yanagiharakanako": {
+      "title": "柳原可奈子",
+      "birth_date": "1986-02-03",
+      "birthplace": "東京都"
+    },
     "p:ohtapro-zopp": null,
     "p:okanoyoichi": {
       "title": "岡野陽一",
@@ -10199,6 +11657,44 @@
     },
     "p:onewish-m1-31540-1": null,
     "p:onewish-m1-31540-2": null,
+    "p:ooshigewataru": {
+      "title": "大重わたる",
+      "birth_date": "1982-02-06",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "ラックチャック",
+          "former": true
+        }
+      ]
+    },
+    "p:oowakitakuhei": {
+      "title": "大脇拓平",
+      "birth_date": "1980-02-29",
+      "birthplace": "兵庫県",
+      "groups": [
+        {
+          "title": "大脇里村ゼミナール",
+          "former": true
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 25
+    },
+    "p:orakio": {
+      "title": "オラキオ",
+      "birth_date": "1977-09-05",
+      "birthplace": "佐賀県",
+      "groups": [
+        {
+          "title": "弾丸ジャッキー",
+          "former": true
+        },
+        {
+          "title": "ロボマン"
+        }
+      ]
+    },
     "p:originlil-m1-2038-1": {
       "title": "首里のすけ",
       "birth_date": "1989-12-21",
@@ -10438,6 +11934,9 @@
     "p:risingup-m1-7874-2": null,
     "p:sadakichi-m1-45433-1": null,
     "p:sadakichi-m1-45433-2": null,
+    "p:saijoumitsutoshi": {
+      "title": "西条みつとし"
+    },
     "p:saki-next-m1-29754-1": null,
     "p:saki-next-m1-29754-2": null,
     "p:saki-next-m1-38274-1": null,
@@ -10448,6 +11947,21 @@
       "title": "SAKURAI",
       "birth_date": "1978-10-26",
       "birthplace": "徳島県"
+    },
+    "p:sakuraichihiro": {
+      "title": "桜井ちひろ"
+    },
+    "p:sakurazukayakkun": {
+      "title": "桜塚やっくん",
+      "birth_date": "1976-09-24",
+      "birthplace": "神奈川県",
+      "death_date": "2013-10-05",
+      "groups": [
+        {
+          "title": "あばれヌンチャク",
+          "former": true
+        }
+      ]
     },
     "p:sanma": {
       "title": "明石家さんま",
@@ -10460,10 +11974,23 @@
     "p:sanyuteikomori": {
       "title": "錦笑亭満堂"
     },
+    "p:sanyuuteikoutarou": {
+      "title": "三遊亭好太郎"
+    },
+    "p:satomi": {
+      "title": "Satomi (お笑い芸人)",
+      "birth_date": "1978-08-22",
+      "birthplace": "大阪府"
+    },
     "p:satsumakawa": {
       "title": "サツマカワRPG",
       "birth_date": "1991-01-26",
       "birthplace": "山梨県"
+    },
+    "p:sawasawaguchi": {
+      "title": "サワー沢口",
+      "birth_date": "1975-08-04",
+      "birthplace": "静岡県"
     },
     "p:seiya": {
       "title": "せいや",
@@ -10479,8 +12006,34 @@
     "p:sendai-t-rise-m1-40836-2": null,
     "p:sense-m1-2972-1": null,
     "p:sense-m1-2972-2": null,
+    "p:setotakeo": {
+      "title": "勢登健雄",
+      "birthplace": "石川県",
+      "groups": [
+        {
+          "title": "ツィンテル",
+          "former": true
+        }
+      ]
+    },
     "p:share-emotions-m1-43624-1": null,
     "p:share-emotions-m1-43624-2": null,
+    "p:shimadayoushichi": {
+      "title": "島田洋七",
+      "birth_date": "1950-02-10",
+      "birthplace": "広島県",
+      "masters": [
+        "島田洋之介・今喜多代"
+      ],
+      "groups": [
+        {
+          "title": "B&B (お笑いコンビ)"
+        }
+      ]
+    },
+    "p:shimizuhiroshi": {
+      "title": "清水宏 (コメディアン)"
+    },
     "p:shochiku-132816-1": null,
     "p:shochiku-132816-2": null,
     "p:shochiku-38nose": null,
@@ -10958,7 +12511,11 @@
       "birth_date": "1967-01-10",
       "birthplace": "兵庫県"
     },
-    "p:shochiku-momiballoon": null,
+    "p:shochiku-momiballoon": {
+      "title": "長江もみ",
+      "birth_date": "1974-06-18",
+      "birthplace": "富山県"
+    },
     "p:shochiku-momojiributai-1": null,
     "p:shochiku-momojiributai-2": null,
     "p:shochiku-momosesatsuki": {
@@ -11247,6 +12804,9 @@
       "title": "夙川アトム",
       "birth_date": "1979-12-22",
       "birthplace": "兵庫県"
+    },
+    "p:shunpuuteimomoe": {
+      "title": "春風亭百栄"
     },
     "p:sma-10004-1": null,
     "p:sma-10004-2": null,
@@ -11713,6 +13273,18 @@
         }
       ],
       "birthplace": "愛知県"
+    },
+    "p:sugiokamidori": {
+      "title": "杉岡みどり",
+      "birth_date": "1971-11-19",
+      "birthplace": "大阪府",
+      "school": "NSC大阪",
+      "term": 9
+    },
+    "p:sugitahiroshi": {
+      "title": "スギタヒロシ",
+      "birth_date": "1972-08-14",
+      "birthplace": "栃木県"
     },
     "p:sunmusic-Shibamoa_gen": null,
     "p:sunmusic-aishowaiiyone-1": null,
@@ -12236,8 +13808,20 @@
     },
     "p:susumu-m1-45659-1": null,
     "p:susumu-m1-45659-2": null,
+    "p:suzukitsukasa": {
+      "title": "鈴木つかさ",
+      "birth_date": "1972-08-29",
+      "birthplace": "大阪府",
+      "school": "NSC大阪",
+      "term": 12
+    },
     "p:t-rise-m1-1010-1": null,
     "p:t-rise-m1-1010-2": null,
+    "p:taburettojun": {
+      "title": "タブレット純",
+      "birth_date": "1974-08-31",
+      "birthplace": "神奈川県"
+    },
     "p:tagamiyoshie": {
       "title": "田上よしえ",
       "birth_date": "1972-12-24",
@@ -12248,6 +13832,26 @@
       "birth_date": "1975-11-20",
       "birthplace": "神奈川県"
     },
+    "p:taigari": {
+      "title": "たいがー・りー",
+      "birth_date": "1974-10-27",
+      "birthplace": "神奈川県"
+    },
+    "p:taiheishiro": {
+      "title": "大平シロー",
+      "birth_date": "1956-10-30",
+      "birthplace": "大阪府",
+      "death_date": "2012-02-09",
+      "masters": [
+        "レツゴー三匹"
+      ],
+      "groups": [
+        {
+          "title": "太平サブロー・シロー",
+          "former": true
+        }
+      ]
+    },
     "p:takadaporuko": {
       "title": "高田ぽる子",
       "birth_date": "1999-01-26",
@@ -12257,6 +13861,38 @@
       "title": "たかまつなな",
       "birth_date": "1993-07-05",
       "birthplace": "神奈川県"
+    },
+    "p:takamatsushinichi": {
+      "title": "高松新一",
+      "birth_date": "1980-11-21",
+      "birthplace": "千葉県",
+      "groups": [
+        {
+          "title": "オジンオズボーン"
+        }
+      ]
+    },
+    "p:takedamyoujin": {
+      "title": "武田明神",
+      "birth_date": "1977-03-22",
+      "birthplace": "愛媛県",
+      "groups": [
+        {
+          "title": "弾丸ジャッキー",
+          "former": true
+        }
+      ]
+    },
+    "p:takeiteruhiko": {
+      "title": "竹井輝彦",
+      "birth_date": "1965-09-17",
+      "birthplace": "徳島県",
+      "groups": [
+        {
+          "title": "ビッグブラザーズ",
+          "former": true
+        }
+      ]
     },
     "p:takeshi": {
       "title": "ビートたけし",
@@ -12271,6 +13907,17 @@
         }
       ],
       "birthplace": "東京都"
+    },
+    "p:takeuchiyasuaki": {
+      "title": "竹内康晃",
+      "birth_date": "1977-05-04",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "ハロ (お笑いコンビ)",
+          "former": true
+        }
+      ]
     },
     "p:tamabukuro": {
       "title": "玉袋筋太郎",
@@ -12294,6 +13941,17 @@
         }
       ],
       "birthplace": "東京都"
+    },
+    "p:tanoshingo": {
+      "title": "楽しんご",
+      "birth_date": "1979-03-15",
+      "birthplace": "神奈川県",
+      "groups": [
+        {
+          "title": "Mint姉弟",
+          "former": true
+        }
+      ]
     },
     "p:tap-m1-20027-1": null,
     "p:tap-m1-20027-2": null,
@@ -12320,6 +13978,14 @@
     "p:tap-m1-46048-3": null,
     "p:tap-m1-46408-1": null,
     "p:tap-m1-46408-2": null,
+    "p:tatekawashoushi": {
+      "title": "立川生志"
+    },
+    "p:teganumajun": {
+      "title": "手賀沼ジュン",
+      "birth_date": "1979-07-24",
+      "birthplace": "千葉県"
+    },
     "p:tenjin-makugeki-m1-41424-1": null,
     "p:tenjin-makugeki-m1-41424-2": null,
     "p:teradahiroaki": {
@@ -12557,6 +14223,14 @@
       "birth_date": "1992-12-10",
       "birthplace": "山形県"
     },
+    "p:tsujimotokouji": {
+      "title": "辻本耕志",
+      "birth_date": "1977-01-14",
+      "birthplace": "和歌山県"
+    },
+    "p:tsukiteitaiyuu": {
+      "title": "月亭太遊"
+    },
     "p:tsurutakuya": {
       "title": "都留拓也",
       "birth_date": "1994-06-03",
@@ -12578,6 +14252,9 @@
         }
       ],
       "birthplace": "大阪府"
+    },
+    "p:tsuyunomiyako": {
+      "title": "露の都"
     },
     "p:twinkle-m1-12552-1": null,
     "p:twinkle-m1-12552-2": null,
@@ -12671,6 +14348,20 @@
         }
       ],
       "birthplace": "熊本県"
+    },
+    "p:uematsuteppei": {
+      "title": "植松哲平",
+      "birth_date": "1979-10-02"
+    },
+    "p:ukurereeiji": {
+      "title": "ウクレレえいじ",
+      "birth_date": "1967-01-18",
+      "birthplace": "三重県",
+      "masters": [
+        "柄本明",
+        "山下洋輔",
+        "林家彦いち"
+      ]
     },
     "p:umatosakana": {
       "title": "トニーフランク",
@@ -13428,6 +15119,16 @@
     "p:watanabe-m1-9984-2": null,
     "p:watanabe-m1-9985-1": null,
     "p:watanabe-m1-9985-2": null,
+    "p:watanabeeriko": {
+      "title": "渡辺江里子",
+      "birth_date": "1972-07-15",
+      "birthplace": "栃木県",
+      "groups": [
+        {
+          "title": "阿佐ヶ谷姉妹"
+        }
+      ]
+    },
     "p:watanabeonigiri": null,
     "p:watari119": {
       "title": "ワタリ119",
@@ -16800,7 +18501,21 @@
       ],
       "birthplace": "大阪府"
     },
-    "p:y2885": null,
+    "p:y2885": {
+      "title": "桜 稲垣早希",
+      "birth_date": "1983-12-27",
+      "birthplace": "兵庫県",
+      "groups": [
+        {
+          "title": "桜 (お笑いコンビ)",
+          "former": true
+        },
+        {
+          "title": "ドラゴゲリオンZ (お笑いコンビ)",
+          "former": true
+        }
+      ]
+    },
     "p:y2886": {
       "title": "稲田直樹",
       "birth_date": "1984-12-28",
@@ -17736,8 +19451,30 @@
     "p:y4819": null,
     "p:y4826": null,
     "p:y4842": null,
-    "p:y486": null,
-    "p:y487": null,
+    "p:y486": {
+      "title": "白井鉄也",
+      "birth_date": "1981-05-09",
+      "birthplace": "千葉県",
+      "groups": [
+        {
+          "title": "チーモンチョーチュウ"
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 23
+    },
+    "p:y487": {
+      "title": "菊地浩輔",
+      "birth_date": "1981-06-23",
+      "birthplace": "千葉県",
+      "groups": [
+        {
+          "title": "チーモンチョーチュウ"
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 23
+    },
     "p:y4876": null,
     "p:y4879": null,
     "p:y4880": null,
@@ -20531,7 +22268,11 @@
     "p:y8326": null,
     "p:y8327": null,
     "p:y8328": null,
-    "p:y833": null,
+    "p:y833": {
+      "title": "カートヤング",
+      "birth_date": "1972-05-06",
+      "birthplace": "茨城県"
+    },
     "p:y8330": null,
     "p:y8334": null,
     "p:y8336": null,
@@ -21495,6 +23236,17 @@
     "p:y9995": {
       "title": "咲方響"
     },
+    "p:yamadahiroaki": {
+      "title": "やまだひろあき",
+      "birth_date": "1983-04-28",
+      "birthplace": "大分県",
+      "masters": [
+        "八木真澄",
+        "サバンナ (お笑いコンビ)"
+      ],
+      "school": "NSC大阪",
+      "term": 29
+    },
     "p:yamadayoshi": {
       "title": "善し",
       "birth_date": "1974-10-19",
@@ -21512,10 +23264,50 @@
       "birth_date": "1974-02-21",
       "birthplace": "愛知県"
     },
+    "p:yamashitashinji": {
+      "title": "山下真治",
+      "birth_date": "1972-07-08",
+      "birthplace": "東京都"
+    },
+    "p:yamatokazutaka": {
+      "title": "大和一孝",
+      "birth_date": "1976-10-17",
+      "birthplace": "福岡県",
+      "groups": [
+        {
+          "title": "スパローズ"
+        }
+      ]
+    },
+    "p:yanogou": {
+      "title": "矢野号",
+      "birth_date": "1985-12-04",
+      "birthplace": "大阪府"
+    },
     "p:yesakito": {
       "title": "Yes!アキト",
       "birth_date": "1990-06-11",
       "birthplace": "北海道"
+    },
+    "p:yoshidauronta": {
+      "title": "吉田ウーロン太",
+      "birth_date": "1978-02-09",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "フラミンゴ (お笑いトリオ)"
+        }
+      ]
+    },
+    "p:yoshikosan": {
+      "title": "よしこさん",
+      "birth_date": "1980-10-12",
+      "birthplace": "神奈川県",
+      "groups": [
+        {
+          "title": "ワチュワナドゥ"
+        }
+      ]
     },
     "p:yoshimoto-m1-10001-1": null,
     "p:yoshimoto-m1-10001-2": null,
@@ -26066,6 +27858,13 @@
     },
     "p:yoshimoto-m1-9978-1": null,
     "p:yoshimoto-m1-9978-2": null,
+    "p:yoshitomiebotan": {
+      "title": "吉富Aボタン",
+      "birth_date": "1980-06-11",
+      "birthplace": "愛知県",
+      "school": "NSC名古屋",
+      "term": 15
+    },
     "p:yoshizumi": {
       "title": "吉住 (お笑い芸人)",
       "birth_date": "1989-11-12",
@@ -26073,10 +27872,41 @@
     },
     "p:ys-company-m1-43697-1": null,
     "p:ys-company-m1-43697-2": null,
+    "p:yuma": {
+      "title": "ユーマ (お笑い芸人)",
+      "birthplace": "大阪府",
+      "school": "NSC大阪",
+      "term": 23
+    },
     "p:yumeyamasaru": {
       "title": "夢屋まさる",
       "birth_date": "1998-04-02",
       "birthplace": "東京都"
+    },
+    "p:yuriokachoutokkyuu": {
+      "title": "ユリオカ超特Q",
+      "birth_date": "1968-04-01",
+      "birthplace": "兵庫県",
+      "masters": [
+        "大竹まこと"
+      ]
+    },
+    "p:yuukirokku": {
+      "title": "ユウキロック",
+      "birth_date": "1972-04-16",
+      "birthplace": "大阪府",
+      "groups": [
+        {
+          "title": "松口VS小林",
+          "former": true
+        },
+        {
+          "title": "ハリガネロック",
+          "former": true
+        }
+      ],
+      "school": "NSC大阪",
+      "term": 11
     },
     "p:zakoshisho": {
       "title": "ハリウッドザコシショウ",
@@ -26089,6 +27919,15 @@
         }
       ],
       "birthplace": "静岡県"
+    },
+    "p:zudon": {
+      "title": "ズドン",
+      "groups": [
+        {
+          "title": "魚でF",
+          "former": true
+        }
+      ]
     }
   }
 }

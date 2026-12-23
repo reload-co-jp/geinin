@@ -1,4 +1,5 @@
 import { expect, test } from "vitest"
+import entrants from "@/data/semifinal-entrants.json"
 import dump from "@/data/semifinals.json"
 import { db, graph } from "@/lib/db"
 import {
@@ -51,7 +52,14 @@ test("コンビ名を前に付けたピンの名義をその芸人に対応さ�
 test("大会より後に結成された同名の組には対応させない", () => {
   // KOC 2008 の「フラミンゴ」と、2026年結成の登録済みの「フラミンゴ」は別の組
   const find = semifinalResolver(db)
-  expect(find("フラミンゴ", "キングオブコント", 2008)).toBeNull()
+  expect(find("フラミンゴ", "キングオブコント", 2008)).toBe("g:furamingo")
+  // 結成した年の大会には対応させ、その前の年の大会には対応させない
+  const { formation_date, name } = db.groups.find(
+    (g) => g.id === "yoshimoto-m1-33040"
+  )!
+  const formed = Number(formation_date!.slice(0, 4))
+  expect(find(name, "キングオブコント", formed)).toBe("g:yoshimoto-m1-33040")
+  expect(find(name, "キングオブコント", formed - 1)).toBeNull()
 })
 
 test("名簿に空や重複がない", () => {
@@ -60,4 +68,21 @@ test("名簿に空や重複がない", () => {
     expect(new Set(e.names).size).toBe(e.names.length)
     expect(e.names.every((n) => n && !/[<>]/.test(n))).toBe(true)
   }
+})
+
+test("登録した準決勝進出者の id と所属が、既存の登録とぶつからない", () => {
+  const ids = (xs: { id: string }[]) => xs.map((x) => x.id)
+  expect(new Set(ids(db.people)).size).toBe(db.people.length)
+  expect(new Set(ids(db.groups)).size).toBe(db.groups.length)
+  const people = new Set(ids(db.people))
+  const groups = new Set(ids(db.groups))
+  for (const [p, g] of entrants.members) {
+    expect(people, p).toContain(p)
+    expect(groups, g).toContain(g)
+  }
+})
+
+test("登録した組には準決勝の記録がある", () => {
+  const seen = new Set(db.competitionResults.map((r) => r.entrant_id))
+  for (const g of entrants.groups) expect(seen, g.name).toContain(`g:${g.id}`)
 })

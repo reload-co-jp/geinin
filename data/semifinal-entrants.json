@@ -1,0 +1,2095 @@
+{
+  "people": [
+    {
+      "id": "suzukitsukasa",
+      "name": "鈴木つかさ",
+      "reading": "すずき つかさ"
+    },
+    {
+      "id": "yuriokachoutokkyuu",
+      "name": "ユリオカ超特Q",
+      "reading": "ゆりおか ちょうとっきゅう"
+    },
+    {
+      "id": "gotouhideki",
+      "name": "後藤秀樹",
+      "reading": "ごとう ひでき"
+    },
+    {
+      "id": "kujira",
+      "name": "くじら",
+      "reading": "くじら"
+    },
+    {
+      "id": "sugiokamidori",
+      "name": "杉岡みどり",
+      "reading": "すぎおか みどり"
+    },
+    {
+      "id": "hoshinotakuya",
+      "name": "星野卓也",
+      "reading": "ほしの たくや"
+    },
+    {
+      "id": "saijoumitsutoshi",
+      "name": "西条みつとし",
+      "reading": "さいじょう みつとし",
+      "aliases": ["あれきさんだーおりょう"]
+    },
+    {
+      "id": "kobayashikenta",
+      "name": "こばやしけん太",
+      "reading": "こばやし けんた"
+    },
+    {
+      "id": "nakamuraryouko",
+      "name": "中村涼子",
+      "reading": "なかむら りょうこ"
+    },
+    {
+      "id": "matsumotomika",
+      "name": "松本美香",
+      "reading": "まつもと みか"
+    },
+    {
+      "id": "meitounagatsuka",
+      "name": "名刀長塚",
+      "reading": "めいとうながつか",
+      "aliases": ["名刀名塚"]
+    },
+    {
+      "id": "sawasawaguchi",
+      "name": "サワー沢口",
+      "reading": "さわーさわぐち"
+    },
+    {
+      "id": "nekohiroshi",
+      "name": "猫ひろし",
+      "reading": "ねこ ひろし"
+    },
+    {
+      "id": "kunisakiemi",
+      "name": "国崎恵美",
+      "reading": "くにさき えみ"
+    },
+    {
+      "id": "izumonookuni",
+      "name": "出雲阿国",
+      "reading": "いずもの おくに"
+    },
+    {
+      "id": "nagaiyuuichirou",
+      "name": "永井佑一郎",
+      "reading": "ながい ゆういちろう"
+    },
+    {
+      "id": "moripurojekuto",
+      "name": "森プロジェクト",
+      "reading": "もりぷろじぇくと"
+    },
+    {
+      "id": "maguo",
+      "name": "鮪男",
+      "reading": "まぐを"
+    },
+    {
+      "id": "kikku",
+      "name": "キック",
+      "reading": "きっく"
+    },
+    {
+      "id": "tanoshingo",
+      "name": "楽しんご",
+      "reading": "たのしんご"
+    },
+    {
+      "id": "nezucchi",
+      "name": "ねづっち",
+      "reading": "ねづっち"
+    },
+    {
+      "id": "makitasupotsu",
+      "name": "マキタスポーツ",
+      "reading": "まきたすぽーつ"
+    },
+    {
+      "id": "teganumajun",
+      "name": "手賀沼ジュン",
+      "reading": "てがぬま じゅん"
+    },
+    {
+      "id": "yanogou",
+      "name": "矢野号",
+      "reading": "やの ごう"
+    },
+    {
+      "id": "marinka",
+      "name": "まりんか",
+      "reading": "まりんか"
+    },
+    {
+      "id": "fukawaryou",
+      "name": "ふかわりょう",
+      "reading": "ふかわりょう"
+    },
+    {
+      "id": "shimadayoushichi",
+      "name": "島田洋七",
+      "reading": "しまだ ようしち"
+    },
+    {
+      "id": "taiheishiro",
+      "name": "大平シロー",
+      "reading": "たいへい しろー"
+    },
+    {
+      "id": "maedaken",
+      "name": "前田健",
+      "reading": "まえだ けん"
+    },
+    {
+      "id": "sanyuuteikoutarou",
+      "name": "三遊亭好太郎",
+      "reading": "さんゆうてい こうたろう"
+    },
+    {
+      "id": "kawayanagitsukushi",
+      "name": "川柳つくし",
+      "reading": "かわやなぎ つくし"
+    },
+    {
+      "id": "tatekawashoushi",
+      "name": "立川生志",
+      "reading": "たてかわ しょうし",
+      "aliases": ["立川笑志"]
+    },
+    {
+      "id": "tsuyunomiyako",
+      "name": "露の都",
+      "reading": "つゆの みやこ"
+    },
+    {
+      "id": "yuma",
+      "name": "ユーマ",
+      "reading": "ゆーま",
+      "aliases": ["大木三郎"]
+    },
+    {
+      "id": "yamashitashinji",
+      "name": "山下真治",
+      "reading": "やました しんじ",
+      "aliases": ["ジョン・レノソ"]
+    },
+    {
+      "id": "daisu",
+      "name": "ダイス",
+      "reading": "だいす"
+    },
+    {
+      "id": "boushiyaomatsu",
+      "name": "帽子屋お松",
+      "reading": "ぼうしやおまつ"
+    },
+    {
+      "id": "shunpuuteimomoe",
+      "name": "春風亭百栄",
+      "reading": "しゅんぷうてい ももえ",
+      "aliases": ["春風亭栄助"]
+    },
+    {
+      "id": "morishitahideya",
+      "name": "森下英矢",
+      "reading": "もりした ひでや"
+    },
+    {
+      "id": "takeiteruhiko",
+      "name": "竹井輝彦",
+      "reading": "たけい てるひこ"
+    },
+    {
+      "id": "ashizawakyouju",
+      "name": "芦沢教授",
+      "reading": "あしざわきょうじゅ"
+    },
+    {
+      "id": "sakuraichihiro",
+      "name": "桜井ちひろ",
+      "reading": "さくらい ちひろ"
+    },
+    {
+      "id": "hamaron",
+      "name": "浜ロン",
+      "reading": "はまろん"
+    },
+    {
+      "id": "murakoshishuuji",
+      "name": "村越周司",
+      "reading": "むらこし しゅうじ"
+    },
+    {
+      "id": "minamikawa",
+      "name": "みなみかわ",
+      "reading": "みなみかわ",
+      "aliases": ["アイヒマンスタンダード"]
+    },
+    {
+      "id": "antokinoinoki",
+      "name": "アントキの猪木",
+      "reading": "あんときのいのき"
+    },
+    {
+      "id": "taigari",
+      "name": "たいがー・りー",
+      "reading": "たいがーりー"
+    },
+    {
+      "id": "gansookamoto",
+      "name": "元祖おかもと",
+      "reading": "がんそおかもと"
+    },
+    {
+      "id": "sakurazukayakkun",
+      "name": "桜塚やっくん",
+      "reading": "さくらづかやっくん",
+      "aliases": ["スケバン恐子"]
+    },
+    {
+      "id": "jokutougou",
+      "name": "ジョーク東郷",
+      "reading": "じょーくとうごう"
+    },
+    {
+      "id": "zudon",
+      "name": "ズドン",
+      "reading": "ずどん"
+    },
+    {
+      "id": "takeuchiyasuaki",
+      "name": "竹内康晃",
+      "reading": "たけうち やすあき"
+    },
+    {
+      "id": "iwamayoiko",
+      "name": "岩間よいこ",
+      "reading": "いわま よいこ"
+    },
+    {
+      "id": "ukurereeiji",
+      "name": "ウクレレえいじ",
+      "reading": "うくれれえいじ"
+    },
+    {
+      "id": "ooshigewataru",
+      "name": "大重わたる",
+      "reading": "おおしげ わたる"
+    },
+    {
+      "id": "kipon",
+      "name": "きーぽん",
+      "reading": "きーぽん"
+    },
+    {
+      "id": "sugitahiroshi",
+      "name": "スギタヒロシ",
+      "reading": "すぎたひろし"
+    },
+    {
+      "id": "machidahayato",
+      "name": "町田隼人",
+      "reading": "まちだ はやと"
+    },
+    {
+      "id": "yoshitomiebotan",
+      "name": "吉富Aボタン",
+      "reading": "よしとみえーぼたん"
+    },
+    {
+      "id": "yamadahiroaki",
+      "name": "やまだひろあき",
+      "reading": "やまだ ひろあき",
+      "aliases": ["山田ひろあき"]
+    },
+    {
+      "id": "kanayahideyuki",
+      "name": "金谷ヒデユキ",
+      "reading": "かなや ひでゆき"
+    },
+    {
+      "id": "tsukiteitaiyuu",
+      "name": "月亭太遊",
+      "reading": "つきてい たいゆう",
+      "aliases": ["後藤征平"],
+      "birth_date": "1984-04-21"
+    },
+    {
+      "id": "taburettojun",
+      "name": "タブレット純",
+      "reading": "たぶれっとじゅん"
+    },
+    {
+      "id": "mimatamatazou",
+      "name": "三又又三",
+      "reading": "みまた またぞう"
+    },
+    {
+      "id": "satomi",
+      "name": "satomi",
+      "reading": "さとみ"
+    },
+    {
+      "id": "misawadaifuku",
+      "name": "みさわ大福",
+      "reading": "みさわだいふく",
+      "aliases": ["大福"]
+    },
+    {
+      "id": "burakkusamurai",
+      "name": "ぶらっくさむらい",
+      "reading": "ぶらっくさむらい"
+    },
+    {
+      "id": "gifutoyano",
+      "name": "ギフト☆矢野",
+      "reading": "ぎふとやの"
+    },
+    {
+      "id": "moriseiju",
+      "name": "もりせいじゅ",
+      "reading": "もりせいじゅ"
+    },
+    {
+      "id": "kuriomari",
+      "name": "栗尾真理",
+      "reading": "くりお まり"
+    },
+    {
+      "id": "yuukirokku",
+      "name": "ユウキロック",
+      "reading": "ゆうきろっく",
+      "aliases": ["ハリガネロック・ユウキロック"]
+    },
+    {
+      "id": "fujiwarakazuhiro",
+      "name": "藤原一裕",
+      "reading": "ふじわら かずひろ",
+      "aliases": ["ライセンス藤原"]
+    },
+    {
+      "id": "shimizuhiroshi",
+      "name": "清水宏",
+      "reading": "しみず ひろし"
+    },
+    {
+      "id": "abehiroki",
+      "name": "阿部浩貴",
+      "reading": "あべ ひろき",
+      "aliases": ["アップダウン阿部"],
+      "birth_date": "1977-04-20"
+    },
+    {
+      "id": "takemoritakumi",
+      "name": "竹森巧",
+      "reading": "たけもり たくみ",
+      "birth_date": "1978-03-21"
+    },
+    {
+      "id": "hayashiyoshiharu",
+      "name": "林よしはる",
+      "reading": "はやし よしはる",
+      "birth_date": "1976-12-12"
+    },
+    {
+      "id": "kibenobuhiko",
+      "name": "木部信彦",
+      "reading": "きべ のぶひこ"
+    },
+    {
+      "id": "yukki",
+      "name": "ゆっきー",
+      "reading": "ゆっきー",
+      "birth_date": "1977-07-05"
+    },
+    {
+      "id": "tamakitoshiyuki",
+      "name": "玉城俊幸",
+      "reading": "たまき としゆき",
+      "birth_date": "1979-07-01"
+    },
+    {
+      "id": "kuri",
+      "name": "くり",
+      "reading": "くり",
+      "aliases": ["栗山直人"]
+    },
+    {
+      "id": "nakataatsuhiko",
+      "name": "中田敦彦",
+      "reading": "なかた あつひこ"
+    },
+    {
+      "id": "fujimorishingo",
+      "name": "藤森慎吾",
+      "reading": "ふじもり しんご"
+    },
+    {
+      "id": "uematsushunsuke",
+      "name": "植松俊介",
+      "reading": "うえまつ しゅんすけ",
+      "birth_date": "1974-08-22"
+    },
+    {
+      "id": "kurasawagaku",
+      "name": "倉沢学",
+      "reading": "くらさわ がく",
+      "birth_date": "1978-01-23"
+    },
+    {
+      "id": "setotakeo",
+      "name": "勢登健雄",
+      "reading": "せと たけお"
+    },
+    {
+      "id": "kawamotobunta",
+      "name": "川元文太",
+      "reading": "かわもと ぶんた"
+    },
+    {
+      "id": "kurodatoshiyuki",
+      "name": "黒田俊幸",
+      "reading": "くろだ としゆき",
+      "birth_date": "1975-09-14"
+    },
+    {
+      "id": "masudahiroyuki",
+      "name": "マスダヒロユキ",
+      "reading": "ますだひろゆき",
+      "birth_date": "1974-07-25"
+    },
+    {
+      "id": "yoshimotomineyuki",
+      "name": "吉本峰之",
+      "reading": "よしもと みねゆき",
+      "birth_date": "1977-02-19"
+    },
+    {
+      "id": "nobukiyo",
+      "name": "のぶきよ",
+      "reading": "のぶきよ",
+      "birth_date": "1987-12-09"
+    },
+    {
+      "id": "sudourie",
+      "name": "須藤理恵",
+      "reading": "すどう りえ",
+      "birth_date": "1977-12-31"
+    },
+    {
+      "id": "ootakiyuuichi",
+      "name": "大滝裕一",
+      "reading": "おおたき ゆういち",
+      "birth_date": "1973-10-19"
+    },
+    {
+      "id": "takamatsushinichi",
+      "name": "高松新一",
+      "reading": "たかまつ しんいち"
+    },
+    {
+      "id": "intabyumanyamashita",
+      "name": "インタビューマン山下",
+      "reading": "いんたびゅーまんやました",
+      "aliases": ["山下しげのり"]
+    },
+    {
+      "id": "yamashitayoshimune",
+      "name": "山下吉宗",
+      "reading": "やました よしむね",
+      "birth_date": "1984-04-15"
+    },
+    {
+      "id": "watanaberyuusuke",
+      "name": "渡辺竜介",
+      "reading": "わたなべ りゅうすけ"
+    },
+    {
+      "id": "nomurashinji",
+      "name": "野村辰二",
+      "reading": "のむら しんじ",
+      "birth_date": "1984-07-27"
+    },
+    {
+      "id": "tsujimotokouji",
+      "name": "辻本耕志",
+      "reading": "つじもと こうじ"
+    },
+    {
+      "id": "yoshidauronta",
+      "name": "吉田ウーロン太",
+      "reading": "よしだ うーろんた"
+    },
+    {
+      "id": "takemorisento",
+      "name": "竹森千人",
+      "reading": "たけもり せんと",
+      "birth_date": "1978-06-16"
+    },
+    {
+      "id": "morikazuya",
+      "name": "森一弥",
+      "reading": "もり かずや"
+    },
+    {
+      "id": "hirakosatoru",
+      "name": "平子悟",
+      "reading": "ひらこ さとる"
+    },
+    {
+      "id": "kondouatsushi",
+      "name": "近藤貴嗣",
+      "reading": "こんどう あつし",
+      "birth_date": "1986-02-28"
+    },
+    {
+      "id": "yoshikatsu",
+      "name": "吉勝",
+      "reading": "よしかつ",
+      "birth_date": "1980-03-01"
+    },
+    {
+      "id": "watanabeeriko",
+      "name": "渡辺江里子",
+      "reading": "わたなべ えりこ"
+    },
+    {
+      "id": "kimuramiho",
+      "name": "木村美穂",
+      "reading": "きむら みほ"
+    },
+    {
+      "id": "yamatokazutaka",
+      "name": "大和一孝",
+      "reading": "やまと かずたか"
+    },
+    {
+      "id": "ishinoatsushi",
+      "name": "石野敦士",
+      "reading": "いしの あつし",
+      "birth_date": "1976-03-02"
+    },
+    {
+      "id": "mominotaiki",
+      "name": "樅野太紀",
+      "reading": "もみの たいき",
+      "birth_date": "1974-10-13"
+    },
+    {
+      "id": "nagatsukatakahiro",
+      "name": "長塚崇宏",
+      "reading": "ながつか たかひろ",
+      "birth_date": "1986-11-19"
+    },
+    {
+      "id": "nagatsukakeisuke",
+      "name": "長塚啓佑",
+      "reading": "ながつか けいすけ",
+      "birth_date": "1986-11-19"
+    },
+    {
+      "id": "oowakitakuhei",
+      "name": "大脇拓平",
+      "reading": "おおわき たくへい"
+    },
+    {
+      "id": "satomurahitoshi",
+      "name": "里村仁志",
+      "reading": "さとむら ひとし",
+      "birth_date": "1978-05-20"
+    },
+    {
+      "id": "oohamashinsuke",
+      "name": "大浜真介",
+      "reading": "おおはま しんすけ",
+      "birth_date": "1977-12-21"
+    },
+    {
+      "id": "watanabegouta",
+      "name": "渡辺剛太",
+      "reading": "わたなべ ごうた"
+    },
+    {
+      "id": "gutaku",
+      "name": "ぐたく",
+      "reading": "ぐたく",
+      "aliases": ["唐沢拓磨"]
+    },
+    {
+      "id": "aramakishuuhei",
+      "name": "荒牧周平",
+      "reading": "あらまき しゅうへい",
+      "birth_date": "1976-06-29"
+    },
+    {
+      "id": "uedaayumu",
+      "name": "上田歩武",
+      "reading": "うえだ あゆむ",
+      "birth_date": "1980-11-12"
+    },
+    {
+      "id": "mochizukiryoma",
+      "name": "望月リョーマ",
+      "reading": "もちづき りょーま"
+    },
+    {
+      "id": "nakatanitakahiro",
+      "name": "中谷貴寛",
+      "reading": "なかたに たかひろ",
+      "birth_date": "1976-02-05"
+    },
+    {
+      "id": "naitouteruhiko",
+      "name": "内藤輝彦",
+      "reading": "ないとう てるひこ",
+      "birth_date": "1973-06-27"
+    },
+    {
+      "id": "nakanishiyouichi",
+      "name": "中西洋一",
+      "reading": "なかにし よういち",
+      "birth_date": "1979-02-24"
+    },
+    {
+      "id": "hanaokashou",
+      "name": "花岡翔",
+      "reading": "はなおか しょう",
+      "birth_date": "1984-11-06"
+    },
+    {
+      "id": "sejimo",
+      "name": "せじも",
+      "reading": "せじも",
+      "birth_date": "1984-12-03"
+    },
+    {
+      "id": "sasakiyuki",
+      "name": "ササキユーキ",
+      "reading": "ささきゆーき",
+      "birth_date": "1984-07-02"
+    },
+    {
+      "id": "shimomurakeita",
+      "name": "下村啓太",
+      "reading": "しもむら けいた",
+      "birth_date": "1988-01-29"
+    },
+    {
+      "id": "furuyainaya",
+      "name": "ふるやいなや",
+      "reading": "ふるやいなや"
+    },
+    {
+      "id": "masaboizaberunaomi",
+      "name": "マサボ・イザベル・ナオミ",
+      "reading": "まさぼいざべるなおみ",
+      "birth_date": "1981-05-28"
+    },
+    {
+      "id": "diabenedikuto",
+      "name": "ディア・ベネディクト",
+      "reading": "でぃあべねでぃくと",
+      "birth_date": "1981-03-04"
+    },
+    {
+      "id": "adachikentarou",
+      "name": "安達健太郎",
+      "reading": "あだち けんたろう"
+    },
+    {
+      "id": "uematsuteppei",
+      "name": "植松哲平",
+      "reading": "うえまつ てっぺい"
+    },
+    {
+      "id": "taniguchisatoshi",
+      "name": "谷口聡",
+      "reading": "たにぐち さとし",
+      "birth_date": "1974-12-13"
+    },
+    {
+      "id": "ishiwarihiroyuki",
+      "name": "石割博之",
+      "reading": "いしわり ひろゆき",
+      "birth_date": "1970-12-14"
+    },
+    {
+      "id": "jentoru",
+      "name": "ジェントル",
+      "reading": "じぇんとる"
+    },
+    {
+      "id": "takeuchikento",
+      "name": "竹内健人",
+      "reading": "たけうち けんと"
+    },
+    {
+      "id": "yamauchiyoshimasa",
+      "name": "山内祥聖",
+      "reading": "やまうち よしまさ",
+      "birth_date": "1974-04-06"
+    },
+    {
+      "id": "kimurakeita",
+      "name": "木村圭太",
+      "reading": "きむら けいた",
+      "birth_date": "1977-08-30"
+    },
+    {
+      "id": "isezakiyasuhiro",
+      "name": "伊勢崎泰啓",
+      "reading": "いせざき やすひろ",
+      "birth_date": "1982-06-07"
+    },
+    {
+      "id": "miyoshihidenori",
+      "name": "三好秀典",
+      "reading": "みよし ひでのり",
+      "birth_date": "1982-05-18"
+    },
+    {
+      "id": "saruhashihideyuki",
+      "name": "猿橋英之",
+      "reading": "さるはし ひでゆき",
+      "birth_date": "1976-12-25"
+    },
+    {
+      "id": "matsuokashingo",
+      "name": "松丘慎吾",
+      "reading": "まつおか しんご"
+    },
+    {
+      "id": "muratanagisa",
+      "name": "村田渚",
+      "reading": "むらた なぎさ"
+    },
+    {
+      "id": "nanbaasato",
+      "name": "なんばあさと",
+      "reading": "なんばあさと",
+      "birth_date": "1980-04-08"
+    },
+    {
+      "id": "yokoyamatomokatsu",
+      "name": "よこやまともかつ",
+      "reading": "よこやまともかつ",
+      "birth_date": "1980-06-01"
+    },
+    {
+      "id": "pajamaoniisan",
+      "name": "パジャマお兄さん",
+      "reading": "ぱじゃまおにいさん",
+      "birth_date": "1981-01-28"
+    },
+    {
+      "id": "kumuratomoomi",
+      "name": "工村友臣",
+      "reading": "くむら ともおみ",
+      "birth_date": "1979-11-06"
+    },
+    {
+      "id": "muranoimanabu",
+      "name": "村野井学",
+      "reading": "むらのい まなぶ",
+      "birth_date": "1981-09-13"
+    },
+    {
+      "id": "kawaminaomichi",
+      "name": "川見直通",
+      "reading": "かわみ なおみち",
+      "birth_date": "1986-01-15"
+    },
+    {
+      "id": "katayamayuusuke",
+      "name": "片山裕介",
+      "reading": "かたやま ゆうすけ",
+      "birth_date": "1980-05-29"
+    },
+    {
+      "id": "kunisawaissei",
+      "name": "国沢一誠",
+      "reading": "くにさわ いっせい",
+      "birth_date": "1984-05-30"
+    },
+    {
+      "id": "maedakouki",
+      "name": "前田航基",
+      "reading": "まえだ こうき"
+    },
+    {
+      "id": "maedaoushirou",
+      "name": "前田旺志郎",
+      "reading": "まえだ おうしろう"
+    },
+    {
+      "id": "takagakiyuua",
+      "name": "高垣雄海",
+      "reading": "たかがき ゆうあ",
+      "birth_date": "1988-05-16"
+    },
+    {
+      "id": "watanabehikaru",
+      "name": "渡邉星",
+      "reading": "わたなべ ひかる",
+      "birth_date": "1988-11-30"
+    },
+    {
+      "id": "izumishuu",
+      "name": "和泉修",
+      "reading": "いずみ しゅう"
+    },
+    {
+      "id": "kikuchidaisuke",
+      "name": "菊池大助",
+      "reading": "きくち だいすけ",
+      "birth_date": "1977-12-10"
+    },
+    {
+      "id": "nakaoshingo",
+      "name": "中尾伸吾",
+      "reading": "なかお しんご",
+      "birth_date": "1979-05-13"
+    },
+    {
+      "id": "nagatomomitsuhiro",
+      "name": "長友光弘",
+      "reading": "ながとも みつひろ",
+      "birth_date": "1978-02-10"
+    },
+    {
+      "id": "kobayashiyuusuke",
+      "name": "小林優介",
+      "reading": "こばやし ゆうすけ",
+      "birth_date": "1978-05-16"
+    },
+    {
+      "id": "asakurahayato",
+      "name": "朝倉隼人",
+      "reading": "あさくら はやと",
+      "birth_date": "1985-08-06"
+    },
+    {
+      "id": "komatsuzakikazuya",
+      "name": "小松崎和也",
+      "reading": "こまつざき かずや",
+      "birth_date": "1986-02-14"
+    },
+    {
+      "id": "sawayakagorou",
+      "name": "さわやか五郎",
+      "reading": "さわやかごろう"
+    },
+    {
+      "id": "suzukikeita",
+      "name": "鈴木啓太",
+      "reading": "すずき けいた",
+      "birth_date": "1982-05-14"
+    },
+    {
+      "id": "takahashiyayoe",
+      "name": "高橋八代枝",
+      "reading": "たかはし やよえ",
+      "birth_date": "1988-09-26"
+    },
+    {
+      "id": "horisachiyo",
+      "name": "堀幸代",
+      "reading": "ほり さちよ",
+      "birth_date": "1984-05-03"
+    },
+    {
+      "id": "kawaguchikiyoyuki",
+      "name": "川口清行",
+      "reading": "かわぐち きよゆき",
+      "birth_date": "1977-09-25"
+    },
+    {
+      "id": "sunaka",
+      "name": "すーなか",
+      "reading": "すーなか"
+    },
+    {
+      "id": "hiyamayutaka",
+      "name": "檜山豊",
+      "reading": "ひやま ゆたか"
+    },
+    {
+      "id": "miyamotomasahiko",
+      "name": "宮本昌彦",
+      "reading": "みやもと まさひこ",
+      "birth_date": "1982-08-19"
+    },
+    {
+      "id": "harunakazuaki",
+      "name": "春名和昭",
+      "reading": "はるな かずあき",
+      "birth_date": "1971-04-29"
+    },
+    {
+      "id": "shibayamadaisuke",
+      "name": "芝山大補",
+      "reading": "しばやま だいすけ",
+      "birth_date": "1986-02-12"
+    },
+    {
+      "id": "yamakawamasahiro",
+      "name": "山川将宏",
+      "reading": "やまかわ まさひろ",
+      "birth_date": "1983-05-29"
+    },
+    {
+      "id": "katoumotoshi",
+      "name": "加藤統士",
+      "reading": "かとう もとし",
+      "birth_date": "1973-08-27"
+    },
+    {
+      "id": "nakayasuguru",
+      "name": "中屋卓",
+      "reading": "なかや すぐる",
+      "birth_date": "1981-08-28"
+    },
+    {
+      "id": "yoshimotohidekazu",
+      "name": "吉本英和",
+      "reading": "よしもと ひでかず",
+      "birth_date": "1974-01-26"
+    },
+    {
+      "id": "adachi",
+      "name": "あだち",
+      "reading": "あだち"
+    },
+    {
+      "id": "yoshikosan",
+      "name": "よしこさん",
+      "reading": "よしこさん"
+    },
+    {
+      "id": "yoshidakouichi",
+      "name": "吉田幸市",
+      "reading": "よしだ こういち",
+      "birth_date": "1980-11-23"
+    },
+    {
+      "id": "keitaman",
+      "name": "けいたまん",
+      "reading": "けいたまん"
+    },
+    {
+      "id": "koshidayuu",
+      "name": "越田裕",
+      "reading": "こしだ ゆう"
+    },
+    {
+      "id": "murayamamusashi",
+      "name": "村山武蔵",
+      "reading": "むらやま むさし"
+    },
+    {
+      "id": "kaechano",
+      "name": "かえちゃーの",
+      "reading": "かえちゃーの",
+      "birth_date": "1986-05-15"
+    },
+    {
+      "id": "youdayuusuke",
+      "name": "要田佑介",
+      "reading": "ようだ ゆうすけ",
+      "birth_date": "1986-10-17"
+    },
+    {
+      "id": "shinodashun",
+      "name": "篠田俊",
+      "reading": "しのだ しゅん",
+      "birth_date": "1985-07-26"
+    },
+    {
+      "id": "maedaryou",
+      "name": "前田涼",
+      "reading": "まえだ りょう",
+      "birth_date": "1982-08-07"
+    },
+    {
+      "id": "babasatoshi",
+      "name": "馬場聡",
+      "reading": "ばば さとし",
+      "birth_date": "1982-11-18"
+    },
+    {
+      "id": "higuchidaisuke",
+      "name": "樋口大輔",
+      "reading": "ひぐち だいすけ",
+      "birth_date": "1981-07-06"
+    },
+    {
+      "id": "kawaguchiatsunori",
+      "name": "川口敦典",
+      "reading": "かわぐち あつのり",
+      "birth_date": "1983-06-22"
+    },
+    {
+      "id": "shinoharachikku",
+      "name": "しのはらちっく",
+      "reading": "しのはらちっく"
+    },
+    {
+      "id": "ishimurakazuya",
+      "name": "石村一也",
+      "reading": "いしむら かずや",
+      "birth_date": "1980-06-26"
+    },
+    {
+      "id": "hayashidaryuuji",
+      "name": "林田竜次",
+      "reading": "はやしだ りゅうじ"
+    },
+    {
+      "id": "ishikuraryouma",
+      "name": "石倉竜馬",
+      "reading": "いしくら りょうま",
+      "birth_date": "1982-07-14"
+    },
+    {
+      "id": "fukudahiroshi",
+      "name": "福田寛",
+      "reading": "ふくだ ひろし",
+      "birth_date": "1975-01-22"
+    },
+    {
+      "id": "morishitatakashi",
+      "name": "森下貴司",
+      "reading": "もりした たかし",
+      "birth_date": "1981-01-24"
+    },
+    {
+      "id": "takedamyoujin",
+      "name": "武田明神",
+      "reading": "たけだみょうじん",
+      "aliases": ["テキサス"]
+    },
+    {
+      "id": "orakio",
+      "name": "オラキオ",
+      "reading": "おらきお"
+    },
+    {
+      "id": "matsuomiria",
+      "name": "松尾美梨亜",
+      "reading": "まつお みりあ",
+      "birth_date": "1984-01-02"
+    },
+    {
+      "id": "ookubomanabu",
+      "name": "大久保真生",
+      "reading": "おおくぼ まなぶ",
+      "birth_date": "1987-08-15"
+    },
+    {
+      "id": "hasegawakouki",
+      "name": "長谷川巧貴",
+      "reading": "はせがわ こうき",
+      "birth_date": "1991-05-31"
+    },
+    {
+      "id": "kobashigawaryuuta",
+      "name": "小橋川隆太",
+      "reading": "こばしがわ りゅうた",
+      "birth_date": "1984-08-02"
+    },
+    {
+      "id": "puteju",
+      "name": "プ・テジュ",
+      "reading": "ぷてじゅ",
+      "birth_date": "1986-04-28"
+    },
+    {
+      "id": "kashunattsu",
+      "name": "カシューナッツ",
+      "reading": "かしゅーなっつ",
+      "birth_date": "1986-09-19"
+    },
+    {
+      "id": "fujiwaradaisuke",
+      "name": "藤原大輔",
+      "reading": "ふじわら だいすけ",
+      "birth_date": "1984-02-25"
+    },
+    {
+      "id": "yoshimotojun",
+      "name": "吉本純",
+      "reading": "よしもと じゅん",
+      "birth_date": "1984-03-18"
+    },
+    {
+      "id": "manogotenichisaraundo",
+      "name": "真野5.1ch",
+      "reading": "まの ごーてんいちさらうんど"
+    },
+    {
+      "id": "toshimitsu",
+      "name": "としみつ",
+      "reading": "としみつ"
+    },
+    {
+      "id": "kawasakimakoto",
+      "name": "川崎誠",
+      "reading": "かわさき まこと",
+      "birth_date": "1978-05-22"
+    },
+    {
+      "id": "kawamurayuuta",
+      "name": "川村優太",
+      "reading": "かわむら ゆうた",
+      "birth_date": "1989-07-20"
+    },
+    {
+      "id": "omatayuuji",
+      "name": "小俣勇二",
+      "reading": "おまた ゆうじ",
+      "birth_date": "1989-10-16"
+    },
+    {
+      "id": "kanitadashi",
+      "name": "可児正",
+      "reading": "かに ただし",
+      "birth_date": "1994-07-09"
+    },
+    {
+      "id": "kawaharakatsumi",
+      "name": "川原克己",
+      "reading": "かわはら かつみ",
+      "aliases": ["天竺鼠・川原"],
+      "birth_date": "1980-01-21"
+    },
+    {
+      "id": "niizumayuuta",
+      "name": "新妻悠太",
+      "reading": "にいづま ゆうた",
+      "aliases": ["トップリード新妻"],
+      "birth_date": "1982-02-05"
+    },
+    {
+      "id": "kondoukumiko",
+      "name": "近藤くみこ",
+      "reading": "こんどう くみこ",
+      "aliases": ["ニッチェ近藤"]
+    },
+    {
+      "id": "enouekeiko",
+      "name": "江上敬子",
+      "reading": "えのうえ けいこ",
+      "aliases": ["ニッチェ江上"]
+    },
+    {
+      "id": "shibadaisuke",
+      "name": "芝大輔",
+      "reading": "しば だいすけ",
+      "aliases": ["モグライダー芝"]
+    }
+  ],
+  "groups": [
+    {
+      "id": "appudaun",
+      "name": "アップダウン",
+      "reading": "あっぷだうん",
+      "group_type": "combi"
+    },
+    {
+      "id": "chimonchochuu",
+      "name": "チーモンチョーチュウ",
+      "reading": "ちーもんちょーちゅう",
+      "group_type": "combi"
+    },
+    {
+      "id": "nibunnogo",
+      "name": "ニブンノゴ！",
+      "reading": "にぶんのご",
+      "group_type": "trio"
+    },
+    {
+      "id": "choppurin",
+      "name": "チョップリン",
+      "reading": "ちょっぷりん",
+      "group_type": "combi"
+    },
+    {
+      "id": "karika",
+      "name": "カリカ",
+      "reading": "かりか",
+      "group_type": "combi",
+      "aliases": ["ニューカリカ"]
+    },
+    {
+      "id": "bikkizu",
+      "name": "ビッキーズ",
+      "reading": "びっきーず",
+      "group_type": "combi"
+    },
+    {
+      "id": "kyankyan",
+      "name": "キャン×キャン",
+      "reading": "きゃんきゃん",
+      "group_type": "combi"
+    },
+    {
+      "id": "amusutorongu",
+      "name": "アームストロング",
+      "reading": "あーむすとろんぐ",
+      "group_type": "combi"
+    },
+    {
+      "id": "randizu",
+      "name": "ランディーズ",
+      "reading": "らんでぃーず",
+      "group_type": "combi"
+    },
+    {
+      "id": "orientarurajio",
+      "name": "オリエンタルラジオ",
+      "reading": "おりえんたるらじお",
+      "group_type": "combi"
+    },
+    {
+      "id": "kurosubachokugeki",
+      "name": "クロスバー直撃",
+      "reading": "くろすばーちょくげき",
+      "group_type": "combi"
+    },
+    {
+      "id": "jushizu",
+      "name": "ジューシーズ",
+      "reading": "じゅーしーず",
+      "group_type": "trio"
+    },
+    {
+      "id": "shaka",
+      "name": "シャカ",
+      "reading": "しゃか",
+      "group_type": "combi"
+    },
+    {
+      "id": "tsinteru",
+      "name": "ツィンテル",
+      "reading": "つぃんてる",
+      "group_type": "combi"
+    },
+    {
+      "id": "daburubukkingu",
+      "name": "ダブルブッキング",
+      "reading": "だぶるぶっきんぐ",
+      "group_type": "combi"
+    },
+    {
+      "id": "rutosanjuusan",
+      "name": "ルート33",
+      "reading": "るーとさんじゅうさん",
+      "group_type": "combi"
+    },
+    {
+      "id": "sutoriku",
+      "name": "ストリーク",
+      "reading": "すとりーく",
+      "group_type": "combi"
+    },
+    {
+      "id": "gingayumeyume",
+      "name": "銀河ゆめゆめ",
+      "reading": "ぎんがゆめゆめ",
+      "group_type": "combi"
+    },
+    {
+      "id": "aozora",
+      "name": "青空",
+      "reading": "あおぞら",
+      "group_type": "combi"
+    },
+    {
+      "id": "juuhachikin",
+      "name": "18KIN",
+      "reading": "じゅうはちきん",
+      "group_type": "combi"
+    },
+    {
+      "id": "ojinozubon",
+      "name": "オジンオズボーン",
+      "reading": "おじんおずぼーん",
+      "group_type": "combi"
+    },
+    {
+      "id": "jarizumu",
+      "name": "ジャリズム",
+      "reading": "じゃりずむ",
+      "group_type": "combi"
+    },
+    {
+      "id": "hadakadenkyuu",
+      "name": "はだか電球",
+      "reading": "はだかでんきゅう",
+      "group_type": "combi"
+    },
+    {
+      "id": "zeminarukicchin",
+      "name": "ゼミナールキッチン",
+      "reading": "ぜみなーるきっちん",
+      "group_type": "combi"
+    },
+    {
+      "id": "yuttarikan",
+      "name": "ゆったり感",
+      "reading": "ゆったりかん",
+      "group_type": "combi"
+    },
+    {
+      "id": "shougekisentai",
+      "name": "笑撃戦隊",
+      "reading": "しょうげきせんたい",
+      "group_type": "combi"
+    },
+    {
+      "id": "furamingo",
+      "name": "フラミンゴ",
+      "reading": "ふらみんご",
+      "group_type": "trio"
+    },
+    {
+      "id": "enerugi",
+      "name": "エネルギー",
+      "reading": "えねるぎー",
+      "group_type": "combi"
+    },
+    {
+      "id": "bifukeki",
+      "name": "ビーフケーキ",
+      "reading": "びーふけーき",
+      "group_type": "combi"
+    },
+    {
+      "id": "zagorudengoruden",
+      "name": "ザ・ゴールデンゴールデン",
+      "reading": "ざごーるでんごーるでん",
+      "group_type": "trio"
+    },
+    {
+      "id": "asagayashimai",
+      "name": "阿佐ヶ谷姉妹",
+      "reading": "あさがやしまい",
+      "group_type": "combi"
+    },
+    {
+      "id": "suparozu",
+      "name": "スパローズ",
+      "reading": "すぱろーず",
+      "group_type": "combi"
+    },
+    {
+      "id": "obadoraibu",
+      "name": "Over Drive",
+      "reading": "おーばーどらいぶ",
+      "group_type": "combi"
+    },
+    {
+      "id": "chairudomashin",
+      "name": "チャイルドマシーン",
+      "reading": "ちゃいるどましーん",
+      "group_type": "combi"
+    },
+    {
+      "id": "tsuinzu",
+      "name": "ツインズ",
+      "reading": "ついんず",
+      "group_type": "combi"
+    },
+    {
+      "id": "iryan",
+      "name": "イー☆リャン",
+      "reading": "いーりゃん",
+      "group_type": "combi"
+    },
+    {
+      "id": "oowakisatomurazeminaru",
+      "name": "大脇里村ゼミナール",
+      "reading": "おおわきさとむらぜみなーる",
+      "group_type": "combi"
+    },
+    {
+      "id": "rearea",
+      "name": "レアレア",
+      "reading": "れあれあ",
+      "group_type": "combi"
+    },
+    {
+      "id": "remuiro",
+      "name": "レム色",
+      "reading": "れむいろ",
+      "group_type": "combi"
+    },
+    {
+      "id": "ninourago",
+      "name": "にのうらご",
+      "reading": "にのうらご",
+      "group_type": "trio"
+    },
+    {
+      "id": "beriberi",
+      "name": "ベリー・ベリー",
+      "reading": "べりーべりー",
+      "group_type": "combi"
+    },
+    {
+      "id": "ennichi",
+      "name": "えんにち",
+      "reading": "えんにち",
+      "group_type": "combi"
+    },
+    {
+      "id": "potetoshounendan",
+      "name": "ポテト少年団",
+      "reading": "ぽてとしょうねんだん",
+      "group_type": "trio"
+    },
+    {
+      "id": "daburunemu",
+      "name": "ダブルネーム",
+      "reading": "だぶるねーむ",
+      "group_type": "combi"
+    },
+    {
+      "id": "sakanadibuidi",
+      "name": "さかなDVD",
+      "reading": "さかなでぃーぶいでぃー",
+      "group_type": "combi"
+    },
+    {
+      "id": "kabatobakunosuke",
+      "name": "カバと爆ノ介",
+      "reading": "かばとばくのすけ",
+      "group_type": "combi"
+    },
+    {
+      "id": "zanzenji",
+      "name": "ザンゼンジ",
+      "reading": "ざんぜんじ",
+      "group_type": "combi"
+    },
+    {
+      "id": "neji",
+      "name": "ねじ",
+      "reading": "ねじ",
+      "group_type": "combi"
+    },
+    {
+      "id": "jisonshin",
+      "name": "ジソンシン",
+      "reading": "じそんしん",
+      "group_type": "combi"
+    },
+    {
+      "id": "romantouge",
+      "name": "ロマン峠",
+      "reading": "ろまんとうげ",
+      "group_type": "combi"
+    },
+    {
+      "id": "supanyuunyuu",
+      "name": "スーパーニュウニュウ",
+      "reading": "すーぱーにゅうにゅう",
+      "group_type": "combi"
+    },
+    {
+      "id": "izaberutobene",
+      "name": "イザベルとベネ",
+      "reading": "いざべるとべね",
+      "group_type": "combi"
+    },
+    {
+      "id": "ohayou",
+      "name": "おはよう。",
+      "reading": "おはよう",
+      "group_type": "combi"
+    },
+    {
+      "id": "shugaraifu",
+      "name": "シュガーライフ",
+      "reading": "しゅがーらいふ",
+      "group_type": "combi"
+    },
+    {
+      "id": "bikosu",
+      "name": "Bコース",
+      "reading": "びーこーす",
+      "group_type": "trio"
+    },
+    {
+      "id": "burazasu",
+      "name": "ブラザース",
+      "reading": "ぶらざーす",
+      "group_type": "combi"
+    },
+    {
+      "id": "mirukukuraun",
+      "name": "ミルククラウン",
+      "reading": "みるくくらうん",
+      "group_type": "combi"
+    },
+    {
+      "id": "yojigennaifu",
+      "name": "四次元ナイフ",
+      "reading": "よじげんないふ",
+      "group_type": "combi"
+    },
+    {
+      "id": "sakuranbobubi",
+      "name": "さくらんぼブービー",
+      "reading": "さくらんぼぶーびー",
+      "group_type": "combi"
+    },
+    {
+      "id": "gabuandopichi",
+      "name": "ガブ&ぴーち",
+      "reading": "がぶあんどぴーち",
+      "group_type": "combi"
+    },
+    {
+      "id": "gobanrokuban",
+      "name": "5番6番",
+      "reading": "ごばんろくばん",
+      "group_type": "combi"
+    },
+    {
+      "id": "hanaenjin",
+      "name": "鼻エンジン",
+      "reading": "はなえんじん",
+      "group_type": "combi"
+    },
+    {
+      "id": "nanbayokoyama",
+      "name": "難波横山",
+      "reading": "なんばよこやま",
+      "group_type": "combi"
+    },
+    {
+      "id": "rusanchiman",
+      "name": "ルサンチマン",
+      "reading": "るさんちまん",
+      "group_type": "combi"
+    },
+    {
+      "id": "nikkannansensu",
+      "name": "日刊ナンセンス",
+      "reading": "にっかんなんせんす",
+      "group_type": "combi"
+    },
+    {
+      "id": "zakenkouboizu",
+      "name": "ザ☆健康ボーイズ",
+      "reading": "ざけんこうぼーいず",
+      "group_type": "combi"
+    },
+    {
+      "id": "hamu",
+      "name": "ハム",
+      "reading": "はむ",
+      "group_type": "combi"
+    },
+    {
+      "id": "hikarigoke",
+      "name": "ヒカリゴケ",
+      "reading": "ひかりごけ",
+      "group_type": "combi"
+    },
+    {
+      "id": "maedamaeda",
+      "name": "まえだまえだ",
+      "reading": "まえだまえだ",
+      "group_type": "combi"
+    },
+    {
+      "id": "katsuyamakaji",
+      "name": "勝山梶",
+      "reading": "かつやまかじ",
+      "group_type": "combi"
+    },
+    {
+      "id": "kuronmoron",
+      "name": "クロンモロン",
+      "reading": "くろんもろん",
+      "group_type": "combi"
+    },
+    {
+      "id": "ketsukacchin",
+      "name": "ケツカッチン",
+      "reading": "けつかっちん",
+      "group_type": "combi"
+    },
+    {
+      "id": "nonsumokin",
+      "name": "ノンスモーキン",
+      "reading": "のんすもーきん",
+      "group_type": "combi"
+    },
+    {
+      "id": "hibiki",
+      "name": "響",
+      "reading": "ひびき",
+      "group_type": "combi"
+    },
+    {
+      "id": "asakurakomatsuzaki",
+      "name": "朝倉小松崎",
+      "reading": "あさくらこまつざき",
+      "group_type": "combi"
+    },
+    {
+      "id": "inoshitayoshii",
+      "name": "井下好井",
+      "reading": "いのしたよしい",
+      "group_type": "combi"
+    },
+    {
+      "id": "gasumasukugaru",
+      "name": "ガスマスクガール",
+      "reading": "がすますくがーる",
+      "group_type": "combi"
+    },
+    {
+      "id": "komandante",
+      "name": "コマンダンテ",
+      "reading": "こまんだんて",
+      "group_type": "combi"
+    },
+    {
+      "id": "joujougundan",
+      "name": "上々軍団",
+      "reading": "じょうじょうぐんだん",
+      "group_type": "combi"
+    },
+    {
+      "id": "meme",
+      "name": "メメ",
+      "reading": "めめ",
+      "group_type": "combi"
+    },
+    {
+      "id": "roshianmonki",
+      "name": "ロシアンモンキー",
+      "reading": "ろしあんもんきー",
+      "group_type": "combi"
+    },
+    {
+      "id": "panini",
+      "name": "パニーニ",
+      "reading": "ぱにーに",
+      "group_type": "combi"
+    },
+    {
+      "id": "homuchimu",
+      "name": "ホーム・チーム",
+      "reading": "ほーむちーむ",
+      "group_type": "combi"
+    },
+    {
+      "id": "karintou",
+      "name": "かりんとう",
+      "reading": "かりんとう",
+      "group_type": "combi"
+    },
+    {
+      "id": "dada",
+      "name": "DA-DA",
+      "reading": "だだ",
+      "group_type": "combi"
+    },
+    {
+      "id": "dienue",
+      "name": "D・N・A",
+      "reading": "でぃーえぬえー",
+      "group_type": "combi"
+    },
+    {
+      "id": "bigurusanjuuhachi",
+      "name": "ビーグル38",
+      "reading": "びーぐるさんじゅうはち",
+      "group_type": "unit"
+    },
+    {
+      "id": "wachuwanadu",
+      "name": "ワチュワナドゥ",
+      "reading": "わちゅわなどぅ",
+      "group_type": "combi"
+    },
+    {
+      "id": "kechindakochin",
+      "name": "ケチン・ダ・コチン",
+      "reading": "けちんだこちん",
+      "group_type": "combi"
+    },
+    {
+      "id": "iesuman",
+      "name": "Yes-man",
+      "reading": "いえすまん",
+      "group_type": "combi"
+    },
+    {
+      "id": "karaagedisuko",
+      "name": "からあげディスコ",
+      "reading": "からあげでぃすこ",
+      "group_type": "combi"
+    },
+    {
+      "id": "jipushidansu",
+      "name": "ジプシーダンス",
+      "reading": "じぷしーだんす",
+      "group_type": "combi"
+    },
+    {
+      "id": "jinkazu",
+      "name": "ジンカーズ",
+      "reading": "じんかーず",
+      "group_type": "combi"
+    },
+    {
+      "id": "tenshitoakuma",
+      "name": "てんしとあくま",
+      "reading": "てんしとあくま",
+      "group_type": "combi"
+    },
+    {
+      "id": "kaitenhassuru",
+      "name": "回転ハッスル",
+      "reading": "かいてんはっする",
+      "group_type": "combi"
+    },
+    {
+      "id": "sanfuranshisuko",
+      "name": "3フランシスコ",
+      "reading": "さんふらんしすこ",
+      "group_type": "trio"
+    },
+    {
+      "id": "ishikuranoono",
+      "name": "イシクラノオノ",
+      "reading": "いしくらのおの",
+      "group_type": "combi"
+    },
+    {
+      "id": "shirohata",
+      "name": "シロハタ",
+      "reading": "しろはた",
+      "group_type": "combi"
+    },
+    {
+      "id": "danganjakki",
+      "name": "弾丸ジャッキー",
+      "reading": "だんがんじゃっきー",
+      "group_type": "combi"
+    },
+    {
+      "id": "warusuterudamu",
+      "name": "ワルステルダム",
+      "reading": "わるすてるだむ",
+      "group_type": "combi"
+    },
+    {
+      "id": "anakuronisutikku",
+      "name": "アナクロニスティック",
+      "reading": "あなくろにすてぃっく",
+      "group_type": "combi"
+    },
+    {
+      "id": "ibunka",
+      "name": "イブンカ",
+      "reading": "いぶんか",
+      "group_type": "trio"
+    },
+    {
+      "id": "higashiousaka",
+      "name": "ヒガシ逢ウサカ",
+      "reading": "ひがしおうさか",
+      "group_type": "combi",
+      "formation_date": "2010",
+      "dissolution_date": "2020",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "yunbodanpu",
+      "name": "ゆんぼだんぷ",
+      "reading": "ゆんぼだんぷ",
+      "group_type": "combi"
+    },
+    {
+      "id": "jurietta",
+      "name": "ジュリエッタ",
+      "reading": "じゅりえった",
+      "group_type": "combi"
+    },
+    {
+      "id": "yasashiiame",
+      "name": "やさしい雨",
+      "reading": "やさしいあめ",
+      "group_type": "combi"
+    },
+    {
+      "id": "guruvirabisshu",
+      "name": "Groovy Rubbish",
+      "reading": "ぐるーゔぃーらびっしゅ",
+      "group_type": "combi"
+    },
+    {
+      "id": "modantaimusu",
+      "name": "モダンタイムス",
+      "reading": "もだんたいむす",
+      "group_type": "combi"
+    },
+    {
+      "id": "ikasuzejonasan",
+      "name": "いかすぜジョナサン",
+      "reading": "いかすぜじょなさん",
+      "group_type": "combi"
+    },
+    {
+      "id": "totomu",
+      "name": "都トム",
+      "reading": "ととむ",
+      "group_type": "combi"
+    }
+  ],
+  "members": [
+    ["abehiroki", "appudaun", "current"],
+    ["takemoritakumi", "appudaun", "current"],
+    ["y486", "chimonchochuu", "former"],
+    ["y487", "chimonchochuu", "former"],
+    ["y208", "nibunnogo", "current"],
+    ["y209", "nibunnogo", "current"],
+    ["y7161", "choppurin", "current"],
+    ["y7160", "choppurin", "current"],
+    ["hayashiyoshiharu", "karika", "current"],
+    ["y77", "karika", "current"],
+    ["kibenobuhiko", "bikkizu", "former"],
+    ["y747", "bikkizu", "former"],
+    ["yukki", "kyankyan", "current"],
+    ["tamakitoshiyuki", "kyankyan", "current"],
+    ["kuri", "amusutorongu", "former"],
+    ["y428", "amusutorongu", "former"],
+    ["y114", "randizu", "former"],
+    ["y115", "randizu", "former"],
+    ["nakataatsuhiko", "orientarurajio", "current"],
+    ["fujimorishingo", "orientarurajio", "current"],
+    ["maenoyusuke", "kurosubachokugeki", "former"],
+    ["y2861", "kurosubachokugeki", "former"],
+    ["y2642", "jushizu", "former"],
+    ["y2641", "jushizu", "former"],
+    ["watanabe-4000003", "shaka", "current"],
+    ["uematsushunsuke", "shaka", "current"],
+    ["kurasawagaku", "tsinteru", "former"],
+    ["setotakeo", "tsinteru", "former"],
+    ["kawamotobunta", "daburubukkingu", "current"],
+    ["kurodatoshiyuki", "daburubukkingu", "current"],
+    ["y239", "rutosanjuusan", "current"],
+    ["masudahiroyuki", "rutosanjuusan", "current"],
+    ["y159", "sutoriku", "former"],
+    ["yoshimotomineyuki", "sutoriku", "former"],
+    ["y3555", "gingayumeyume", "former"],
+    ["nobukiyo", "gingayumeyume", "former"],
+    ["sudourie", "aozora", "current"],
+    ["y178", "aozora", "current"],
+    ["ootakiyuuichi", "juuhachikin", "current"],
+    ["sma-10034-2", "juuhachikin", "current"],
+    ["shochiku-shinomiyaakira", "ojinozubon", "former"],
+    ["takamatsushinichi", "ojinozubon", "former"],
+    ["y83", "jarizumu", "former"],
+    ["intabyumanyamashita", "jarizumu", "former"],
+    ["tsukiteitaiyuu", "hadakadenkyuu", "former"],
+    ["yamashitayoshimune", "hadakadenkyuu", "former"],
+    ["grape-tanaka-hikaru", "zeminarukicchin", "former"],
+    ["watanaberyuusuke", "zeminarukicchin", "former"],
+    ["y10219", "yuttarikan", "former"],
+    ["y10218", "yuttarikan", "former"],
+    ["nomurashinji", "shougekisentai", "former"],
+    ["watanabe-40000030", "shougekisentai", "former"],
+    ["tsujimotokouji", "furamingo", "current"],
+    ["yoshidauronta", "furamingo", "current"],
+    ["takemorisento", "furamingo", "current"],
+    ["morikazuya", "enerugi", "former"],
+    ["hirakosatoru", "enerugi", "former"],
+    ["kondouatsushi", "bifukeki", "former"],
+    ["y6731", "bifukeki", "former"],
+    ["sma-10057-2", "zagorudengoruden", "former"],
+    ["sma-10057-1", "zagorudengoruden", "former"],
+    ["yoshikatsu", "zagorudengoruden", "former"],
+    ["watanabeeriko", "asagayashimai", "current"],
+    ["kimuramiho", "asagayashimai", "current"],
+    ["asai-sparrows", "suparozu", "current"],
+    ["yamatokazutaka", "suparozu", "current"],
+    ["ishinoatsushi", "obadoraibu", "former"],
+    ["shochiku-okyadhi", "obadoraibu", "former"],
+    ["mominotaiki", "chairudomashin", "former"],
+    ["y832", "chairudomashin", "former"],
+    ["nagatsukatakahiro", "tsuinzu", "current"],
+    ["nagatsukakeisuke", "tsuinzu", "current"],
+    ["sunmusic-maria-1", "iryan", "former"],
+    ["oowakitakuhei", "oowakisatomurazeminaru", "former"],
+    ["satomurahitoshi", "oowakisatomurazeminaru", "former"],
+    ["oohamashinsuke", "rearea", "current"],
+    ["y536", "rearea", "current"],
+    ["watanabegouta", "remuiro", "former"],
+    ["gutaku", "remuiro", "former"],
+    ["y351", "ninourago", "former"],
+    ["y352", "ninourago", "former"],
+    ["aramakishuuhei", "ninourago", "former"],
+    ["sma-n036-1", "beriberi", "former"],
+    ["uedaayumu", "beriberi", "former"],
+    ["y6538", "ennichi", "former"],
+    ["mochizukiryoma", "ennichi", "former"],
+    ["nakatanitakahiro", "potetoshounendan", "former"],
+    ["y514", "potetoshounendan", "former"],
+    ["naitouteruhiko", "potetoshounendan", "former"],
+    ["nakanishiyouichi", "sakanadibuidi", "former"],
+    ["hanaokashou", "sakanadibuidi", "former"],
+    ["y3345", "kabatobakunosuke", "former"],
+    ["y7162", "kabatobakunosuke", "former"],
+    ["jinrikisha-mifukuentertainment", "zanzenji", "former"],
+    ["jinrikisha-kizuna-1", "zanzenji", "former"],
+    ["sejimo", "neji", "current"],
+    ["sasakiyuki", "neji", "current"],
+    ["y5158", "jisonshin", "former"],
+    ["shimomurakeita", "jisonshin", "former"],
+    ["jinrikisha-inouegakitazo", "romantouge", "former"],
+    ["sunmusic-hiraoka_junmai", "romantouge", "former"],
+    ["maseki-364-2", "supanyuunyuu", "former"],
+    ["furuyainaya", "supanyuunyuu", "former"],
+    ["masaboizaberunaomi", "izaberutobene", "former"],
+    ["diabenedikuto", "izaberutobene", "former"],
+    ["y865", "ohayou", "former"],
+    ["y831", "ohayou", "former"],
+    ["adachikentarou", "shugaraifu", "former"],
+    ["uematsuteppei", "shugaraifu", "former"],
+    ["y227", "bikosu", "former"],
+    ["y228", "bikosu", "former"],
+    ["taniguchisatoshi", "burazasu", "former"],
+    ["ishiwarihiroyuki", "burazasu", "former"],
+    ["jentoru", "mirukukuraun", "former"],
+    ["takeuchikento", "mirukukuraun", "former"],
+    ["yamauchiyoshimasa", "yojigennaifu", "former"],
+    ["y376", "yojigennaifu", "former"],
+    ["sunmusic-kaji", "sakuranbobubi", "current"],
+    ["kimurakeita", "sakuranbobubi", "current"],
+    ["isezakiyasuhiro", "gabuandopichi", "former"],
+    ["miyoshihidenori", "gabuandopichi", "former"],
+    ["jinrikisha-tohdohyouta", "gobanrokuban", "former"],
+    ["saruhashihideyuki", "gobanrokuban", "former"],
+    ["matsuokashingo", "hanaenjin", "former"],
+    ["muratanagisa", "hanaenjin", "former"],
+    ["nanbaasato", "nanbayokoyama", "former"],
+    ["yokoyamatomokatsu", "nanbayokoyama", "former"],
+    ["pajamaoniisan", "rusanchiman", "former"],
+    ["kumuratomoomi", "nikkannansensu", "former"],
+    ["muranoimanabu", "nikkannansensu", "former"],
+    ["kawaminaomichi", "hamu", "former"],
+    ["y373", "hamu", "former"],
+    ["katayamayuusuke", "hikarigoke", "former"],
+    ["kunisawaissei", "hikarigoke", "former"],
+    ["maedakouki", "maedamaeda", "current"],
+    ["maedaoushirou", "maedamaeda", "current"],
+    ["y298", "katsuyamakaji", "former"],
+    ["takagakiyuua", "kuronmoron", "former"],
+    ["watanabehikaru", "kuronmoron", "former"],
+    ["izumishuu", "ketsukacchin", "current"],
+    ["y163", "ketsukacchin", "current"],
+    ["kikuchidaisuke", "nonsumokin", "former"],
+    ["nakaoshingo", "nonsumokin", "former"],
+    ["nagatomomitsuhiro", "hibiki", "current"],
+    ["kobayashiyuusuke", "hibiki", "current"],
+    ["asakurahayato", "asakurakomatsuzaki", "former"],
+    ["komatsuzakikazuya", "asakurakomatsuzaki", "former"],
+    ["y2789", "inoshitayoshii", "former"],
+    ["y2788", "inoshitayoshii", "former"],
+    ["y2854", "gasumasukugaru", "former"],
+    ["titan-nekonisuzu-2", "gasumasukugaru", "former"],
+    ["y2835", "komandante", "former"],
+    ["y2836", "komandante", "former"],
+    ["sawayakagorou", "joujougundan", "current"],
+    ["suzukikeita", "joujougundan", "current"],
+    ["takahashiyayoe", "meme", "former"],
+    ["horisachiyo", "meme", "former"],
+    ["kawaguchikiyoyuki", "roshianmonki", "former"],
+    ["sunaka", "roshianmonki", "former"],
+    ["lotstaff-m1-18954-1", "homuchimu", "former"],
+    ["hiyamayutaka", "homuchimu", "former"],
+    ["y6496", "karintou", "former"],
+    ["miyamotomasahiko", "karintou", "former"],
+    ["harunakazuaki", "dada", "former"],
+    ["shochiku-uemurashigehiro", "dada", "former"],
+    ["shibayamadaisuke", "dienue", "former"],
+    ["yamakawamasahiro", "dienue", "former"],
+    ["shochiku-38nose", "bigurusanjuuhachi", "former"],
+    ["katoumotoshi", "bigurusanjuuhachi", "former"],
+    ["nakayasuguru", "bigurusanjuuhachi", "former"],
+    ["yoshimotohidekazu", "bigurusanjuuhachi", "former"],
+    ["adachi", "wachuwanadu", "current"],
+    ["yoshikosan", "wachuwanadu", "current"],
+    ["yoshidakouichi", "kechindakochin", "former"],
+    ["keitaman", "kechindakochin", "former"],
+    ["koshidayuu", "iesuman", "former"],
+    ["murayamamusashi", "iesuman", "former"],
+    ["kaechano", "karaagedisuko", "former"],
+    ["youdayuusuke", "karaagedisuko", "former"],
+    ["shinodashun", "jipushidansu", "former"],
+    ["maedaryou", "jipushidansu", "former"],
+    ["babasatoshi", "jinkazu", "current"],
+    ["higuchidaisuke", "jinkazu", "current"],
+    ["y5097", "tenshitoakuma", "former"],
+    ["kawaguchiatsunori", "tenshitoakuma", "former"],
+    ["shinoharachikku", "kaitenhassuru", "former"],
+    ["ishimurakazuya", "kaitenhassuru", "former"],
+    ["hayashidaryuuji", "sanfuranshisuko", "former"],
+    ["ishikuraryouma", "ishikuranoono", "former"],
+    ["jinrikisha-kizuna-2", "ishikuranoono", "former"],
+    ["fukudahiroshi", "shirohata", "current"],
+    ["morishitatakashi", "shirohata", "current"],
+    ["takedamyoujin", "danganjakki", "former"],
+    ["orakio", "danganjakki", "former"],
+    ["matsuomiria", "warusuterudamu", "former"],
+    ["ookubomanabu", "warusuterudamu", "former"],
+    ["hasegawakouki", "anakuronisutikku", "former"],
+    ["kobashigawaryuuta", "ibunka", "former"],
+    ["y8860", "ibunka", "former"],
+    ["puteju", "ibunka", "former"],
+    ["y8119", "higashiousaka", "former"],
+    ["y8388", "higashiousaka", "former"],
+    ["kashunattsu", "yunbodanpu", "current"],
+    ["fujiwaradaisuke", "yunbodanpu", "current"],
+    ["y4199", "jurietta", "former"],
+    ["y4198", "jurietta", "former"],
+    ["ohtapro-matsuzakikatsutoshi", "yasashiiame", "former"],
+    ["yoshimotojun", "yasashiiame", "former"],
+    ["jinrikisha-m1-43635-2", "guruvirabisshu", "former"],
+    ["manogotenichisaraundo", "guruvirabisshu", "former"],
+    ["toshimitsu", "modantaimusu", "current"],
+    ["kawasakimakoto", "modantaimusu", "current"],
+    ["kawamurayuuta", "ikasuzejonasan", "current"],
+    ["omatayuuji", "ikasuzejonasan", "current"],
+    ["kanitadashi", "totomu", "former"],
+    ["ohtapro-m1-43038-2", "totomu", "former"],
+    ["y395", "tenjikunezumi", "current"],
+    ["kawaharakatsumi", "tenjikunezumi", "current"],
+    ["ohtapro-wagayusuke", "topreed", "current"],
+    ["niizumayuuta", "topreed", "current"],
+    ["kondoukumiko", "niche", "current"],
+    ["enouekeiko", "niche", "current"],
+    ["shibadaisuke", "moglider", "current"],
+    ["fujiwarakazuhiro", "license", "current"],
+    ["yuukirokku", "harigane", "former"],
+    ["suzukitsukasa", "plan9", "former"],
+    ["y404", "y402", "former"],
+    ["captainbomber", "zakenkouboizu", "current"],
+    ["y2640", "jushizu", "former"]
+  ]
+}

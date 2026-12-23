@@ -31,26 +31,24 @@ const finalEntries = Map.groupBy(
 const groupsOf = Map.groupBy(db.memberships, (m) => `p:${m.person_id}`)
 const peopleOf = Map.groupBy(db.memberships, (m) => `g:${m.group_id}`)
 
-// 登録のない（x:）個人名義のうち、決勝に進んだコンビ・グループの（元）メンバー
-const UNLINKED_GROUPS: Record<string, string> = {
-  "x:鈴木つかさ": "g:plan9",
-  "x:ライセンス藤原": "g:license",
-  "x:GAG宮戸": "g:y402",
-  "x:トップリード新妻": "g:topreed",
-  "x:天竺鼠・川原": "g:tenjikunezumi",
-  "x:ハリガネロック・ユウキロック": "g:harigane",
-  "x:モグライダー芝": "g:moglider",
-}
+// グループが最後に3大会の決勝へ進んだ後に加入したメンバー。グループの決勝経験は本人のものではない
+const JOINED_AFTER_FINALS = new Set([
+  "y7160 plan9", // きょうくん（チョップリン西野、2020年加入）
+  "y7161 plan9", // コヴァンサン（チョップリン小林、2020年加入）
+  "y7162 plan9", // 爆ノ介（カバと爆ノ介として2016年まで活動した後に加入）
+  "y2835 y402", // 安田ファニー（コマンダンテ安田、2023年の解散後に加入）
+])
 
 // 同じ人が出ている別の名義。本人・メンバーの個人名義と、所属した（元を含む）コンビ
 export const otherNames = (id: string) => {
-  if (UNLINKED_GROUPS[id]) return [UNLINKED_GROUPS[id]]
   const people = id.startsWith("p:")
     ? [id]
     : (peopleOf.get(id) ?? []).map((m) => `p:${m.person_id}`)
   const all = people.flatMap((p) => [
     p,
-    ...(groupsOf.get(p) ?? []).map((m) => `g:${m.group_id}`),
+    ...(groupsOf.get(p) ?? [])
+      .filter((m) => !JOINED_AFTER_FINALS.has(`${m.person_id} ${m.group_id}`))
+      .map((m) => `g:${m.group_id}`),
   ])
   return [...new Set(all.map(same))].filter((x) => x !== same(id))
 }
