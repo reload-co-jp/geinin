@@ -22,6 +22,12 @@ import { NEWS_DIR, readNewsShard, type NewsEntry } from "@/lib/news"
 
 const name = (id: string) => graph.nodes.get(id)?.label ?? id
 
+// 相方・コンビ名・師弟など関係者の名前。見出しにあれば本人の記事とみなす
+export const relatedNames = (id: string) =>
+  linksOf(edgeIndex, id)
+    .filter((l) => /^[pg]:/.test(l.other) && l.edge.kind !== "doki")
+    .map((l) => name(l.other))
+
 export type NewsTimeline = { articles: LatestArticle[]; fetchedAt: string }
 
 let cache: NewsTimeline | null = null
@@ -43,14 +49,7 @@ export const newsTimeline = (): NewsTimeline => {
       }
   }
   const articles = mergeNews(entries(), (id, items) =>
-    strictNews(
-      items,
-      name(id),
-      // 相方・コンビ名・師弟など関係者の名前が見出しにあれば本人の記事とみなす
-      linksOf(edgeIndex, id)
-        .filter((l) => /^[pg]:/.test(l.other) && l.edge.kind !== "doki")
-        .map((l) => name(l.other))
-    )
+    strictNews(items, name(id), relatedNames(id))
   )
   cache = { articles, fetchedAt }
   return cache
