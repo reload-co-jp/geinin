@@ -333,6 +333,25 @@ const get = async (url) => {
   }
 }
 
+// 芸人の id はメンバーの並び順から決まるので、前回の並びを保って新しい人を後ろに足す。
+// 公式のメンバー欄から外れた人は left を付けて残す
+export const mergeMembers = (old, next) => {
+  if (!next || !old?.length) return next ?? old ?? null
+  // 個人ページの書き換えなどでメンバー欄が読めなくなっただけの場合は前回の値を使う
+  if (!next.length) return old
+  const key = (s) => s.normalize("NFKC").replace(/[\s・]/g, "")
+  const rest = new Map(next.map((m) => [key(m.name), m]))
+  const kept = old.map((m) => {
+    const now = rest.get(key(m.name))
+    rest.delete(key(m.name))
+    if (!now) return { ...m, left: m.left ?? true }
+    const stay = { ...m, name: now.name, kana: now.kana ?? m.kana }
+    delete stay.left
+    return stay
+  })
+  return [...kept, ...rest.values()]
+}
+
 const crawl = async (agency, conf, data, refetch, save) => {
   const found = new Map()
   for (const url of conf.list) {
@@ -356,7 +375,17 @@ const crawl = async (agency, conf, data, refetch, save) => {
       console.warn(`${t.url} ${e.message}`)
     }
     // members: null は詳細未取得。統合時は既存レコードへの所属付与だけに使う
-    if (name) data.set(t.url, { agency, url: t.url, name, kana, members })
+    // 取り直しでは写真など他のスクリプトが足した項目を残し、取れなかった項目は前回の値を使う
+    const old = data.get(t.url)
+    if (name)
+      data.set(t.url, {
+        ...old,
+        agency,
+        url: t.url,
+        name,
+        kana: kana ?? old?.kana ?? null,
+        members: mergeMembers(old?.members, members),
+      })
     if (++n % 50 === 0) save()
     await sleep(WAIT_MS)
   }

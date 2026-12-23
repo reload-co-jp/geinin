@@ -1,0 +1,314 @@
+{
+  "sources": [
+    {
+      "id": "news:wagaya",
+      "source_name": "週刊女性PRIME「我が家」杉山裕之の契約解除",
+      "source_url": "https://www.jprime.jp/articles/-/45331",
+      "source_type": "media",
+      "published_at": "2026-12-18",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:yontoushin",
+      "source_name": "デイリースポーツ「四千頭身・都築拓紀が芸能界引退」",
+      "source_url": "https://www.daily.co.jp/gossip/2026/12/09/0021119098.shtml",
+      "source_type": "media",
+      "published_at": "2026-12-09",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:gpanpanda",
+      "source_name": "ORICON NEWS「Gパンパンダ、解散を発表」",
+      "source_url": "https://www.oricon.co.jp/news/2493916/full/",
+      "source_type": "media",
+      "published_at": "2026-11-19",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:rollingmonkey",
+      "source_name": "テレビ朝日系（ANN）「ザ・ローリングモンキー、年内をもって解散を発表」",
+      "source_url": "https://news.yahoo.co.jp/articles/20c19aa17d6b66aa884ab5aae1bb2d1a13446661",
+      "source_type": "media",
+      "published_at": "2026-12-12",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:monogatarizu",
+      "source_name": "日刊スポーツ「物語ズ、12月での解散を発表」",
+      "source_url": "https://news.infoseek.co.jp/article/nikkansports_202611110000680/",
+      "source_type": "media",
+      "published_at": "2026-11-11",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:yamaman",
+      "source_name": "日刊スポーツ「吉本所属の結成11年目お笑いコンビが解散発表」（やままん）",
+      "source_url": "https://news.yahoo.co.jp/articles/49e92f068d43995b2622133a0ce8f49edf9c9538",
+      "source_type": "media",
+      "published_at": "2026-11-13",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:vengeance",
+      "source_name": "日刊スポーツ「若手お笑いコンビが解散、相方の芸人引退により」（ベンジェンス）",
+      "source_url": "https://news.yahoo.co.jp/articles/86580464630775d901004e3548214520ed23717c",
+      "source_type": "media",
+      "published_at": "2026-11-11",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:girisou",
+      "source_name": "日刊スポーツ「太田プロのお笑いコンビが結成1年半で解散発表」（ギリソウ）",
+      "source_url": "https://news.yahoo.co.jp/articles/e7d01a80345582e94419b2a2743a0620aaf2d555",
+      "source_type": "media",
+      "published_at": "2026-11-16",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:pocketcroquette",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「吉本所属お笑いコンビ、解散を発表」（ポケットコロッケ）",
+      "source_url": "https://www.sakigake.jp/news/article/20260826OR0134/",
+      "source_type": "media",
+      "published_at": "2026-08-26",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:samuraislice",
+      "source_name": "テレビ朝日系（ANN）「侍スライスが来年1月末で解散」",
+      "source_url": "https://news.yahoo.co.jp/articles/ea7e01e50854ce1c4f17c3660d40d62c425daeb2",
+      "source_type": "media",
+      "published_at": "2026-12-21",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:nightingale",
+      "source_name": "J-CASTニュース「ナイチンゲールダンス ヤス、吉本との契約終了」",
+      "source_url": "https://www.j-cast.com/2026/11/03518868.html",
+      "source_type": "media",
+      "published_at": "2026-11-01",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:miyagawahanako",
+      "source_name": "デイリースポーツ「宮川花子さん死去 72歳」",
+      "source_url": "https://www.daily.co.jp/gossip/2026/12/12/0021128900.shtml",
+      "source_type": "media",
+      "published_at": "2026-12-12",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:nakatabotan",
+      "source_name": "熊本日日新聞（共同通信配信）「中田ボタンさん死去、78歳」",
+      "source_url": "https://kumanichi.com/articles/2037879",
+      "source_type": "media",
+      "published_at": "2026-09-19",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:seiten",
+      "source_name": "Wikipedia「晴天ちゃん (お笑い芸人)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%99%B4%E5%A4%A9%E3%81%A1%E3%82%83%E3%82%93_(%E3%81%8A%E7%AC%91%E3%81%84%E8%8A%B8%E4%BA%BA)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    }
+  ],
+  "people": {
+    "y7033": {
+      "agency_id": null,
+      "source_ids": ["news:nightingale"],
+      "history": [
+        {
+          "date": "2026-11-01",
+          "note": "吉本興業との契約が2026年10月31日で終了。"
+        }
+      ]
+    },
+    "watanabe-4000081-1": {
+      "agency_id": null,
+      "activity_status": "retired",
+      "source_ids": ["news:yontoushin"],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "note": "芸能界を引退。"
+        }
+      ]
+    },
+    "watanabe-3000005-2": {
+      "agency_id": null,
+      "source_ids": ["news:wagaya"],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "所属事務所がマネジメント契約の解除を発表。"
+        }
+      ]
+    },
+    "y265": {
+      "activity_status": "deceased",
+      "source_ids": ["news:miyagawahanako"],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "多発性骨髄腫のため死去。72歳。"
+        }
+      ]
+    },
+    "m4738": {
+      "activity_status": "deceased",
+      "source_ids": ["news:nakatabotan"],
+      "history": [
+        {
+          "date": "2026-09-14",
+          "note": "病気のため死去。78歳。"
+        }
+      ]
+    },
+    "ohtapro-honjituwaseitennari": {
+      "history": [
+        {
+          "date": "2026-12-01",
+          "note": "芸名を「本日は晴天なり」から「晴天ちゃん」に改めた。"
+        }
+      ],
+      "source_ids": ["news:seiten"]
+    }
+  },
+  "groups": {
+    "watanabe-3000005": {
+      "source_ids": ["news:wagaya"],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "所属事務所が杉山裕之とのマネジメント契約の解除を発表。坪倉由幸と谷田部俊の2人で活動を続ける。"
+        }
+      ]
+    },
+    "watanabe-4000081": {
+      "source_ids": ["news:yontoushin"],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "note": "都築拓紀が芸能界を引退。後藤拓実と石橋遼大の2人で活動を続ける。"
+        }
+      ]
+    },
+    "watanabe-4000095": {
+      "source_ids": ["news:gpanpanda"],
+      "history": [
+        {
+          "date": "2026-11-19",
+          "note": "2026年12月31日での解散を発表。"
+        }
+      ],
+      "dissolution_date": "2026-12-31",
+      "activity_status": "disbanded"
+    },
+    "y7126": {
+      "source_ids": ["news:rollingmonkey"],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "note": "2026年12月31日での解散を発表。2人とも芸人を続ける。"
+        }
+      ],
+      "dissolution_date": "2026-12-31",
+      "activity_status": "disbanded"
+    },
+    "y11721": {
+      "source_ids": ["news:monogatarizu"],
+      "history": [
+        {
+          "date": "2026-11-11",
+          "note": "2026年12月12日のライブをもって解散すると発表。2人とも芸人を続ける。"
+        }
+      ],
+      "dissolution_date": "2026-12-12",
+      "activity_status": "disbanded"
+    },
+    "y8787": {
+      "source_ids": ["news:yamaman"],
+      "history": [
+        {
+          "date": "2026-11-13",
+          "note": "同日での解散を発表。2人とも芸人を続ける。"
+        }
+      ],
+      "dissolution_date": "2026-11-13",
+      "activity_status": "disbanded"
+    },
+    "watanabe-m1-24020": {
+      "source_ids": ["news:vengeance"],
+      "history": [
+        {
+          "date": "2026-11-11",
+          "note": "奥本眞一郎の芸人引退に伴う解散を発表。"
+        }
+      ],
+      "dissolution_date": "2026",
+      "activity_status": "disbanded"
+    },
+    "ohtapro-m1-35077": {
+      "source_ids": ["news:girisou"],
+      "history": [
+        {
+          "date": "2026-11-16",
+          "note": "2026年12月28日のライブをもって解散すると発表。大井聡一郎は芸人を辞める。"
+        }
+      ],
+      "dissolution_date": "2026-12-28",
+      "activity_status": "disbanded"
+    },
+    "y13706": {
+      "source_ids": ["news:pocketcroquette"],
+      "history": [
+        {
+          "date": "2026-08-26",
+          "note": "解散を発表。2人とも芸人を続ける。"
+        }
+      ],
+      "dissolution_date": "2026",
+      "activity_status": "disbanded"
+    },
+    "y6649": {
+      "source_ids": ["news:samuraislice"],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "note": "2027年1月31日での解散を発表。門田は芸人を引退し、加藤は続ける。"
+        }
+      ]
+    },
+    "y7031": {
+      "source_ids": ["news:nightingale"],
+      "history": [
+        {
+          "date": "2026-11-01",
+          "note": "ヤスと吉本興業の契約が2026年10月31日で終了。コンビは継続し、中野なかるてぃんは吉本に残る。"
+        }
+      ]
+    },
+    "y2870": {
+      "aliases": ["学天即"]
+    },
+    "y6040": {
+      "aliases": ["ラフレクラン"]
+    },
+    "newcrepe": {
+      "aliases": ["ニュークレープ"]
+    },
+    "maseki-124": {
+      "aliases": ["しゃもじ"]
+    },
+    "watanabe-4000098": {
+      "aliases": ["リンダカラー"]
+    },
+    "asai-nagareboshi": {
+      "aliases": ["流れ星"]
+    },
+    "y6095": {
+      "aliases": ["いなかのくるま"]
+    }
+  }
+}

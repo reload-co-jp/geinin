@@ -28,11 +28,14 @@ export type EntrantsDump = {
     Partial<Group>)[]
   // [芸人の id, 組の id, 所属の状態]
   members: [string, string, Membership["status"]][]
+  // 上の芸人・組が source_ids で参照する出典（M-1 公式のコンビ番号ページなど）
+  sources?: Db["sources"]
 }
 
 // 同名の組を取り違えないよう、事務所公式などとの統合が済んだ後に足す
 export const mergeEntrants = (base: Db, dump: EntrantsDump): Db => ({
   ...base,
+  sources: [...base.sources, ...(dump.sources ?? [])],
   people: [
     ...base.people,
     ...dump.people.map((p) => ({

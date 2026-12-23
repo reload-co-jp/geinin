@@ -12,10 +12,12 @@ import m1Formation from "@/data/m1-formation.json"
 import m1PrelimsDump from "@/data/m1-prelims.json"
 import m1Members from "@/data/m1-members.json"
 import entrants from "@/data/semifinal-entrants.json"
+import updates from "@/data/updates.json"
 import semifinals from "@/data/semifinals.json"
 import agencyBirths from "@/data/agency-births.json"
 import {
   M1,
+  dropStaleDissolutions,
   mergeM1Formation,
   mergeM1Members,
   mergeM1Prelims,
@@ -61,17 +63,21 @@ import {
   type YoshimotoDump,
   type YoshimotoProfile,
 } from "@/lib/yoshimoto"
+import { applyUpdates, type UpdatesDump } from "@/lib/updates"
 import { youtubeIndex, type YoutubeDump } from "@/lib/youtube"
 import { xIndex, type XDump } from "@/lib/x"
 import { newsStore, relevantNews } from "@/lib/news"
 
 export const m1Prelims = m1PrelimsDump as M1PrelimsDump
-const officialDb = mergeEntrants(
-  mergeAgencies(
-    mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
-    agencies as AgencyDump
+const officialDb = applyUpdates(
+  mergeEntrants(
+    mergeAgencies(
+      mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
+      agencies as AgencyDump
+    ),
+    entrants as unknown as EntrantsDump
   ),
-  entrants as unknown as EntrantsDump
+  updates as unknown as UpdatesDump
 )
 // 生年月日は事務所公式、M-1 公式のメンバー欄、Wikipedia の順に採る
 const birthDb = mergeM1Members(
@@ -94,15 +100,18 @@ const filledBirths = new Set(
     .map((p) => `p:${p.id}`)
 )
 export const db = mergeSemifinals(
-  mergeM1Prelims(
-    mergeM1Formation(
-      mergeWikiProfiles(
-        mergeDebuts(birthDb, debuts as DebutDump),
-        wikiProfiles as WikiProfileDump
+  dropStaleDissolutions(
+    mergeM1Prelims(
+      mergeM1Formation(
+        mergeWikiProfiles(
+          mergeDebuts(birthDb, debuts as DebutDump),
+          wikiProfiles as WikiProfileDump
+        ),
+        m1Formation as M1FormationDump
       ),
-      m1Formation as M1FormationDump
+      m1Prelims
     ),
-    m1Prelims
+    birthDb
   ),
   semifinals as SemifinalsDump
 )

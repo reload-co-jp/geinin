@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-08",
+  "fetched_at": "2026-12-23",
   "talents": [
     {
       "agency": "100company",
@@ -578,8 +578,17 @@
       "agency": "asai",
       "url": "https://asaikikaku.co.jp/talent/profile/dodon",
       "name": "ドドん",
-      "kana": null,
-      "members": []
+      "kana": "どどん",
+      "members": [
+        {
+          "name": "石田芳道",
+          "kana": "いしだほうどう"
+        },
+        {
+          "name": "安田義孝",
+          "kana": "やすだよしたか"
+        }
+      ]
     },
     {
       "agency": "asai",
@@ -2471,8 +2480,17 @@
       "agency": "grape",
       "url": "https://grapecom.jp/talent_writer/tokyo-cool/",
       "name": "TOKYO COOL",
-      "kana": null,
-      "members": [],
+      "kana": "とーきょうくーる",
+      "members": [
+        {
+          "name": "カンカン",
+          "kana": "かんかん"
+        },
+        {
+          "name": "前すすむ",
+          "kana": "まえすすむ"
+        }
+      ],
       "photo": "/images/photos/grape-4k7yAZdg.webp"
     },
     {
@@ -3016,8 +3034,9 @@
           "kana": "たばたぴなるど"
         },
         {
-          "name": "藤巻 颯太",
-          "kana": "ふじまき そうた"
+          "name": "とんがりコッコ",
+          "kana": null,
+          "aliases": ["藤巻 颯太"]
         }
       ],
       "photo": "/images/photos/horipro-com-9.webp"
@@ -5631,8 +5650,9 @@
       "kana": null,
       "members": [
         {
-          "name": "渡邉さくら",
-          "kana": "わたなべさくら"
+          "name": "えじき",
+          "kana": "えじき",
+          "aliases": ["渡邉さくら"]
         },
         {
           "name": "ハダテ",
@@ -7997,7 +8017,7 @@
     {
       "agency": "kdash",
       "url": "https://www.kdashstage.jp/talent/talent-a6153993/",
-      "name": "神谷原付ぶるんぶるんリョウタ",
+      "name": "初恋",
       "kana": null,
       "members": [
         {
@@ -9009,7 +9029,8 @@
           "name": "藤崎徳仁",
           "kana": "ふじさきのりひと"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9025,7 +9046,8 @@
           "name": "ほしのディスコ",
           "kana": "ほしのでぃすこ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9041,7 +9063,8 @@
           "name": "高橋鉄太郎",
           "kana": "たかはしてつたろう"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9057,7 +9080,8 @@
           "name": "一般ピーポーヒデ",
           "kana": "いっぱんぴーぽーひで"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9073,7 +9097,8 @@
           "name": "岩永圭吾",
           "kana": "いわながけいご"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9089,7 +9114,8 @@
           "name": "風戸剛士",
           "kana": "かざとつよし"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9105,7 +9131,8 @@
           "name": "岩上京香",
           "kana": "いわかみきょうか"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9121,7 +9148,8 @@
           "name": "しんたに先見の明",
           "kana": "しんたにせんけんのめい"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9137,7 +9165,8 @@
           "name": "しらた",
           "kana": "しらた"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9153,7 +9182,8 @@
           "name": "竹田百花",
           "kana": "たけだももか"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9169,7 +9199,8 @@
           "name": "清水駿平",
           "kana": "しみずしゅんぺい"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9185,7 +9216,8 @@
           "name": "よしはる",
           "kana": "よしはる"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9201,7 +9233,8 @@
           "name": "おべんとうばこ中川",
           "kana": "おべんとうばこなかがわ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9217,7 +9250,8 @@
           "name": "まあや",
           "kana": "まあや"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9233,7 +9267,8 @@
           "name": "鎌ぞう",
           "kana": "かまぞう"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9249,7 +9284,8 @@
           "name": "高田ぽる子",
           "kana": "たかだぽるこ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9265,7 +9301,8 @@
           "name": "木田",
           "kana": "きだ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9285,7 +9322,8 @@
           "name": "けんぞう",
           "kana": "けんぞう"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9301,7 +9339,8 @@
           "name": "中林辰元",
           "kana": "なかばやしたつまさ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9317,7 +9356,8 @@
           "name": "大久保八億",
           "kana": "おおくぼはちおく"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9333,7 +9373,8 @@
           "name": "ナルちゃん",
           "kana": "なるちゃん"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9349,7 +9390,8 @@
           "name": "さとなかほがらか",
           "kana": "さとなかほがらか"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9365,7 +9407,8 @@
           "name": "ガッチ",
           "kana": "がっち"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9381,7 +9424,8 @@
           "name": "つばさ",
           "kana": "つばさ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9397,7 +9441,8 @@
           "name": "宮村恭介",
           "kana": "みやむらきょうすけ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "maseki",
@@ -9817,6 +9862,22 @@
         }
       ],
       "photo": "/images/photos/maseki-profile_image_15_440.webp"
+    },
+    {
+      "agency": "maseki",
+      "url": "https://www.maseki.co.jp/talent/detail?talent_id=154",
+      "name": "サスペンダーズ",
+      "kana": null,
+      "members": [
+        {
+          "name": "古川彰悟",
+          "kana": null
+        },
+        {
+          "name": "依藤たかゆき",
+          "kana": null
+        }
+      ]
     },
     {
       "agency": "maseki",
@@ -10495,7 +10556,8 @@
           "name": "小林和輝",
           "kana": "こばやしかずき"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10511,7 +10573,8 @@
           "name": "亀川陽平",
           "kana": "かめがわようへい"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10527,7 +10590,8 @@
           "name": "野川ドリームツッコミ",
           "kana": "のがわどりーむつっこみ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10543,7 +10607,8 @@
           "name": "つむぎ麦",
           "kana": "つむぎむぎ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10559,7 +10624,8 @@
           "name": "岸真平",
           "kana": "きししんぺい"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10575,7 +10641,8 @@
           "name": "ショウヤ",
           "kana": "しょうや"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10591,7 +10658,8 @@
           "name": "豊田祐太朗",
           "kana": "とよたゆうたろう"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10607,7 +10675,8 @@
           "name": "ひとくちコンロ",
           "kana": "ひとくちこんろ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10623,7 +10692,8 @@
           "name": "寺田",
           "kana": "てらだ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10639,7 +10709,8 @@
           "name": "松本陽斗",
           "kana": "まつもとはると"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10655,7 +10726,8 @@
           "name": "ユート・イクイノックス",
           "kana": "ゆーといくいのっくす"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10671,7 +10743,8 @@
           "name": "BIG RICE",
           "kana": "びっぐらいす"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10687,7 +10760,8 @@
           "name": "岩木かつ丼",
           "kana": "いわきかつどん"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10703,7 +10777,8 @@
           "name": "岩間SUN",
           "kana": "いわまさん"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10719,7 +10794,8 @@
           "name": "佐藤康次朗",
           "kana": "さとうこうじろう"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10735,7 +10811,8 @@
           "name": "平塚純平",
           "kana": "ひらつかじゅんぺい"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10751,7 +10828,8 @@
           "name": "野口きよと",
           "kana": "のぐちきよと"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10767,7 +10845,8 @@
           "name": "磯野",
           "kana": "いその"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10783,7 +10862,8 @@
           "name": "はな",
           "kana": "はな"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10799,7 +10879,8 @@
           "name": "しおたむ",
           "kana": "しおたむ"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10815,7 +10896,8 @@
           "name": "けん吾",
           "kana": "けんご"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10831,7 +10913,8 @@
           "name": "湊レオン",
           "kana": "みなとれおん"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10847,7 +10930,8 @@
           "name": "岩永樹",
           "kana": "いわながいつき"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10863,7 +10947,8 @@
           "name": "川内",
           "kana": "かわうち"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -10879,7 +10964,8 @@
           "name": "大野木ひろし",
           "kana": "おおのぎひろし"
         }
-      ]
+      ],
+      "photo": null
     },
     {
       "agency": "ohtapro",
@@ -12566,10 +12652,11 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/honjituwaseitennari.html",
-      "name": "本日は晴天なり",
-      "kana": "ほんじつはせいてんなり",
+      "name": "晴天ちゃん",
+      "kana": "せいてんちゃん",
       "members": [],
-      "photo": "/images/photos/ohtapro-honjituwaseitennari.webp"
+      "photo": "/images/photos/ohtapro-honjituwaseitennari.webp",
+      "aliases": ["本日は晴天なり"]
     },
     {
       "agency": "ohtapro",
@@ -13257,6 +13344,13 @@
       "kana": "さとう",
       "members": [],
       "photo": "/images/photos/ohtapro-satohiromichi.webp"
+    },
+    {
+      "agency": "ohtapro",
+      "url": "https://www.ohtapro.co.jp/talent/Seitenchan.html",
+      "name": "晴天ちゃん",
+      "kana": "せいてんちゃん",
+      "members": []
     },
     {
       "agency": "ohtapro",
@@ -16912,6 +17006,13 @@
     },
     {
       "agency": "shochiku",
+      "url": "https://www.shochikugeino.co.jp/talents/ganbarehiroyuki/",
+      "name": "頑張れひろゆき",
+      "kana": null,
+      "members": []
+    },
+    {
+      "agency": "shochiku",
       "url": "https://www.shochikugeino.co.jp/talents/haikyo/",
       "name": "廃墟",
       "kana": null,
@@ -17214,7 +17315,7 @@
     {
       "agency": "shochiku",
       "url": "https://www.shochikugeino.co.jp/talents/kaneko/",
-      "name": "金子 学",
+      "name": "金子学",
       "kana": null,
       "members": [],
       "photo": "/images/photos/shochiku-%E3%81%86%E3%81%97%E3%82%8D%E9%87%91%E5%AD%90%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81-500x500.webp"
@@ -18459,8 +18560,7 @@
       "url": "https://www.shochikugeino.co.jp/talents/wakaiyarukitamaru/",
       "name": "若井やるき",
       "kana": null,
-      "members": [],
-      "photo": null
+      "members": []
     },
     {
       "agency": "shochiku",
@@ -18660,7 +18760,7 @@
     {
       "agency": "shochiku",
       "url": "https://www.shochikugeino.co.jp/talents/zettaiteki7percent-2/",
-      "name": "森田GM（もりたじーえむ）",
+      "name": "森田GM",
       "kana": null,
       "members": [],
       "photo": "/images/photos/shochiku-square-image-500x500.webp"
@@ -23032,6 +23132,23 @@
     },
     {
       "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/guts_hamster/",
+      "name": "ガッツ★ハムスター",
+      "kana": "がっつ★はむすたー",
+      "members": [
+        {
+          "name": "亀田カオマンガイ",
+          "kana": "かめだかおまんがい"
+        },
+        {
+          "name": "佐藤 駿一",
+          "kana": "さとう しゅんいち"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc526c-487c-41d3-8024-325dac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
       "url": "https://www.sunmusic-gp.co.jp/talent/gyabits/",
       "name": "ギャビッツ",
       "kana": "ぎゃびっつ",
@@ -23083,6 +23200,23 @@
     },
     {
       "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/healthyshoutengai/",
+      "name": "ヘルシー商店街",
+      "kana": "へるしーしょうてんがい",
+      "members": [
+        {
+          "name": "おかちゃん",
+          "kana": "おかちゃん"
+        },
+        {
+          "name": "きったん",
+          "kana": "きったん"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc290e-9960-441c-b028-70b3ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
       "url": "https://www.sunmusic-gp.co.jp/talent/higa2000/",
       "name": "ヒガ2000",
       "kana": "ひがにせん",
@@ -23113,6 +23247,23 @@
       "kana": "ひらおか じゅんまい",
       "members": [],
       "photo": "/images/photos/sunmusic-667170ca-72dc-4a91-9689-09ebac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/hustlejoou/",
+      "name": "ハッスル女王",
+      "kana": "はっするじょおう",
+      "members": [
+        {
+          "name": "チンドウニチ",
+          "kana": "ちんどうにち"
+        },
+        {
+          "name": "広瀬 真寿美",
+          "kana": "ひろせ ますみ"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc2dcb-8f74-48e4-88a7-0814ac1f27de.webp"
     },
     {
       "agency": "sunmusic",
@@ -23240,6 +23391,23 @@
     },
     {
       "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/kitsunebiyori/",
+      "name": "きつね日和",
+      "kana": "きつねびより",
+      "members": [
+        {
+          "name": "おいなり達也",
+          "kana": "おいなりたつや "
+        },
+        {
+          "name": "松本 昌大",
+          "kana": "まつもと まさひろ "
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6af198e9-b03c-4eca-b1bf-4c62ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
       "url": "https://www.sunmusic-gp.co.jp/talent/kittan/",
       "name": "きったん",
       "kana": "きったん",
@@ -23277,6 +23445,31 @@
       "kana": "こにわ",
       "members": [],
       "photo": "/images/photos/sunmusic-5fa8c3ee-d2e8-4b28-b1dd-2f81ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/kyonomurawo/",
+      "name": "今日のむらを",
+      "kana": "きょうのむらを",
+      "members": [],
+      "photo": "/images/photos/sunmusic-6afc50b9-c7c0-43b6-bcb2-2902ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/kyoumogenki/",
+      "name": "今日も元気",
+      "kana": "きょうもげんき",
+      "members": [
+        {
+          "name": "小白川 愛菜",
+          "kana": "こしらかわ まな"
+        },
+        {
+          "name": "おおいえ ともや",
+          "kana": "おおいえ ともや"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc2afa-2208-4f7f-9099-793eac1f27de.webp"
     },
     {
       "agency": "sunmusic",
@@ -23477,6 +23670,23 @@
     },
     {
       "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/mountains/",
+      "name": "マウンテンず",
+      "kana": "まうんてんず",
+      "members": [
+        {
+          "name": "阿部 弾",
+          "kana": "あべ だん"
+        },
+        {
+          "name": "中野 陽斗",
+          "kana": "なかの はると"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc3014-d0b0-4cf8-b54c-0f90ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
       "url": "https://www.sunmusic-gp.co.jp/talent/mujinzo/",
       "name": "無尽蔵",
       "kana": "むじんぞう",
@@ -23528,6 +23738,23 @@
     },
     {
       "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/okakajidai/",
+      "name": "おかか時代",
+      "kana": "おかかじだい",
+      "members": [
+        {
+          "name": "アリサ",
+          "kana": "ありさ"
+        },
+        {
+          "name": "みゆき",
+          "kana": "みゆき"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc298d-dd64-474b-9379-71a6ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
       "url": "https://www.sunmusic-gp.co.jp/talent/orie/",
       "name": "ORIE",
       "kana": "おりえ",
@@ -23558,6 +23785,23 @@
         }
       ],
       "photo": "/images/photos/sunmusic-63e62817-b2f0-45d4-bcd5-2533ac1f27de.webp"
+    },
+    {
+      "agency": "sunmusic",
+      "url": "https://www.sunmusic-gp.co.jp/talent/pariporizushi/",
+      "name": "パリポリ寿司",
+      "kana": "ぱりぽりずし",
+      "members": [
+        {
+          "name": "よだたん",
+          "kana": "よだたん"
+        },
+        {
+          "name": "すずみ",
+          "kana": "すずみ"
+        }
+      ],
+      "photo": "/images/photos/sunmusic-6afc5503-7360-48f0-9d05-3d96ac1f27de.webp"
     },
     {
       "agency": "sunmusic",
@@ -28029,7 +28273,8 @@
         },
         {
           "name": "杉山裕之",
-          "kana": null
+          "kana": null,
+          "left": "2026-12-18"
         },
         {
           "name": "谷田部俊",
@@ -28575,7 +28820,8 @@
       "members": [
         {
           "name": "都築拓紀",
-          "kana": null
+          "kana": null,
+          "left": "2026-12-09"
         },
         {
           "name": "後藤拓実",

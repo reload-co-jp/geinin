@@ -1193,6 +1193,413 @@
       "name": "芝大輔",
       "reading": "しば だいすけ",
       "aliases": ["モグライダー芝"]
+    },
+    {
+      "id": "m1-1049-1",
+      "name": "金成公信",
+      "reading": "かねなりきみのぶ",
+      "birth_date": "1975-10-24",
+      "birthplace": "千葉県",
+      "source_ids": ["m1:1049"]
+    },
+    {
+      "id": "m1-1049-2",
+      "name": "菊池健一",
+      "reading": "きくちけんいち",
+      "birth_date": "1977-06-29",
+      "birthplace": "山形県",
+      "source_ids": ["m1:1049"]
+    },
+    {
+      "id": "m1-1057-2",
+      "name": "川田哲志",
+      "reading": "かわたさとし",
+      "birth_date": "1979-08-27",
+      "birthplace": "兵庫県",
+      "source_ids": ["m1:1057"]
+    },
+    {
+      "id": "m1-1060-2",
+      "name": "荻原由貴",
+      "reading": "おぎはらゆき",
+      "birth_date": "1984-06-19",
+      "birthplace": "埼玉県",
+      "source_ids": ["m1:1060"]
+    },
+    {
+      "id": "m1-1068-1",
+      "name": "黒沼誠",
+      "reading": "くろぬままこと",
+      "birth_date": "1982-10-05",
+      "birthplace": "東京都",
+      "source_ids": ["m1:1068"]
+    },
+    {
+      "id": "m1-1068-2",
+      "name": "宮川英二",
+      "reading": "みやかわえいじ",
+      "birth_date": "1982-08-05",
+      "birthplace": "東京都",
+      "source_ids": ["m1:1068"]
+    },
+    {
+      "id": "m1-12666-2",
+      "name": "南",
+      "reading": "みなみ",
+      "birth_date": "1996-11-13",
+      "birthplace": "奈良県",
+      "source_ids": ["m1:12666"]
+    },
+    {
+      "id": "m1-1500-2",
+      "name": "石倉智喜",
+      "reading": "いしくらともき",
+      "birth_date": "1984-04-14",
+      "birthplace": "和歌山県",
+      "source_ids": ["m1:1500"]
+    },
+    {
+      "id": "m1-15281-1",
+      "name": "大樫一樹",
+      "reading": "おおがしかずき",
+      "birth_date": "1995-11-19",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:15281"]
+    },
+    {
+      "id": "m1-15783-1",
+      "name": "清友",
+      "reading": "きよとも",
+      "birth_date": "1989-07-01",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:15783"]
+    },
+    {
+      "id": "m1-16668-1",
+      "name": "いしはらあゆむ",
+      "reading": "いしはらあゆむ",
+      "source_ids": ["m1:16668"]
+    },
+    {
+      "id": "m1-1709-1",
+      "name": "みんなのたかみち",
+      "reading": "みんなのたかみち",
+      "birth_date": "1984-05-30",
+      "birthplace": "京都府",
+      "source_ids": ["m1:1709"]
+    },
+    {
+      "id": "m1-1709-2",
+      "name": "大前亮将",
+      "reading": "おおまえりょうすけ",
+      "birth_date": "1984-04-16",
+      "birthplace": "京都府",
+      "source_ids": ["m1:1709"]
+    },
+    {
+      "id": "m1-1846-1",
+      "name": "若林将",
+      "reading": "わかばやしまさる",
+      "birth_date": "1990-05-29",
+      "birthplace": "東京都",
+      "source_ids": ["m1:1846"]
+    },
+    {
+      "id": "m1-1846-2",
+      "name": "篠原弘幸",
+      "reading": "しのはらひろゆき",
+      "birth_date": "1991-01-21",
+      "birthplace": "長野県",
+      "source_ids": ["m1:1846"]
+    },
+    {
+      "id": "m1-2221-1",
+      "name": "マスト",
+      "reading": "ますと",
+      "birth_date": "1989-12-24",
+      "birthplace": "滋賀県",
+      "source_ids": ["m1:2221"]
+    },
+    {
+      "id": "m1-2436-1",
+      "name": "本田まさゆき",
+      "reading": "ほんだまさゆき",
+      "birth_date": "1978-02-20",
+      "birthplace": "山梨県",
+      "source_ids": ["m1:2436"]
+    },
+    {
+      "id": "m1-2495-1",
+      "name": "鈴木拓海",
+      "reading": "すずきたくみ",
+      "birth_date": "1988-02-09",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:2495"]
+    },
+    {
+      "id": "m1-2495-2",
+      "name": "岩野達範",
+      "reading": "いわのたつのり",
+      "birth_date": "1988-01-18",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:2495"]
+    },
+    {
+      "id": "m1-2579-1",
+      "name": "岡田貴宏",
+      "reading": "おかだたかひろ",
+      "birth_date": "1983-11-27",
+      "birthplace": "徳島県",
+      "source_ids": ["m1:2579"]
+    },
+    {
+      "id": "m1-2579-2",
+      "name": "廣田真久",
+      "reading": "ひろたまさひさ",
+      "birth_date": "1984-01-19",
+      "birthplace": "京都府",
+      "source_ids": ["m1:2579"]
+    },
+    {
+      "id": "m1-260-1",
+      "name": "ガッテン森枝",
+      "reading": "がってんもりえだ",
+      "birth_date": "1978-06-02",
+      "birthplace": "群馬県",
+      "source_ids": ["m1:260"]
+    },
+    {
+      "id": "m1-260-2",
+      "name": "加藤憲",
+      "reading": "かとうけん",
+      "birth_date": "1976-12-27",
+      "birthplace": "東京都",
+      "source_ids": ["m1:260"]
+    },
+    {
+      "id": "m1-261-2",
+      "name": "丸山雄史",
+      "reading": "まるやまゆうし",
+      "birth_date": "1983-08-28",
+      "birthplace": "千葉県",
+      "source_ids": ["m1:261"]
+    },
+    {
+      "id": "m1-2795-1",
+      "name": "ヤマト",
+      "reading": "やまと",
+      "birth_date": "1989-01-13",
+      "birthplace": "埼玉県",
+      "source_ids": ["m1:2795"]
+    },
+    {
+      "id": "m1-2795-2",
+      "name": "たっぷり藤原",
+      "reading": "たっぷりふじわら",
+      "birth_date": "1988-07-15",
+      "birthplace": "埼玉県",
+      "source_ids": ["m1:2795"]
+    },
+    {
+      "id": "m1-2978-2",
+      "name": "りゅうたろう",
+      "reading": "りゅうたろう",
+      "birth_date": "1992-06-26",
+      "birthplace": "東京都",
+      "source_ids": ["m1:2978"]
+    },
+    {
+      "id": "m1-3079-1",
+      "name": "小澤優人",
+      "reading": "おざわゆうと",
+      "source_ids": ["m1:3079"]
+    },
+    {
+      "id": "m1-3079-2",
+      "name": "山口いく",
+      "reading": "やまぐちいく",
+      "birth_date": "1989-04-28",
+      "birthplace": "神奈川県",
+      "source_ids": ["m1:3079"]
+    },
+    {
+      "id": "m1-35883-2",
+      "name": "中島百依子",
+      "reading": "なかしまもえこ",
+      "source_ids": ["m1:35883"]
+    },
+    {
+      "id": "m1-3614-1",
+      "name": "こば小林",
+      "reading": "こばこばやし",
+      "birth_date": "1990-05-21",
+      "birthplace": "東京都",
+      "source_ids": ["m1:3614"]
+    },
+    {
+      "id": "m1-3614-2",
+      "name": "スミちゃん",
+      "reading": "すみちゃん",
+      "birth_date": "1987-08-18",
+      "birthplace": "東京都",
+      "source_ids": ["m1:3614"]
+    },
+    {
+      "id": "m1-3880-1",
+      "name": "バッドナイス常田",
+      "reading": "ばっどないすつねだ",
+      "birth_date": "1988-04-05",
+      "birthplace": "富山県",
+      "source_ids": ["m1:3880"]
+    },
+    {
+      "id": "m1-3880-2",
+      "name": "内田英輔",
+      "reading": "うちだえいすけ",
+      "birth_date": "1987-03-28",
+      "birthplace": "埼玉県",
+      "source_ids": ["m1:3880"]
+    },
+    {
+      "id": "m1-4320-1",
+      "name": "豆山しんご",
+      "reading": "まめやましんご",
+      "birth_date": "1976-04-15",
+      "birthplace": "兵庫県",
+      "source_ids": ["m1:4320"]
+    },
+    {
+      "id": "m1-4360-1",
+      "name": "仲西隼平",
+      "reading": "なかにしじゅんぺい",
+      "birth_date": "1989-03-07",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:4360"]
+    },
+    {
+      "id": "m1-5710-1",
+      "name": "小嶋宏太郎",
+      "reading": "おじまこうたろう",
+      "birth_date": "1974-04-15",
+      "birthplace": "東京都",
+      "source_ids": ["m1:5710"]
+    },
+    {
+      "id": "m1-5921-2",
+      "name": "もっちゃん",
+      "reading": "もっちゃん",
+      "birth_date": "1988-06-28",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:5921"]
+    },
+    {
+      "id": "m1-6398-1",
+      "name": "和田佑",
+      "reading": "わだたすく",
+      "birth_date": "1988-03-02",
+      "birthplace": "神奈川県",
+      "source_ids": ["m1:6398"]
+    },
+    {
+      "id": "m1-6864-2",
+      "name": "たくみ",
+      "reading": "たくみ",
+      "birth_date": "1990-08-14",
+      "birthplace": "千葉県",
+      "source_ids": ["m1:6864"]
+    },
+    {
+      "id": "m1-702-2",
+      "name": "オダ",
+      "reading": "おだ",
+      "birth_date": "1978-07-25",
+      "birthplace": "京都府",
+      "source_ids": ["m1:702"]
+    },
+    {
+      "id": "m1-7913-1",
+      "name": "奥村邦義",
+      "reading": "おくむらくによし",
+      "birth_date": "1984-11-13",
+      "birthplace": "埼玉県",
+      "source_ids": ["m1:7913"]
+    },
+    {
+      "id": "m1-821-1",
+      "name": "次郎",
+      "reading": "じろう",
+      "birth_date": "1987-02-09",
+      "birthplace": "京都府",
+      "source_ids": ["m1:821"]
+    },
+    {
+      "id": "m1-821-2",
+      "name": "たくさんの命",
+      "reading": "たくさんのいのち",
+      "birth_date": "1985-08-11",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:821"]
+    },
+    {
+      "id": "m1-860-1",
+      "name": "吉田寛",
+      "reading": "",
+      "source_ids": ["m1:860"]
+    },
+    {
+      "id": "m1-933-1",
+      "name": "松村惇史",
+      "reading": "まつむらあつし",
+      "birth_date": "1988-08-21",
+      "birthplace": "奈良県",
+      "source_ids": ["m1:933"]
+    },
+    {
+      "id": "m1-933-2",
+      "name": "弓場雄二郎",
+      "reading": "ゆうばゆうじろう",
+      "birth_date": "1988-04-06",
+      "birthplace": "奈良県",
+      "source_ids": ["m1:933"]
+    },
+    {
+      "id": "m1-939-1",
+      "name": "松野下昇平",
+      "reading": "まつのしたしょうへい",
+      "birth_date": "1980-05-24",
+      "birthplace": "鹿児島県",
+      "source_ids": ["m1:939"]
+    },
+    {
+      "id": "m1-939-2",
+      "name": "岩田泰裕",
+      "reading": "いわたやすひろ",
+      "birth_date": "1986-03-07",
+      "birthplace": "鹿児島県",
+      "source_ids": ["m1:939"]
+    },
+    {
+      "id": "m1-973-1",
+      "name": "斉藤浩平",
+      "reading": "さいとうこうへい",
+      "birth_date": "1978-12-23",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:973"]
+    },
+    {
+      "id": "m1-976-2",
+      "name": "松本匡平",
+      "reading": "まつもときょうへい",
+      "birth_date": "1987-02-06",
+      "birthplace": "京都府",
+      "source_ids": ["m1:976"]
+    },
+    {
+      "id": "akagihosomacho",
+      "name": "赤木細マッチョ",
+      "reading": "あかぎ ほそまっちょ",
+      "activity_status": "retired",
+      "source_ids": ["news:kakeochi"]
     }
   ],
   "groups": [
@@ -1859,6 +2266,471 @@
       "name": "都トム",
       "reading": "ととむ",
       "group_type": "combi"
+    },
+    {
+      "id": "m1-1049",
+      "name": "ギンナナ",
+      "reading": "ぎんなな",
+      "group_type": "combi",
+      "source_ids": ["m1:1049"]
+    },
+    {
+      "id": "m1-1057",
+      "name": "天狗",
+      "reading": "てんぐ",
+      "group_type": "combi",
+      "source_ids": ["m1:1057"]
+    },
+    {
+      "id": "m1-1060",
+      "name": "ヨコハマホームラン",
+      "reading": "よこはまほーむらん",
+      "group_type": "combi",
+      "source_ids": ["m1:1060"]
+    },
+    {
+      "id": "m1-1068",
+      "name": "ボーイフレンド",
+      "reading": "ぼーいふれんど",
+      "group_type": "combi",
+      "source_ids": ["m1:1068"]
+    },
+    {
+      "id": "m1-10896",
+      "name": "三日月ヶ浜",
+      "reading": "みかづきがはま",
+      "group_type": "trio",
+      "source_ids": ["m1:10896"]
+    },
+    {
+      "id": "m1-11969",
+      "name": "ヒコロヒーとみなみかわ",
+      "reading": "ひころひーとみなみかわ",
+      "group_type": "combi",
+      "source_ids": ["m1:11969"]
+    },
+    {
+      "id": "m1-12454",
+      "name": "骨付きバナナ",
+      "reading": "ほねつきばなな",
+      "group_type": "combi",
+      "source_ids": ["m1:12454"]
+    },
+    {
+      "id": "m1-1266",
+      "name": "しんぼる",
+      "reading": "しんぼる",
+      "group_type": "combi",
+      "source_ids": ["m1:1266"]
+    },
+    {
+      "id": "m1-12666",
+      "name": "オドるキネマ",
+      "reading": "おどるきねま",
+      "group_type": "combi",
+      "source_ids": ["m1:12666"]
+    },
+    {
+      "id": "m1-1351",
+      "name": "キングブルブリン",
+      "reading": "きんぐぶるぶりん",
+      "group_type": "combi",
+      "source_ids": ["m1:1351"]
+    },
+    {
+      "id": "m1-1500",
+      "name": "マドンナ。",
+      "reading": "まどんな",
+      "group_type": "combi",
+      "source_ids": ["m1:1500"]
+    },
+    {
+      "id": "m1-15108",
+      "name": "ヨザカリー",
+      "reading": "よざかりー",
+      "group_type": "trio",
+      "source_ids": ["m1:15108"]
+    },
+    {
+      "id": "m1-15281",
+      "name": "アン縫い",
+      "reading": "あんぬい",
+      "group_type": "combi",
+      "source_ids": ["m1:15281"]
+    },
+    {
+      "id": "m1-15783",
+      "name": "ニゲルベ",
+      "reading": "にげるべ",
+      "group_type": "combi",
+      "source_ids": ["m1:15783"]
+    },
+    {
+      "id": "m1-16668",
+      "name": "戦慄のピーカブー",
+      "reading": "せんりつのぴーかぶー",
+      "group_type": "combi",
+      "source_ids": ["m1:16668"]
+    },
+    {
+      "id": "m1-1709",
+      "name": "プリンセス金魚",
+      "reading": "ぷりんせすきんぎょ",
+      "group_type": "combi",
+      "source_ids": ["m1:1709"]
+    },
+    {
+      "id": "m1-17287",
+      "name": "ぶるファー吉岡",
+      "reading": "ぶるふぁーよしおか",
+      "group_type": "combi",
+      "source_ids": ["m1:17287"]
+    },
+    {
+      "id": "m1-1781",
+      "name": "バビロン",
+      "reading": "ばびろん",
+      "group_type": "trio",
+      "source_ids": ["m1:1781"]
+    },
+    {
+      "id": "m1-1846",
+      "name": "のばしぼん。",
+      "reading": "のばしぼん",
+      "group_type": "combi",
+      "source_ids": ["m1:1846"]
+    },
+    {
+      "id": "m1-18950",
+      "name": "とらふぐ",
+      "reading": "とらふぐ",
+      "group_type": "combi",
+      "source_ids": ["m1:18950"]
+    },
+    {
+      "id": "m1-19258",
+      "name": "ブレード・ランナー",
+      "reading": "ぶれーどらんなー",
+      "group_type": "combi",
+      "source_ids": ["m1:19258"]
+    },
+    {
+      "id": "m1-2221",
+      "name": "絶対的7%",
+      "reading": "ぜったいてきななぱーせんと",
+      "group_type": "combi",
+      "source_ids": ["m1:2221"]
+    },
+    {
+      "id": "m1-2436",
+      "name": "すっきりソング",
+      "reading": "すっきりそんぐ",
+      "group_type": "combi",
+      "source_ids": ["m1:2436"]
+    },
+    {
+      "id": "m1-2495",
+      "name": "八田荘",
+      "reading": "はったそう",
+      "group_type": "combi",
+      "source_ids": ["m1:2495"]
+    },
+    {
+      "id": "m1-2579",
+      "name": "シャイニングスターズ",
+      "reading": "しゃいにんぐすたーず",
+      "group_type": "combi",
+      "source_ids": ["m1:2579"]
+    },
+    {
+      "id": "m1-25868",
+      "name": "サブマごり押し",
+      "reading": "さぶまごりおし",
+      "group_type": "combi",
+      "source_ids": ["m1:25868"]
+    },
+    {
+      "id": "m1-260",
+      "name": "エレファントジョン",
+      "reading": "えれふぁんとじょん",
+      "group_type": "combi",
+      "source_ids": ["m1:260"]
+    },
+    {
+      "id": "m1-261",
+      "name": "ういろうプリン",
+      "reading": "ういろうぷりん",
+      "group_type": "combi",
+      "source_ids": ["m1:261"]
+    },
+    {
+      "id": "m1-2795",
+      "name": "ガッツマン",
+      "reading": "がっつまん",
+      "group_type": "combi",
+      "source_ids": ["m1:2795"]
+    },
+    {
+      "id": "m1-29146",
+      "name": "頭虚偽罪",
+      "reading": "あたまきょぎざい",
+      "group_type": "combi",
+      "source_ids": ["m1:29146"]
+    },
+    {
+      "id": "m1-29152",
+      "name": "ロボドカーン",
+      "reading": "ろぼどかーん",
+      "group_type": "combi",
+      "source_ids": ["m1:29152"]
+    },
+    {
+      "id": "m1-2978",
+      "name": "やわら",
+      "reading": "やわら",
+      "group_type": "combi",
+      "source_ids": ["m1:2978"]
+    },
+    {
+      "id": "m1-30027",
+      "name": "ドラゴン",
+      "reading": "どらごん",
+      "group_type": "combi",
+      "source_ids": ["m1:30027"]
+    },
+    {
+      "id": "m1-30483",
+      "name": "ヤマシタマキシ",
+      "reading": "やましたまきし",
+      "group_type": "combi",
+      "source_ids": ["m1:30483"]
+    },
+    {
+      "id": "m1-3050",
+      "name": "二遊間",
+      "reading": "にゆうかん",
+      "group_type": "combi",
+      "source_ids": ["m1:3050"]
+    },
+    {
+      "id": "m1-3079",
+      "name": "アントワネット",
+      "reading": "あんとわねっと",
+      "group_type": "combi",
+      "source_ids": ["m1:3079"]
+    },
+    {
+      "id": "m1-35883",
+      "name": "6000",
+      "reading": "ろくせん",
+      "group_type": "combi",
+      "source_ids": ["m1:35883"]
+    },
+    {
+      "id": "m1-3614",
+      "name": "がじゅまる",
+      "reading": "がじゅまる",
+      "group_type": "combi",
+      "source_ids": ["m1:3614"]
+    },
+    {
+      "id": "m1-3880",
+      "name": "バッドナイス",
+      "reading": "ばっどないす",
+      "group_type": "combi",
+      "source_ids": ["m1:3880"]
+    },
+    {
+      "id": "m1-4320",
+      "name": "まめのき",
+      "reading": "まめのき",
+      "group_type": "combi",
+      "source_ids": ["m1:4320"]
+    },
+    {
+      "id": "m1-4360",
+      "name": "なにわスワンキーズ",
+      "reading": "なにわすわんきーず",
+      "group_type": "trio",
+      "source_ids": ["m1:4360"]
+    },
+    {
+      "id": "m1-4465",
+      "name": "マリオネットブラザーズ",
+      "reading": "まりおねっとぶらざーず",
+      "group_type": "combi",
+      "source_ids": ["m1:4465"]
+    },
+    {
+      "id": "m1-461",
+      "name": "パーティーパーティー",
+      "reading": "ぱーてぃーぱーてぃー",
+      "group_type": "combi",
+      "source_ids": ["m1:461"]
+    },
+    {
+      "id": "m1-5710",
+      "name": "オフ",
+      "reading": "おふ",
+      "group_type": "combi",
+      "source_ids": ["m1:5710"]
+    },
+    {
+      "id": "m1-575",
+      "name": "ネイチャーバーガー",
+      "reading": "ねいちゃーばーがー",
+      "group_type": "combi",
+      "source_ids": ["m1:575"]
+    },
+    {
+      "id": "m1-5921",
+      "name": "キャタピラーズ",
+      "reading": "きゃたぴらーず",
+      "group_type": "combi",
+      "source_ids": ["m1:5921"]
+    },
+    {
+      "id": "m1-6398",
+      "name": "タイーク",
+      "reading": "たいーく",
+      "group_type": "combi",
+      "source_ids": ["m1:6398"]
+    },
+    {
+      "id": "m1-6864",
+      "name": "ナミダバシ",
+      "reading": "なみだばし",
+      "group_type": "combi",
+      "source_ids": ["m1:6864"]
+    },
+    {
+      "id": "m1-702",
+      "name": "スーパー土瓶",
+      "reading": "すーぱーどびん",
+      "group_type": "combi",
+      "source_ids": ["m1:702"]
+    },
+    {
+      "id": "m1-7119",
+      "name": "いい塩梅",
+      "reading": "いいあんばい",
+      "group_type": "combi",
+      "source_ids": ["m1:7119"]
+    },
+    {
+      "id": "m1-7913",
+      "name": "LOVE",
+      "reading": "らぶ",
+      "group_type": "combi",
+      "source_ids": ["m1:7913"]
+    },
+    {
+      "id": "m1-821",
+      "name": "ムニムニヤエバ",
+      "reading": "むにむにやえば",
+      "group_type": "combi",
+      "source_ids": ["m1:821"]
+    },
+    {
+      "id": "m1-8345",
+      "name": "怪奇！YesどんぐりRPG",
+      "reading": "かいきいぇすどんぐりあーるぴーじー",
+      "group_type": "trio",
+      "source_ids": ["m1:8345", "news:donguri"],
+      "dissolution_date": "2026-12",
+      "activity_status": "disbanded",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "note": "解散を発表。12月13日に解散ライブを開く。"
+        }
+      ]
+    },
+    {
+      "id": "m1-860",
+      "name": "ピーマンズスタンダード",
+      "reading": "ぴーまんずすたんだーど",
+      "group_type": "combi",
+      "source_ids": ["m1:860"]
+    },
+    {
+      "id": "m1-870",
+      "name": "ZUMA",
+      "reading": "ずーま",
+      "group_type": "combi",
+      "source_ids": ["m1:870"]
+    },
+    {
+      "id": "m1-892",
+      "name": "たぬきごはん",
+      "reading": "たぬきごはん",
+      "group_type": "combi",
+      "source_ids": ["m1:892"]
+    },
+    {
+      "id": "m1-933",
+      "name": "テゴネハンバーグ",
+      "reading": "てごねはんばーぐ",
+      "group_type": "combi",
+      "source_ids": ["m1:933"]
+    },
+    {
+      "id": "m1-936",
+      "name": "TEAM BANANA",
+      "reading": "ちーむばなな",
+      "group_type": "combi",
+      "source_ids": ["m1:936"]
+    },
+    {
+      "id": "m1-938",
+      "name": "フレミング",
+      "reading": "ふれみんぐ",
+      "group_type": "combi",
+      "source_ids": ["m1:938"]
+    },
+    {
+      "id": "m1-939",
+      "name": "まっかちん",
+      "reading": "まっかちん",
+      "group_type": "combi",
+      "source_ids": ["m1:939"]
+    },
+    {
+      "id": "m1-973",
+      "name": "ジャムファミリア",
+      "reading": "じゃむふぁみりあ",
+      "group_type": "combi",
+      "source_ids": ["m1:973"]
+    },
+    {
+      "id": "m1-976",
+      "name": "コーンスターチ",
+      "reading": "こーんすたーち",
+      "group_type": "combi",
+      "source_ids": ["m1:976"]
+    },
+    {
+      "id": "m1-979",
+      "name": "アーネスト",
+      "reading": "あーねすと",
+      "group_type": "combi",
+      "source_ids": ["m1:979"]
+    },
+    {
+      "id": "kakeochi",
+      "name": "かけおち",
+      "reading": "かけおち",
+      "group_type": "combi",
+      "formation_date": "2021",
+      "dissolution_date": "2026-08-30",
+      "activity_status": "disbanded",
+      "source_ids": ["news:kakeochi"],
+      "history": [
+        {
+          "date": "2026-08-26",
+          "note": "8月30日での解散を発表。"
+        }
+      ]
     }
   ],
   "members": [
@@ -2090,6 +2962,661 @@
     ["suzukitsukasa", "plan9", "former"],
     ["y404", "y402", "former"],
     ["captainbomber", "zakenkouboizu", "current"],
-    ["y2640", "jushizu", "former"]
+    ["y2640", "jushizu", "former"],
+    ["m1-1049-1", "m1-1049", "former"],
+    ["m1-1049-2", "m1-1049", "former"],
+    ["y2799", "m1-1057", "former"],
+    ["m1-1057-2", "m1-1057", "former"],
+    ["y8848", "m1-1060", "former"],
+    ["m1-1060-2", "m1-1060", "former"],
+    ["m1-1068-1", "m1-1068", "former"],
+    ["m1-1068-2", "m1-1068", "former"],
+    ["shochiku-mikaduki-manhattan-2", "m1-10896", "current"],
+    ["shochiku-mikaduki-manhattan-1", "m1-10896", "current"],
+    ["sma-m1-33034-2", "m1-10896", "current"],
+    ["minamikawa", "m1-11969", "current"],
+    ["shochiku-hikorohi", "m1-11969", "current"],
+    ["yoshimoto-m1-34783-2", "m1-12454", "former"],
+    ["yoshimoto-m1-41951-1", "m1-12454", "former"],
+    ["y6893", "m1-1266", "former"],
+    ["y6894", "m1-1266", "former"],
+    ["y13450", "m1-12666", "former"],
+    ["m1-12666-2", "m1-12666", "former"],
+    ["y6697", "m1-1351", "former"],
+    ["y6696", "m1-1351", "former"],
+    ["y6307", "m1-1500", "former"],
+    ["m1-1500-2", "m1-1500", "former"],
+    ["maseki-124-2", "m1-15108", "current"],
+    ["maseki-124-1", "m1-15108", "current"],
+    ["lotstaff-m1-18954-1", "m1-15108", "current"],
+    ["m1-15281-1", "m1-15281", "former"],
+    ["jinrikisha-yaoyorozu-2", "m1-15281", "former"],
+    ["m1-15783-1", "m1-15783", "former"],
+    ["y7705", "m1-15783", "former"],
+    ["m1-16668-1", "m1-16668", "former"],
+    ["shochiku-m1-43787-1", "m1-16668", "former"],
+    ["m1-1709-1", "m1-1709", "former"],
+    ["m1-1709-2", "m1-1709", "former"],
+    ["konnoburuma", "m1-17287", "current"],
+    ["luciferyoshioka", "m1-17287", "current"],
+    ["y6568", "m1-1781", "former"],
+    ["y6569", "m1-1781", "former"],
+    ["y6570", "m1-1781", "former"],
+    ["m1-1846-1", "m1-1846", "former"],
+    ["m1-1846-2", "m1-1846", "former"],
+    ["y4083", "m1-18950", "current"],
+    ["y9858", "m1-18950", "current"],
+    ["ohtapro-m1-24560-2", "m1-19258", "former"],
+    ["m1-3079-1", "m1-19258", "former"],
+    ["m1-2221-1", "m1-2221", "former"],
+    ["shochiku-zettaiteki7percent-2", "m1-2221", "former"],
+    ["m1-2436-1", "m1-2436", "former"],
+    ["sma-m1-25132-1", "m1-2436", "former"],
+    ["m1-2495-1", "m1-2495", "former"],
+    ["m1-2495-2", "m1-2495", "former"],
+    ["m1-2579-1", "m1-2579", "former"],
+    ["m1-2579-2", "m1-2579", "former"],
+    ["y663", "m1-25868", "current"],
+    ["y298", "m1-25868", "current"],
+    ["m1-260-1", "m1-260", "former"],
+    ["m1-260-2", "m1-260", "former"],
+    ["jinrikisha-uchimatsuge-1", "m1-261", "former"],
+    ["m1-261-2", "m1-261", "former"],
+    ["m1-2795-1", "m1-2795", "former"],
+    ["m1-2795-2", "m1-2795", "former"],
+    ["satsumakawa", "m1-29146", "current"],
+    ["kotakeseigikan", "m1-29146", "current"],
+    ["satsumakawa", "m1-29152", "current"],
+    ["kdash-donguri-takeshi", "m1-29152", "current"],
+    ["y13450", "m1-2978", "former"],
+    ["m1-2978-2", "m1-2978", "former"],
+    ["y13450", "m1-30027", "current"],
+    ["y11799", "m1-30027", "current"],
+    ["y6280", "m1-30483", "current"],
+    ["y8609", "m1-30483", "current"],
+    ["y5146", "m1-3050", "former"],
+    ["y5148", "m1-3050", "former"],
+    ["m1-3079-1", "m1-3079", "former"],
+    ["m1-3079-2", "m1-3079", "former"],
+    ["kanibubble-m1-24075-1", "m1-35883", "current"],
+    ["m1-35883-2", "m1-35883", "current"],
+    ["m1-3614-1", "m1-3614", "former"],
+    ["m1-3614-2", "m1-3614", "former"],
+    ["m1-3880-1", "m1-3880", "former"],
+    ["m1-3880-2", "m1-3880", "former"],
+    ["m1-4320-1", "m1-4320", "former"],
+    ["sma-10070-1", "m1-4320", "former"],
+    ["m1-4360-1", "m1-4360", "former"],
+    ["y6155", "m1-4360", "former"],
+    ["y6153", "m1-4360", "former"],
+    ["shochiku-m1-44117-2", "m1-4465", "former"],
+    ["yoshimoto-m1-41168-2", "m1-4465", "former"],
+    ["y6106", "m1-461", "former"],
+    ["y6105", "m1-461", "former"],
+    ["m1-5710-1", "m1-5710", "former"],
+    ["ohtapro-m1-35089-1", "m1-5710", "former"],
+    ["y7020", "m1-575", "former"],
+    ["y7021", "m1-575", "former"],
+    ["y6614", "m1-5921", "former"],
+    ["m1-5921-2", "m1-5921", "former"],
+    ["m1-6398-1", "m1-6398", "former"],
+    ["shochiku-kanai", "m1-6398", "former"],
+    ["y9275", "m1-6864", "former"],
+    ["m1-6864-2", "m1-6864", "former"],
+    ["y3353", "m1-702", "former"],
+    ["m1-702-2", "m1-702", "former"],
+    ["ohtapro-m1-25397-1", "m1-7119", "former"],
+    ["maseki-249-2", "m1-7119", "former"],
+    ["m1-7913-1", "m1-7913", "former"],
+    ["y6970", "m1-7913", "former"],
+    ["m1-821-1", "m1-821", "former"],
+    ["m1-821-2", "m1-821", "former"],
+    ["satsumakawa", "m1-8345", "former"],
+    ["yesakito", "m1-8345", "former"],
+    ["kdash-donguri-takeshi", "m1-8345", "former"],
+    ["m1-860-1", "m1-860", "former"],
+    ["minamikawa", "m1-860", "former"],
+    ["y7350", "m1-870", "former"],
+    ["y7351", "m1-870", "former"],
+    ["shochiku-tsubamedaihyo-1", "m1-892", "former"],
+    ["shochiku-horinunoko", "m1-892", "former"],
+    ["m1-933-1", "m1-933", "former"],
+    ["m1-933-2", "m1-933", "former"],
+    ["y3421", "m1-936", "former"],
+    ["y3420", "m1-936", "former"],
+    ["y6422", "m1-938", "former"],
+    ["y9899", "m1-938", "former"],
+    ["m1-939-1", "m1-939", "former"],
+    ["m1-939-2", "m1-939", "former"],
+    ["m1-973-1", "m1-973", "former"],
+    ["miyamotomasahiko", "m1-973", "former"],
+    ["y6545", "m1-976", "former"],
+    ["m1-976-2", "m1-976", "former"],
+    ["y5918", "m1-979", "former"],
+    ["y5919", "m1-979", "former"],
+    ["y9963", "kakeochi", "former"],
+    ["akagihosomacho", "kakeochi", "former"]
+  ],
+  "sources": [
+    {
+      "id": "m1:1049",
+      "source_name": "M-1グランプリ 公式サイト「ギンナナ」",
+      "source_url": "https://www.m-1gp.com/combi/1049.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1057",
+      "source_name": "M-1グランプリ 公式サイト「天狗」",
+      "source_url": "https://www.m-1gp.com/combi/1057.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1060",
+      "source_name": "M-1グランプリ 公式サイト「ヨコハマホームラン」",
+      "source_url": "https://www.m-1gp.com/combi/1060.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1068",
+      "source_name": "M-1グランプリ 公式サイト「ボーイフレンド」",
+      "source_url": "https://www.m-1gp.com/combi/1068.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:10896",
+      "source_name": "M-1グランプリ 公式サイト「三日月ヶ浜」",
+      "source_url": "https://www.m-1gp.com/combi/10896.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:11969",
+      "source_name": "M-1グランプリ 公式サイト「ヒコロヒーとみなみかわ」",
+      "source_url": "https://www.m-1gp.com/combi/11969.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:12454",
+      "source_name": "M-1グランプリ 公式サイト「骨付きバナナ」",
+      "source_url": "https://www.m-1gp.com/combi/12454.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1266",
+      "source_name": "M-1グランプリ 公式サイト「しんぼる」",
+      "source_url": "https://www.m-1gp.com/combi/1266.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:12666",
+      "source_name": "M-1グランプリ 公式サイト「オドるキネマ」",
+      "source_url": "https://www.m-1gp.com/combi/12666.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1351",
+      "source_name": "M-1グランプリ 公式サイト「キングブルブリン」",
+      "source_url": "https://www.m-1gp.com/combi/1351.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1500",
+      "source_name": "M-1グランプリ 公式サイト「マドンナ。」",
+      "source_url": "https://www.m-1gp.com/combi/1500.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:15108",
+      "source_name": "M-1グランプリ 公式サイト「ヨザカリー」",
+      "source_url": "https://www.m-1gp.com/combi/15108.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:15281",
+      "source_name": "M-1グランプリ 公式サイト「アン縫い」",
+      "source_url": "https://www.m-1gp.com/combi/15281.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:15783",
+      "source_name": "M-1グランプリ 公式サイト「ニゲルベ」",
+      "source_url": "https://www.m-1gp.com/combi/15783.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:16668",
+      "source_name": "M-1グランプリ 公式サイト「戦慄のピーカブー」",
+      "source_url": "https://www.m-1gp.com/combi/16668.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1709",
+      "source_name": "M-1グランプリ 公式サイト「プリンセス金魚」",
+      "source_url": "https://www.m-1gp.com/combi/1709.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:17287",
+      "source_name": "M-1グランプリ 公式サイト「ぶるファー吉岡」",
+      "source_url": "https://www.m-1gp.com/combi/17287.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1781",
+      "source_name": "M-1グランプリ 公式サイト「バビロン」",
+      "source_url": "https://www.m-1gp.com/combi/1781.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:1846",
+      "source_name": "M-1グランプリ 公式サイト「のばしぼん。」",
+      "source_url": "https://www.m-1gp.com/combi/1846.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:18950",
+      "source_name": "M-1グランプリ 公式サイト「とらふぐ」",
+      "source_url": "https://www.m-1gp.com/combi/18950.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:19258",
+      "source_name": "M-1グランプリ 公式サイト「ブレード・ランナー」",
+      "source_url": "https://www.m-1gp.com/combi/19258.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:2221",
+      "source_name": "M-1グランプリ 公式サイト「絶対的7%」",
+      "source_url": "https://www.m-1gp.com/combi/2221.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:2436",
+      "source_name": "M-1グランプリ 公式サイト「すっきりソング」",
+      "source_url": "https://www.m-1gp.com/combi/2436.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:2495",
+      "source_name": "M-1グランプリ 公式サイト「八田荘」",
+      "source_url": "https://www.m-1gp.com/combi/2495.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:2579",
+      "source_name": "M-1グランプリ 公式サイト「シャイニングスターズ」",
+      "source_url": "https://www.m-1gp.com/combi/2579.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:25868",
+      "source_name": "M-1グランプリ 公式サイト「サブマごり押し」",
+      "source_url": "https://www.m-1gp.com/combi/25868.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:260",
+      "source_name": "M-1グランプリ 公式サイト「エレファントジョン」",
+      "source_url": "https://www.m-1gp.com/combi/260.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:261",
+      "source_name": "M-1グランプリ 公式サイト「ういろうプリン」",
+      "source_url": "https://www.m-1gp.com/combi/261.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:2795",
+      "source_name": "M-1グランプリ 公式サイト「ガッツマン」",
+      "source_url": "https://www.m-1gp.com/combi/2795.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:29146",
+      "source_name": "M-1グランプリ 公式サイト「頭虚偽罪」",
+      "source_url": "https://www.m-1gp.com/combi/29146.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:29152",
+      "source_name": "M-1グランプリ 公式サイト「ロボドカーン」",
+      "source_url": "https://www.m-1gp.com/combi/29152.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:2978",
+      "source_name": "M-1グランプリ 公式サイト「やわら」",
+      "source_url": "https://www.m-1gp.com/combi/2978.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:30027",
+      "source_name": "M-1グランプリ 公式サイト「ドラゴン」",
+      "source_url": "https://www.m-1gp.com/combi/30027.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:30483",
+      "source_name": "M-1グランプリ 公式サイト「ヤマシタマキシ」",
+      "source_url": "https://www.m-1gp.com/combi/30483.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:3050",
+      "source_name": "M-1グランプリ 公式サイト「二遊間」",
+      "source_url": "https://www.m-1gp.com/combi/3050.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:3079",
+      "source_name": "M-1グランプリ 公式サイト「アントワネット」",
+      "source_url": "https://www.m-1gp.com/combi/3079.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:35883",
+      "source_name": "M-1グランプリ 公式サイト「6000」",
+      "source_url": "https://www.m-1gp.com/combi/35883.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:3614",
+      "source_name": "M-1グランプリ 公式サイト「がじゅまる」",
+      "source_url": "https://www.m-1gp.com/combi/3614.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:3880",
+      "source_name": "M-1グランプリ 公式サイト「バッドナイス」",
+      "source_url": "https://www.m-1gp.com/combi/3880.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:4320",
+      "source_name": "M-1グランプリ 公式サイト「まめのき」",
+      "source_url": "https://www.m-1gp.com/combi/4320.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:4360",
+      "source_name": "M-1グランプリ 公式サイト「なにわスワンキーズ」",
+      "source_url": "https://www.m-1gp.com/combi/4360.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:4465",
+      "source_name": "M-1グランプリ 公式サイト「マリオネットブラザーズ」",
+      "source_url": "https://www.m-1gp.com/combi/4465.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:461",
+      "source_name": "M-1グランプリ 公式サイト「パーティーパーティー」",
+      "source_url": "https://www.m-1gp.com/combi/461.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:5710",
+      "source_name": "M-1グランプリ 公式サイト「オフ」",
+      "source_url": "https://www.m-1gp.com/combi/5710.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:575",
+      "source_name": "M-1グランプリ 公式サイト「ネイチャーバーガー」",
+      "source_url": "https://www.m-1gp.com/combi/575.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:5921",
+      "source_name": "M-1グランプリ 公式サイト「キャタピラーズ」",
+      "source_url": "https://www.m-1gp.com/combi/5921.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:6398",
+      "source_name": "M-1グランプリ 公式サイト「タイーク」",
+      "source_url": "https://www.m-1gp.com/combi/6398.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:6864",
+      "source_name": "M-1グランプリ 公式サイト「ナミダバシ」",
+      "source_url": "https://www.m-1gp.com/combi/6864.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:702",
+      "source_name": "M-1グランプリ 公式サイト「スーパー土瓶」",
+      "source_url": "https://www.m-1gp.com/combi/702.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:7119",
+      "source_name": "M-1グランプリ 公式サイト「いい塩梅」",
+      "source_url": "https://www.m-1gp.com/combi/7119.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:7913",
+      "source_name": "M-1グランプリ 公式サイト「LOVE」",
+      "source_url": "https://www.m-1gp.com/combi/7913.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:821",
+      "source_name": "M-1グランプリ 公式サイト「ムニムニヤエバ」",
+      "source_url": "https://www.m-1gp.com/combi/821.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:8345",
+      "source_name": "M-1グランプリ 公式サイト「怪奇！YesどんぐりRPG」",
+      "source_url": "https://www.m-1gp.com/combi/8345.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:860",
+      "source_name": "M-1グランプリ 公式サイト「ピーマンズスタンダード」",
+      "source_url": "https://www.m-1gp.com/combi/860.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:870",
+      "source_name": "M-1グランプリ 公式サイト「ZUMA」",
+      "source_url": "https://www.m-1gp.com/combi/870.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:892",
+      "source_name": "M-1グランプリ 公式サイト「たぬきごはん」",
+      "source_url": "https://www.m-1gp.com/combi/892.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:933",
+      "source_name": "M-1グランプリ 公式サイト「テゴネハンバーグ」",
+      "source_url": "https://www.m-1gp.com/combi/933.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:936",
+      "source_name": "M-1グランプリ 公式サイト「TEAM BANANA」",
+      "source_url": "https://www.m-1gp.com/combi/936.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:938",
+      "source_name": "M-1グランプリ 公式サイト「フレミング」",
+      "source_url": "https://www.m-1gp.com/combi/938.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:939",
+      "source_name": "M-1グランプリ 公式サイト「まっかちん」",
+      "source_url": "https://www.m-1gp.com/combi/939.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:973",
+      "source_name": "M-1グランプリ 公式サイト「ジャムファミリア」",
+      "source_url": "https://www.m-1gp.com/combi/973.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:976",
+      "source_name": "M-1グランプリ 公式サイト「コーンスターチ」",
+      "source_url": "https://www.m-1gp.com/combi/976.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "m1:979",
+      "source_name": "M-1グランプリ 公式サイト「アーネスト」",
+      "source_url": "https://www.m-1gp.com/combi/979.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:donguri",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「怪奇！YesどんぐりRPG、12月に解散」",
+      "source_url": "https://www.sakigake.jp/news/article/20261009OR0001/",
+      "source_type": "media",
+      "published_at": "2026-10-09",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:kakeochi",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「かけおち、解散を発表」",
+      "source_url": "https://www.sakigake.jp/news/article/20260826OR0187/",
+      "source_type": "media",
+      "published_at": "2026-08-26",
+      "checked_at": "2026-12-23"
+    }
   ]
 }
