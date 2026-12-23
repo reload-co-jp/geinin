@@ -2065,7 +2065,7 @@ export const db: Db = {
     result("おもしろ荘", 2024, "g:kitsuitokoike", 1),
     result("おもしろ荘", 2024, "g:watanabe-4000098", 2),
     result("おもしろ荘", 2025, "g:titan-nekonisuzu", 1),
-    result("おもしろ荘", 2026, "p:y11038", 1),
+    result("おもしろ荘", 2026, "p:sunmusic-ali", 1),
     result("おもしろ荘", 2026, "g:mountainbook", null),
   ],
 }

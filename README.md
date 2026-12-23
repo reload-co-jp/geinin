@@ -110,5 +110,8 @@ ISC
 - 調査記事（`/tokushu/race-units/` 賞レースのユニット、`/tokushu/units/` 芸人のユニット（売り出し・アイドル・番組発・公演）、`/tokushu/business/` 飲食店・ブランド・会社、`/tokushu/fushoji/` 不祥事）は、各ディレクトリの `data.ts` に1件ずつ出典付きで書き、`app/tokushu/feature-page.tsx` で表示する。一覧は `app/tokushu/features.ts`
   - ユニットの個別ページ `/tokushu/units/<slug>/` は `app/tokushu/units/list.ts` から作る。経緯・年表・作品まで書ける材料がそろったユニットだけを載せ、足りないものは `units/data.ts` の一覧に概要だけを書く
   - 店の営業状況や捜査・裁判の状況は変わるので、続報があれば `data.ts` を直す。不祥事の記事は、事務所の処分か公的な手続きを報道で確認できたものだけを載せ、手続きの段階（書類送検・不起訴・控訴中など）を必ず書く。個人・組の詳細ページからはリンクしない
+- おもしろ荘2027の出演者と優勝予想の記事は `/tokushu/omoshiroso-2027/`（`app/tokushu/omoshiroso-2027/`）。出演者・予想・歴代の上位は `data.ts` に手入力し、賞レースの成績と所属は登録データから出す。放送後に結果を `data/db.ts` へ登録したら、記事も結果に合わせて直す
+- 小さな賞レース（番組内の企画・芸人が仕掛けた大会・単発や若手の大会）は `data/small-races.ts` に、記事の説明文は `data/small-race-details.ts` に手入力する。特集は `/tokushu/small-races/`、ジャンル別の記事はその下の `program`・`comedian`・`oneoff`・`newcomer`、歴代優勝者は `/races/small/`。主要な大会の結果（`competitionResults`）とは分け、ランキングや戦績の集計には含めない。優勝者を足すときは、当サイトに登録があれば `WINNER_IDS` にも id を足す
+- 登録済みの芸人と同名の別人が事務所公式にいるときは、`data/agencies.json` のその人に `"distinct": true` を付ける。付けないと名前で統合される
 - 師弟関係の一覧は `/shitei/`。登録された師弟関係（`master`）だけを、師匠のいない師匠を起点に系譜として並べ、確度と根拠を添える。先輩・後輩や共演は含めない
 - 件数の多い一覧（事務所・五十音・デビュー年・NSCの期）はページ分けする（`lib/paging.ts`）。1ページ目は従来の URL のまま、2ページ目以降は `<一覧のURL>page/<番号>/`。各ページの canonical は自分自身で、検索に出す一覧の2ページ目以降もサイトマップに載せる

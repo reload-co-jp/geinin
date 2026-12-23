@@ -49,6 +49,21 @@ describe("mergeAgencies", () => {
     expect(r.people.length).toBe(db.people.length)
   })
 
+  it("distinct を付けた同名の別人は統合しない", () => {
+    const before = db.people.find((p) => p.agency_id === null)!
+    const r = merge(
+      talent({
+        name: before.name,
+        url: "https://example.com/other/",
+        distinct: true,
+      })
+    )
+    expect(r.people.find((p) => p.id === before.id)?.agency_id).toBeNull()
+    expect(r.people.find((p) => p.id === "ohtapro-other")?.name).toBe(
+      before.name
+    )
+  })
+
   it("M-1 公式サイトの番号は事務所サイトの数字IDと区別する", () => {
     const r = merge(
       talent({ name: "テストM1", url: "https://www.m-1gp.com/combi/68.html" })
