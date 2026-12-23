@@ -86,6 +86,7 @@ ISC
 - 関連ニュース（Google News RSS）: `npx tsx scripts/collect-news.ts [--all] [--limit 件数]` で差分を取得（1秒1リクエスト）。結果は `data/news/<シャード>.json`
   - ノードごとに前回の取得日以降の記事だけを検索し、未保存の記事だけを足す。取り直す間隔は、本人の最新記事が30日以内なら7日、180日以内なら14日、それ以外は30日（`lib/news.ts` の `refreshDaysOf`）。`--all` で間隔に関係なく全件を確認する
   - 今回見つかった本人の記事だけを `tmp/news-diff-<日時>.tsv`（日付・ノードID・見出し・提供元、Git 管理外）に書き出し、解散・改名などの見出しはログにも出す。`data/updates.json` の更新にはこれを見ればよく、`data/news/` を読む必要はない
+  - Claude Code では `/collect-news` で、取得から変更の確認・登録までを行える（`.claude/skills/collect-news/`）
 - 参照切れや出典IDの誤りは `pnpm test` で検出される
 
 ## グラフの組み立て
