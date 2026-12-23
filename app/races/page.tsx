@@ -4,6 +4,7 @@ import { races, Schedule, Years } from "@/app/races/shared"
 import { FinalsView, YearData } from "@/components/finals-view"
 import { InArticleAd } from "@/components/in-article-ad"
 import { prelimYears } from "@/app/m1/shared"
+import { SmallRacesLink } from "@/app/tokushu/small-races/parts"
 
 export const metadata = {
   title: "賞レース",
@@ -60,6 +61,12 @@ const Page: FC = () => (
       </p>
     )}
     <InArticleAd />
+    <h3 style={{ fontSize: "1rem" }}>小さな賞レース</h3>
+    <p className="lead">
+      30-1グランプリや山-1グランプリなど、番組の企画・芸人発・単発の大会は
+      <Link href="/races/small/">小さな賞レースの結果まとめ</Link>にあります。
+    </p>
+    <SmallRacesLink />
     <h3 style={{ fontSize: "1rem" }}>歴代決勝</h3>
     <p className="lead">
       登録済みの決勝結果のみ表示しています。大会名から出場者ごとの遍歴表を開けます。
