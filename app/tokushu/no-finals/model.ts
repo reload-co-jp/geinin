@@ -31,8 +31,20 @@ const finalEntries = Map.groupBy(
 const groupsOf = Map.groupBy(db.memberships, (m) => `p:${m.person_id}`)
 const peopleOf = Map.groupBy(db.memberships, (m) => `g:${m.group_id}`)
 
+// 登録のない（x:）個人名義のうち、決勝に進んだコンビ・グループの（元）メンバー
+const UNLINKED_GROUPS: Record<string, string> = {
+  "x:鈴木つかさ": "g:plan9",
+  "x:ライセンス藤原": "g:license",
+  "x:GAG宮戸": "g:y402",
+  "x:トップリード新妻": "g:topreed",
+  "x:天竺鼠・川原": "g:tenjikunezumi",
+  "x:ハリガネロック・ユウキロック": "g:harigane",
+  "x:モグライダー芝": "g:moglider",
+}
+
 // 同じ人が出ている別の名義。本人・メンバーの個人名義と、所属した（元を含む）コンビ
 export const otherNames = (id: string) => {
+  if (UNLINKED_GROUPS[id]) return [UNLINKED_GROUPS[id]]
   const people = id.startsWith("p:")
     ? [id]
     : (peopleOf.get(id) ?? []).map((m) => `p:${m.person_id}`)

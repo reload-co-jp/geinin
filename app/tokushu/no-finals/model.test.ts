@@ -27,3 +27,10 @@ test("ほかの大会の優勝者を載せる", () => {
     "THE SECOND2024 優勝"
   )
 })
+
+test("登録のない個人名義でも、決勝に進んだグループの元メンバーは載せない", () => {
+  // 鈴木つかさは、2006年に M-1 の決勝へ進んだザ・プラン9の元メンバー
+  const names = counts.map((r) => r.name)
+  expect(names).not.toContain("鈴木つかさ")
+  expect(names).not.toContain("ライセンス藤原")
+})
