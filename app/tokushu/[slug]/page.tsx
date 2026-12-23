@@ -1,8 +1,12 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { FC, ReactNode } from "react"
-import { entityHref, type RankRow } from "@/app/ranking/shared"
-import { css as rankCss, RankTable } from "@/app/ranking/table"
+import { FC } from "react"
+import { entityHref } from "@/app/ranking/shared"
+import {
+  HREF as NO_FINALS,
+  TITLE as NO_FINALS_TITLE,
+} from "@/app/tokushu/no-finals/model"
+import { css, leaders, Section } from "@/app/tokushu/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -22,14 +26,6 @@ const SHOWN = 10
 
 export const dynamicParams = false
 export const generateStaticParams = () => articles.map(({ slug }) => ({ slug }))
-
-// 1位の名前。同じ値が並べば全組、多すぎるときは3組まで
-const leaders = (rows: RankRow[]) => {
-  const xs = rows.filter((r) => r.rank === 1).map((r) => r.name)
-  return xs.length > 3
-    ? `${xs.slice(0, 3).join("・")}など${xs.length}組`
-    : xs.join("・")
-}
 
 const descriptionOf = (a: Article) =>
   `${a.competition}の準決勝に進んだ全${a.total}組を${a.from}〜${a.to}年の${a.held.length}大会分集計。最多進出は${leaders(a.counts)}の${a.counts[0].value}回、連続進出の最長は${leaders(a.streaks)}の${a.streaks[0].value}大会、決勝未進出での最多は${leaders(a.noFinal)}の${a.noFinal[0].value}回。歴代王者が何回目の準決勝で優勝したかもまとめています。`
@@ -54,39 +50,10 @@ export const generateMetadata = async ({ params }: Props) => {
   }
 }
 
-const css = `
-${rankCss}
-.sfa h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
-.sfa-scroll { overflow-x: auto; }
-.sfa-years { width: 100%; border-collapse: collapse; font-size: .9rem; }
-.sfa-years th, .sfa-years td { padding: .4rem .35rem; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
-.sfa-years th:last-child, .sfa-years td:last-child { text-align: left; white-space: normal; min-width: 9rem; }
-.sfa-years small { color: var(--muted); display: inline-block; }
-`
-
 const Name: FC<{ id: string; name: string }> = ({ id, name }) => {
   const href = entityHref({ id })
   return href ? <Link href={href}>{name}</Link> : <>{name}</>
 }
-
-const Section: FC<{
-  id: string
-  title: string
-  rows?: RankRow[]
-  unit?: string
-  children: ReactNode
-}> = ({ id, title, rows, unit = "回", children }) => (
-  <section id={id}>
-    <h2>{title}</h2>
-    {children}
-    {rows && (
-      <RankTable
-        ranking={{ rows, unit, href: entityHref }}
-        limit={rows.length}
-      />
-    )}
-  </section>
-)
 
 const Page = async ({ params }: Props) => {
   const a = articleBySlug.get((await params).slug)
@@ -320,6 +287,11 @@ const Page = async ({ params }: Props) => {
       <section>
         <h2>関連ページ</h2>
         <ul className="nd-chips">
+          <li>
+            <Link className="chip" href={NO_FINALS}>
+              {NO_FINALS_TITLE.split("｜")[0]}
+            </Link>
+          </li>
           {other.map((x) => (
             <li key={x.slug}>
               <Link className="chip" href={x.href}>

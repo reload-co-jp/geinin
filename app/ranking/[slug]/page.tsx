@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { RANKING_LIMIT, rankingBySlug, rankings } from "@/app/ranking/shared"
 import { Conditions, css, RankTable, SemiConditions } from "@/app/ranking/table"
 import { SemifinalArticleLink } from "@/app/tokushu/[slug]/link"
+import { HREF, TITLE } from "@/app/tokushu/no-finals/model"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -69,6 +70,14 @@ const Page = async ({ params }: Props) => {
       {r.rows.length > shown && (
         <p className="pf-muted pf-small">
           上位{shown}件を掲載（対象は全{r.rows.length}件）。
+        </p>
+      )}
+      {slug === "semifinals-no-final" && (
+        <p>
+          <span className="sticker" data-tone="red">
+            特集
+          </span>{" "}
+          <Link href={HREF}>{TITLE}</Link>
         </p>
       )}
       {slug.startsWith("semifinals-") && (

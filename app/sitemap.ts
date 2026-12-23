@@ -88,6 +88,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
       ...stagesOf(y).map((s) => `/m1/${y}/${STAGE_SLUGS[s]}/`),
     ]),
     "/tokushu/m1-2026/",
+    "/tokushu/no-finals/",
     ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),
