@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14",
+  "fetched_at": "2026-12-23",
   "pages": {
     "https://asaikikaku.co.jp/talent/profile/ahirutaitan": {
       "さっぽたん": "1998-12-25",
@@ -180,7 +180,7 @@
     },
     "https://com.horipro.co.jp/talent_info/flying-carpet/": {
       "田端ピナルド": "1992-06-11",
-      "藤巻 颯太": "2001-11-07"
+      "とんがりコッコ": "2001-11-07"
     },
     "https://com.horipro.co.jp/talent_info/frenkie/": {
       "酒井 隆通": "1998-11-12",
@@ -824,6 +824,10 @@
       "たーにー": "1984-12-27",
       "しゅうごパーク": "1985-03-04"
     },
+    "https://www.maseki.co.jp/talent/detail?talent_id=154": {
+      "古川彰悟": "1990-04-26",
+      "依藤たかゆき": "1990-06-07"
+    },
     "https://www.maseki.co.jp/talent/detail?talent_id=162": {
       "ほしのディスコ": "1989-10-23",
       "あいなぷぅ": "1994-02-04"
@@ -1177,8 +1181,8 @@
       "zopp": "1980-02-29"
     },
     "https://www.p-jinriki.com/talent/akushuminasikisaifrog/": {
-      "渡邉さくら": "2005-03-29",
-      "ハダテ": "2003-01-29"
+      "ハダテ": "2003-01-29",
+      "えじき": "2005-03-29"
     },
     "https://www.p-jinriki.com/talent/amagasa/": {
       "オサナイ": "1993-06-19",
@@ -1703,6 +1707,9 @@
       "不動たい焼き": "1993-05-09",
       "堂島": "2000-10-08"
     },
+    "https://www.shochikugeino.co.jp/talents/ganbarehiroyuki/": {
+      "頑張れひろゆき": "1999-03-17"
+    },
     "https://www.shochikugeino.co.jp/talents/haikyo/": {
       "長田寿樹": "2000-09-01",
       "成田鯛朗": "2001-02-14"
@@ -2119,7 +2126,7 @@
       "税理士りーな": "1974-09-04"
     },
     "https://www.shochikugeino.co.jp/talents/zettaiteki7percent-2/": {
-      "森田GM（もりたじーえむ）": "1993-03-05"
+      "森田GM": "1993-03-05"
     },
     "https://www.shochikugeino.co.jp/talents/zukuynzukyun/": {
       "ヒガケン": "1991-09-27",
@@ -2229,6 +2236,10 @@
       "野口": "1996-09-12",
       "斎藤 マリア": "1996-12-10"
     },
+    "https://www.sunmusic-gp.co.jp/talent/guts_hamster/": {
+      "亀田カオマンガイ": "1994-09-10",
+      "佐藤 駿一": "1990-04-21"
+    },
     "https://www.sunmusic-gp.co.jp/talent/gyabits/": {
       "ミモリ": "1991-05-08",
       "吉本 ホイ": "1993-01-17"
@@ -2248,6 +2259,10 @@
     "https://www.sunmusic-gp.co.jp/talent/hiraoka_junmai/": {
       "平岡 純米": "1987-02-06"
     },
+    "https://www.sunmusic-gp.co.jp/talent/hustlejoou/": {
+      "チンドウニチ": "1974-04-27",
+      "広瀬 真寿美": "1971-11-27"
+    },
     "https://www.sunmusic-gp.co.jp/talent/iwamura_ayami/": {
       "岩村 あやみ": "1989-03-19"
     },
@@ -2265,6 +2280,13 @@
     },
     "https://www.sunmusic-gp.co.jp/talent/koide_akari/": {
       "小出 あかり": "1986-12-17"
+    },
+    "https://www.sunmusic-gp.co.jp/talent/kyonomurawo/": {
+      "今日のむらを": "1995-03-03"
+    },
+    "https://www.sunmusic-gp.co.jp/talent/kyoumogenki/": {
+      "小白川 愛菜": "1997-04-15",
+      "おおいえ ともや": "1994-04-21"
     },
     "https://www.sunmusic-gp.co.jp/talent/lemon_to_tansan/": {
       "戸井田 涼": "1994-07-29",
@@ -2299,6 +2321,10 @@
       "宮本 勇気": "1991-02-23",
       "マエノ リュウタ": "1992-11-29"
     },
+    "https://www.sunmusic-gp.co.jp/talent/mountains/": {
+      "阿部 弾": "2005-12-24",
+      "中野 陽斗": "2005-08-02"
+    },
     "https://www.sunmusic-gp.co.jp/talent/mujinzo/": {
       "野尻 佐央": "1998-08-14",
       "やまぎわ": "1999-06-23"
@@ -2307,12 +2333,20 @@
       "中島女の子": "1986-05-22",
       "りご": "1987-03-05"
     },
+    "https://www.sunmusic-gp.co.jp/talent/okakajidai/": {
+      "アリサ": "2000-10-23",
+      "みゆき": "2000-09-15"
+    },
     "https://www.sunmusic-gp.co.jp/talent/osamurai_chan/": {
       "お侍ちゃん": "1981-03-17"
     },
     "https://www.sunmusic-gp.co.jp/talent/panda_park/": {
       "土生 侑汰": "1993-04-14",
       "遠藤 祥太郎": "1994-01-23"
+    },
+    "https://www.sunmusic-gp.co.jp/talent/pariporizushi/": {
+      "よだたん": "1997-05-06",
+      "すずみ": "1999-08-29"
     },
     "https://www.sunmusic-gp.co.jp/talent/pekopa/": {
       "シュウペイ": "1987-07-16",

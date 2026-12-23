@@ -55,11 +55,18 @@ export const resolver = (db: Db) => {
     }
   // M-1 は2人以上の組で出場するので、名前での照合はグループに限る（同名の個人を取り違えない）
   const byName = Map.groupBy(db.groups, (e) => key(e.name))
+  // 旧コンビ名での出場。今その名前を名乗る組がないときだけ使う
+  const byAlias = Map.groupBy(
+    db.groups.flatMap((e) => e.aliases.map((a) => ({ a: key(a), e }))),
+    (x) => x.a
+  )
   return (url: string, name: string) => {
     const hit = byUrl.get(url)
     if (hit) return hit
     const same = byName.get(key(name)) ?? []
-    return same.length === 1 ? same[0] : undefined
+    if (same.length) return same.length === 1 ? same[0] : undefined
+    const old = byAlias.get(key(name)) ?? []
+    return old.length === 1 ? old[0].e : undefined
   }
 }
 export const nodeId = (e: Person | Group) =>
@@ -124,6 +131,28 @@ export const mergeM1Prelims = (base: Db, dump: M1PrelimsDump): Db => {
     ...base,
     sources: [...base.sources, ...sources.values()],
     competitionResults: [...base.competitionResults, ...results],
+  }
+}
+
+// Wikipedia から補った解散年より後に M-1 へ出ている組は、一時解散や同名の別の組の記事なので解散とみなさない。
+// base は Wikipedia を統合する前のデータ（そちらに解散年があればそのまま残す）
+export const dropStaleDissolutions = (db: Db, base: Db): Db => {
+  const last = new Map<string, number>()
+  for (const r of db.competitionResults)
+    if (r.competition_name === M1)
+      last.set(r.entrant_id, Math.max(r.year, last.get(r.entrant_id) ?? 0))
+  const known = new Set(
+    base.groups.filter((g) => g.dissolution_date).map((g) => g.id)
+  )
+  return {
+    ...db,
+    groups: db.groups.map((g) =>
+      g.dissolution_date &&
+      !known.has(g.id) &&
+      Number(g.dissolution_date.slice(0, 4)) < (last.get(`g:${g.id}`) ?? 0)
+        ? { ...g, dissolution_date: null, activity_status: null }
+        : g
+    ),
   }
 }
 

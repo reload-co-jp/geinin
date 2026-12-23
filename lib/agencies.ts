@@ -8,7 +8,18 @@ export type AgencyTalent = {
   name: string
   kana: string | null
   // null は詳細ページ未取得、または公式に画像がない
-  members: { name: string; kana: string | null }[] | null
+  // aliases は旧芸名。left は公式のメンバー欄から外れた人で、値は分かっている脱退日（不明なら true）。
+  // 芸人の id は並び順から決まるので、外れた人も消さずに残す
+  members:
+    | {
+        name: string
+        kana: string | null
+        aliases?: string[]
+        left?: string | true
+      }[]
+    | null
+  // 旧芸名・旧コンビ名
+  aliases?: string[]
   photo?: string | null
 }
 export type AgencyDump = { fetched_at: string; talents: AgencyTalent[] }
@@ -47,26 +58,27 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
     memberships
       .filter((m) => m.group_id === gid)
       .map((m) => people.find((p) => p.id === m.person_id)!)
-  const join = (person_id: string, group_id: string) =>
+  const join = (person_id: string, group_id: string, left?: string | true) =>
     memberships.push({
       person_id,
       group_id,
       role: null,
       start_date: null,
-      end_date: null,
-      status: "current",
+      end_date: typeof left === "string" ? left : null,
+      status: left ? "former" : "current",
     })
   const newPerson = (
     id: string,
     name: string,
     kana: string | null,
-    t: AgencyTalent
+    t: AgencyTalent,
+    aliases: string[] = []
   ): Person => {
     const p: Person = {
       id,
       name,
       reading: reading(name, kana),
-      aliases: [],
+      aliases,
       photo_url: t.photo,
       agency_id: t.agency,
       debut_date: null,
@@ -103,7 +115,11 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
         }
         if (!current.length)
           members.forEach((m, i) =>
-            join(newPerson(`${id}-${i + 1}`, m.name, m.kana, t).id, existing.id)
+            join(
+              newPerson(`${id}-${i + 1}`, m.name, m.kana, t, m.aliases).id,
+              existing.id,
+              m.left
+            )
           )
       }
       continue
@@ -111,14 +127,14 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
     // 詳細未取得のものは種別が判らないため新規には作らない
     if (!t.members) continue
     if (!members.length) {
-      peopleByName.set(key(t.name), newPerson(id, t.name, t.kana, t))
+      peopleByName.set(key(t.name), newPerson(id, t.name, t.kana, t, t.aliases))
       continue
     }
     const g: Group = {
       id,
       name: t.name,
       reading: reading(t.name, t.kana),
-      aliases: [],
+      aliases: t.aliases ?? [],
       photo_url: t.photo,
       group_type:
         members.length === 2 ? "combi" : members.length === 3 ? "trio" : "unit",
@@ -131,7 +147,11 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
     groups.push(g)
     groupsByName.set(key(g.name), g)
     members.forEach((m, i) =>
-      join(newPerson(`${id}-${i + 1}`, m.name, m.kana, t).id, g.id)
+      join(
+        newPerson(`${id}-${i + 1}`, m.name, m.kana, t, m.aliases).id,
+        g.id,
+        m.left
+      )
     )
   }
 
