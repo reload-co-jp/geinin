@@ -4,6 +4,7 @@ import { db } from "@/lib/db"
 import { resolve } from "./feature"
 import { features } from "./features"
 import { feature as raceUnits } from "./race-units/data"
+import { units } from "./units/list"
 
 const entries = features.flatMap((f) => f.sections.flatMap((s) => s.entries))
 
@@ -66,5 +67,21 @@ test("賞レースのユニットの成績は登録データと一致する", ()
         expect(ok || byName, `${e.name} ${part}`).toBe(true)
       }
     }
+  }
+})
+
+test("ユニットの個別ページは URL が重複せず、メンバー・経緯・年表・作品・出典がそろう", () => {
+  expect(new Set(units.map((u) => u.slug)).size).toBe(units.length)
+  for (const u of units) {
+    expect(u.slug).toMatch(/^[a-z0-9-]+$/)
+    for (const [m] of u.members) expect(resolve(m).name, u.name).toBeTruthy()
+    for (const xs of [u.members, u.story, u.timeline, u.works, u.sources])
+      expect(xs.length, u.name).toBeGreaterThan(0)
+    // 表示の key に使う
+    for (const xs of [u.members, u.works])
+      expect(new Set(xs.map(([x]) => x)).size, u.name).toBe(xs.length)
+    // 年表は古い順
+    const years = u.timeline.map(([when]) => Number(when.slice(0, 4)))
+    expect(years, u.name).toEqual([...years].sort((a, b) => a - b))
   }
 })

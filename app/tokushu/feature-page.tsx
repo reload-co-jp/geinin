@@ -7,9 +7,9 @@ import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import { resolve, type Entry, type Feature } from "./feature"
 
-const SITE = "https://geinin.reload.co.jp"
+export const SITE = "https://geinin.reload.co.jp"
 
-const listCss = `
+export const listCss = `
 .ft { list-style: none; padding: 0; margin: .75rem 0; display: grid; }
 .ft li { padding: .75rem .25rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 .ft h3 { font-size: 1rem; margin: 0; }
@@ -17,7 +17,7 @@ const listCss = `
 .ft small { display: block; color: var(--muted); font-size: .8rem; }
 `
 
-const Who: FC<{ who: string[] }> = ({ who }) =>
+export const Who: FC<{ who: string[] }> = ({ who }) =>
   who.map((w, i) => {
     const { id, name } = resolve(w)
     return (
@@ -28,24 +28,31 @@ const Who: FC<{ who: string[] }> = ({ who }) =>
     )
   })
 
+export const Sources: FC<{ sources: [string, string][] }> = ({ sources }) =>
+  sources.map(([name, url], i) => (
+    <Fragment key={url}>
+      {i > 0 && "、"}
+      <a href={url} target="_blank" rel="noreferrer">
+        {name}
+      </a>
+    </Fragment>
+  ))
+
 const Item: FC<{ entry: Entry }> = ({ entry: e }) => (
   <li>
-    <h3>{e.name}</h3>
+    <h3>{e.href ? <Link href={e.href}>{e.name}</Link> : e.name}</h3>
     <div className="pf-small">
       <Who who={e.who} />
     </div>
     <small>{e.meta}</small>
     <p className="pf-small">{e.body}</p>
+    {e.href && (
+      <p className="pf-small">
+        <Link href={e.href}>{e.name}の年表と作品を見る</Link>
+      </p>
+    )}
     <small>
-      出典:{" "}
-      {e.sources.map(([name, url], i) => (
-        <Fragment key={url}>
-          {i > 0 && "、"}
-          <a href={url} target="_blank" rel="noreferrer">
-            {name}
-          </a>
-        </Fragment>
-      ))}
+      出典: <Sources sources={e.sources} />
     </small>
   </li>
 )

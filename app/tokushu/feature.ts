@@ -4,6 +4,8 @@ import { groupById, personById } from "@/lib/db"
 
 export type Entry = {
   name: string
+  // 個別ページがあれば、その URL
+  href?: string
   who: string[]
   // 時期や現在の状態など、名前の下に小さく出す
   meta: string
@@ -41,7 +43,9 @@ export const resolve = (s: string): { id: string | null; name: string } => {
   return { id: s, name }
 }
 
-export const featureMetadata = (f: Feature) => ({
+export const featureMetadata = (
+  f: Pick<Feature, "href" | "title" | "description" | "published">
+) => ({
   title: f.title,
   description: f.description,
   alternates: { canonical: f.href },

@@ -275,7 +275,7 @@ export const feature: Feature = {
     "2026年12月23日までに確認した内容です。営業状況は変わることがあるため、訪れる前に公式の情報を確かめてください。",
   ],
   related: [
-    ["/tokushu/idol-units/", "芸人のアイドルユニット"],
+    ["/tokushu/units/", "芸人のユニット・アイドル"],
     ["/tokushu/race-units/", "賞レースのために結成されたユニット"],
     ["/agencies/", "事務所一覧"],
   ],

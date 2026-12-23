@@ -11,6 +11,7 @@ import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { articles } from "@/app/tokushu/[slug]/model"
 import { features } from "@/app/tokushu/features"
+import { unitHref, units } from "@/app/tokushu/units/list"
 import { rankings } from "@/app/ranking/shared"
 import {
   agencyIndexable,
@@ -93,6 +94,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/tokushu/kaisan/",
     "/tokushu/dattai/",
     ...features.map((f) => f.href),
+    ...units.map(unitHref),
     ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),

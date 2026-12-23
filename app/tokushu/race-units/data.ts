@@ -227,6 +227,6 @@ export const feature: Feature = {
     ["/races/", "賞レース一覧"],
     ["/tokushu/no-finals/", "決勝未進出の実力者"],
     ["/ranking/semifinals/", "準決勝進出回数ランキング"],
-    ["/tokushu/idol-units/", "芸人のアイドルユニット"],
+    ["/tokushu/units/", "芸人のユニット・アイドル"],
   ],
 }
