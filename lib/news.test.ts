@@ -6,8 +6,13 @@ import {
   formatFetchedAt,
   mergeArticles,
   needsRefresh,
+  newArticles,
+  newsRssUrl,
+  newsSince,
+  refreshDaysOf,
   newsShardOf,
   newsStore,
+  readNewsShard,
   writeNewsShard,
   relevantNews,
 } from "@/lib/news"
@@ -42,10 +47,12 @@ describe("newsStore", () => {
         ],
       },
     })
-    // 1ノード1行で書き出す
-    expect(
-      readFileSync(join(dir, `${shard}.json`), "utf8").split("\n")
-    ).toHaveLength(4)
+    // Prettier と同じ整形で書き出し、読み書きしても差分が出ない
+    const path = join(dir, `${shard}.json`)
+    const written = readFileSync(path, "utf8")
+    expect(written).toBe(`${JSON.stringify(JSON.parse(written), null, 2)}\n`)
+    writeNewsShard(dir, shard, readNewsShard(dir, shard))
+    expect(readFileSync(path, "utf8")).toBe(written)
     const find = newsStore(dir, 1)
     expect(find("g:a")).toEqual({
       fetched_at: "2026-11-12T03:00:00.000Z",
@@ -123,5 +130,38 @@ describe("mergeArticles", () => {
       "https://example.com/2b",
       "https://example.com/1",
     ])
+  })
+})
+
+describe("差分取得", () => {
+  const a = (title: string, pubDate: string) => ({
+    title,
+    link: `https://example.com/${title}`,
+    pubDate,
+    source: "例",
+  })
+  it("前回の取得日の2日前から検索し、未取得なら全期間を検索する", () => {
+    expect(newsSince("2026-12-22T08:00:00.000Z")).toBe("2026-12-20")
+    expect(newsSince(null)).toBeNull()
+    expect(newsRssUrl("a", "2026-12-20")).toContain("q=a%20after%3A2026-12-20&")
+    expect(newsRssUrl("a", null)).toContain("q=a&")
+  })
+  it("保存済みの記事と、検索範囲より古い記事を除く", () => {
+    const old = a("保存済み", "Mon, 21 Dec 2026 00:00:00 GMT")
+    const fresh = a("新着", "Tue, 22 Dec 2026 00:00:00 GMT")
+    const stale = a("範囲外", "Thu, 23 Dec 2021 00:00:00 GMT")
+    const moved = { ...old, link: "https://example.com/moved" }
+    expect(
+      newArticles([old], [fresh, moved, old, stale], "2026-12-20")
+    ).toEqual([fresh])
+    expect(newArticles([old], [stale])).toEqual([stale])
+  })
+  it("本人の記事が新しいほど短い間隔で取り直す", () => {
+    const now = new Date("2026-12-23T00:00:00Z")
+    const days = (d: string) => refreshDaysOf([a("記事", d)], now)
+    expect(days("Tue, 22 Dec 2026 00:00:00 GMT")).toBe(7)
+    expect(days("Sun, 01 Nov 2026 00:00:00 GMT")).toBe(14)
+    expect(days("Wed, 01 Jan 2025 00:00:00 GMT")).toBe(30)
+    expect(refreshDaysOf([], now)).toBe(30)
   })
 })
