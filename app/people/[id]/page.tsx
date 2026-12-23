@@ -9,6 +9,7 @@ import {
   agencyName,
   db,
   groupById,
+  groupsOfPerson,
   isNoindex,
   nodeInfo,
   ownUrls,
@@ -66,13 +67,11 @@ const Page = async ({ params }: Props) => {
           worksFor: agency
             ? { "@type": "Organization", name: agency }
             : undefined,
-          memberOf: db.memberships
-            .filter((m) => m.person_id === id)
-            .map((m) => ({
-              "@type": "PerformingGroup",
-              name: groupById.get(m.group_id)?.name,
-              url: `https://geinin.reload.co.jp/groups/${m.group_id}/`,
-            })),
+          memberOf: (groupsOfPerson.get(id) ?? []).map((m) => ({
+            "@type": "PerformingGroup",
+            name: groupById.get(m.group_id)?.name,
+            url: `https://geinin.reload.co.jp/groups/${m.group_id}/`,
+          })),
         }}
       />
       <NodeDetail nodeId={`p:${id}`} />

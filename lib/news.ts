@@ -117,30 +117,28 @@ export const mergeArticles = (
   return sortAndLimit(merged, Infinity)
 }
 
-// ノードIDから NewsEntry を引く。読んだシャードは直近 CACHE_SIZE 個だけ保持する
-const CACHE_SIZE = 16
-export const newsStore = (dir: string = NEWS_DIR) => {
-  const cache = new Map<string, NewsShard>()
+// ノードIDから NewsEntry（新しい順に limit 件）を引く。ページの並びとシャードは無関係で、
+// 数個だけ保持するとほぼ毎回読み直しになるため、各ノード limit 件に絞って全シャードを保持する
+export const newsStore = (dir: string = NEWS_DIR, limit = 5) => {
+  const cache = new Map<string, Map<string, NewsEntry>>()
   const shardOf = (shard: string) => {
     let data = cache.get(shard)
-    if (data) {
-      cache.delete(shard)
-    } else {
-      data = readNewsShard(dir, shard)
-      if (cache.size >= CACHE_SIZE) cache.delete(cache.keys().next().value!)
+    if (!data) {
+      data = new Map(
+        Object.entries(readNewsShard(dir, shard)).map(([id, entry]) => [
+          id,
+          {
+            fetched_at: entry.fetched_at,
+            items: sortAndLimit(entry.items, limit),
+          },
+        ])
+      )
+      cache.set(shard, data)
     }
-    cache.set(shard, data)
     return data
   }
-  return (nodeId: string, limit = 5): NewsEntry | null => {
-    const entry = shardOf(newsShardOf(nodeId))[nodeId]
-    return entry
-      ? {
-          fetched_at: entry.fetched_at,
-          items: sortAndLimit(entry.items, limit),
-        }
-      : null
-  }
+  return (nodeId: string): NewsEntry | null =>
+    shardOf(newsShardOf(nodeId)).get(nodeId) ?? null
 }
 
 // 名前で検索した記事には、同じ語を含む別の話題（「水質」なら水質検査）が混ざる。

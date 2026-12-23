@@ -7,6 +7,8 @@ import {
   agencyName,
   db,
   groupById,
+  groupsOfPerson,
+  membersOfGroup,
   nodeInfo,
   personById,
   sameName,
@@ -80,8 +82,13 @@ const TYPE = { combi: "コンビ", trio: "トリオ", unit: "グループ" } as 
 
 // 師弟関係。title には確度を問わず載っている項目として、description には
 // 出典の確度が高いものだけを名前で書く（ページ本文では確度付きで全件出す）
+const masterRels = db.relationships.filter(
+  (r) => r.relationship_type === "master"
+)
 const masters = (id: string) => {
-  const rs = db.relationships.filter((r) => r.relationship_type === "master")
+  const rs = masterRels.filter(
+    (r) => r.source_person_id === id || r.target_person_id === id
+  )
   const name = (pid: string) => personById.get(pid)?.name ?? []
   const high = rs.filter((r) => r.confidence === "high")
   return {
@@ -108,7 +115,7 @@ export const personMeta = (id: string) => {
   if (!p) return null
   const info = nodeInfo(`p:${id}`)
   const agency = agencyName(p.agency_id)
-  const ms = db.memberships.filter((m) => m.person_id === id)
+  const ms = groupsOfPerson.get(id) ?? []
   const groupsBy = (status: "current" | "former") =>
     ms
       .filter((m) => m.status === status)
@@ -117,11 +124,8 @@ export const personMeta = (id: string) => {
   const former = groupsBy("former")
   // 相方（現在のコンビ・グループの他メンバー）
   const partners = current.flatMap((g) =>
-    db.memberships
-      .filter(
-        (x) =>
-          x.group_id === g.id && x.person_id !== id && x.status === "current"
-      )
+    (membersOfGroup.get(g.id) ?? [])
+      .filter((x) => x.person_id !== id && x.status === "current")
       .flatMap((x) => personById.get(x.person_id)?.name ?? [])
       .map(display)
   )
@@ -183,7 +187,7 @@ export const groupMeta = (id: string) => {
   if (!g) return null
   const info = nodeInfo(`g:${id}`)
   const agency = agencyName(g.agency_id)
-  const ms = db.memberships.filter((m) => m.group_id === id)
+  const ms = membersOfGroup.get(id) ?? []
   const names = (status: "current" | "former") =>
     ms
       .filter((m) => m.status === status)

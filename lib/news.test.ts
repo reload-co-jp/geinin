@@ -46,8 +46,8 @@ describe("newsStore", () => {
     expect(
       readFileSync(join(dir, `${shard}.json`), "utf8").split("\n")
     ).toHaveLength(4)
-    const find = newsStore(dir)
-    expect(find("g:a", 1)).toEqual({
+    const find = newsStore(dir, 1)
+    expect(find("g:a")).toEqual({
       fetched_at: "2026-11-12T03:00:00.000Z",
       items: [article("Tue, 10 Nov 2026 00:00:00 GMT")],
     })

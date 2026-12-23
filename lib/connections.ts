@@ -265,14 +265,19 @@ const agencyFinalists = Map.groupBy(
   (n) => n.agencyId!
 )
 
+// 並びは事務所と活動開始年だけで決まるので使い回す
+const finalistsRanked = new Map<string, Recommendation[]>()
+
 // 同じ事務所の芸人のうち、決勝経験のある人を活動開始の近い順に（同じ事務所だけで大量に出さない）
 const agencyFinalistsOf = (nodeId: string): Recommendation[] => {
   const self = graph.nodes.get(nodeId)
   if (!self?.agencyId) return []
   const agency = agencyName(self.agencyId)
   const y = startYearOf(self)
-  return (agencyFinalists.get(self.agencyId) ?? [])
-    .filter((n) => n.id !== nodeId)
+  const key = `${self.agencyId}:${y}`
+  const cached = finalistsRanked.get(key)
+  if (cached) return cached.filter((r) => r.id !== nodeId)
+  const ranked = (agencyFinalists.get(self.agencyId) ?? [])
     .map((n) => ({ n, y: startYearOf(n), best: bestFinal([n.id])! }))
     .toSorted(
       (a, b) =>
@@ -288,6 +293,8 @@ const agencyFinalistsOf = (nodeId: string): Recommendation[] => {
         `同じ${agency}・${best.competition_name}${best.year} ${rankLabel(best.rank) || "決勝進出"}`
       )
     )
+  finalistsRanked.set(key, ranked)
+  return ranked.filter((r) => r.id !== nodeId)
 }
 
 // 「この芸人と関係のある芸人」の枠。優先順位（相方 → 師弟 → 賞レース → 事務所）の順に取り、
