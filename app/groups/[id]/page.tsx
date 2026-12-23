@@ -2,12 +2,14 @@ import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
+import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { xUrl } from "@/lib/x"
 import { groupMeta } from "@/lib/meta"
 import {
   agencyName,
   db,
+  departures,
   groupById,
   isNoindex,
   ownUrls,
@@ -71,6 +73,11 @@ const Page = async ({ params }: Props) => {
       {g.dissolution_date && (
         <div className="page">
           <KaisanLink />
+        </div>
+      )}
+      {departures.departures.some((d) => d.group === id) && (
+        <div className="page">
+          <DattaiLink />
         </div>
       )}
     </>

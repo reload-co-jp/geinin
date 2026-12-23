@@ -2,7 +2,7 @@
 // 決勝のランキングは登録済みの決勝結果（db.competitionResults の stage === "決勝"）だけを、
 // 準決勝のランキングは全年の進出者がそろう3大会の準決勝以上の結果を数える。
 // 結果を足せばビルドのたびに自動で更新される
-import { agencyName, db, graph, semifinalsUnlinked } from "@/lib/db"
+import { agencyName, db, graph, resultsOf, semifinalsUnlinked } from "@/lib/db"
 import { raceSlugs } from "@/lib/graph"
 import { SAME_ENTRANT } from "@/lib/semifinals"
 
@@ -100,12 +100,9 @@ const entrantWins = ranked(
 // 芸人個人の決勝進出回数。ピンでの出場と、所属した（元を含む）コンビ・グループでの出場を合算する
 const personFinals = ranked(
   db.people.flatMap((p) => {
-    const rs = [
-      `p:${p.id}`,
-      ...db.memberships
-        .filter((m) => m.person_id === p.id)
-        .map((m) => `g:${m.group_id}`),
-    ].flatMap((id) => byEntrant.get(id) ?? [])
+    const rs = resultsOf(`p:${p.id}`).filter(
+      (r) => r.stage === "決勝" && raceSlugs[r.competition_name]
+    )
     if (!rs.length) return []
     const names = [...new Set(rs.map((r) => r.entrant_id))]
     return [

@@ -8,6 +8,7 @@ import {
   graph,
   groupById,
   groupsOfPerson,
+  resultsOf,
   membersOfGroup,
   personById,
 } from "@/lib/db"
@@ -171,24 +172,23 @@ const coEntrants = (nodeId: string, stage: "決勝" | "準決勝"): Rival[] => {
   const index = stage === "決勝" ? finalsByRace : semisByRace
   const byId = new Map<string, Rival>()
   const seenRace = new Set<string>()
-  for (const e of mine)
-    for (const r of resultsByEntrant.get(e) ?? []) {
-      if (r.stage !== stage) continue
-      const key = `${r.competition_name} ${r.year}`
-      // 本人とコンビが同じ年の同じ大会に出ていても1回と数える
-      if (seenRace.has(key)) continue
-      seenRace.add(key)
-      for (const o of index.get(key) ?? []) {
-        if (mine.has(o.entrant_id) || !graph.nodes.has(o.entrant_id)) continue
-        const cur = byId.get(o.entrant_id) ?? { id: o.entrant_id, races: [] }
-        cur.races.push({
-          competition: r.competition_name,
-          year: r.year,
-          rank: o.rank,
-        })
-        byId.set(o.entrant_id, cur)
-      }
+  for (const r of resultsOf(nodeId)) {
+    if (r.stage !== stage) continue
+    const key = `${r.competition_name} ${r.year}`
+    // 本人とコンビが同じ年の同じ大会に出ていても1回と数える
+    if (seenRace.has(key)) continue
+    seenRace.add(key)
+    for (const o of index.get(key) ?? []) {
+      if (mine.has(o.entrant_id) || !graph.nodes.has(o.entrant_id)) continue
+      const cur = byId.get(o.entrant_id) ?? { id: o.entrant_id, races: [] }
+      cur.races.push({
+        competition: r.competition_name,
+        year: r.year,
+        rank: o.rank,
+      })
+      byId.set(o.entrant_id, cur)
     }
+  }
   return [...byId.values()]
 }
 
@@ -447,9 +447,7 @@ export const connectionSummary = (
       ...(estimated && { note: `うち推定${estimated}人` }),
     })
   }
-  const results = entrantsOf(nodeId).flatMap(
-    (id) => resultsByEntrant.get(id) ?? []
-  )
+  const results = resultsOf(nodeId)
   const races = new Set(results.map((r) => `${r.competition_name} ${r.year}`))
   const finals = new Set(
     results
