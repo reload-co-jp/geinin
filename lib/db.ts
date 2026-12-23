@@ -11,8 +11,10 @@ import livesDump from "@/data/lives.json"
 import m1Formation from "@/data/m1-formation.json"
 import m1PrelimsDump from "@/data/m1-prelims.json"
 import m1Members from "@/data/m1-members.json"
+import semifinals from "@/data/semifinals.json"
 import agencyBirths from "@/data/agency-births.json"
 import {
+  M1,
   mergeM1Formation,
   mergeM1Members,
   mergeM1Prelims,
@@ -25,6 +27,11 @@ import {
   type M1PrelimsDump,
 } from "@/lib/m1"
 import { livesIndex, type LivesDump } from "@/lib/lives"
+import {
+  mergeSemifinals,
+  unlinkedSemifinals,
+  type SemifinalsDump,
+} from "@/lib/semifinals"
 import { buildVenues, liveRelations } from "@/lib/venues"
 import {
   mergeAgencies,
@@ -80,15 +87,18 @@ const filledBirths = new Set(
     )
     .map((p) => `p:${p.id}`)
 )
-export const db = mergeM1Prelims(
-  mergeM1Formation(
-    mergeWikiProfiles(
-      mergeDebuts(birthDb, debuts as DebutDump),
-      wikiProfiles as WikiProfileDump
+export const db = mergeSemifinals(
+  mergeM1Prelims(
+    mergeM1Formation(
+      mergeWikiProfiles(
+        mergeDebuts(birthDb, debuts as DebutDump),
+        wikiProfiles as WikiProfileDump
+      ),
+      m1Formation as M1FormationDump
     ),
-    m1Formation as M1FormationDump
+    m1Prelims
   ),
-  m1Prelims
+  semifinals as SemifinalsDump
 )
 // M-1 予選で同じ日・同じ会場に出た組
 export const prelimPeersOf = prelimPeers(db, m1Prelims)
@@ -98,6 +108,14 @@ export const m1NodeOf = (url: string, name: string) => {
   const e = m1Find(url, name)
   return e ? m1NodeId(e) : null
 }
+// 準決勝に進んだが当サイトに登録のない名前（準決勝進出回数の集計用）
+export const semifinalsUnlinked = unlinkedSemifinals(
+  db,
+  semifinals as SemifinalsDump,
+  m1Prelims.results
+    .filter((p) => p.stage === "準決勝" && !m1NodeOf(p.url, p.name))
+    .map((p) => ({ name: p.name, competition: M1, year: p.year }))
+)
 const programDump = programs as ProgramsDump
 export const graph = buildGraph(db, programDump)
 export const edgeIndex = indexEdges(graph)
