@@ -18,6 +18,7 @@ import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
+import { SmallRacesLink } from "@/app/tokushu/small-races/parts"
 import { Now } from "@/components/now"
 
 // トップの特集はすべて登録データから組み立てる。該当データがなければ節ごと出さない
@@ -545,6 +546,7 @@ const Page: FC = () => (
           more={["賞レース一覧", "/races/"]}
         />
         <OmoshirosoLink />
+        <SmallRacesLink />
         <div className="races">
           {races.map((race) => (
             <article className="race" key={race.title}>
