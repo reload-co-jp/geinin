@@ -383,7 +383,20 @@ const yoshimotoProfiles = new Map<string, YoshimotoProfile>(
 const yoshimotoProfileOf = (sourceIds: string[]) =>
   sourceIds.map((s) => yoshimotoProfiles.get(s)).find(Boolean)
 
+// 1ページの生成でメタデータ・構造化データ・本文から同じノードを続けて引くので、直近の分だけ使い回す
+const NODE_INFO_CACHE = 64
+const nodeInfoCache = new Map<string, NodeInfo | null>()
 export const nodeInfo = (nodeId: string): NodeInfo | null => {
+  const hit = nodeInfoCache.get(nodeId)
+  if (hit !== undefined) return hit
+  const info = buildNodeInfo(nodeId)
+  if (nodeInfoCache.size >= NODE_INFO_CACHE)
+    nodeInfoCache.delete(nodeInfoCache.keys().next().value!)
+  nodeInfoCache.set(nodeId, info)
+  return info
+}
+
+const buildNodeInfo = (nodeId: string): NodeInfo | null => {
   const [kind, id] = nodeId.split(":")
   if (kind === "t") return termInfo(graph, edgeIndex, nodeId)
   if (kind === "v") return programInfo(nodeId)
