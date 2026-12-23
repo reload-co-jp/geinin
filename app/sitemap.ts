@@ -10,6 +10,7 @@ import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { articles } from "@/app/tokushu/[slug]/model"
+import { kindHref, KINDS } from "@/app/tokushu/small-races/model"
 import { rankings } from "@/app/ranking/shared"
 import {
   agencyIndexable,
@@ -94,6 +95,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/tokushu/dattai/",
     "/tokushu/omoshiroso-2027/",
     "/tokushu/small-races/",
+    ...KINDS.map((k) => kindHref(k.kind)),
     ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),

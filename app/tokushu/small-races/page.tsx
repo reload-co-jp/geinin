@@ -3,11 +3,13 @@ import { css, Section } from "@/app/tokushu/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
-import { smallRaces, type SmallRaceKind } from "@/data/small-races"
+import { smallRaces } from "@/data/small-races"
 import {
   byKind,
   HREF,
+  kindHref,
   latest,
+  raceHref,
   RESULTS_HREF,
   stepped,
   TITLE,
@@ -19,28 +21,17 @@ import { Winners } from "./parts"
 const SITE = "https://geinin.reload.co.jp"
 const PUBLISHED = "2026-12-23"
 const HEADING = TITLE.split("｜")[0]
-const DESCRIPTION = `M-1やキングオブコントの陰で開かれている、お笑いの小さな賞レース${smallRaces.length}大会を紹介。「水曜日のダウンタウン」の30-1グランプリ、「ガキ使」の山-1グランプリ、粗品のツッコミマン、1回限りの賞金1億円大会など、見どころと優勝者をまとめました。`
+const DESCRIPTION = `M-1やキングオブコントの陰で開かれている、お笑いの小さな賞レース${smallRaces.length}大会を紹介。「水曜日のダウンタウン」の30-1グランプリ、「ガキ使」の山-1グランプリ、粗品のツッコミマン、1回限りの賞金1億円大会など、大会ごとの成り立ちやルールを4つのジャンル別に解説しています。`
 
 const raceCss = `
 .sm { list-style: none; padding: 0; margin: .75rem 0; display: grid; }
-.sm li { padding: .75rem .25rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.sm > li { padding: .75rem .25rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 .sm p { margin: .25rem 0; }
 .sm small { display: block; color: var(--muted); font-size: .8rem; }
 .sm-step { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .sm-step th, .sm-step td { padding: .4rem .35rem; border-bottom: 1px solid var(--line); text-align: left; min-width: 7rem; }
 .sm-step small { display: block; color: var(--muted); }
 `
-
-const INTRO: Record<SmallRaceKind, string> = {
-  program:
-    "バラエティ番組の一企画として始まり、毎年の恒例になった大会です。持ち時間を30秒に縮めたり、審査員を一般の人だけにしたりと、大きな大会ではできないルールが、普段と違う勝者を生みます。",
-  comedian:
-    "芸人自身が「この力を競わせたい」と考えて作った大会です。ツッコミや大喜利など、漫才やコントの大会では測りにくい技術に光を当てています。このほか、山-1グランプリは月亭方正が審査を、「座王」は千原ジュニアが企画の考案を担っています。",
-  oneoff:
-    "1回で終わった大会と、2024年以降に始まった大会です。2026年はお金、漫談、王者の推薦と、テーマや条件を絞った大会が相次いで生まれました。",
-  newcomer:
-    "出場できる芸歴、所属事務所、ネタのジャンルを絞った大会です。全国放送の決勝に進む前の芸人が、最初のタイトルをつかむ場にもなっています。",
-}
 
 export const metadata = {
   title: TITLE,
@@ -80,7 +71,8 @@ const Page = () => (
     <h1 className="page-title">{HEADING}</h1>
     <p className="lead">
       お笑いの賞レースは、M-1グランプリやキングオブコントだけではありません。30秒のネタを競う大会、替え歌の大会、いちばんスベった芸人を決める大会まで、番組の企画や芸人の発案から数多くの大会が生まれています。この記事では
-      {smallRaces.length}の大会を4つに分けて紹介します。
+      {smallRaces.length}
+      の大会を4つのジャンルに分け、それぞれの記事でくわしく紹介します。
     </p>
     <p>
       <Link href={RESULTS_HREF}>
@@ -89,7 +81,8 @@ const Page = () => (
     </p>
     <ul className="nd-chips">
       {[
-        ...byKind.map((k) => [k.kind, k.title]),
+        ["latest", `${YEAR}年の優勝者`],
+        ["genre", "ジャンル別の記事"],
         ["step", "大きな大会の王者になった芸人"],
         ["next", "これからの大会"],
       ].map(([id, label]) => (
@@ -114,34 +107,30 @@ const Page = () => (
       </ul>
     </Section>
 
-    {byKind.map((k, i) => (
-      <div key={k.kind}>
-        {i % 2 === 1 && <InArticleAd />}
-        <Section id={k.kind} title={k.title}>
-          <p>{INTRO[k.kind]}</p>
-          <ul className="sm">
-            {k.races.map((r) => (
-              <li key={r.id}>
-                <b>{r.name}</b>
-                <small>
-                  {r.host}／{r.status}
-                </small>
-                <p>{r.about}</p>
-                <p>
-                  <span className="sticker">
-                    {r.editions.at(-1)!.label} 優勝
-                  </span>{" "}
-                  <Winners edition={r.editions.at(-1)!} />{" "}
-                  <Link className="pf-small" href={`${RESULTS_HREF}#${r.id}`}>
-                    歴代の結果 →
+    <Section id="genre" title="ジャンル別の記事">
+      <p>
+        成り立ち、ルール、見どころを大会ごとに紹介する記事を、4つのジャンルに分けて用意しました。
+      </p>
+      <ul className="sm">
+        {byKind.map((k) => (
+          <li key={k.kind}>
+            <Link href={kindHref(k.kind)}>
+              <b>{k.articleTitle}</b>
+            </Link>
+            <p>{k.intro}</p>
+            <ul className="nd-chips">
+              {k.races.map((r) => (
+                <li key={r.id}>
+                  <Link className="chip" href={raceHref(r)}>
+                    {r.name}
                   </Link>
-                </p>
-              </li>
-            ))}
-          </ul>
-        </Section>
-      </div>
-    ))}
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </Section>
 
     <InArticleAd />
 

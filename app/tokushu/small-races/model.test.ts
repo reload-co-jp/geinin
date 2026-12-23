@@ -1,4 +1,5 @@
 import { expect, test } from "vitest"
+import { smallRaceDetails } from "@/data/small-race-details"
 import { smallRaces, WINNER_IDS } from "@/data/small-races"
 import { graph } from "@/lib/db"
 import { multi, stepped } from "./model"
@@ -43,4 +44,23 @@ test("本文で触れた優勝歴は集計と一致する", () => {
   expect(multi.find((m) => m.name === "永野")?.count).toBe(2)
   // 同じ大会での連覇だけなら「2つ以上の大会」に入れない
   expect(multi.some((m) => m.name === "ハリウッドザコシショウ")).toBe(false)
+})
+
+test("すべての大会に説明文があり、余分な説明文がない", () => {
+  expect(Object.keys(smallRaceDetails).toSorted()).toEqual(
+    smallRaces.map((r) => r.id).toSorted()
+  )
+})
+
+test("説明文で触れた優勝回数は結果と一致する", () => {
+  const count = (id: string, name: string) =>
+    smallRaces
+      .find((r) => r.id === id)!
+      .editions.filter((e) => e.winners.includes(name)).length
+  expect(count("30-1", "ななまがり")).toBe(2)
+  expect(count("kaeuta", "ハリウッドザコシショウ")).toBe(5)
+  expect(count("zao", "西田幸治（笑い飯）")).toBe(4)
+  expect(count("dynamite-kansai", "ケンドーコバヤシ")).toBe(5)
+  expect(count("bakabakuhai", "バローズ")).toBe(2)
+  expect(count("laughter-night", "空気階段")).toBe(2)
 })

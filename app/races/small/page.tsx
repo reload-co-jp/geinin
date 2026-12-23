@@ -5,6 +5,7 @@ import {
   HREF,
   latest,
   multi,
+  raceHref,
   RESULTS_HREF,
   RESULTS_TITLE,
   separator,
@@ -108,7 +109,8 @@ const Page = () => (
           <section key={r.id}>
             <h3 id={r.id}>{r.name}</h3>
             <p className="pf-small">
-              {r.host}。{r.status}。
+              {r.host}。{r.status}。{" "}
+              <Link href={raceHref(r)}>成り立ちとルール →</Link>
             </p>
             <table>
               <thead>

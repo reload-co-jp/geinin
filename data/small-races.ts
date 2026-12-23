@@ -204,6 +204,7 @@ export const smallRaces: SmallRace[] = [
       [2026, "ななまがり"],
     ]),
     sources: [
+      wiki("水曜日のダウンタウン"),
       ["お笑い主要データまとめ", "https://gmmtea.github.io/owarai-data/w30/"],
       [
         "ディレイマニア（2022年の結果）",
@@ -234,6 +235,7 @@ export const smallRaces: SmallRace[] = [
       [2026, "ハリウッドザコシショウ"],
     ]),
     sources: [
+      wiki("水曜日のダウンタウン"),
       [
         "つぶログ（全12大会の結果）",
         "https://uniquerui.com/tblog/suidau-kaeuta-history/",
@@ -257,6 +259,7 @@ export const smallRaces: SmallRace[] = [
       },
     ],
     sources: [
+      wiki("水曜日のダウンタウン"),
       ["日刊SPA!（優勝者へのインタビュー）", "https://nikkan-spa.jp/1968193"],
       ["水曜日のダウンタウン公式「説.jp」", "https://setsu.jp/s1402/"],
     ],
@@ -413,6 +416,10 @@ export const smallRaces: SmallRace[] = [
       [2025, "檜原洋平（ママタルト）"],
     ]),
     sources: [
+      [
+        "ライブドアニュース（2025年の告知）",
+        "https://news.livedoor.com/topics/detail/30217728/",
+      ],
       wiki("ツッコミスター"),
       wiki("ママタルト"),
       [
@@ -438,6 +445,7 @@ export const smallRaces: SmallRace[] = [
       },
     ],
     sources: [
+      wiki("ツッコミスター"),
       [
         "ラリー遠田（Yahoo!ニュース エキスパート）",
         "https://news.yahoo.co.jp/expert/articles/65bf6465fd99964b36a21dcafa990cbb14383fa0",
@@ -569,6 +577,10 @@ export const smallRaces: SmallRace[] = [
     status: "2021年3月に開催",
     editions: yearly([[2021, "ヒューマン中村"]]),
     sources: [
+      [
+        "オリコンニュース（35人の出演者）",
+        "https://www.oricon.co.jp/news/2186517/full/",
+      ],
       ["TVガイドWeb", "https://www.tvguide.or.jp/news/news-714495/"],
       ["WEBザテレビジョン", "https://thetv.jp/news/detail/1023376/"],
     ],
@@ -649,6 +661,10 @@ export const smallRaces: SmallRace[] = [
     editions: yearly([[2026, "グラム"]]),
     sources: [
       [
+        "オリコン（開催の発表）",
+        "https://www.oricon.co.jp/pressrelease/3017691/",
+      ],
+      [
         "マネーフォワードの発表（@DIME掲載）",
         "https://dime.jp/company_news/detail/?pr=2780139",
       ],
@@ -663,7 +679,7 @@ export const smallRaces: SmallRace[] = [
       "若手ライブ「バカ爆走!」の中で開かれる、芸歴5年目以下のNo.1決定戦。第6回の優勝賞金は30万円でした。",
     status: "第7回の予選を開催中（2026年12月時点）",
     editions: numbered([
-      [null, "ネギゴリラ"],
+      [2020, "ネギゴリラ"],
       [2022, "スパイシーガーリック"],
       [2023, "バローズ"],
       [2024, "バローズ"],
@@ -671,6 +687,7 @@ export const smallRaces: SmallRace[] = [
       [2026, "エビカレンダー"],
     ]),
     sources: [
+      wiki("バカ爆走!"),
       [
         "お笑いナタリー（第5回と歴代優勝者）",
         "https://natalie.mu/owarai/news/619041",
