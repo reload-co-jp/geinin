@@ -13,10 +13,10 @@ export const css = `
 `
 
 // 順位表。同順位は同じ数字で出す
-export const RankTable: FC<{ ranking: Ranking; limit: number }> = ({
-  ranking,
-  limit,
-}) => (
+export const RankTable: FC<{
+  ranking: Pick<Ranking, "rows" | "unit" | "href">
+  limit: number
+}> = ({ ranking, limit }) => (
   <ol className="rk">
     {ranking.rows.slice(0, limit).map((r) => {
       const href = ranking.href(r)

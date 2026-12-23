@@ -2,6 +2,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { RANKING_LIMIT, rankingBySlug, rankings } from "@/app/ranking/shared"
 import { Conditions, css, RankTable, SemiConditions } from "@/app/ranking/table"
+import { SemifinalArticleLink } from "@/app/tokushu/[slug]/link"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -69,6 +70,9 @@ const Page = async ({ params }: Props) => {
         <p className="pf-muted pf-small">
           上位{shown}件を掲載（対象は全{r.rows.length}件）。
         </p>
+      )}
+      {slug.startsWith("semifinals-") && (
+        <SemifinalArticleLink race={slug.replace("semifinals-", "")} />
       )}
       <h2 style={{ fontSize: "1rem", marginTop: "1.5rem" }}>
         ほかのランキング

@@ -42,7 +42,7 @@ export type RankRow = {
 }
 
 // 同じ値は同じ順位にし、次の順位は人数分とばす（1, 2, 2, 4…）
-const ranked = (rows: Omit<RankRow, "rank">[]): RankRow[] => {
+export const ranked = (rows: Omit<RankRow, "rank">[]): RankRow[] => {
   const sorted = rows.toSorted(
     (a, b) => b.value - a.value || a.name.localeCompare(b.name, "ja")
   )
@@ -61,9 +61,10 @@ const breakdown = (rs: typeof finals, unit = "回") =>
     .map(([c, xs]) => `${c} ${xs.length}${unit}`)
     .join("・")
 
-const node = (id: string) => ({
+// x: で始まる id は当サイトに登録のない名前
+export const node = (id: string) => ({
   id,
-  name: graph.nodes.get(id)?.label ?? id,
+  name: id.startsWith("x:") ? id.slice(2) : (graph.nodes.get(id)?.label ?? id),
   photo: graph.nodes.get(id)?.photo ?? null,
 })
 
@@ -140,14 +141,14 @@ const agencyFinals = ranked(
 // 準決勝の進出者を全年そろえてある大会（M-1 は2011〜2014年、R-1 は2003年の開催なし）
 const SEMI_COMPETITIONS = ["M-1グランプリ", "キングオブコント", "R-1グランプリ"]
 
-type SemiEntry = {
+export type SemiEntry = {
   id: string
   competition_name: string
   year: number
   final: boolean
 }
 // 出場名義・大会・年ごとに1件。決勝進出者は必ず準決勝を通っているので、準決勝の記録が無くても数える
-const semiEntries: SemiEntry[] = [
+export const semiEntries: SemiEntry[] = [
   ...Map.groupBy(
     [
       ...db.competitionResults
@@ -211,7 +212,6 @@ const semiRanking = (
       .filter(([, rs]) => keep(rs))
       .map(([id, rs]) => ({
         ...node(id),
-        ...(id.startsWith("x:") && { name: id.slice(2) }),
         value: rs.length,
         detail: semiDetail(rs, single),
       }))
@@ -233,7 +233,7 @@ export type Ranking = {
   href: (row: RankRow) => string | null
 }
 
-const entityHref = (r: RankRow) =>
+export const entityHref = (r: { id: string }) =>
   r.id.startsWith("x:")
     ? null
     : r.id.startsWith("g:")
