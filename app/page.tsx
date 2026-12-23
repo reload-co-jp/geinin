@@ -18,6 +18,7 @@ import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
+import { WorksLinks } from "@/app/tokushu/works/link"
 import { Now } from "@/components/now"
 
 // トップの特集はすべて登録データから組み立てる。該当データがなければ節ごと出さない
@@ -532,6 +533,7 @@ const Page: FC = () => (
           </div>
           <KaisanLink />
           <DattaiLink />
+          <WorksLinks />
         </section>
       )}
     </div>
