@@ -10,6 +10,7 @@ import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { articles } from "@/app/tokushu/[slug]/model"
+import { features } from "@/app/tokushu/features"
 import { rankings } from "@/app/ranking/shared"
 import {
   agencyIndexable,
@@ -91,6 +92,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/tokushu/no-finals/",
     "/tokushu/kaisan/",
     "/tokushu/dattai/",
+    ...features.map((f) => f.href),
     ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),
