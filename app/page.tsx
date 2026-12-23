@@ -15,6 +15,7 @@ import {
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
+import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { Now } from "@/components/now"
 
 // トップの特集はすべて登録データから組み立てる。該当データがなければ節ごと出さない
@@ -527,6 +528,7 @@ const Page: FC = () => (
               <span>{thisYear}</span>
             </div>
           </div>
+          <KaisanLink />
         </section>
       )}
     </div>

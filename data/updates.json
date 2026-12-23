@@ -111,6 +111,102 @@
       "source_type": "encyclopedia",
       "published_at": null,
       "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:tenjikunezumi",
+      "source_name": "モデルプレス「天竺鼠、解散を発表」",
+      "source_url": "https://mdpr.jp/news/4706415",
+      "source_type": "media",
+      "published_at": "2026-01-01",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:daishizen",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「元大自然・しんちゃん、新コンビ結成を報告」",
+      "source_url": "https://www.sakigake.jp/news/article/20260719OR0110/",
+      "source_type": "media",
+      "published_at": "2026-07-19",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:tontsukatan",
+      "source_name": "デイリースポーツ「18日解散のトンツカタン 解散前夜の『タイタンライブ』で渾身のネタ披露」",
+      "source_url": "https://www.daily.co.jp/gossip/2026/04/17/0020255268.shtml",
+      "source_type": "media",
+      "published_at": "2026-04-17",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:gingayumeyume",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「銀河ゆめゆめ（元サンシャイン）が解散を発表」",
+      "source_url": "https://www.sakigake.jp/news/article/20260628OR0077/",
+      "source_type": "media",
+      "published_at": "2026-06-28",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:warafujinaruo",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「わらふぢなるおが解散発表」",
+      "source_url": "https://www.sakigake.jp/news/article/20260731OR0076/",
+      "source_type": "media",
+      "published_at": "2026-07-31",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:poisongirlband",
+      "source_name": "ORICON NEWS「POISON GIRL BAND、解散 吉田大吾がYouTube生配信で報告」",
+      "source_url": "https://www.oricon.co.jp/news/2471397/full/",
+      "source_type": "media",
+      "published_at": "2026-07-31",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:crossbar",
+      "source_name": "秋田魁新報電子版（ORICON NEWS配信）「クロスバー直撃、解散を発表」",
+      "source_url": "https://www.sakigake.jp/news/article/20260930OR0096/",
+      "source_type": "media",
+      "published_at": "2026-09-30",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:kazokuchahan",
+      "source_name": "モデルプレス「お笑いコンビ・家族チャーハン、解散を発表」",
+      "source_url": null,
+      "source_type": "media",
+      "published_at": "2026-04-14",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:kitsuitokoike",
+      "source_name": "お笑いナタリー「きついとこいけ解散」",
+      "source_url": null,
+      "source_type": "media",
+      "published_at": "2026-02-27",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:nijusseiki",
+      "source_name": "Fany Magazine「20世紀が解散を発表」",
+      "source_url": null,
+      "source_type": "media",
+      "published_at": "2026-02-17",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:mysteryhunter",
+      "source_name": "お笑いナタリー「ミステリーハンター、12月1日で解散」",
+      "source_url": null,
+      "source_type": "media",
+      "published_at": "2026-11-04",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "news:cereal",
+      "source_name": "dメニューニュース「お笑いコンビ『シリアル』が解散発表」",
+      "source_url": null,
+      "source_type": "media",
+      "published_at": "2026-10-25",
+      "checked_at": "2026-12-23"
     }
   ],
   "people": {
@@ -309,6 +405,132 @@
     },
     "y6095": {
       "aliases": ["いなかのくるま"]
+    },
+    "tenjikunezumi": {
+      "source_ids": ["news:tenjikunezumi"],
+      "history": [
+        {
+          "date": "2026-01-01",
+          "note": "川原克己のYouTubeチャンネルで解散を発表。"
+        }
+      ],
+      "dissolution_date": "2026-01-01",
+      "activity_status": "disbanded"
+    },
+    "y5772": {
+      "source_ids": ["news:nijusseiki"],
+      "history": [
+        {
+          "date": "2026-02-17",
+          "note": "解散を発表。"
+        }
+      ]
+    },
+    "kitsuitokoike": {
+      "source_ids": ["news:kitsuitokoike"],
+      "history": [
+        {
+          "date": "2026-02-27",
+          "note": "解散が報じられた。"
+        }
+      ]
+    },
+    "daishizen": {
+      "source_ids": ["news:daishizen"],
+      "history": [
+        {
+          "date": "2026-04",
+          "note": "解散。しんちゃんは7月に小前と新コンビ「ハヤヲ」を結成。"
+        }
+      ],
+      "dissolution_date": "2026-04",
+      "activity_status": "disbanded"
+    },
+    "kazokuchahan": {
+      "source_ids": ["news:kazokuchahan"],
+      "history": [
+        {
+          "date": "2026-04-14",
+          "note": "4月19日のライブを最後に解散すると発表。2人とも芸人を続ける。"
+        }
+      ],
+      "dissolution_date": "2026-04-19",
+      "activity_status": "disbanded"
+    },
+    "tontsukatan": {
+      "source_ids": ["news:tontsukatan"],
+      "history": [
+        {
+          "date": "2026-04-18",
+          "note": "事務所ライブをもって解散。"
+        }
+      ],
+      "dissolution_date": "2026-04-18",
+      "activity_status": "disbanded"
+    },
+    "gingayumeyume": {
+      "source_ids": ["news:gingayumeyume"],
+      "history": [
+        {
+          "date": "2026-06-28",
+          "note": "解散を発表。7月28日の出番をもってコンビでの活動を終える。"
+        }
+      ],
+      "dissolution_date": "2026-07-28",
+      "activity_status": "disbanded"
+    },
+    "warafujinaruo": {
+      "source_ids": ["news:warafujinaruo"],
+      "history": [
+        {
+          "date": "2026-07-31",
+          "note": "同日での解散を発表。2人とも事務所に残り、ピン芸人として活動を続ける。"
+        }
+      ],
+      "dissolution_date": "2026-07-31",
+      "activity_status": "disbanded"
+    },
+    "poisongirlband": {
+      "source_ids": ["news:poisongirlband"],
+      "history": [
+        {
+          "date": "2026-07-31",
+          "note": "吉田大吾が配信で同日での解散を発表。"
+        }
+      ],
+      "dissolution_date": "2026-07-31",
+      "activity_status": "disbanded"
+    },
+    "kurosubachokugeki": {
+      "source_ids": ["news:crossbar"],
+      "history": [
+        {
+          "date": "2026-09-30",
+          "note": "解散を発表。2人とも芸人を続け、前野悠介は「ずいぶん前野」に改名。"
+        }
+      ],
+      "dissolution_date": "2026-09-30",
+      "activity_status": "disbanded"
+    },
+    "sma-m1-1265": {
+      "source_ids": ["news:cereal"],
+      "history": [
+        {
+          "date": "2026-10-25",
+          "note": "解散発表が報じられた。"
+        }
+      ]
+    },
+    "y9914": {
+      "source_ids": ["news:mysteryhunter"],
+      "history": [
+        {
+          "date": "2026-11-04",
+          "note": "12月1日での解散を発表。"
+        }
+      ],
+      "dissolution_date": "2026-12-01",
+      "activity_status": "disbanded"
     }
   }
 }

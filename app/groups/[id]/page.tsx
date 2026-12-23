@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
+import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { xUrl } from "@/lib/x"
 import { groupMeta } from "@/lib/meta"
 import {
@@ -67,6 +68,11 @@ const Page = async ({ params }: Props) => {
       />
       <M1TokushuBanner nodeId={`g:${id}`} />
       <NodeDetail nodeId={`g:${id}`} />
+      {g.dissolution_date && (
+        <div className="page">
+          <KaisanLink />
+        </div>
+      )}
     </>
   )
 }
