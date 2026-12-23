@@ -2530,7 +2530,16 @@
       "url": "https://grapecom.jp/talent_writer/tyuukenritu/",
       "name": "忠犬立ハチ高",
       "kana": null,
-      "members": [],
+      "members": [
+        {
+          "name": "ノムラフッソ",
+          "kana": "のむらふっそ"
+        },
+        {
+          "name": "王坂",
+          "kana": "おうさか"
+        }
+      ],
       "photo": "/images/photos/grape-v-WpX0NN.webp"
     },
     {
@@ -22687,6 +22696,7 @@
       "name": "アリ",
       "kana": "あり",
       "members": [],
+      "distinct": true,
       "photo": "/images/photos/sunmusic-64996b4e-74c8-4d41-acc4-5a51ac1f27de.webp"
     },
     {

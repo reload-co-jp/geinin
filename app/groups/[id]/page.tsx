@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
+import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { xUrl } from "@/lib/x"
 import { groupMeta } from "@/lib/meta"
 import {
@@ -70,6 +71,7 @@ const Page = async ({ params }: Props) => {
       />
       <M1TokushuBanner nodeId={`g:${id}`} />
       <NodeDetail nodeId={`g:${id}`} />
+      <OmoshirosoLink nodeId={`g:${id}`} />
       {g.dissolution_date && (
         <div className="page">
           <KaisanLink />

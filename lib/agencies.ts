@@ -20,6 +20,8 @@ export type AgencyTalent = {
     | null
   // 旧芸名・旧コンビ名
   aliases?: string[]
+  // 先に登録された同名の芸人とは別人。名前で統合せず、新しい芸人として登録する
+  distinct?: true
   photo?: string | null
 }
 export type AgencyDump = { fetched_at: string; talents: AgencyTalent[] }
@@ -101,8 +103,9 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
     const id = `${t.agency}-${idSlug(t.url)}`
     // 本人の名前だけが載る個人ページはメンバー扱いしない
     const members = (t.members ?? []).filter((m) => key(m.name) !== key(t.name))
-    const existing =
-      groupsByName.get(key(t.name)) ?? peopleByName.get(key(t.name))
+    const existing = t.distinct
+      ? undefined
+      : (groupsByName.get(key(t.name)) ?? peopleByName.get(key(t.name)))
     if (existing) {
       tag(existing, t)
       existing.photo_url ??= t.photo
@@ -127,7 +130,8 @@ export const mergeAgencies = (base: Db, dump: AgencyDump): Db => {
     // 詳細未取得のものは種別が判らないため新規には作らない
     if (!t.members) continue
     if (!members.length) {
-      peopleByName.set(key(t.name), newPerson(id, t.name, t.kana, t, t.aliases))
+      const p = newPerson(id, t.name, t.kana, t, t.aliases)
+      if (!t.distinct) peopleByName.set(key(t.name), p)
       continue
     }
     const g: Group = {
