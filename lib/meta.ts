@@ -12,7 +12,7 @@ import {
   sameName,
 } from "@/lib/db"
 import { rankLabel } from "@/lib/graph"
-import { stageRank } from "@/lib/m1"
+import { M1, stageRank } from "@/lib/m1"
 import type { NodeInfo } from "@/lib/node-info"
 
 // 半角カナ・全角英数を揃える（「ﾚﾅﾁｮ」→「レナチョ」）。検索語は全角カナで入るため
@@ -96,6 +96,13 @@ const masters = (id: string) => {
   }
 }
 
+// 決勝の記録か M-1 以外の大会の記録があれば「賞レース成績」、M-1 の予選だけなら「M-1戦績」
+const resultsLabel = (results: { competition: string; stage: string }[]) =>
+  results.length > 0 &&
+  (results.every((r) => r.competition === M1 && r.stage !== "決勝")
+    ? "M-1戦績"
+    : "賞レース成績")
+
 export const personMeta = (id: string) => {
   const p = personById.get(id)
   if (!p) return null
@@ -134,7 +141,6 @@ export const personMeta = (id: string) => {
     : null
   const rel = masters(id)
   const results = info?.results ?? []
-  const hasFinal = results.some((r) => r.stage === "決勝")
   const homonym = sameName(`p:${id}`).length && agency ? ` - ${agency}` : ""
   const title =
     titleOf(label, [
@@ -144,7 +150,7 @@ export const personMeta = (id: string) => {
       p.training_school_term && "同期",
       rel.hasMaster && "師匠",
       rel.hasPupil && "弟子",
-      hasFinal ? "賞レース成績" : results.length > 0 && "M-1戦績",
+      resultsLabel(results),
       agency && "所属事務所",
       p.debut_date && "芸歴",
     ]) + homonym
@@ -192,14 +198,13 @@ export const groupMeta = (id: string) => {
       ? `${display(g.name)}（${current.join("・")}）`
       : display(g.name)
   const results = info?.results ?? []
-  const hasFinal = results.some((r) => r.stage === "決勝")
   const homonym = sameName(`g:${id}`).length && agency ? ` - ${agency}` : ""
   const title =
     titleOf(label, [
       current.length > 0 && "メンバー",
       g.formation_date && "結成年",
       g.dissolution_date && "解散",
-      hasFinal ? "賞レース成績" : results.length > 0 && "M-1戦績",
+      resultsLabel(results),
       former.length > 0 && "元メンバー",
       agency && "所属事務所",
     ]) + homonym

@@ -9,6 +9,7 @@ import { ageExtraPages } from "@/app/age/[year]/view"
 import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
+import { articles } from "@/app/tokushu/[slug]/model"
 import { rankings } from "@/app/ranking/shared"
 import {
   agencyIndexable,
@@ -87,6 +88,8 @@ const sitemap = (): MetadataRoute.Sitemap =>
       ...stagesOf(y).map((s) => `/m1/${y}/${STAGE_SLUGS[s]}/`),
     ]),
     "/tokushu/m1-2026/",
+    "/tokushu/no-finals/",
+    ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),
   ].map((path) => ({ url: base + path }))
