@@ -1,13 +1,7 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import {
-  COMPETITIONS,
-  PERIOD,
-  RANKING_LIMIT,
-  rankingBySlug,
-  rankings,
-} from "@/app/ranking/shared"
-import { Conditions, css, RankTable } from "@/app/ranking/table"
+import { RANKING_LIMIT, rankingBySlug, rankings } from "@/app/ranking/shared"
+import { Conditions, css, RankTable, SemiConditions } from "@/app/ranking/table"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -27,8 +21,8 @@ export const generateMetadata = async ({ params }: Props) => {
     .map((x) => `${x.name}（${x.value}${r.unit}）`)
     .join("・")
   return {
-    title: `${r.title}（${PERIOD.from}〜${PERIOD.to}年）`,
-    description: `${r.title}。M-1グランプリ・キングオブコント・R-1グランプリなど${COMPETITIONS.length}大会の決勝結果から集計。1位から${top}。`,
+    title: `${r.title}（${r.period.from}〜${r.period.to}年）`,
+    description: `${r.title}。${r.scope}から集計。1位から${top}。`,
     alternates: { canonical: `/ranking/${slug}/` },
   }
 }
@@ -55,17 +49,20 @@ const Page = async ({ params }: Props) => {
           name: r.title,
           itemListOrder: "https://schema.org/ItemListOrderDescending",
           numberOfItems: shown,
-          itemListElement: r.rows.slice(0, shown).map((x, i) => ({
-            "@type": "ListItem",
-            position: i + 1,
-            name: x.name,
-            url: `${SITE}${r.href(x)}`,
-          })),
+          itemListElement: r.rows.slice(0, shown).map((x, i) => {
+            const href = r.href(x)
+            return {
+              "@type": "ListItem",
+              position: i + 1,
+              name: x.name,
+              ...(href && { url: `${SITE}${href}` }),
+            }
+          }),
         }}
       />
       <h1 className="page-title">{r.title}</h1>
       <p className="lead">{r.lead}</p>
-      <Conditions />
+      {r.basis === "finals" ? <Conditions /> : <SemiConditions />}
       <InArticleAd />
       <RankTable ranking={r} limit={shown} />
       {r.rows.length > shown && (

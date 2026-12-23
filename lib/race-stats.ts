@@ -4,7 +4,7 @@ import { stageRank } from "@/lib/m1"
 import type { CompetitionResult } from "@/lib/types"
 
 // 出身地・生まれ年などでまとめた芸人の、賞レース成績の統計（サーバー側の静的生成専用）。
-// 登録済みの結果だけを数える。決勝は全大会、予選は M-1 だけが登録されている
+// 登録済みの結果だけを数える。決勝は全大会、準決勝は M-1・キングオブコント・R-1、それより前の予選は M-1 だけが登録されている
 
 const resultsOf = Map.groupBy(
   db.competitionResults.filter((r) => raceSlugs[r.competition_name]),

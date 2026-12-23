@@ -63,7 +63,7 @@ const Page: FC = () => (
     <h3 style={{ fontSize: "1rem" }}>歴代決勝</h3>
     <p className="lead">
       登録済みの決勝結果のみ表示しています。大会名から出場者ごとの遍歴表を開けます。
-      大会をまたいだ決勝進出回数・優勝回数は
+      大会をまたいだ決勝・準決勝の進出回数や優勝回数は
       <Link href="/ranking/">賞レースのランキング</Link>にまとめています。
     </p>
     <FinalsView

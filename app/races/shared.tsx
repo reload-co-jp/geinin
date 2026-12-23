@@ -136,7 +136,7 @@ export const Records: FC<{ race: Race }> = ({ race }) => {
             marginLeft: ".75rem",
           }}
         >
-          全大会のランキング →
+          決勝・準決勝進出回数のランキング →
         </Link>
       </h3>
       <div className="rc-records">
