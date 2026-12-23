@@ -19,6 +19,7 @@ import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { features } from "@/app/tokushu/features"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
+import { WorksLinks } from "@/app/tokushu/works/link"
 import { SmallRacesLink } from "@/app/tokushu/small-races/parts"
 import { Now } from "@/components/now"
 
@@ -547,6 +548,7 @@ const Page: FC = () => (
           </div>
           <KaisanLink />
           <DattaiLink />
+          <WorksLinks />
         </section>
       )}
     </div>
