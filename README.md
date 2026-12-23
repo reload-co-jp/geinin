@@ -106,5 +106,6 @@ ISC
 - 準決勝に進んだが事務所公式・M-1 公式に載っていない芸人は `data/semifinal-entrants.json` に登録する。Wikipedia に記事のある組・芸人が対象で、生年月日や結成年は `data/wiki-profiles.json` で補う。既に登録のある人の旧芸名・表記ゆれは `lib/semifinals.ts` の `SEMIFINAL_ALIASES` で対応させる
 - M-1 の準々決勝以上に進んだのに所属事務所の公式に載っていない組も `data/semifinal-entrants.json` に登録する（id は `m1-<コンビ番号>`）。解散年が分からなくても、2024年以降の出場がなければメンバーは元メンバーとして扱う
 - 決勝未進出の実力者の記事は `/tokushu/no-finals/`（`app/tokushu/no-finals/`）。M-1・キングオブコント・R-1 が対象で、メンバーが別の名義（個人や前のコンビ）で決勝に進んでいる組は本編から外し、別枠で紹介する
+- 解散せずに続いた組から離れたメンバーは `data/departures.json` に登録する（`lib/departures.ts`）。`/tokushu/dattai/`（`app/tokushu/dattai/`）の元データで、`person`（芸人 id）があれば元メンバーの在籍情報と脱退日にも反映する。芸人個人の決勝進出回数などは、在籍していた年の成績だけを数える
 - 師弟関係の一覧は `/shitei/`。登録された師弟関係（`master`）だけを、師匠のいない師匠を起点に系譜として並べ、確度と根拠を添える。先輩・後輩や共演は含めない
 - 件数の多い一覧（事務所・五十音・デビュー年・NSCの期）はページ分けする（`lib/paging.ts`）。1ページ目は従来の URL のまま、2ページ目以降は `<一覧のURL>page/<番号>/`。各ページの canonical は自分自身で、検索に出す一覧の2ページ目以降もサイトマップに載せる

@@ -270,6 +270,7 @@ const Page = () => (
       <ul className="nd-chips">
         {[
           ["/ranking/people/", "芸人別の決勝進出回数"],
+          ["/tokushu/dattai/", "脱退したメンバーと続いた組"],
           ["/tokushu/no-finals/", "決勝未進出の実力者"],
           ["/races/", "賞レース一覧"],
         ].map(([href, label]) => (

@@ -13,6 +13,7 @@ import m1PrelimsDump from "@/data/m1-prelims.json"
 import m1Members from "@/data/m1-members.json"
 import entrants from "@/data/semifinal-entrants.json"
 import updates from "@/data/updates.json"
+import departuresDump from "@/data/departures.json"
 import semifinals from "@/data/semifinals.json"
 import agencyBirths from "@/data/agency-births.json"
 import {
@@ -63,6 +64,11 @@ import {
   type YoshimotoDump,
   type YoshimotoProfile,
 } from "@/lib/yoshimoto"
+import {
+  duringMembership,
+  mergeDepartures,
+  type DeparturesDump,
+} from "@/lib/departures"
 import { applyUpdates, type UpdatesDump } from "@/lib/updates"
 import { youtubeIndex, type YoutubeDump } from "@/lib/youtube"
 import { xIndex, type XDump } from "@/lib/x"
@@ -99,21 +105,25 @@ const filledBirths = new Set(
     )
     .map((p) => `p:${p.id}`)
 )
-export const db = mergeSemifinals(
-  dropStaleDissolutions(
-    mergeM1Prelims(
-      mergeM1Formation(
-        mergeWikiProfiles(
-          mergeDebuts(birthDb, debuts as DebutDump),
-          wikiProfiles as WikiProfileDump
+export const departures = departuresDump as unknown as DeparturesDump
+export const db = mergeDepartures(
+  mergeSemifinals(
+    dropStaleDissolutions(
+      mergeM1Prelims(
+        mergeM1Formation(
+          mergeWikiProfiles(
+            mergeDebuts(birthDb, debuts as DebutDump),
+            wikiProfiles as WikiProfileDump
+          ),
+          m1Formation as M1FormationDump
         ),
-        m1Formation as M1FormationDump
+        m1Prelims
       ),
-      m1Prelims
+      birthDb
     ),
-    birthDb
+    semifinals as SemifinalsDump
   ),
-  semifinals as SemifinalsDump
+  departures
 )
 // M-1 予選で同じ日・同じ会場に出た組
 export const prelimPeersOf = prelimPeers(db, m1Prelims)
@@ -207,20 +217,19 @@ export const CONFIDENCE_LABEL: Record<Confidence, string> = {
   low: "確度低",
 }
 
-const resultsOf = (nodeId: string) => {
-  // 個人は本人のピン出場に加え、所属グループの出場も含める
-  const entrants = [
-    nodeId,
+const resultsByEntrant = Map.groupBy(db.competitionResults, (r) => r.entrant_id)
+// 賞レースの成績（古い順）。個人は本人のピン出場に加え、在籍していた年の所属グループの出場も含める
+export const resultsOf = (nodeId: string) =>
+  [
+    ...(resultsByEntrant.get(nodeId) ?? []),
     ...(nodeId.startsWith("p:")
-      ? (edgeIndex.get(nodeId) ?? [])
-          .filter((e) => e.kind === "member" || e.kind === "former_member")
-          .map((e) => e.target)
+      ? (groupsOfPerson.get(nodeId.slice(2)) ?? []).flatMap((m) =>
+          (resultsByEntrant.get(`g:${m.group_id}`) ?? []).filter((r) =>
+            duringMembership(m, r)
+          )
+        )
       : []),
-  ]
-  return db.competitionResults
-    .filter((r) => entrants.includes(r.entrant_id))
-    .toSorted((a, b) => a.year - b.year)
-}
+  ].toSorted((a, b) => a.year - b.year)
 
 const careerOf = (
   since: string | null,

@@ -1,7 +1,7 @@
 // NSC（吉本総合芸能学院）の期ごとの芸人一覧（サーバー側の静的生成専用）。
 // 期は公式プロフィール・Wikipedia に「NSC大阪33期」のように書かれた芸人だけを数える。
 // デビュー年が同じなだけの芸人（/doki/<年>/）とは「同期」の意味が違うので混ぜない
-import { db, graph, groupById } from "@/lib/db"
+import { db, graph, groupById, resultsOf } from "@/lib/db"
 import { NSC_SLUGS, rankLabel, termHref, termYear } from "@/lib/graph"
 import { stageRank } from "@/lib/m1"
 
@@ -9,14 +9,10 @@ import { stageRank } from "@/lib/m1"
 export const TERM_MIN_INDEXED = 3
 
 const membershipsOf = Map.groupBy(db.memberships, (m) => m.person_id)
-const resultsOf = Map.groupBy(db.competitionResults, (r) => r.entrant_id)
 
 // 本人（ピン）と所属コンビの賞レース記録から、一番良い成績を一言で
 const bestOf = (personId: string) => {
-  const rs = [
-    `p:${personId}`,
-    ...(membershipsOf.get(personId) ?? []).map((m) => `g:${m.group_id}`),
-  ].flatMap((id) => resultsOf.get(id) ?? [])
+  const rs = resultsOf(`p:${personId}`)
   if (!rs.length) return { label: null, score: 0 }
   const finals = rs.filter((r) => r.stage === "決勝")
   const b = rs.toSorted(

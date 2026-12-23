@@ -1,15 +1,10 @@
-import { db, graph, groupsOfPerson } from "@/lib/db"
+import { graph, resultsOf } from "@/lib/db"
 import { raceSlugs, rankLabel } from "@/lib/graph"
 import { stageRank } from "@/lib/m1"
 import type { CompetitionResult } from "@/lib/types"
 
 // 出身地・生まれ年などでまとめた芸人の、賞レース成績の統計（サーバー側の静的生成専用）。
 // 登録済みの結果だけを数える。決勝は全大会、準決勝は M-1・キングオブコント・R-1、それより前の予選は M-1 だけが登録されている
-
-const resultsOf = Map.groupBy(
-  db.competitionResults.filter((r) => raceSlugs[r.competition_name]),
-  (r) => r.entrant_id
-)
 
 // 良い成績が先。決勝の順位 → 順位不明の決勝 → 準決勝以下の段階 → 新しい年
 export const compareResults = (a: CompetitionResult, b: CompetitionResult) =>
@@ -60,16 +55,8 @@ const isWin = (r: CompetitionResult) => isFinal(r) && r.rank === 1
 export const raceStats = (people: string[][]): RaceStats => {
   const each = people.flatMap((ids) => {
     // ピンでの出場と、所属した（元を含む）コンビ・グループでの出場
-    const entrants = new Set(
-      ids.flatMap((id) => [
-        id,
-        ...(groupsOfPerson.get(id.slice(2)) ?? []).map(
-          (m) => `g:${m.group_id}`
-        ),
-      ])
-    )
-    const results = [...entrants]
-      .flatMap((e) => resultsOf.get(e) ?? [])
+    const results = [...new Set(ids.flatMap(resultsOf))]
+      .filter((r) => raceSlugs[r.competition_name])
       .toSorted(compareResults)
     return results.length ? [{ id: ids[0], results }] : []
   })

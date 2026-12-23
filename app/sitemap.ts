@@ -90,6 +90,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/tokushu/m1-2026/",
     "/tokushu/no-finals/",
     "/tokushu/kaisan/",
+    "/tokushu/dattai/",
     ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),

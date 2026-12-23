@@ -15,6 +15,7 @@ import {
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
+import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { Now } from "@/components/now"
 
@@ -529,6 +530,7 @@ const Page: FC = () => (
             </div>
           </div>
           <KaisanLink />
+          <DattaiLink />
         </section>
       )}
     </div>

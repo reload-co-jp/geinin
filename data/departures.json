@@ -1,0 +1,404 @@
+{
+  "checked_at": "2026-12-23",
+  "sources": [
+    {
+      "id": "dattai:matsuda",
+      "source_name": "ORICON NEWS「松田大輔、東京ダイナマイト脱退報告」",
+      "source_url": "https://www.oricon.co.jp/news/2459979/full/",
+      "source_type": "media",
+      "published_at": "2026-06-09",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:donata",
+      "source_name": "ORICON NEWS「ドナタ・大槻オドル、脱退を発表」",
+      "source_url": null,
+      "source_type": "media",
+      "published_at": "2026-09-24",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:subarashiki",
+      "source_name": "ORICON NEWS「素晴らしき人生、メンバー脱退」",
+      "source_url": "https://www.oricon.co.jp/news/2402965/full/",
+      "source_type": "media",
+      "published_at": "2025-08",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:gerardon",
+      "source_name": "お笑いナタリー「ジェラードン海野が吉本興業とマネジメント契約終了へ」",
+      "source_url": "https://natalie.mu/owarai/news/610866",
+      "source_type": "media",
+      "published_at": "2025-02-07",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:babylon",
+      "source_name": "ORICON NEWS「お笑いトリオ『バビロン』1人脱退」",
+      "source_url": "https://www.oricon.co.jp/news/2363653/full/",
+      "source_type": "media",
+      "published_at": "2025-01",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:janpoke",
+      "source_name": "デイリースポーツ「ジャングルポケット コンビで再始動」",
+      "source_url": "https://www.daily.co.jp/gossip/2025/01/17/0018550159.shtml",
+      "source_type": "media",
+      "published_at": "2025-01-17",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:iroha",
+      "source_name": "プロダクション人力舎「いろはラムネに関するご報告」",
+      "source_url": "https://www.p-jinriki.com/news/2024/08/006623.php",
+      "source_type": "official",
+      "published_at": "2024-08-26",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:gag",
+      "source_name": "ORICON NEWS「ひろゆき、GAG脱退を発表」",
+      "source_url": "https://www.oricon.co.jp/news/2320732/full/",
+      "source_type": "media",
+      "published_at": "2024-03-31",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:gag-funny",
+      "source_name": "デイリースポーツ「GAGが再びトリオに復活」",
+      "source_url": "https://www.daily.co.jp/gossip/2024/05/17/0017663492.shtml",
+      "source_type": "media",
+      "published_at": "2024-05-17",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "dattai:2700",
+      "source_name": "All About ニュース「2700ツネ、アメリカ挑戦で“脱退”を発表」",
+      "source_url": "https://news.allabout.co.jp/articles/o/65258/",
+      "source_type": "media",
+      "published_at": "2023-08-07",
+      "checked_at": "2026-12-23"
+    }
+  ],
+  "people": [
+    {
+      "id": "saitoushinji",
+      "name": "斉藤慎二",
+      "reading": "さいとう しんじ",
+      "birth_date": "1982-10-26",
+      "source_ids": ["wikipedia:ジャングルポケット (お笑い)"]
+    },
+    {
+      "id": "uminoyuuji",
+      "name": "海野裕二",
+      "reading": "うみの ゆうじ",
+      "birth_date": "1987-11-17",
+      "source_ids": ["wikipedia:ジェラードン"]
+    }
+  ],
+  "joined": [["y2835", "y402", "2024-06-22"]],
+  "departures": [
+    {
+      "group": "watanabe-3000005",
+      "person": "watanabe-3000005-2",
+      "name": "杉山裕之",
+      "to": "2026-12-18",
+      "note": "所属事務所がマネジメント契約の解除を発表。坪倉由幸と谷田部俊の2人で活動を続ける。",
+      "source": "news:wagaya"
+    },
+    {
+      "group": "watanabe-4000081",
+      "person": "watanabe-4000081-1",
+      "name": "都築拓紀",
+      "to": "2026-12-09",
+      "note": "マネジメント契約を終了し、芸能界を引退。後藤拓実と石橋遼大の2人で活動を続ける。",
+      "source": "news:yontoushin"
+    },
+    {
+      "group": "kdash-donata",
+      "name": "大槻オドル",
+      "to": "2026-09-24",
+      "note": "アメリカでコメディに挑戦するため脱退を発表。シブヤとヒサノの2人で活動を続ける。",
+      "source": "dattai:donata"
+    },
+    {
+      "group": "y2803",
+      "person": "y2804",
+      "name": "松田大輔",
+      "to": "2026-06-09",
+      "note": "脱退を発表し、吉本興業の俳優部へ。解散ではなく、ハチミツ二郎が東京ダイナマイトの名前で活動を続ける。",
+      "source": "dattai:matsuda"
+    },
+    {
+      "group": "shochiku-subarashikijinsei",
+      "person": "shochiku-babu-n-2",
+      "name": "鈴木一直線",
+      "to": "2025-08-22",
+      "note": "当時は鈴木祐介。ふじことりょうちゃんの2人で活動を続け、鈴木は新コンビ「ばぶーん」を結成。",
+      "source": "wikipedia:素晴らしき人生 (お笑いコンビ)",
+      "more": ["dattai:subarashiki"]
+    },
+    {
+      "group": "y3450",
+      "person": "uminoyuuji",
+      "name": "海野裕二",
+      "to": "2025-02-09",
+      "note": "本人からの申し出で吉本興業とのマネジメント契約を終了。アタック西本とかみちぃの2人で活動を続ける。",
+      "source": "dattai:gerardon"
+    },
+    {
+      "group": "m1-1781",
+      "person": "y6568",
+      "name": "おーちゃん",
+      "to": "2025-02-02",
+      "note": "この日のライブでトリオの活動を終了。ノリと千葉ストロガノフ（現・千葉恵）はコンビ「パピヨン」に。",
+      "source": "dattai:babylon"
+    },
+    {
+      "group": "kakeochi",
+      "person": "y9964",
+      "name": "鈴木ロン毛",
+      "to": "2024-10-31",
+      "note": "青木マッチョと赤木細マッチョの2人で活動を続け、2026年8月に解散。鈴木は2025年に「ボダリキボバイ」を結成。",
+      "source": "wikipedia:かけおち"
+    },
+    {
+      "group": "y2534",
+      "person": "saitoushinji",
+      "name": "斉藤慎二",
+      "to": "2024-10-07",
+      "note": "吉本興業がマネジメント契約を解除。おたけと太田博久の2人で活動を続ける。",
+      "source": "dattai:janpoke"
+    },
+    {
+      "group": "y11653",
+      "person": "y11655",
+      "name": "河村ぬりえ",
+      "to": "2024-10",
+      "note": "ゴトウタイガとてんとの2人で活動を続ける。",
+      "source": "wikipedia:ド天国"
+    },
+    {
+      "group": "jinrikisha-hanabooby",
+      "name": "柿田幸哉",
+      "to": "2024-08-26",
+      "note": "芸人も引退。新井ねこと水上あめんぼの2人で活動を続け、同年11月に「花ブービー」へ改名。",
+      "source": "dattai:iroha",
+      "group_name": "いろはラムネ"
+    },
+    {
+      "group": "y402",
+      "person": "y404",
+      "name": "ひろゆき",
+      "to": "2024-03-31",
+      "note": "「ヒロユキMc-Ⅱ」に改名してピン芸人に。GAGは同年6月に安田ファニーが加わり、再びトリオになった。",
+      "source": "dattai:gag",
+      "more": ["dattai:gag-funny"]
+    },
+    {
+      "group": "newcrepe",
+      "name": "ナターシャ",
+      "to": "2023-11-21",
+      "note": "残る2人は「にゅ〜くれ〜ぷ」に改名し、2025年4月に解散。ナターシャは事務所に残り、映像制作などに携わる。",
+      "source": "wikipedia:にゅ〜くれ〜ぷ",
+      "group_name": "ニュークレープ"
+    },
+    {
+      "group": "y2721",
+      "person": "y10850",
+      "name": "ツネ",
+      "to": "2023-08-15",
+      "note": "アメリカでコメディアンに挑戦するため脱退。八十島が2700の名前を引き継いだ。",
+      "source": "dattai:2700"
+    },
+    {
+      "group": "watanabe-4000007",
+      "name": "コアラ小嵐",
+      "to": "2023-02-09",
+      "note": "2011年にアイクぬわらと同時に加入したメンバー。脱退により5人組に戻った。",
+      "source": "wikipedia:超新塾"
+    },
+    {
+      "group": "jinrikisha-underpar",
+      "name": "柏信圭吾",
+      "to": "2022-12-05",
+      "note": "地元の広島に戻るため脱退。藤原丞とマッチの2人で活動を続ける。",
+      "source": "wikipedia:アンダーパー"
+    },
+    {
+      "group": "asai-otenki",
+      "name": "江波戸邦昌",
+      "to": "2021-08",
+      "note": "GOとのりの2人になり、2024年10月にしんのすけが加わって再びトリオになった。",
+      "source": "wikipedia:オテンキ"
+    },
+    {
+      "group": "y6945",
+      "person": "y7263",
+      "name": "まるいるい",
+      "to": "2020-12",
+      "note": "脱退後はピン芸人として活動。植木おでんとわたあめりなの2人で活動を続ける。",
+      "source": "wikipedia:たまゆら学園"
+    },
+    {
+      "group": "yofukashi",
+      "name": "三宅十空",
+      "to": "2020-11-01",
+      "note": "コントユニットから脱退。",
+      "source": "wikipedia:夜ふかしの会"
+    },
+    {
+      "group": "y8730",
+      "name": "たかぎゅう",
+      "to": "2020-06",
+      "note": "山井祥子と中込悠のコンビになった。",
+      "source": "wikipedia:エレガント人生"
+    },
+    {
+      "group": "y7271",
+      "name": "鈴木いぬまる",
+      "to": "2019-01",
+      "note": "残る2人は2020年1月に「11月のリサ」へ改名。",
+      "source": "wikipedia:11月のリサ",
+      "group_name": "ラテンソウ"
+    },
+    {
+      "group": "y531",
+      "name": "ヤスタケ",
+      "to": "2018-03",
+      "note": "2016年に加入し、トリオ「ラフコン」として活動。脱退により元のコンビ「ラフ・コントロール」に戻った。",
+      "source": "wikipedia:ラフ・コントロール",
+      "group_name": "ラフコン"
+    },
+    {
+      "group": "victor-m1-4448",
+      "name": "ほんだ",
+      "to": "2018-03",
+      "note": "どろんことひだかの2人で活動を続ける。",
+      "source": "wikipedia:プーケットマーケット"
+    },
+    {
+      "group": "yofukashi",
+      "name": "鬼頭真也",
+      "to": "2018-02-12",
+      "note": "コントユニットから脱退。",
+      "source": "wikipedia:夜ふかしの会"
+    },
+    {
+      "group": "daniels",
+      "name": "小谷和真",
+      "to": "2017-10",
+      "note": "芸能界も引退。残る2人で活動を続け、2024年に解散。",
+      "source": "wikipedia:ダニエルズ"
+    },
+    {
+      "group": "watanabe-4000014",
+      "name": "大桶純一",
+      "to": "2017",
+      "note": "4人組から3人組になった。",
+      "source": "wikipedia:パップコーン"
+    },
+    {
+      "group": "plan9",
+      "person": "y85",
+      "name": "なだぎ武",
+      "to": "2015-05-17",
+      "note": "2002年に加入。残る3人で活動を続け、2020年10月に3人が加わって6人組になった。",
+      "source": "wikipedia:ザ・プラン9"
+    },
+    {
+      "group": "yofukashi",
+      "name": "鈴木ちるど",
+      "to": "2011-11-18",
+      "note": "コントユニットのリーダーを務めていた。",
+      "source": "wikipedia:夜ふかしの会"
+    },
+    {
+      "group": "y4253",
+      "name": "あっこ",
+      "to": "2011-11",
+      "note": "2010年11月に加入した2代目の3人目。以後はオカリナとゆいＰのコンビに。",
+      "source": "wikipedia:おかずクラブ"
+    },
+    {
+      "group": "watanabe-4000007",
+      "name": "DRAGONタカヤマ",
+      "to": "2011-02-21",
+      "note": "脚本家・演出家・役者に転向し、「コウカズヤ」として活動。同年9月に2人が加入して6人組になった。",
+      "source": "wikipedia:超新塾"
+    },
+    {
+      "group": "y4253",
+      "name": "まんちゃん",
+      "to": "2010-10",
+      "note": "結成時のリーダー。入れ替わりであっこが加入した。",
+      "source": "wikipedia:おかずクラブ"
+    },
+    {
+      "group": "neji",
+      "name": "ゆだのりを",
+      "to": "2010-07",
+      "note": "残る2人は翌8月に「ねじ」へ改名。",
+      "source": "wikipedia:ねじ (お笑いコンビ)"
+    },
+    {
+      "group": "watanabe-4000014",
+      "name": "木村ビデヲ",
+      "to": "2009",
+      "note": "5人組から4人組に。脱退後はピン芸人「ミツヒデ」として活動。",
+      "source": "wikipedia:パップコーン"
+    },
+    {
+      "group": "plan9",
+      "person": "suzukitsukasa",
+      "name": "鈴木つかさ",
+      "to": "2008-02-28",
+      "note": "結成初期からのメンバー。5人組から4人組になった。",
+      "source": "wikipedia:ザ・プラン9"
+    },
+    {
+      "group": "onigashima",
+      "name": "浅沼達朗",
+      "to": "2007-06-26",
+      "note": "芸人も引退し、のちに放送局の制作者に。翌7月にアイアム和田が加入した。",
+      "source": "wikipedia:鬼ヶ島 (お笑いトリオ)"
+    },
+    {
+      "group": "yadan",
+      "name": "海野健太郎",
+      "to": "2007",
+      "note": "入れ替わりでロングサイズ伊藤が加入し、いまの顔ぶれになった。",
+      "source": "wikipedia:や団"
+    },
+    {
+      "group": "asai-otenki",
+      "name": "ジロ",
+      "to": "2006-03",
+      "note": "結成時のメンバー。同年6月頃に江波戸邦昌が加入した。",
+      "source": "wikipedia:オテンキ"
+    },
+    {
+      "group": "y2745",
+      "name": "山口尚志",
+      "to": null,
+      "note": "結成当初はトリオで、短期間で脱退。作家としてトレンディエンジェルに関わる。",
+      "source": "wikipedia:トレンディエンジェル"
+    },
+    {
+      "group": "sunmusic-higedanshaku",
+      "name": "市井昌秀",
+      "to": null,
+      "note": "結成後1年弱で脱退し、映画監督に転身した。",
+      "source": "wikipedia:髭男爵"
+    },
+    {
+      "group": "y216",
+      "name": "ひかるS",
+      "to": null,
+      "note": "当初はトリオで、ボクサーを目指して脱退した。",
+      "source": "wikipedia:バッドボーイズ (お笑いコンビ)"
+    }
+  ]
+}
