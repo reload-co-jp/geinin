@@ -16,6 +16,7 @@ import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
 import { DattaiLink } from "@/app/tokushu/dattai/link"
+import { features } from "@/app/tokushu/features"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { SmallRacesLink } from "@/app/tokushu/small-races/parts"
@@ -399,6 +400,19 @@ const Page: FC = () => (
     <Now />
 
     <M1TokushuBanner />
+
+    <section className="sec">
+      <h2>特集記事</h2>
+      <ul className="nd-chips">
+        {features.map((f) => (
+          <li key={f.href}>
+            <Link className="chip" href={f.href}>
+              {f.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
 
     {picks.length > 0 && (
       <section className="sec">

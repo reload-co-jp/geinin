@@ -10,6 +10,8 @@ import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
 import { articles } from "@/app/tokushu/[slug]/model"
+import { features } from "@/app/tokushu/features"
+import { unitHref, units } from "@/app/tokushu/units/list"
 import { kindHref, KINDS } from "@/app/tokushu/small-races/model"
 import { rankings } from "@/app/ranking/shared"
 import {
@@ -93,6 +95,8 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/tokushu/no-finals/",
     "/tokushu/kaisan/",
     "/tokushu/dattai/",
+    ...features.map((f) => f.href),
+    ...units.map(unitHref),
     "/tokushu/omoshiroso-2027/",
     "/tokushu/small-races/",
     ...KINDS.map((k) => kindHref(k.kind)),
