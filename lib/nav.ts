@@ -16,9 +16,19 @@ export const NAV = [
     lead: "生まれ年から同い年の芸人を探す",
   },
   {
+    href: "/birthday/",
+    label: "誕生日",
+    lead: "今日が誕生日の芸人と日付別の一覧",
+  },
+  {
     href: "/from/",
     label: "出身地別",
     lead: "都道府県ごとに同郷の芸人を探す",
+  },
+  {
+    href: "/shumi/",
+    label: "趣味・特技",
+    lead: "野球や料理など同じ趣味の芸人を探す",
   },
   {
     href: "/races/",

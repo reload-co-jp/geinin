@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Fragment } from "react"
+import { LastYearLink } from "@/app/tokushu/m1-last-year/link"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -132,7 +133,7 @@ const FAQ: [string, string][] = [
       .map((f) => f.name)
       .join(
         "、"
-      )}の3組（2011年結成）。M-1の出場資格は結成15年以内です。真空ジェシカは結成年が資料で分かれます。`,
+      )}の3組（2011年結成）。M-1の出場資格は結成15年以内です。2012年結成の真空ジェシカとミキは、同じ基準なら2027年がラストイヤーです。`,
   ],
   [
     `優勝賞金と司会は？`,
@@ -472,10 +473,10 @@ const Page = () => (
                     <a href={`#${f.nodeId.slice(2)}`}>{f.name}</a>
                   </th>
                   <td>{f.agency}</td>
-                  <td>{f.formed.replace(/（.*）/, "*")}</td>
+                  <td>{f.formed}</td>
                   <td>{f.count}</td>
                   <td>{Number.isFinite(best) ? `${best}位` : "–"}</td>
-                  <td>{f.lastYear ? "◯" : f.lastYear === null ? "*" : ""}</td>
+                  <td>{f.lastYear ? "◯" : ""}</td>
                   <td className={s.numCell}>
                     {pct(estimateOf.get(f.nodeId)!.prob)}
                   </td>
@@ -486,9 +487,9 @@ const Page = () => (
         </table>
       </div>
       <p className="lead">
-        *
-        真空ジェシカの結成は2011年とする資料と2012年とする資料があり、2026年がラストイヤーかどうかは資料で分かれます。M-1の出場資格は結成15年以内（2026年大会は2011年1月1日以降の結成）。
+        M-1の出場資格は結成15年以内（2026年大会は2011年1月1日以降の結成）。
       </p>
+      <LastYearLink />
     </section>
 
     <InArticleAd />

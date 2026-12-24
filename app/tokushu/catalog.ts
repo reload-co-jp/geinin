@@ -5,10 +5,12 @@ import { feature as business } from "@/app/tokushu/business/data"
 import * as dattai from "@/app/tokushu/dattai/model"
 import type { Feature } from "@/app/tokushu/feature"
 import { feature as fushoji } from "@/app/tokushu/fushoji/data"
+import * as height from "@/app/tokushu/height/model"
 import * as kaisan from "@/app/tokushu/kaisan/model"
 import { RESULT } from "@/app/tokushu/m1-2026/data"
 import * as noFinals from "@/app/tokushu/no-finals/model"
 import * as omoshiroso from "@/app/tokushu/omoshiroso-2027/model"
+import * as lastYear from "@/app/tokushu/m1-last-year/model"
 import { feature as raceUnits } from "@/app/tokushu/race-units/data"
 import { leaders } from "@/app/tokushu/shared"
 import * as smallRaces from "@/app/tokushu/small-races/model"
@@ -21,6 +23,7 @@ export const CATEGORIES = [
   "賞レース",
   "コンビ・ユニット",
   "作品・仕事",
+  "プロフィール",
 ] as const
 
 export type CatalogItem = {
@@ -88,6 +91,25 @@ export const catalog: CatalogItem[] = [
     photos: faces(
       [...omoshiroso.picks, ...omoshiroso.cast].map((c) => c.nodeId)
     ),
+  },
+  {
+    href: lastYear.HREF,
+    category: "賞レース",
+    title: heading(lastYear.TITLE),
+    summary: `${lastYear.next
+      .filter((a) => a.finals.length)
+      .map((a) => a.name)
+      .join(
+        "、"
+      )}など、2027年が最後の挑戦になる見込みの${lastYear.next.length}組の成績。準決勝進出組のラストイヤー早見表も。`,
+    photos: faces(lastYear.next.map((a) => a.id)),
+  },
+  {
+    href: height.HREF,
+    category: "プロフィール",
+    title: heading(height.TITLE),
+    summary: `吉本興業の公式プロフィールに身長が載る${height.talents.length.toLocaleString()}人を集計。高い順・低い順と、最大${height.gaps[0].value}cm差のコンビ。`,
+    photos: faces(height.tallFinalists.map((r) => r.id)),
   },
   {
     href: noFinals.HREF,

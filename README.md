@@ -32,7 +32,7 @@ pnpm dev
 
 - `/graph/` 関係グラフ / `/search/` 検索
 - `/people/<id>/`・`/groups/<id>/` 芸人・コンビ詳細
-- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/from/`（出身地）
+- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/birthday/`（誕生日）・`/shumi/`（趣味・特技）・`/from/`（出身地）
 - `/from/<県>/summary/`・`/age/<年>/summary/` 出身地・生まれ年ごとの賞レース成績の統計、最高成績、ニュースのまとめ
 - `/races/`・`/finals/`・`/m1/<年>/`・`/ranking/` 賞レース
 - `/shitei/` 師弟関係 / `/programs/` 番組 / `/schedule/`・`/venues/` 劇場・ライブの出演予定 / `/tokushu/` 特集
@@ -124,6 +124,10 @@ ISC
   - 店の営業状況や捜査・裁判の状況は変わるので、続報があれば `data.ts` を直す。不祥事の記事は、事務所の処分か公的な手続きを報道で確認できたものだけを載せ、手続きの段階（書類送検・不起訴・控訴中など）を必ず書く。個人・組の詳細ページからはリンクしない
 - おもしろ荘2027の出演者と優勝予想の記事は `/tokushu/omoshiroso-2027/`（`app/tokushu/omoshiroso-2027/`）。出演者・予想・歴代の上位は `data.ts` に手入力し、賞レースの成績と所属は登録データから出す。放送後に結果を `data/db.ts` へ登録したら、記事も結果に合わせて直す
 - 芸人の曲・映画・ドラマの記事は `/tokushu/songs/`・`/tokushu/movies/`・`/tokushu/dramas/`。作品は `app/tokushu/works/data.ts` に手入力し、題名・日付・役名・順位・受賞の事実だけを出典（Wikipedia の記事名、報道の URL）とともに載せる。登録のある芸人は id で書くと、その芸人・組の詳細ページにも記事へのリンクが出る
+- 誕生日別の一覧は `/birthday/` と `/birthday/<月>-<日>/`（`app/birthday/`）。対象は `/age/` と同じ生年月日の分かる芸人で、「今日」はビルド日（毎日のデプロイで更新）
+- 趣味・特技別の一覧は `/shumi/` と `/shumi/<種類>/`（`app/shumi/`）。`data/yoshimoto.json` の公式プロフィールの趣味・特技を `model.ts` の `DEFS` の語で分類するので、対象は吉本興業のみ。スポーツは「観戦」「応援」を別の節に分ける。別の意味の語を拾ったら `except` に足す
+- M-1 のラストイヤーの記事は `/tokushu/m1-last-year/`（`app/tokushu/m1-last-year/`）。結成年は `data/m1-formation.json`（M-1 公式の登録）を優先し、結成年＋15年をラストイヤーとする。翌年の出場資格は発表まで「見込み」と書き、発表されたら `page.tsx` の表記を直す。次の大会が終わったら `model.ts` の `NEXT` を進める
+- 芸人の身長ランキングは `/tokushu/height/`（`app/tokushu/height/`）。`data/yoshimoto.json` の公式プロフィールの身長だけを使うので、対象は吉本興業のみ。コンビの身長差は、現メンバー2人とも身長が載っている組で計算する。身長の載る芸人の詳細ページには、順位を添えた記事へのリンクが出る
 - 小さな賞レース（番組内の企画・芸人が仕掛けた大会・単発や若手の大会）は `data/small-races.ts` に、記事の説明文は `data/small-race-details.ts` に手入力する。特集は `/tokushu/small-races/`、ジャンル別の記事はその下の `program`・`comedian`・`oneoff`・`newcomer`、歴代優勝者は `/races/small/`。主要な大会の結果（`competitionResults`）とは分け、ランキングや戦績の集計には含めない。優勝者を足すときは、当サイトに登録があれば `WINNER_IDS` にも id を足す
 - 登録済みの芸人と同名の別人が事務所公式にいるときは、`data/agencies.json` のその人に `"distinct": true` を付ける。付けないと名前で統合される
 - 師弟関係の一覧は `/shitei/`。登録された師弟関係（`master`）だけを、師匠のいない師匠を起点に系譜として並べ、確度と根拠を添える。先輩・後輩や共演は含めない

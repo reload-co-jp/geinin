@@ -19,10 +19,10 @@ export type Finalist = {
   nodeId: string
   name: string
   agency: string
-  // 結成年。資料で分かれるものは両方書く
+  // 結成年。M-1 公式の登録に合わせる
   formed: string
-  // 2026年大会が出場資格の最後の年か。資料で分かれるときは null
-  lastYear: boolean | null
+  // 2026年大会が出場資格の最後の年か
+  lastYear: boolean
   // 報道の「◯年連続◯回目」「初」
   count: string
   catchCopy: string
@@ -265,8 +265,8 @@ export const finalists: Finalist[] = [
     nodeId: "g:shinkujessica",
     name: "真空ジェシカ",
     agency: "プロダクション人力舎",
-    formed: "2011年（2012年とする資料もある）",
-    lastYear: null,
+    formed: "2012年",
+    lastYear: false,
     count: "6年連続6回目",
     catchCopy:
       "6年連続決勝、最高3位。悲願の初優勝か、また「無冠の常連」で終わるか",

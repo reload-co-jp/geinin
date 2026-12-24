@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
+import { ShumiLinks } from "@/app/shumi/link"
+import { HeightLink } from "@/app/tokushu/height/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { WorksLinks } from "@/app/tokushu/works/link"
 import { xUrl } from "@/lib/x"
@@ -75,8 +77,10 @@ const Page = async ({ params }: Props) => {
         }}
       />
       <NodeDetail nodeId={`p:${id}`} />
+      <ShumiLinks nodeId={`p:${id}`} />
       <OmoshirosoLink nodeId={`p:${id}`} />
       <WorksLinks nodeId={`p:${id}`} />
+      <HeightLink nodeId={`p:${id}`} />
     </>
   )
 }

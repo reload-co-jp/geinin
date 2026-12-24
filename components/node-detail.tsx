@@ -17,6 +17,7 @@ import { TrackClicks } from "@/components/track-clicks"
 import { Photo } from "@/components/photo"
 import { years } from "@/app/doki/shared"
 import { years as ageYears } from "@/app/age/shared"
+import { birthdayHref } from "@/app/birthday/shared"
 import { prefectures as fromPrefectures } from "@/app/from/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
@@ -180,7 +181,9 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
     rivals: rivalCount(nodeId),
   })
   // プロフィール項目のリンク。期・同期のページがある項目だけ（デビュー年は同期ページの年と同じときのみ）
+  const birthday = birthdayHref(nodeId)
   const factHrefs: Record<string, string> = {
+    ...(birthday && { 生年月日: birthday }),
     ...(nscTerm && { 養成所: nscTerm.href }),
     ...(fromSlug && { 出身地: `/from/${fromSlug}/` }),
     ...(dokiYear &&
