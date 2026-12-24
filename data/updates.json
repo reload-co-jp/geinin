@@ -1,6 +1,14 @@
 {
   "sources": [
     {
+      "id": "m1:shinkujessica",
+      "source_name": "M-1グランプリ 公式サイト 真空ジェシカ",
+      "source_url": "https://www.m-1gp.com/combi/766.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-24"
+    },
+    {
       "id": "news:wagaya",
       "source_name": "週刊女性PRIME「我が家」杉山裕之の契約解除",
       "source_url": "https://www.jprime.jp/articles/-/45331",
@@ -272,6 +280,10 @@
     }
   },
   "groups": {
+    "shinkujessica": {
+      "formation_date": "2012-05-01",
+      "source_ids": ["m1:shinkujessica"]
+    },
     "watanabe-3000005": {
       "source_ids": ["news:wagaya"],
       "history": [

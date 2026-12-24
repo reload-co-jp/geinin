@@ -10,6 +10,7 @@ import * as kaisan from "@/app/tokushu/kaisan/model"
 import { RESULT } from "@/app/tokushu/m1-2026/data"
 import * as noFinals from "@/app/tokushu/no-finals/model"
 import * as omoshiroso from "@/app/tokushu/omoshiroso-2027/model"
+import * as lastYear from "@/app/tokushu/m1-last-year/model"
 import { feature as raceUnits } from "@/app/tokushu/race-units/data"
 import { leaders } from "@/app/tokushu/shared"
 import * as smallRaces from "@/app/tokushu/small-races/model"
@@ -90,6 +91,18 @@ export const catalog: CatalogItem[] = [
     photos: faces(
       [...omoshiroso.picks, ...omoshiroso.cast].map((c) => c.nodeId)
     ),
+  },
+  {
+    href: lastYear.HREF,
+    category: "賞レース",
+    title: heading(lastYear.TITLE),
+    summary: `${lastYear.next
+      .filter((a) => a.finals.length)
+      .map((a) => a.name)
+      .join(
+        "、"
+      )}など、2027年が最後の挑戦になる見込みの${lastYear.next.length}組の成績。準決勝進出組のラストイヤー早見表も。`,
+    photos: faces(lastYear.next.map((a) => a.id)),
   },
   {
     href: height.HREF,
