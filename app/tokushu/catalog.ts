@@ -1,0 +1,150 @@
+// 特集記事の一覧。トップの紹介・/tokushu/・サイトマップで共用する。
+// 記事を足したらここにも載せる（載せ忘れは catalog.test.ts で検出する）
+import { articles, articleTitle } from "@/app/tokushu/[slug]/model"
+import { feature as business } from "@/app/tokushu/business/data"
+import * as dattai from "@/app/tokushu/dattai/model"
+import type { Feature } from "@/app/tokushu/feature"
+import { feature as fushoji } from "@/app/tokushu/fushoji/data"
+import * as kaisan from "@/app/tokushu/kaisan/model"
+import { RESULT } from "@/app/tokushu/m1-2026/data"
+import * as noFinals from "@/app/tokushu/no-finals/model"
+import * as omoshiroso from "@/app/tokushu/omoshiroso-2027/model"
+import { feature as raceUnits } from "@/app/tokushu/race-units/data"
+import { leaders } from "@/app/tokushu/shared"
+import * as smallRaces from "@/app/tokushu/small-races/model"
+import { feature as units } from "@/app/tokushu/units/data"
+import { hrefOf, worksOf, type Kind } from "@/app/tokushu/works/model"
+import { smallRaces as smallRaceList, WINNER_IDS } from "@/data/small-races"
+import { graph } from "@/lib/db"
+
+export const CATEGORIES = [
+  "賞レース",
+  "コンビ・ユニット",
+  "作品・仕事",
+] as const
+
+export type CatalogItem = {
+  href: string
+  category: (typeof CATEGORIES)[number]
+  title: string
+  summary: string
+  // 記事に登場する芸人の写真（最大3枚）。使わない記事は空
+  photos: string[]
+}
+
+const faces = (ids: (string | null)[]) =>
+  [
+    ...new Set(ids.flatMap((id) => (id && graph.nodes.get(id)?.photo) || [])),
+  ].slice(0, 3)
+const name = (id: string) => graph.nodes.get(id)?.label ?? id
+const heading = (title: string) => title.split("｜")[0]
+
+const [champion, second, third] = RESULT.finalVotes.map((v) => v.nodeId)
+
+const semifinals = (race: string): CatalogItem[] =>
+  articles
+    .filter((a) => a.race === race)
+    .map((a) => ({
+      href: a.href,
+      category: "賞レース",
+      title: heading(articleTitle(a)),
+      summary: `準決勝に進んだ全${a.total}組を集計。最多進出は${leaders(a.counts)}の${a.counts[0].value}回。`,
+      photos: faces(a.counts.map((r) => r.id)),
+    }))
+
+const fromFeature = (
+  f: Feature,
+  category: CatalogItem["category"]
+): CatalogItem => ({
+  href: f.href,
+  category,
+  title: heading(f.title),
+  summary: f.lead,
+  photos: faces(f.sections.flatMap((s) => s.entries.flatMap((e) => e.who))),
+})
+
+const works = (kind: Kind, title: string, summary: string): CatalogItem => ({
+  href: hrefOf(kind),
+  category: "作品・仕事",
+  title,
+  summary,
+  photos: faces(worksOf(kind).flatMap((w) => w.by)),
+})
+
+// 並び順がそのまま紹介の順。先頭の2本はトップで大きく見せる
+export const catalog: CatalogItem[] = [
+  {
+    href: "/tokushu/m1-2026/",
+    category: "賞レース",
+    title: `M-1グランプリ2026 優勝は${name(champion)}`,
+    summary: `${name(second)}、${name(third)}との最終決戦を${RESULT.finalVotes[0].votes}票で制した。決勝10組の順位と得点、優勝予想の答え合わせまで。`,
+    photos: faces([champion, second, third]),
+  },
+  {
+    href: omoshiroso.HREF,
+    category: "賞レース",
+    title: heading(omoshiroso.TITLE),
+    summary: `2026年12月31日23時45分から放送。出演${omoshiroso.cast.length}組のプロフィールと賞レース成績、優勝予想、歴代優勝者を紹介。`,
+    photos: faces(
+      [...omoshiroso.picks, ...omoshiroso.cast].map((c) => c.nodeId)
+    ),
+  },
+  {
+    href: noFinals.HREF,
+    category: "賞レース",
+    title: heading(noFinals.TITLE),
+    summary: `M-1、キングオブコント、R-1の決勝にまだ進んでいない準決勝の常連たち。最多は${leaders(noFinals.counts)}の${noFinals.counts[0].value}回。`,
+    photos: faces(noFinals.counts.map((r) => r.id)),
+  },
+  fromFeature(raceUnits, "賞レース"),
+  fromFeature(units, "コンビ・ユニット"),
+  {
+    href: kaisan.HREF,
+    category: "コンビ・ユニット",
+    title: heading(kaisan.TITLE),
+    summary: `${kaisan.YEAR}年は${kaisan.thisYear.length}組が解散（予定を含む）。年ごとの一覧と、解散後に組んだ新しいコンビ。`,
+    photos: faces(
+      [...kaisan.finalists, ...kaisan.comebacks, ...kaisan.restarts].map(
+        (r) => r.id
+      )
+    ),
+  },
+  works(
+    "songs",
+    "お笑い芸人が出した曲まとめ",
+    "オリコン1位のヒット曲から、紅白歌合戦に歌手として出場した芸人まで。"
+  ),
+  fromFeature(business, "作品・仕事"),
+  ...semifinals("m1"),
+  ...semifinals("kok"),
+  {
+    href: smallRaces.HREF,
+    category: "賞レース",
+    title: heading(smallRaces.TITLE),
+    summary: `番組の企画や芸人の発案で生まれた${smallRaceList.length}大会の成り立ちとルール。`,
+    photos: faces(
+      smallRaces.latest.flatMap((l) =>
+        l.edition.winners.map((w) => WINNER_IDS[w])
+      )
+    ),
+  },
+  {
+    href: dattai.HREF,
+    category: "コンビ・ユニット",
+    title: heading(dattai.TITLE),
+    summary: `コンビやトリオを離れた${dattai.left.length}人と、残った組のその後。`,
+    photos: faces(dattai.left.map((l) => l.group.id)),
+  },
+  works(
+    "movies",
+    "お笑い芸人が出演した映画まとめ",
+    "主演作、映画賞の受賞作、芸人が監督した作品と2026年の新作。"
+  ),
+  works(
+    "dramas",
+    "お笑い芸人が出演したドラマまとめ",
+    "主演作から朝ドラ、大河ドラマまで、役名とともに紹介。"
+  ),
+  // 不利益な情報を扱う記事なので、当事者の写真を入口に使わない
+  { ...fromFeature(fushoji, "作品・仕事"), photos: [] },
+]

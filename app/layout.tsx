@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { AdSlot } from "@/components/ad-slot"
 import { Footer, Header, Main, Title } from "@/components/elements/layout"
+import { NAV, TOKUSHU_HREF } from "@/lib/nav"
 import "./reset.css"
 
 export const metadata = {
@@ -50,18 +51,12 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             </Link>
           </Title>
           <nav aria-label="メイン">
-            <Link href="/list/">芸人一覧</Link>
-            <Link href="/doki/">同期</Link>
-            <Link href="/age/">年齢別</Link>
-            <Link href="/from/">出身地別</Link>
-            <Link href="/races/">賞レース</Link>
-            <Link href="/ranking/">ランキング</Link>
-            <Link href="/shitei/">師弟</Link>
-            <Link href="/programs/">番組</Link>
-            <Link href="/agencies/">事務所</Link>
-            <Link href="/venues/">劇場</Link>
-            <Link href="/search/">検索</Link>
-            <Link href="/graph/">相関図</Link>
+            <Link href={TOKUSHU_HREF}>特集</Link>
+            {NAV.map(({ href, label }) => (
+              <Link key={href} href={href}>
+                {label}
+              </Link>
+            ))}
           </nav>
         </Header>
         <Main>
