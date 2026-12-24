@@ -196,8 +196,11 @@ export const STAGE_SLUGS: Record<PrelimStage, string> = {
   準々決勝: "qf",
   準決勝: "sf",
 }
-export const prelimHref = (year: number, stage: string) =>
-  stage in STAGE_SLUGS
+// 予選の結果を集めているのは再開後の2015年から。それより前の準決勝などの記録には回戦別ページがない
+const PRELIM_FROM = 2015
+// 準決勝などはほかの大会にもあるので、M-1 の記録だけをリンクする
+export const prelimHref = (competition: string, year: number, stage: string) =>
+  competition === M1 && year >= PRELIM_FROM && stage in STAGE_SLUGS
     ? `/m1/${year}/${STAGE_SLUGS[stage as PrelimStage]}/`
     : null
 
