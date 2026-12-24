@@ -42,7 +42,13 @@ const label = (id: string) => graph.nodes.get(id)?.label ?? id
 const guides: Record<NavHref, Guide> = {
   "/list/": {
     count: [db.people.length + db.groups.length, "件"],
-    links: ROWS.slice(0, 5).map((r) => [r.label, `/list/${r.slug}/`]),
+    links: [
+      ...ROWS.slice(0, 5).map((r): [string, string] => [
+        r.label,
+        `/list/${r.slug}/`,
+      ]),
+      ["トリオ", "/trio/"],
+    ],
   },
   "/doki/": {
     count: [dokiYears.length, "年分"],
@@ -51,6 +57,7 @@ const guides: Record<NavHref, Guide> = {
         ([y]): [string, string] => [`${y}年デビュー`, `/doki/${y}/`]
       ),
       ["NSCの期別", "/nsc/"],
+      ["芸歴別", "/geireki/"],
     ],
   },
   "/age/": {
@@ -65,10 +72,13 @@ const guides: Record<NavHref, Guide> = {
   },
   "/shumi/": {
     count: [shumiTotal, "人"],
-    links: top(topics, (t) => t.members.length).map((t) => [
-      t.label,
-      topicHref(t.slug),
-    ]),
+    links: [
+      ...top(topics, (t) => t.members.length).map((t): [string, string] => [
+        t.label,
+        topicHref(t.slug),
+      ]),
+      ["血液型別", "/blood/"],
+    ],
   },
   "/from/": {
     count: [prefectures.reduce((n, p) => n + p.people.length, 0), "人"],
@@ -87,6 +97,7 @@ const guides: Record<NavHref, Guide> = {
       ["決勝進出回数", "/ranking/finals/"],
       ["優勝回数", "/ranking/wins/"],
       ["事務所別", "/ranking/agencies/"],
+      ["YouTube登録者数", "/ranking/youtube/"],
     ],
   },
   "/shitei/": {

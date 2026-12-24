@@ -3,7 +3,9 @@ import { FinalsTable } from "@/app/races/client"
 import { races, RaceStats, Records, Years } from "@/app/races/shared"
 import { SemifinalArticleLink } from "@/app/tokushu/[slug]/link"
 import { LastYearLink } from "@/app/tokushu/m1-last-year/link"
+import { M1JudgesLink } from "@/app/tokushu/m1-judges/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
+import { R1Link } from "@/app/tokushu/r1-2027/link"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 
@@ -43,6 +45,8 @@ const Page = async ({ params }: Props) => {
       <h1 className="page-title">{race.name} 歴代決勝</h1>
       <SemifinalArticleLink race={slug} />
       {slug === "m1" && <LastYearLink />}
+      {slug === "m1" && <M1JudgesLink />}
+      {slug === "r1" && <R1Link />}
       {slug === "omoshiroso" && <OmoshirosoLink />}
       <RaceStats race={race} />
       <Records race={race} />

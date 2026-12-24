@@ -155,7 +155,8 @@ const relById = new Map(db.relationships.map((r) => [r.id, r]))
 const membershipById = new Map(
   db.memberships.map((m) => [`m:${m.person_id}:${m.group_id}`, m])
 )
-const youtubeOf = youtubeIndex(youtube as YoutubeDump)
+export const youtubeOf = youtubeIndex(youtube as YoutubeDump)
+export const youtubeDump = youtube as YoutubeDump
 const xIndexed = xIndex(xDump as XDump)
 const newsOf = newsStore()
 // 静的書き出しなのでビルド日（日本時間）より前の公演は出さない
@@ -425,6 +426,10 @@ export const hobbiesOf = (p: { source_ids: string[] }) => {
 // 公式プロフィールの身長（cm）。載っていなければ null
 export const heightOf = (p: { source_ids: string[] }) =>
   yoshimotoProfileOf(p.source_ids)?.height ?? null
+
+// 公式プロフィールの血液型（A・B・O・AB）。載っていなければ null
+export const bloodOf = (p: { source_ids: string[] }) =>
+  yoshimotoProfileOf(p.source_ids)?.blood ?? null
 
 // 1ページの生成でメタデータ・構造化データ・本文から同じノードを続けて引くので、直近の分だけ使い回す
 const NODE_INFO_CACHE = 64

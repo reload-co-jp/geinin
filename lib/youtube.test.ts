@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest"
-import { channelUrls, parseSubscribers, youtubeIndex } from "@/lib/youtube"
+import {
+  channelUrls,
+  parseSubscribers,
+  subscribersOf,
+  youtubeIndex,
+} from "@/lib/youtube"
 
 describe("channelUrls", () => {
   it("チャンネルだけを正規化して重複なく返す", () => {
@@ -22,6 +27,21 @@ describe("parseSubscribers", () => {
     ["チャンネル登録者数 1,234人", 1234],
     ["非公開", null],
   ])("%s → %s", (text, n) => expect(parseSubscribers(text)).toBe(n))
+})
+
+describe("subscribersOf", () => {
+  it("おすすめチャンネルではなく、ページ自身の登録者数を読む", () => {
+    const html = `{"a":"チャンネル登録者数 213万人"},{"content":"チャンネル登録者数 243万人、2159 本の動画"}`
+    expect(subscribersOf(html)).toBe(2430000)
+  })
+  it("以前の表記も読み、見つからなければ null", () => {
+    expect(
+      subscribersOf(
+        `"metadataParts":[{"text":{"content":"チャンネル登録者数 5.09万人"}`
+      )
+    ).toBe(50900)
+    expect(subscribersOf(`"チャンネル登録者数 213万人"`)).toBeNull()
+  })
 })
 
 describe("youtubeIndex", () => {

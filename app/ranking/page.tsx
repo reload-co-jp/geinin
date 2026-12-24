@@ -2,6 +2,8 @@ import Link from "next/link"
 import { FC } from "react"
 import { COMPETITIONS, PERIOD, rankings } from "@/app/ranking/shared"
 import { Conditions, css, RankTable, SemiConditions } from "@/app/ranking/table"
+import { YoutubeRankingLink } from "@/app/ranking/youtube/link"
+import { AgeGapLink } from "@/app/tokushu/age-gap/link"
 import { HeightLink } from "@/app/tokushu/height/link"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -37,6 +39,7 @@ const Page: FC = () => (
         </li>
       ))}
     </ul>
+    <YoutubeRankingLink />
     <InArticleAd />
     {rankings.map((r, i) => (
       <section key={r.slug} id={r.slug} style={{ marginTop: "1.5rem" }}>
@@ -54,6 +57,7 @@ const Page: FC = () => (
       </section>
     ))}
     <HeightLink />
+    <AgeGapLink />
   </div>
 )
 

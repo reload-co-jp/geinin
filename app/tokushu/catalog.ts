@@ -3,14 +3,17 @@
 import { articles, articleTitle } from "@/app/tokushu/[slug]/model"
 import { feature as business } from "@/app/tokushu/business/data"
 import * as dattai from "@/app/tokushu/dattai/model"
+import * as ageGap from "@/app/tokushu/age-gap/model"
 import type { Feature } from "@/app/tokushu/feature"
 import { feature as fushoji } from "@/app/tokushu/fushoji/data"
 import * as height from "@/app/tokushu/height/model"
 import * as kaisan from "@/app/tokushu/kaisan/model"
 import { RESULT } from "@/app/tokushu/m1-2026/data"
+import * as judges from "@/app/tokushu/m1-judges/model"
 import * as noFinals from "@/app/tokushu/no-finals/model"
 import * as omoshiroso from "@/app/tokushu/omoshiroso-2027/model"
 import * as lastYear from "@/app/tokushu/m1-last-year/model"
+import * as r1 from "@/app/tokushu/r1-2027/model"
 import { feature as raceUnits } from "@/app/tokushu/race-units/data"
 import { leaders } from "@/app/tokushu/shared"
 import * as smallRaces from "@/app/tokushu/small-races/model"
@@ -93,6 +96,20 @@ export const catalog: CatalogItem[] = [
     ),
   },
   {
+    href: r1.HREF,
+    category: "賞レース",
+    title: heading(r1.TITLE),
+    summary: `予選の日程、賞金、シードの条件と、過去3大会の成績から見た優勝候補。成績の最上位は${leaders(r1.contenders)}。`,
+    photos: faces(r1.contenders.map((c) => c.id)),
+  },
+  {
+    href: judges.HREF,
+    category: "賞レース",
+    title: heading(judges.TITLE),
+    summary: `2001年から${judges.LATEST}年までの審査員${judges.counts.length}人。最多は${leaders(judges.counts)}の${judges.counts[0].value}回。`,
+    photos: faces(judges.editions[0].judges.map((j) => j.id)),
+  },
+  {
     href: lastYear.HREF,
     category: "賞レース",
     title: heading(lastYear.TITLE),
@@ -110,6 +127,13 @@ export const catalog: CatalogItem[] = [
     title: heading(height.TITLE),
     summary: `吉本興業の公式プロフィールに身長が載る${height.talents.length.toLocaleString()}人を集計。高い順・低い順と、最大${height.gaps[0].value}cm差のコンビ。`,
     photos: faces(height.tallFinalists.map((r) => r.id)),
+  },
+  {
+    href: ageGap.HREF,
+    category: "プロフィール",
+    title: heading(ageGap.TITLE),
+    summary: `生年月日の分かるコンビ${ageGap.pairs.length.toLocaleString()}組を集計。決勝経験コンビの最大は${leaders(ageGap.finalistGaps)}の${ageGap.finalistGaps[0].value}歳差。同い年コンビも。`,
+    photos: faces(ageGap.finalistGaps.map((r) => r.id)),
   },
   {
     href: noFinals.HREF,

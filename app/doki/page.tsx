@@ -26,6 +26,7 @@ const Page: FC = () => (
       {unknown > 0 &&
         `デビュー年を推定できない${unknown.toLocaleString()}人は載せていません。`}
       養成所の同じ期の芸人は<Link href="/nsc/">NSCの期別一覧</Link>
+      に、芸歴ごとの早見表は<Link href="/geireki/">芸歴別の芸人一覧</Link>
       にまとめています。
     </p>
     <InArticleAd />

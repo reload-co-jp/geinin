@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { careerYear, HREF as GEIREKI_HREF, thisYear } from "@/app/geireki/model"
 import { css, ESTIMATED_NOTE, Names, years } from "@/app/doki/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -18,13 +19,17 @@ export const dokiExtraPages = () =>
     extraPages(ps.length, DOKI_PAGE_SIZE).map((n) => ({ year: String(y), n }))
   )
 
+// 「芸歴10年目 芸人」のような検索語に合わせる。来年以降の卒業年は芸歴を出さない
+const careerOf = (year: number) =>
+  year <= thisYear ? `芸歴${careerYear(year)}年目・` : ""
+
 export const dokiMetadata = (year: string, page: number) => {
   const ps = byYear.get(Number(year))
   return ps
     ? {
         // 「2010年組」「〇〇 同期」のような検索語に合わせ、主な芸人名も添える
         title: pageTitle(
-          `${year}年デビューの同期芸人一覧（${year}年組・${ps.length}人）`,
+          `${year}年デビューの同期芸人一覧（${year}年組・${careerOf(Number(year))}${ps.length}人）`,
           page
         ),
         description: `${page > 1 ? `${page}ページ目。` : ""}${year}年にデビューしたお笑い芸人${ps.length}人の同期一覧。${pageSlice(
@@ -74,6 +79,13 @@ export const DokiView = ({ year, page }: { year: string; page: number }) => {
         </span>
       </h1>
       <p className="lead">
+        {y <= thisYear && (
+          <>
+            {thisYear}年で
+            <Link href={GEIREKI_HREF}>芸歴{careerYear(y)}年目</Link>
+            です。
+          </>
+        )}
         賞レース成績や共演の多い順に並べています。名前の下は出身養成所と期です。
         {ESTIMATED_NOTE}
       </p>

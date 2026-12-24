@@ -35,6 +35,18 @@ export const parseSubscribers = (text: string) => {
   return Math.round(Number(m[1].replace(/,/g, "")) * unit)
 }
 
+// チャンネルページの HTML から、そのチャンネル自身の登録者数を読む。
+// ページにはおすすめチャンネルの登録者数も並ぶので、動画の本数が続く見出しの表記だけを使う。
+// 2つ目は2026年10月ごろまでの表記
+export const subscribersOf = (html: string) => {
+  const text =
+    html.match(/"(チャンネル登録者数 [^"、]*人)、[^"]*本の動画"/)?.[1] ??
+    html.match(
+      /"metadataParts":\[\{"text":\{"content":"(チャンネル登録者数[^"]*)"/
+    )?.[1]
+  return text ? parseSubscribers(text) : null
+}
+
 export const youtubeIndex = (dump: YoutubeDump) => {
   const count = new Map<string, number>()
   for (const urls of Object.values(dump.pages))

@@ -32,7 +32,7 @@ pnpm dev
 
 - `/graph/` 関係グラフ / `/search/` 検索
 - `/people/<id>/`・`/groups/<id>/` 芸人・コンビ詳細
-- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/birthday/`（誕生日）・`/shumi/`（趣味・特技）・`/from/`（出身地）
+- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/geireki/`（芸歴）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/birthday/`（誕生日）・`/shumi/`（趣味・特技）・`/blood/`（血液型）・`/trio/`（トリオ）・`/from/`（出身地）
 - `/from/<県>/summary/`・`/age/<年>/summary/` 出身地・生まれ年ごとの賞レース成績の統計、最高成績、ニュースのまとめ
 - `/races/`・`/finals/`・`/m1/<年>/`・`/ranking/` 賞レース
 - `/shitei/` 師弟関係 / `/programs/` 番組 / `/schedule/`・`/venues/` 劇場・ライブの出演予定 / `/tokushu/` 特集
@@ -128,6 +128,14 @@ ISC
 - 趣味・特技別の一覧は `/shumi/` と `/shumi/<種類>/`（`app/shumi/`）。`data/yoshimoto.json` の公式プロフィールの趣味・特技を `model.ts` の `DEFS` の語で分類するので、対象は吉本興業のみ。スポーツは「観戦」「応援」を別の節に分ける。別の意味の語を拾ったら `except` に足す
 - M-1 のラストイヤーの記事は `/tokushu/m1-last-year/`（`app/tokushu/m1-last-year/`）。結成年は `data/m1-formation.json`（M-1 公式の登録）を優先し、結成年＋15年をラストイヤーとする。翌年の出場資格は発表まで「見込み」と書き、発表されたら `page.tsx` の表記を直す。次の大会が終わったら `model.ts` の `NEXT` を進める
 - 芸人の身長ランキングは `/tokushu/height/`（`app/tokushu/height/`）。`data/yoshimoto.json` の公式プロフィールの身長だけを使うので、対象は吉本興業のみ。コンビの身長差は、現メンバー2人とも身長が載っている組で計算する。身長の載る芸人の詳細ページには、順位を添えた記事へのリンクが出る
+- 芸人の YouTube 登録者数ランキングは `/ranking/youtube/`（`app/ranking/youtube/`）。元データは `data/youtube.json` で、`npx tsx scripts/collect-youtube.ts --channels` で登録者数だけを取り直せる（約20分。1件も読み取れないときは、YouTube のページの作りが変わったとみて上書きせずに止まる）
+  - 事務所の公式プロフィールに載っていない本人のチャンネルは `data/youtube-extra.ts` に手入力する。番組・企業など本人のものでないチャンネルは `model.ts` の `NOT_OWN` で除く
+- トリオ芸人の一覧は `/trio/`（`app/trio/`）。解散しておらず、現在のメンバーが3人の `trio` だけを載せる
+- 血液型別の一覧は `/blood/` と `/blood/<型>/`（`app/blood/`）。`data/yoshimoto.json` の公式プロフィールの血液型だけを使うので、対象は吉本興業のみ
+- 芸歴別の早見表は `/geireki/`（`app/geireki/`）。デビューした年を1年目と数える。芸歴ごとの個別ページは `/doki/<年>/` と中身が重なるので作らず、`/doki/<年>/` の title に「芸歴◯年目」を入れて案内する
+- コンビの年齢差の記事は `/tokushu/age-gap/`（`app/tokushu/age-gap/`）。2人の生年月日が年月日まで分かる活動中のコンビが対象。明らかに誤った生年は除く
+- R-1グランプリ2027の記事は `/tokushu/r1-2027/`（`app/tokushu/r1-2027/`）。日程と決勝進出者は `data.ts` に手入力し、優勝候補と歴代の成績は登録データから出す。準々決勝以降の日程、決勝進出者、結果が発表されたら直す
+- M-1 の歴代審査員の記事は `/tokushu/m1-judges/`（`app/tokushu/m1-judges/`）。審査員は `data.ts` に年ごとに手入力し、担当回数と出場時の成績は集計する。次の大会の審査員が発表されたら `data.ts` に足し、`page.tsx` の「前年からの続投」の一文と人数の説明を直す
 - 小さな賞レース（番組内の企画・芸人が仕掛けた大会・単発や若手の大会）は `data/small-races.ts` に、記事の説明文は `data/small-race-details.ts` に手入力する。特集は `/tokushu/small-races/`、ジャンル別の記事はその下の `program`・`comedian`・`oneoff`・`newcomer`、歴代優勝者は `/races/small/`。主要な大会の結果（`competitionResults`）とは分け、ランキングや戦績の集計には含めない。優勝者を足すときは、当サイトに登録があれば `WINNER_IDS` にも id を足す
 - 登録済みの芸人と同名の別人が事務所公式にいるときは、`data/agencies.json` のその人に `"distinct": true` を付ける。付けないと名前で統合される
 - 師弟関係の一覧は `/shitei/`。登録された師弟関係（`master`）だけを、師匠のいない師匠を起点に系譜として並べ、確度と根拠を添える。先輩・後輩や共演は含めない
