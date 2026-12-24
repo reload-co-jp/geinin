@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
+import { AgeGapLink } from "@/app/tokushu/age-gap/link"
 import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { LastYearLink } from "@/app/tokushu/m1-last-year/link"
@@ -76,6 +77,7 @@ const Page = async ({ params }: Props) => {
       <LastYearLink nodeId={`g:${id}`} />
       <OmoshirosoLink nodeId={`g:${id}`} />
       <WorksLinks nodeId={`g:${id}`} />
+      <AgeGapLink nodeId={`g:${id}`} />
       {g.dissolution_date && (
         <div className="page">
           <KaisanLink />

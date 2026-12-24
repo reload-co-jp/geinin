@@ -324,12 +324,14 @@ export const Results: FC<{
         <li key={`${r.year}-${r.competition}-${r.stage}-${r.via}`}>
           <span className="num pf-year">{r.year}</span>
           <span>
-            {r.raceId || prelimHref(r.year, r.stage) || href?.(r) ? (
+            {r.raceId ||
+            prelimHref(r.competition, r.year, r.stage) ||
+            href?.(r) ? (
               <Link
                 href={
                   r.raceId
                     ? nodeHref(r.raceId)
-                    : (prelimHref(r.year, r.stage) ?? href!(r)!)
+                    : (prelimHref(r.competition, r.year, r.stage) ?? href!(r)!)
                 }
               >
                 {r.competition}

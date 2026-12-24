@@ -158,6 +158,10 @@ const key = (s: string) => s.normalize("NFKC").replace(/[\s・]/g, "")
 const sourceId = (id: number) => `yoshimoto:${id}`
 
 // 吉本公式プロフィールの取得結果を手入力データへ統合する。既存レコードは手入力側の id を保ち、空欄だけ補う
+// 公式プロフィールの入力誤り（「0002年」など）は、生年月日を不明として扱う
+const birthOf = (birth: string | null) =>
+  birth && birth >= "1900" ? birth : null
+
 export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
   const byId = new Map(dump.talents.map((t) => [t.id, t]))
   const isGroup = (t: YoshimotoTalent) =>
@@ -221,7 +225,7 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
     const o = parseOrigin(t.origin)
     const existing = peopleByName.get(key(t.name)) ?? manualMemberOf(t)
     if (existing) {
-      existing.birth_date ??= t.birth
+      existing.birth_date ??= birthOf(t.birth)
       existing.birthplace ??= prefectureOf(t.profile?.birthplace)
       existing.career_note ??= t.origin
       existing.photo_url ??= t.photo
@@ -240,7 +244,7 @@ export const mergeYoshimoto = (base: Db, dump: YoshimotoDump): Db => {
       aliases: [],
       agency_id: "yoshimoto",
       debut_date: o.year,
-      birth_date: t.birth,
+      birth_date: birthOf(t.birth),
       birthplace: prefectureOf(t.profile?.birthplace),
       training_school: o.school,
       training_school_term: o.term,

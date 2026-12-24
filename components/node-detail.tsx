@@ -463,9 +463,11 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                     ))}
                   </p>
                 )}
-                {race && prelimHref(race.year, stage) && (
+                {race && prelimHref(race.competition, race.year, stage) && (
                   <p className="pf-small">
-                    <Link href={prelimHref(race.year, stage)!}>
+                    <Link
+                      href={prelimHref(race.competition, race.year, stage)!}
+                    >
                       {stage}の出場コンビをすべて見る →
                     </Link>
                   </p>

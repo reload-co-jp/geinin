@@ -5,16 +5,20 @@ import { prelimYears, stagesOf } from "@/app/m1/shared"
 import { STAGE_SLUGS } from "@/lib/m1"
 import { years } from "@/app/doki/shared"
 import { ageStats, ageSummaryHref, years as ageYears } from "@/app/age/shared"
+import { bloodHref, HREF as BLOOD_HREF, types } from "@/app/blood/model"
 import { dayHref, days } from "@/app/birthday/shared"
 import { topicHref, topics } from "@/app/shumi/model"
 import { ageExtraPages } from "@/app/age/[year]/view"
 import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
+import { HREF as GEIREKI_HREF } from "@/app/geireki/model"
 import { indexedTerms } from "@/app/nsc/shared"
 import { catalog } from "@/app/tokushu/catalog"
 import { unitHref, units } from "@/app/tokushu/units/list"
 import { kindHref, KINDS } from "@/app/tokushu/small-races/model"
 import { rankings } from "@/app/ranking/shared"
+import { HREF as YOUTUBE_HREF } from "@/app/ranking/youtube/model"
+import { HREF as TRIO_HREF } from "@/app/trio/model"
 import {
   agencyIndexable,
   db,
@@ -56,11 +60,14 @@ const sitemap = (): MetadataRoute.Sitemap =>
     "/races/small/",
     "/ranking/",
     ...rankings.map((r) => `/ranking/${r.slug}/`),
+    YOUTUBE_HREF,
+    TRIO_HREF,
     "/shitei/",
     ...races.map((r) => `/races/${r.slug}/`),
     ...raceIds.map(nodeHref),
     ...years.map(([y]) => `/doki/${y}/`),
     ...dokiExtraPages().map(({ year, n }) => pageHref(`/doki/${year}/`, n)),
+    GEIREKI_HREF,
     "/age/",
     ...ageYears.map(([y]) => `/age/${y}/`),
     ...ageExtraPages().map(({ year, n }) => pageHref(`/age/${year}/`, n)),
@@ -72,6 +79,8 @@ const sitemap = (): MetadataRoute.Sitemap =>
     ...days.map((d) => dayHref(d.day)),
     "/shumi/",
     ...topics.map((t) => topicHref(t.slug)),
+    BLOOD_HREF,
+    ...types.map((t) => bloodHref(t.slug)),
     "/from/",
     ...prefectures.map((p) => `/from/${p.slug}/`),
     ...fromExtraPages().map(({ pref, n }) => pageHref(`/from/${pref}/`, n)),
