@@ -396,6 +396,9 @@ const yoshimotoProfiles = new Map<string, YoshimotoProfile>(
 )
 const yoshimotoProfileOf = (sourceIds: string[]) =>
   sourceIds.map((s) => yoshimotoProfiles.get(s)).find(Boolean)
+// 公式プロフィールの身長（cm）。載っていなければ null
+export const heightOf = (p: { source_ids: string[] }) =>
+  yoshimotoProfileOf(p.source_ids)?.height ?? null
 
 // 1ページの生成でメタデータ・構造化データ・本文から同じノードを続けて引くので、直近の分だけ使い回す
 const NODE_INFO_CACHE = 64

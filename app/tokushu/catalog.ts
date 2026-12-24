@@ -5,6 +5,7 @@ import { feature as business } from "@/app/tokushu/business/data"
 import * as dattai from "@/app/tokushu/dattai/model"
 import type { Feature } from "@/app/tokushu/feature"
 import { feature as fushoji } from "@/app/tokushu/fushoji/data"
+import * as height from "@/app/tokushu/height/model"
 import * as kaisan from "@/app/tokushu/kaisan/model"
 import { RESULT } from "@/app/tokushu/m1-2026/data"
 import * as noFinals from "@/app/tokushu/no-finals/model"
@@ -21,6 +22,7 @@ export const CATEGORIES = [
   "賞レース",
   "コンビ・ユニット",
   "作品・仕事",
+  "プロフィール",
 ] as const
 
 export type CatalogItem = {
@@ -88,6 +90,13 @@ export const catalog: CatalogItem[] = [
     photos: faces(
       [...omoshiroso.picks, ...omoshiroso.cast].map((c) => c.nodeId)
     ),
+  },
+  {
+    href: height.HREF,
+    category: "プロフィール",
+    title: heading(height.TITLE),
+    summary: `吉本興業の公式プロフィールに身長が載る${height.talents.length.toLocaleString()}人を集計。高い順・低い順と、最大${height.gaps[0].value}cm差のコンビ。`,
+    photos: faces(height.tallFinalists.map((r) => r.id)),
   },
   {
     href: noFinals.HREF,

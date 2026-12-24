@@ -2,6 +2,7 @@ import Link from "next/link"
 import { FC } from "react"
 import { COMPETITIONS, PERIOD, rankings } from "@/app/ranking/shared"
 import { Conditions, css, RankTable, SemiConditions } from "@/app/ranking/table"
+import { HeightLink } from "@/app/tokushu/height/link"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 
@@ -52,6 +53,7 @@ const Page: FC = () => (
         </Link>
       </section>
     ))}
+    <HeightLink />
   </div>
 )
 
