@@ -386,16 +386,42 @@ export const raceIds = [
   ),
 ]
 
+// 公式の趣味・特技に残っている HTML の文字参照を戻す
+const ENTITIES: Record<string, string> = {
+  "&#x27;": "'",
+  "&#39;": "'",
+  "&quot;": '"',
+  "&lt;": "<",
+  "&gt;": ">",
+  "&amp;": "&",
+}
+const unescape = (xs: string[]) =>
+  xs.map((x) => x.replace(/&(?:#x27|#39|quot|lt|gt|amp);/g, (e) => ENTITIES[e]))
+
 // 吉本公式プロフィールの詳細項目（身長・趣味など）。出典 id から引く
 const yoshimotoProfiles = new Map<string, YoshimotoProfile>(
   (yoshimoto as YoshimotoDump).talents.flatMap((t) =>
     t.profile
-      ? [[`yoshimoto:${t.id}`, t.profile] as [string, YoshimotoProfile]]
+      ? [
+          [
+            `yoshimoto:${t.id}`,
+            {
+              ...t.profile,
+              hobbies: unescape(t.profile.hobbies ?? []),
+              skills: unescape(t.profile.skills ?? []),
+            },
+          ] as [string, YoshimotoProfile],
+        ]
       : []
   )
 )
 const yoshimotoProfileOf = (sourceIds: string[]) =>
   sourceIds.map((s) => yoshimotoProfiles.get(s)).find(Boolean)
+// 公式プロフィールの趣味・特技。載っていなければ null
+export const hobbiesOf = (p: { source_ids: string[] }) => {
+  const y = yoshimotoProfileOf(p.source_ids)
+  return y ? { hobbies: y.hobbies ?? [], skills: y.skills ?? [] } : null
+}
 // 公式プロフィールの身長（cm）。載っていなければ null
 export const heightOf = (p: { source_ids: string[] }) =>
   yoshimotoProfileOf(p.source_ids)?.height ?? null

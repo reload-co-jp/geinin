@@ -5,6 +5,8 @@ import { prelimYears, stagesOf } from "@/app/m1/shared"
 import { STAGE_SLUGS } from "@/lib/m1"
 import { years } from "@/app/doki/shared"
 import { ageStats, ageSummaryHref, years as ageYears } from "@/app/age/shared"
+import { dayHref, days } from "@/app/birthday/shared"
+import { topicHref, topics } from "@/app/shumi/model"
 import { ageExtraPages } from "@/app/age/[year]/view"
 import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
@@ -66,6 +68,10 @@ const sitemap = (): MetadataRoute.Sitemap =>
     ...ageYears
       .filter(([y, ps]) => ageStats(y, ps).finalists > 0)
       .map(([y]) => ageSummaryHref(y)),
+    "/birthday/",
+    ...days.map((d) => dayHref(d.day)),
+    "/shumi/",
+    ...topics.map((t) => topicHref(t.slug)),
     "/from/",
     ...prefectures.map((p) => `/from/${p.slug}/`),
     ...fromExtraPages().map(({ pref, n }) => pageHref(`/from/${pref}/`, n)),

@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { FC } from "react"
 import { Photo } from "@/components/photo"
+import { dayHref } from "@/app/birthday/shared"
 import livesDump from "@/data/lives.json"
 import { db, edgeIndex, graph, today } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
@@ -232,7 +233,12 @@ export const Now: FC = () => {
             <div className="panel">
               <h3>
                 今日が誕生日の芸人
-                <small>{shortDate(today)}</small>
+                <Link
+                  href={dayHref(today.slice(5))}
+                  style={{ fontSize: ".75rem" }}
+                >
+                  {shortDate(today)}生まれの一覧 →
+                </Link>
               </h3>
               <div className="bday">
                 {birthdays.map((p) => (

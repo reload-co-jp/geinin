@@ -1,11 +1,18 @@
 import Link from "next/link"
 import { FC } from "react"
 import { years as ageYears } from "@/app/age/shared"
+import {
+  dayHref,
+  dayLabel,
+  total as birthdayTotal,
+  upcoming,
+} from "@/app/birthday/shared"
 import { years as dokiYears } from "@/app/doki/shared"
 import { prefectures } from "@/app/from/shared"
 import { ROWS } from "@/app/list/shared"
 import { races } from "@/app/races/shared"
 import { rankings } from "@/app/ranking/shared"
+import { topicHref, topics, total as shumiTotal } from "@/app/shumi/model"
 import { db, edgeIndex, graph, programIds, venues } from "@/lib/db"
 import { db as manual } from "@/data/db"
 import { graphHref, nodeHref } from "@/lib/graph"
@@ -51,6 +58,17 @@ const guides: Record<NavHref, Guide> = {
     links: top(ageYears, ([, ps]) => ps.length)
       .toSorted(([a], [b]) => a - b)
       .map(([y]) => [`${y}年生まれ`, `/age/${y}/`]),
+  },
+  "/birthday/": {
+    count: [birthdayTotal, "人"],
+    links: upcoming(3).map((d) => [dayLabel(d.day), dayHref(d.day)]),
+  },
+  "/shumi/": {
+    count: [shumiTotal, "人"],
+    links: top(topics, (t) => t.members.length).map((t) => [
+      t.label,
+      topicHref(t.slug),
+    ]),
   },
   "/from/": {
     count: [prefectures.reduce((n, p) => n + p.people.length, 0), "人"],
@@ -127,8 +145,14 @@ const css = `
 .dir-links { display: flex; flex-wrap: wrap; gap: .1rem .8rem; align-self: end; }
 .dir-links a { position: relative; font-size: .8rem; padding: .15rem 0; text-decoration-thickness: 1px; text-decoration-color: var(--line); }
 .dir-links a:hover { text-decoration-color: var(--accent); }
-@media (max-width: 960px) { .dir { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* 14件なので、最後の1件を広げて段の余りを埋める */
+.dir li:last-child { grid-column-end: span 3; }
+@media (max-width: 960px) {
+  .dir { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dir li:last-child { grid-column-end: span 2; }
+}
 @media (max-width: 700px) {
+  .dir li:last-child { grid-column-end: auto; }
   .dir { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dir li { padding: .8rem; gap: .2rem; }
   .dir-head a { font-size: 1.02rem; }
