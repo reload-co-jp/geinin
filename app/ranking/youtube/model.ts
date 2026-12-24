@@ -32,6 +32,8 @@ const NOT_OWN = [
   "太田唯",
   "竹岡圭",
   "ゴリパラ見聞録",
+  "UNION ARENA",
+  "ラフ×ラフ",
 ]
 
 export type Channel = {
