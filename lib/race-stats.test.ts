@@ -52,6 +52,8 @@ describe("raceStats", () => {
         s.competitions.reduce((n, c) => n + f(c), 0)
       expect(sum((c) => c.entries)).toBe(s.entries)
       expect(sum((c) => c.wins)).toBe(s.wins)
+      expect(s.years.reduce((n, y) => n + y.entries, 0)).toBe(s.entries)
+      expect(s.years.reduce((n, y) => n + y.wins, 0)).toBe(s.wins)
       expect(s.records.filter((r) => r.finals > 0).length).toBe(s.finalists)
       expect(s.records.filter((r) => r.wins > 0).length).toBe(s.champions)
       // 決勝進出者は、最高成績の順で必ず先頭に並ぶ

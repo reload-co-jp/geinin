@@ -41,6 +41,8 @@ export type RaceStats = {
   wins: number
   champions: number
   competitions: CompetitionStats[]
+  // 決勝に出たのべ回数の年ごとの内訳（古い順。間の0回の年も含む）
+  years: { year: number; entries: number; wins: number }[]
   // M-1 で一番先まで進んだ段階ごとの人数（先の段階から）
   m1Stages: { stage: string; people: number }[]
   // 成績のある芸人（最高成績の良い順）
@@ -87,6 +89,22 @@ export const raceStats = (people: string[][]): RaceStats => {
     ]
   })
 
+  const finalYears = finals.map((r) => r.year)
+  const firstYear = Math.min(...finalYears)
+  const years = finals.length
+    ? Array.from(
+        { length: Math.max(...finalYears) - firstYear + 1 },
+        (_, i) => {
+          const rs = finals.filter((r) => r.year === firstYear + i)
+          return {
+            year: firstYear + i,
+            entries: rs.length,
+            wins: rs.filter(isWin).length,
+          }
+        }
+      )
+    : []
+
   const m1Best = each.flatMap(
     (p) => p.results.find((r) => r.competition_name === M1)?.stage ?? []
   )
@@ -98,6 +116,7 @@ export const raceStats = (people: string[][]): RaceStats => {
     wins: finals.filter(isWin).length,
     champions: count(isWin),
     competitions,
+    years,
     m1Stages: [...Map.groupBy(m1Best, (s) => s)]
       .toSorted(([a], [b]) => stageRank(b) - stageRank(a))
       .map(([stage, xs]) => ({ stage, people: xs.length })),
