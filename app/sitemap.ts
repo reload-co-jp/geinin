@@ -9,8 +9,7 @@ import { ageExtraPages } from "@/app/age/[year]/view"
 import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
 import { indexedTerms } from "@/app/nsc/shared"
-import { articles } from "@/app/tokushu/[slug]/model"
-import { features } from "@/app/tokushu/features"
+import { catalog } from "@/app/tokushu/catalog"
 import { unitHref, units } from "@/app/tokushu/units/list"
 import { kindHref, KINDS } from "@/app/tokushu/small-races/model"
 import { rankings } from "@/app/ranking/shared"
@@ -23,6 +22,7 @@ import {
   venues,
 } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
+import { TOKUSHU_HREF } from "@/lib/nav"
 import { pageHref } from "@/lib/paging"
 import { listExtraPages } from "@/app/list/[row]/view"
 import { dokiExtraPages } from "@/app/doki/[year]/view"
@@ -91,19 +91,10 @@ const sitemap = (): MetadataRoute.Sitemap =>
       // 日程別のページ（/m1/{年}/{回戦}/{日付}/）は noindex なので載せない
       ...stagesOf(y).map((s) => `/m1/${y}/${STAGE_SLUGS[s]}/`),
     ]),
-    "/tokushu/m1-2026/",
-    "/tokushu/no-finals/",
-    "/tokushu/kaisan/",
-    "/tokushu/dattai/",
-    ...features.map((f) => f.href),
+    TOKUSHU_HREF,
+    ...catalog.map((c) => c.href),
     ...units.map(unitHref),
-    "/tokushu/omoshiroso-2027/",
-    "/tokushu/songs/",
-    "/tokushu/movies/",
-    "/tokushu/dramas/",
-    "/tokushu/small-races/",
     ...KINDS.map((k) => kindHref(k.kind)),
-    ...articles.map((a) => a.href),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),
   ].map((path) => ({ url: base + path }))
