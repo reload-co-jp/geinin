@@ -1,7 +1,9 @@
 import Link from "next/link"
 import { FC } from "react"
+import { BarList, ChartFigure, CountChart } from "@/components/charts"
 import { Photo } from "@/components/photo"
-import { graph, groupsOfPerson } from "@/lib/db"
+import { programYears } from "@/lib/charts"
+import { graph, groupsOfPerson, programsFetchedAt, programsOf } from "@/lib/db"
 import { nodeHref, raceId, rankLabel } from "@/lib/graph"
 import { formatFetchedAt } from "@/lib/news"
 import { isAbout, newsTimeline, onePerCast } from "@/lib/news-timeline"
@@ -14,6 +16,8 @@ import type { CompetitionResult } from "@/lib/types"
 const RECORD_LIMIT = 100
 const NEWS_LIMIT = 20
 const BEST_LIMIT = 3
+// 出演番組数の推移を出すのに必要な、放送時期の分かる番組の数
+const MIN_DATED_PROGRAMS = 5
 
 const name = (id: string) => graph.nodes.get(id)?.label ?? id
 
@@ -90,6 +94,10 @@ export const RaceSummary: FC<{
       return nodes.length ? [{ ...a, nodes }] : []
     })
   ).slice(0, NEWS_LIMIT)
+  const tv = programYears(
+    [...ids].flatMap(programsOf),
+    Number(programsFetchedAt.slice(0, 4))
+  )
   const tiles: [string, number, string][] = [
     ["決勝進出者", stats.finalists, "人"],
     ["決勝進出のべ", stats.entries, "回"],
@@ -110,6 +118,29 @@ export const RaceSummary: FC<{
                 <span className="pf-stat-unit">{unit}</span>
               </div>
             ))}
+          </div>
+          <div className="ch-grid">
+            {stats.years.length > 1 && (
+              <ChartFigure title="決勝進出のべ回数（年別）">
+                <CountChart
+                  label="年ごとの賞レース決勝進出のべ回数"
+                  unit="回"
+                  series={["優勝以外の決勝進出", "優勝"]}
+                  data={stats.years.map((y) => ({
+                    key: String(y.year),
+                    values: [y.entries - y.wins, y.wins],
+                  }))}
+                />
+              </ChartFigure>
+            )}
+            {stats.competitions.length > 1 && (
+              <ChartFigure title="決勝進出のべ回数（大会別）">
+                <BarList
+                  unit="回"
+                  items={stats.competitions.map((c) => [c.name, c.entries])}
+                />
+              </ChartFigure>
+            )}
           </div>
           <div className="rs-scroll">
             <table>
@@ -169,25 +200,11 @@ export const RaceSummary: FC<{
       {stats.m1Stages.length > 0 && (
         <>
           <h3 className="pf-section">M-1グランプリの最高到達段階</h3>
-          <div className="rs-scroll">
-            <table style={{ width: "auto" }}>
-              <thead>
-                <tr>
-                  <th scope="col">段階</th>
-                  <th scope="col" className="n">
-                    人数
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {stats.m1Stages.map((s) => (
-                  <tr key={s.stage}>
-                    <th scope="row">{s.stage}</th>
-                    <td className="n">{s.people.toLocaleString()}人</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="ch-grid">
+            <BarList
+              unit="人"
+              items={stats.m1Stages.map((s) => [s.stage, s.people])}
+            />
           </div>
         </>
       )}
@@ -242,6 +259,31 @@ export const RaceSummary: FC<{
               {stats.records.length.toLocaleString()}人）。
             </p>
           )}
+        </>
+      )}
+
+      {tv.dated >= MIN_DATED_PROGRAMS && tv.years.length > 1 && (
+        <>
+          <h2>テレビ出演番組数の推移</h2>
+          <div className="ch-grid">
+            <ChartFigure title="出演番組のべ本数（年別）">
+              <CountChart
+                line
+                label="年ごとのテレビ出演番組のべ本数"
+                unit="本"
+                series={["出演番組"]}
+                data={tv.years.map((y) => ({
+                  key: y.key,
+                  values: [y.count],
+                }))}
+              />
+            </ChartFigure>
+          </div>
+          <p className="pf-muted pf-small">
+            Wikipedia（{programsFetchedAt}
+            取得、出典未照合）に放送時期の記載がある番組だけを、本人と現在所属しているコンビ・グループの出演ごとに数えています。記載の少ない芸人や時期は実際より少なく、
+            {programsFetchedAt.slice(0, 4)}年は途中までの数です。
+          </p>
         </>
       )}
 

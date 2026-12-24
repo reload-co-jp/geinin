@@ -930,3 +930,168 @@ h2.pf-name {
   padding: 0;
   font-size: 0.9rem;
 }
+
+/* グラフ（components/charts.tsx） */
+.ch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1rem 1.5rem;
+  margin: 0.75rem 0;
+}
+.ch-grid > * {
+  max-width: 560px;
+}
+.ch {
+  --ch-bg: var(--paper);
+  min-width: 0;
+}
+.ch-grid .ch {
+  --ch-bg: var(--surface);
+  padding: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.ch + .ch {
+  margin-top: 0.75rem;
+}
+.ch-grid .ch + .ch {
+  margin-top: 0;
+}
+.ch figcaption {
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+.ch svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ch svg text {
+  fill: var(--muted);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.ch svg .ch-peak {
+  fill: var(--text);
+  font-weight: 700;
+  /* 目盛り線と重なっても読めるように縁取る */
+  paint-order: stroke;
+  stroke: var(--ch-bg);
+  stroke-width: 3;
+}
+.ch-line {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.ch-path {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.ch-s0 {
+  fill: var(--blue);
+  background: var(--blue);
+}
+.ch-s1 {
+  fill: var(--accent);
+  background: var(--accent);
+}
+.ch-hit rect {
+  fill: transparent;
+}
+.ch-hit:hover rect {
+  fill: var(--blue-soft);
+}
+.ch-hit circle {
+  fill: var(--blue);
+  stroke: var(--ch-bg);
+  stroke-width: 2;
+  opacity: 0;
+}
+.ch-hit .ch-win {
+  fill: var(--accent);
+}
+.ch-hit .ch-end,
+.ch-hit .ch-win,
+.ch-hit:hover circle {
+  opacity: 1;
+}
+.ch svg .ch-tip {
+  fill: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+}
+.ch-hit:hover .ch-tip {
+  opacity: 1;
+}
+.ch-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  font-size: 0.75rem;
+}
+.ch-legend i {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.35rem;
+  border-radius: 2px;
+}
+.ch-table {
+  font-size: 0.75rem;
+}
+.ch-table summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+.ch-table th,
+.ch-table td {
+  padding: 0.15rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+.ch-bars {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+}
+.ch-bars li {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 0.6rem;
+  align-items: center;
+}
+/* 棒の最大幅は、右に置く値の幅を引いた分 */
+.ch-track {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-right: 3.5rem;
+}
+.ch-track i {
+  flex-shrink: 0;
+  height: 0.9rem;
+  min-width: 2px;
+  background: var(--blue);
+  border-radius: 0 4px 4px 0;
+}
+.ch-track b {
+  white-space: nowrap;
+}
+/* 図は幅に合わせて縮むので、狭い画面では文字を大きめに描いて読める大きさを保つ */
+@media (max-width: 600px) {
+  .ch svg text {
+    font-size: 12px;
+  }
+  .ch svg .ch-tip {
+    font-size: 13px;
+  }
+}

@@ -231,6 +231,20 @@ export const resultsOf = (nodeId: string) =>
       : []),
   ].toSorted((a, b) => a.year - b.year)
 
+// 大会の開催年（準決勝以前だけが登録されている年を含む、古い順）
+const heldYears = new Map(
+  [...Map.groupBy(db.competitionResults, (r) => r.competition_name)].map(
+    ([name, rs]) => [name, [...new Set(rs.map((r) => r.year))].toSorted()]
+  )
+)
+export const heldYearsOf = (competition: string) =>
+  heldYears.get(competition) ?? []
+
+// Wikipedia に載っているテレビ出演番組。無ければ空
+export const programsOf = (nodeId: string) =>
+  programDump.nodes[nodeId]?.items ?? []
+export const programsFetchedAt = programDump.fetched_at
+
 const careerOf = (
   since: string | null,
   until: string | null,

@@ -14,8 +14,14 @@ import {
   surelyAbout,
   type LatestArticle,
 } from "@/lib/latest"
+import { newsCoverage, newsMonths, type Count } from "@/lib/charts"
 import { stageRank } from "@/lib/m1"
-import { NEWS_DIR, readNewsShard, type NewsEntry } from "@/lib/news"
+import {
+  NEWS_DIR,
+  newsShardOf,
+  readNewsShard,
+  type NewsEntry,
+} from "@/lib/news"
 
 // 全シャードのニュースを、本人の記事だけの 1 本のタイムライン（新しい順）にまとめる。
 // サーバー側の静的生成専用。全件を読むので、最初に使うときに一度だけ組み立てる
@@ -94,4 +100,35 @@ export const onePerCast = (articles: LatestArticle[]) => {
     const cast = a.nodes.toSorted().join()
     return !seen.has(cast) && !!seen.add(cast)
   })
+}
+
+// 月ごとの記事数を出すのに必要な、記事をもれなく保存できている月数と本人の記事数
+const MIN_MONTHS = 3
+const MIN_ARTICLES = 3
+
+// 本人の記事の月ごとの件数。シャードを開くたびに全員分を数え、記事本体は保持しない
+const monthsCache = new Map<string, Map<string, Count[]>>()
+export const newsMonthsOf = (nodeId: string): Count[] => {
+  const shard = newsShardOf(nodeId)
+  let data = monthsCache.get(shard)
+  if (!data) {
+    data = new Map(
+      Object.entries(readNewsShard(NEWS_DIR, shard)).flatMap(
+        ([id, entry]): [string, Count[]][] => {
+          // 同名の芸人がいると、記事がどちらのものか分からないので外す
+          if (!graph.nodes.has(id) || sameName(id).length) return []
+          const months = newsCoverage(entry)
+          if (months.length < MIN_MONTHS) return []
+          const articles = mergeNews([[id, entry]], (_, items) =>
+            strictNews(items, name(id), relatedNames(id))
+          ).filter((a) => a.date >= months[0] && isAbout(id, a.title))
+          return articles.length >= MIN_ARTICLES
+            ? [[id, newsMonths(months, articles)]]
+            : []
+        }
+      )
+    )
+    monthsCache.set(shard, data)
+  }
+  return data.get(nodeId) ?? []
 }

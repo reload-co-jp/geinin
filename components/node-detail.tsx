@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { FC } from "react"
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
+import { MediaCharts, RaceChart } from "@/components/charts"
 import { Heading, Profile } from "@/components/profile"
 import {
   Cards,
@@ -20,7 +21,16 @@ import { prefectures as fromPrefectures } from "@/app/from/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
 import { prelimYears } from "@/app/m1/shared"
-import { agencyName, nodeInfo, raceIds, raceStagesOf, sameName } from "@/lib/db"
+import {
+  agencyName,
+  heldYearsOf,
+  nodeInfo,
+  raceIds,
+  raceStagesOf,
+  sameName,
+} from "@/lib/db"
+import { programYears, raceSeries } from "@/lib/charts"
+import { newsMonthsOf } from "@/lib/news-timeline"
 import { connectionSummary, relatedPeople, rivalCount } from "@/lib/connections"
 import { M1, prelimHref } from "@/lib/m1"
 import {
@@ -50,6 +60,9 @@ import { formatFetchedAt } from "@/lib/news"
 
 const SITE = "https://geinin.reload.co.jp"
 const ageYearSet = new Set(ageYears.map(([y]) => y))
+
+// 出演番組数の推移を出すのに必要な、放送時期の分かる番組の数
+const MIN_DATED_PROGRAMS = 3
 
 // 芸人・グループ詳細ページ本体（サーバー側で生成）
 export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
@@ -220,6 +233,17 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           name: p.name,
         }))
     : []
+  // 成績とメディア露出の推移（グラフ）
+  const races = listed ? raceSeries(info.results, heldYearsOf) : []
+  const tv =
+    listed && info.programs
+      ? programYears(
+          info.programs.items,
+          Number(info.programs.fetched_at.slice(0, 4))
+        )
+      : null
+  const tvShown = tv && tv.dated >= MIN_DATED_PROGRAMS && tv.years.length >= 2
+  const newsCounts = listed ? newsMonthsOf(nodeId) : []
   return (
     // 見た目は app/reset.css の .nd（詳細パネルとは分ける）
     <article className="nd">
@@ -345,6 +369,40 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         factHrefs={factHrefs}
         resultHref={resultHref}
         extra={[
+          ...(races.length > 0
+            ? [
+                {
+                  title: "賞レース成績の推移",
+                  body: <RaceChart name={info.name} series={races} />,
+                  position: "top" as const,
+                  id: "race-chart",
+                },
+              ]
+            : []),
+          ...(tvShown || newsCounts.length > 0
+            ? [
+                {
+                  title: "メディア露出の推移",
+                  body: (
+                    <MediaCharts
+                      name={info.name}
+                      tv={
+                        tvShown
+                          ? {
+                              ...tv,
+                              total: info.programs!.items.length,
+                              fetchedAt: info.programs!.fetched_at,
+                            }
+                          : null
+                      }
+                      news={newsCounts}
+                    />
+                  ),
+                  position: "top" as const,
+                  id: "media-chart",
+                },
+              ]
+            : []),
           ...(summary.length > 0
             ? [
                 {
