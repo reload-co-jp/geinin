@@ -384,7 +384,10 @@
       }
     ]
   },
-  "g:tap-m1-42599": { "fetched_at": "2026-12-22T08:37:41.429Z", "items": [] },
+  "g:tap-m1-42599": {
+    "fetched_at": "2026-12-22T08:37:41.429Z",
+    "items": []
+  },
   "g:titan-m1-20062": {
     "fetched_at": "2026-12-22T08:37:53.514Z",
     "items": [
@@ -1463,83 +1466,6 @@
   "p:newstaff-m1-9459-3": {
     "fetched_at": "2026-12-22T04:06:05.785Z",
     "items": []
-  },
-  "p:ohtapro-kitabayashiasuka": {
-    "fetched_at": "2026-12-22T04:10:53.205Z",
-    "items": [
-      {
-        "title": "〈ヴィノテラス〉「第6回ヴィノテラスカップ」優勝は高橋知佳さん 決勝は1点差、準優勝は敗者復活から勝ち上がった北林由嗣さん - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92V1VtTFBJYVJqUXFsR3FTYk9JNk45Nl9uNmJMR0JTNDZOTGRHMlQ3eGlHbndfNVFlY3EyLUhDQmQ0djdEVVhOUXZrYVBGVmRaa3B5YTN4dU1QdjFVeHVOZGpCTnppUlNJR3c?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 07:00:02 GMT",
-        "source": "PR TIMES"
-      },
-      {
-        "title": "ヴィノテラスカップ、高橋 知佳さんが優勝 1点差で北林 由嗣さんに競り勝つ - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hMlFVS1pnV2QxNkY1SWllZXBGZFlOeDF3Z2ZCb3cxRnpNbm1kMTVKak9CMWhZam1uVDVyVC1hdjNvZmVwZVBJ?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 07:00:02 GMT",
-        "source": "Dellows News"
-      },
-      {
-        "title": "北林氏が取締役に／やまびこ・3月30日付人事異動 - 農経しんぽう",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByLURKSGhvQ1RZT1RmMGR1LXJFTUZHUXlrYUxDeFFadGNoZ09KeDBYMW12S0QzbHlLNUU2STVUUjRjUFhWdnVEN0RB?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-        "source": "農経しんぽう"
-      },
-      {
-        "title": "酒米作りに取り組む北林さん、最優秀賞 秋田県ＪＡ青年大会で「主張発表」【一覧あり】 - 秋田魁新報電子版",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45SkJYZjdIRWl5Tkt0RTNZb0xvdFg2ZkR5Zk5VY0pxVU44TzdaN2M4UV9xOEMxdXcxblBBRlh2Tlhaa1J2cGxUTWFpMTJnYVZ1OGZFbE94NlRSaWkya2ZBT253?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "source": "秋田魁新報電子版"
-      },
-      {
-        "title": "酒米作りに取り組む北林さん、最優秀賞 秋田県ＪＡ青年大会で「主張発表」 - 47NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ueUkweFdnTUtpZnphcmpabFBUZ0MzaExLTjhoeXFmLWUxbGQxM3EzTXBnMVRXZFNFeVpEdUF6NmgxcnhZSEExV3hmWQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "source": "47NEWS"
-      },
-      {
-        "title": "農中の北林理事長､金利上昇も｢日本への投資の魅力変わらない｣ - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WNC02andsTkZIcUwzRWxfRmExbEVGV0ZEYXpXeC10S1BacDZva0FRbno3VWJMZS10OWxFXzhRck9FQlFsRGpaakhhVHdLSkZCaGFPckZFZ2d3aWYtVGJ5U1AwUy1OVGMxemxCVW5kWHZFVUF2QTBn?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-        "source": "Bloomberg.com"
-      },
-      {
-        "title": "北林みなみ個展「A Stranger Looks Like…」がWISH LESS galleryで開催 - ADF Web Magazine",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc2ZHZkNWMWE3VWZEbV9BTS0xd1ZVbmxiSFlzQTl3b18wRFdTUGRmcVZuV0d0S2JUbFhwVVlIYkc1TWY4cENTTFhBY1hRUF9OV0RaRG01M3pzSjZLR3JteGtjNERxeWFBVGs2MXBjR3VwTEpLa0VHM3MtYmJERE5FNzRQd21hQWNqMl9qSXRDcmMyeERzTXNuajlQQzdMeThK?oc=5",
-        "pubDate": "Sat, 07 Nov 2026 08:00:00 GMT",
-        "source": "ADF Web Magazine"
-      },
-      {
-        "title": "北林みなみ 「A Stranger Looks Like...」 （WISH LESS） - Tokyo Art Beat",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2lVcjc5RTN6YjZoTmExUk9PRnZSa0FmUFR5dTVGV0hxMHFnTVI0R1ZVcWZVOGkwN0NNdnppQTN0ZDlTS3FyNjZPQWt0RktEbmQ2RDdFMGVIZjFocmIyV3NQZ1F6NldHbk5RNFBlVmZzQlc3dEwtNXR4YXhMa3MxUUZKSVF4ZDBfampEZGQ1N0thTmQweFBpdklCaW0tVDkt?oc=5",
-        "pubDate": "Thu, 05 Nov 2026 09:40:13 GMT",
-        "source": "Tokyo Art Beat"
-      },
-      {
-        "title": "北林 拓丈：デジタル：日立 - Hitachi Global",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQW1oTHY0QVdDQjRqVXIta1psNFFtOG1sX0FFS2kxVmt1dG5MNWw2TG55aU9xa0J3WGZNV0RVTW1FMDNmRnFULTJZbkFnR0szdXAwZ0UybFJNN2toSDFMNHMtcnY1M0ZUYXZkczRJbmxZMDFSbndKeFhCdnhacEFTaV93SWZwdmlCZHc?oc=5",
-        "pubDate": "Mon, 28 Sep 2026 04:19:08 GMT",
-        "source": "Hitachi Global"
-      },
-      {
-        "title": "スティガーとボワシがXCC新世界王者に輝く 北林力と中仙道侑毅はフルラップ完走 - MTB世界選手権2026 2日目 - シクロワイアード",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkZmNwb1I1Yy03MHZHSmh2N3pKMC0xeUdodzhlRmtiTjRRVHFJY1RBS0Rmdl92eU1hR3EwcVZiZ0ZVS1h0dlRGMl9IVjNIY2hoWnRpUQ?oc=5",
-        "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT",
-        "source": "シクロワイアード"
-      },
-      {
-        "title": "北林 康弘：生成ＡＩ時代の水危機に、デジタルでどう挑むか - 慶應義塾",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcW85ZkJlMktjSUNtNXdOY2tkTDVGRXBWeTZqRmFSQ0VWZUp0R0c5NHNVSkFNY3c4WWtKVE83bW9TSEZ4RmNacHIxUE5LRGg1TF9kZlFLUjdDdFZTWk5sSVhKb2RRa0JFQnBGcmg2bnoxNWtaencwMk5TNWM2V0RqeTZSclN3WElHbHpxag?oc=5",
-        "pubDate": "Thu, 30 Jul 2026 07:00:00 GMT",
-        "source": "慶應義塾"
-      },
-      {
-        "title": "北林力がMTBアジア選手権を制す XCCとXCOのダブルタイトル獲得 - MTBアジア選手権2026 3+4日目 - シクロワイアード",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZWlo3d3ZNU3ZCbzlPZlNnMS14TC1EWFYwUEpDVHJDTkx3cWJqUFdhQnd0Y0dMd1BQNVROTFRJQnBKQURhbURXSGlMaDBIYjNXNkVTUw?oc=5",
-        "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT",
-        "source": "シクロワイアード"
-      }
-    ]
   },
   "p:ohtapro-yamaguchiayako": {
     "fetched_at": "2026-12-22T04:12:15.653Z",

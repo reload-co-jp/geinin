@@ -82,7 +82,7 @@ export const kohaku: Kohaku[] = [
   {
     year: 2008,
     count: 59,
-    by: ["p:ohtapro-tsurunotakeshi"],
+    by: ["つるの剛士"],
     name: "羞恥心 with Pabo",
     song: "羞恥心〜陽は、また昇る紅白スペシャル",
   },
@@ -225,7 +225,7 @@ export const songBlocks: Block[] = [
       {
         title: "羞恥心",
         date: "2008-04-09",
-        by: ["p:ohtapro-tsurunotakeshi"],
+        by: ["つるの剛士"],
         credit: "羞恥心",
         note: "『クイズ!ヘキサゴンII』から生まれたユニットのデビュー曲。つるの剛士がリーダーを務めた。2008年のオリコン年間5位で、日本レコード大賞の特別賞も受けた。",
         award: "オリコン最高2位",
@@ -1071,7 +1071,7 @@ export const dramaBlocks: Block[] = [
       {
         title: "ウルトラマンダイナ",
         date: "1997-09-06",
-        by: ["p:ohtapro-tsurunotakeshi"],
+        by: ["つるの剛士"],
         credit: "毎日放送・TBS系",
         role: "アスカ・シン",
         note: "つるの剛士が主人公を演じた特撮ドラマ。『ヘキサゴン』で人気になる10年ほど前の出演作。",

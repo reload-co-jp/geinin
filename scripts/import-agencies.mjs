@@ -7,6 +7,16 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs"
 
 const OUT = new URL("../data/agencies.json", import.meta.url)
 const WAIT_MS = 1000
+// 事務所公式に載っているが芸人ではない人。取り込まず、取り込み済みなら外す
+const readExcluded = () =>
+  new Set(
+    JSON.parse(
+      readFileSync(
+        new URL("../data/not-comedians.json", import.meta.url),
+        "utf8"
+      )
+    ).map((t) => t.url)
+  )
 
 const decode = (s) =>
   s
@@ -359,11 +369,11 @@ export const mergeMembers = (old, next) => {
   return [...kept, ...rest.values()]
 }
 
-const crawl = async (agency, conf, data, refetch, save) => {
+const crawl = async (agency, conf, data, excluded, refetch, save) => {
   const found = new Map()
   for (const url of conf.list) {
     for (const t of conf.links(await get(url)))
-      if (!found.has(t.url)) found.set(t.url, t)
+      if (!found.has(t.url) && !excluded.has(t.url)) found.set(t.url, t)
     await sleep(WAIT_MS)
   }
   console.log(`${agency}: 一覧 ${found.size}件`)
@@ -402,9 +412,12 @@ const main = async () => {
   const args = process.argv.slice(2)
   const refetch = args.includes("--all")
   const targets = args.filter((a) => !a.startsWith("--"))
+  const excluded = readExcluded()
   const data = new Map(
     existsSync(OUT)
-      ? JSON.parse(readFileSync(OUT, "utf8")).talents.map((t) => [t.url, t])
+      ? JSON.parse(readFileSync(OUT, "utf8"))
+          .talents.filter((t) => !excluded.has(t.url))
+          .map((t) => [t.url, t])
       : []
   )
   const save = () =>
@@ -425,7 +438,7 @@ const main = async () => {
     Object.entries(AGENCIES)
       .filter(([a]) => !targets.length || targets.includes(a))
       .map(([a, conf]) =>
-        crawl(a, conf, data, refetch, save).catch((e) =>
+        crawl(a, conf, data, excluded, refetch, save).catch((e) =>
           console.warn(`${a}: ${e.message}`)
         )
       )

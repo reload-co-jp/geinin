@@ -11045,10 +11045,8 @@
     },
     "p:ohtapro-aoiroichigo-2": null,
     "p:ohtapro-aoiroichigo-3": null,
-    "p:ohtapro-arasawamamoru": null,
     "p:ohtapro-axolotl-1": null,
     "p:ohtapro-axolotl-2": null,
-    "p:ohtapro-ayakinao": null,
     "p:ohtapro-bankaradio": {
       "title": "バンカラジオ"
     },
@@ -11067,7 +11065,6 @@
     "p:ohtapro-dachouclub": null,
     "p:ohtapro-daimonyosaku": null,
     "p:ohtapro-dangerous": null,
-    "p:ohtapro-danserina": null,
     "p:ohtapro-darlinhoney-1": null,
     "p:ohtapro-darlinhoney-2": null,
     "p:ohtapro-futoumatsubara-1": null,
@@ -11084,17 +11081,9 @@
     },
     "p:ohtapro-greenpeace-1": null,
     "p:ohtapro-greenpeace-2": null,
-    "p:ohtapro-gushikenyoko": null,
     "p:ohtapro-hanaichigo-1": null,
     "p:ohtapro-hanaichigo-2": null,
-    "p:ohtapro-hatakeyamatakanori": null,
     "p:ohtapro-hatchgogo": null,
-    "p:ohtapro-hemmiemiri": {
-      "title": "辺見えみり"
-    },
-    "p:ohtapro-hikomaro": {
-      "title": "彦摩呂"
-    },
     "p:ohtapro-honjituwaseitennari": {
       "title": "本日は晴天なり (お笑い芸人)",
       "birth_date": "1983-01-11",
@@ -11107,14 +11096,7 @@
     },
     "p:ohtapro-identity-1": null,
     "p:ohtapro-identity-2": null,
-    "p:ohtapro-iidakisuke": {
-      "title": "飯田基祐"
-    },
     "p:ohtapro-instantjonson": null,
-    "p:ohtapro-iriyamaanna": {
-      "title": "入山杏奈"
-    },
-    "p:ohtapro-isobesachiyo": null,
     "p:ohtapro-iwachan": {
       "title": "岩ちゃん",
       "birth_date": "1979-11-27",
@@ -11132,7 +11114,6 @@
       "school": "NSC東京",
       "term": 2
     },
-    "p:ohtapro-kagawakuronosuke": null,
     "p:ohtapro-kanesadayukio": null,
     "p:ohtapro-kannazuki": {
       "title": "神奈月",
@@ -11148,18 +11129,11 @@
       "birthplace": "東京都",
       "masters": ["片岡鶴八", "隼ジュン"]
     },
-    "p:ohtapro-kitabayashiasuka": {
-      "title": "北林明日香"
-    },
-    "p:ohtapro-kitahararie": {
-      "title": "北原里英"
-    },
     "p:ohtapro-kogashu": {
       "title": "古賀シュウ",
       "birth_date": "1967-10-06",
       "birthplace": "愛知県"
     },
-    "p:ohtapro-koidekosuke": null,
     "p:ohtapro-koidemaho": {
       "title": "小出真保",
       "birth_date": "1982-02-24",
@@ -11174,9 +11148,6 @@
     "p:ohtapro-kojirasehusky-1": null,
     "p:ohtapro-kojirasehusky-2": null,
     "p:ohtapro-konomi-1": null,
-    "p:ohtapro-kotaro": null,
-    "p:ohtapro-kubomari": null,
-    "p:ohtapro-kunishimanaoki": null,
     "p:ohtapro-m1-10052-1": null,
     "p:ohtapro-m1-10052-2": null,
     "p:ohtapro-m1-10081-1": null,
@@ -11415,7 +11386,6 @@
       "birth_date": "1967-08-11",
       "birthplace": "山口県"
     },
-    "p:ohtapro-matsuokaemiko": null,
     "p:ohtapro-matsuzakikatsutoshi": {
       "title": "松崎克俊",
       "birth_date": "1983-09-02",
@@ -11426,17 +11396,10 @@
         }
       ]
     },
-    "p:ohtapro-memuchisato": null,
-    "p:ohtapro-minaminohana": {
-      "title": "南野巴那"
-    },
     "p:ohtapro-miyashitakusanagi-1": null,
-    "p:ohtapro-mizusawashun": null,
-    "p:ohtapro-mizushimamarina": null,
     "p:ohtapro-monsieurpierr": {
       "title": "ムッシュ・ピエール"
     },
-    "p:ohtapro-morisakoei": null,
     "p:ohtapro-moshimoshi-1": null,
     "p:ohtapro-moshimoshi-2": {
       "title": "いけ"
@@ -11450,40 +11413,11 @@
     "p:ohtapro-nadjagrandiva": {
       "title": "ナジャ・グランディーバ"
     },
-    "p:ohtapro-nagaokanaohiko": null,
     "p:ohtapro-nagon-1": null,
     "p:ohtapro-nagon-2": null,
-    "p:ohtapro-nakairika": {
-      "title": "中井りか"
-    },
-    "p:ohtapro-nakashi": {
-      "title": "なかし",
-      "birth_date": "1993-07-07",
-      "groups": [
-        {
-          "title": "スペードの3",
-          "former": true
-        }
-      ],
-      "birthplace": "長野県"
-    },
-    "p:ohtapro-nakashimadaisuke": null,
-    "p:ohtapro-nasusaya": null,
-    "p:ohtapro-negishidaisuke": null,
     "p:ohtapro-nobueyou": {
       "title": "信江勇"
     },
-    "p:ohtapro-nomashinpei": null,
-    "p:ohtapro-norokayo": {
-      "title": "野呂佳代"
-    },
-    "p:ohtapro-okawayuha": null,
-    "p:ohtapro-onishikenken": null,
-    "p:ohtapro-onoteppei": null,
-    "p:ohtapro-oshimayuko": {
-      "title": "大島優子"
-    },
-    "p:ohtapro-otayui": null,
     "p:ohtapro-oyatakayasu": {
       "title": "大矢剛康"
     },
@@ -11506,42 +11440,27 @@
       ],
       "birthplace": "東京都"
     },
-    "p:ohtapro-saitokeiko": {
-      "title": "斉藤慶子"
-    },
     "p:ohtapro-sanjyurokugousen-1": null,
     "p:ohtapro-sanyuteirakumaro": {
       "title": "三遊亭楽麻呂"
     },
-    "p:ohtapro-sashihararino": {
-      "title": "指原莉乃"
-    },
     "p:ohtapro-sasurairaby-1": null,
     "p:ohtapro-sasurairaby-2": null,
-    "p:ohtapro-sekiguchimai": null,
     "p:ohtapro-shiina-1": null,
     "p:ohtapro-shiina-2": null,
-    "p:ohtapro-shiraishisaori": null,
     "p:ohtapro-shirasunokougeki": null,
     "p:ohtapro-smilykikuchi": {
       "title": "スマイリーキクチ",
       "birth_date": "1972-01-16",
       "birthplace": "東京都"
     },
-    "p:ohtapro-sonobekotoko": null,
     "p:ohtapro-stretchees-1": null,
     "p:ohtapro-stretchees-2": null,
-    "p:ohtapro-sudoukouichi": null,
     "p:ohtapro-takadachihiro": {
       "title": "高田千尋",
       "birth_date": "1985-04-16",
       "birthplace": "青森県"
     },
-    "p:ohtapro-takagikatsuya": null,
-    "p:ohtapro-takaseryukichi": null,
-    "p:ohtapro-takashimareiko": null,
-    "p:ohtapro-takemotosatoko": null,
-    "p:ohtapro-taniguchifumi": null,
     "p:ohtapro-tatekawatadashirou": {
       "title": "立川只四楼",
       "birth_date": "1979-06-18",
@@ -11552,7 +11471,6 @@
     },
     "p:ohtapro-timemachinesangou-1": null,
     "p:ohtapro-timemachinesangou-2": null,
-    "p:ohtapro-tomoya": null,
     "p:ohtapro-tsuchidateruyuki": {
       "title": "土田晃之",
       "birth_date": "1972-09-01",
@@ -11563,15 +11481,10 @@
         }
       ]
     },
-    "p:ohtapro-tsurunotakeshi": {
-      "title": "つるの剛士"
-    },
     "p:ohtapro-unbalance_kurokawa-1": null,
-    "p:ohtapro-utsumiseiko": null,
     "p:ohtapro-wagayusuke": null,
     "p:ohtapro-worldorter": null,
     "p:ohtapro-yamaguchiayako": null,
-    "p:ohtapro-yamamotokohei": null,
     "p:ohtapro-yamazakimotors": {
       "title": "ヤマザキモータース",
       "birth_date": "1969-02-23",
@@ -11587,13 +11500,11 @@
       ],
       "birthplace": "滋賀県"
     },
-    "p:ohtapro-yamazakitoru": null,
     "p:ohtapro-yanagiharakanako": {
       "title": "柳原可奈子",
       "birth_date": "1986-02-03",
       "birthplace": "東京都"
     },
-    "p:ohtapro-zopp": null,
     "p:okanoyoichi": {
       "title": "岡野陽一",
       "birth_date": "1981-11-29",

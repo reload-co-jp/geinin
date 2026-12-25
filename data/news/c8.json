@@ -536,7 +536,10 @@
       }
     ]
   },
-  "g:y14338": { "fetched_at": "2026-12-22T08:05:14.871Z", "items": [] },
+  "g:y14338": {
+    "fetched_at": "2026-12-22T08:05:14.871Z",
+    "items": []
+  },
   "g:y14640": {
     "fetched_at": "2026-12-22T08:07:37.317Z",
     "items": [
@@ -1318,101 +1321,6 @@
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VblVlMlhvQTItc01fZmE1aHpCczd3TDBXUzNSbHg3ZzVQeHhYbWFaRUFzbWdsMmJ0bmJNYV9LMkVBMHNhT0lIeEF2SVJiWkl3ZUE?oc=5",
         "pubDate": "Sat, 22 Feb 2025 08:00:00 GMT",
         "source": "アジア航測"
-      }
-    ]
-  },
-  "p:ohtapro-negishidaisuke": {
-    "fetched_at": "2026-12-22T04:11:28.355Z",
-    "items": [
-      {
-        "title": "前田愛、15年ぶりに「めしや」に来店した“サチコ”役で久々の地上波ドラマ出演に「懐かしい」と視聴者沸く＜深夜食堂6＞ - WEBザテレビジョン",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96bkVTSXBoOFRxS1k2V0hOY1NCS0F0eVFjZ0I0T0VhNU96QXpRWF9sT1ViRm96OXVlRmIxRFVoRGFxWjFHRVlaZnJteFpwNndPM0ZfbU9nME9Cdw?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 20:12:51 GMT",
-        "source": "WEBザテレビジョン"
-      },
-      {
-        "title": "（埼玉）朝霞市根岸台７丁目で下半身露出　１２月２１日 - ｄメニューニュース",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS0ZaTFNhRGdjWFdWZzFwNGk4SWtraFlnRDJNa19Gc1BETFZ2cERiRWpkUm0tOTZiMFprNXktRjI2NElya0I3NHpqVXlJbXg1d0JlM1BMYUlfMHhuSUpFRGhpS3dDeEQzVVZRME1DN1ZvTlNXQTNZTWVDMjRDdm5IWk03N0g4SHBUN3Z5MU9odTUxZ1NCUUxNWFlSblPSAaIBQVVfeXFMT3FfOEMtODZ2clpBOTZUZHgwX1F0cDRuTUlBejVqSW1lUm53YmZsVlFPLVNKblc2M2RqM29kSDNTamhtU3hCLUk5Qy1tMVJJSC1JbDFfbVBLVG9idFAyYm9sazVwRWtzUFpDdDJILUNOVXNYTy1aSWNPZEE5cGJSdzMtTnNaeXozSWQ4QjBCSG1lbVRmeTd2bGxVNVFpNGk3REZ3?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 13:50:41 GMT",
-        "source": "ｄメニューニュース"
-      },
-      {
-        "title": "京浜東北根岸線で人身事故 運転再開（レスキューナウニュース） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ReExMVWdBQkJxVEFaeTdKckpMVkxTNWVkVmZBcXNFeldkYnJqOUdQc2R1dXl4UGNubGxkYjYxanlIZjFqZDRRYkQ4RWY0SF9Wdk1OTDRzNXpHaEo3OC1pZ0hHbF8xd2tUWlJnZHFhZnpQUFVkYWx6b0ZVVF9GY0E?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 14:40:00 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "＜六甲山大学＞「午」から「未」へ 27日、六甲山牧場で「干支の引き継ぎ式」【根岸真理が案内 山の四季便り】 - 神戸新聞",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMllLTnEzMHJNQzQzaEJ6bGdpcFFhZkM0c1B4bXRkRFRmYm9aSkdXMHhsbElseThHdmNaQTBialgzMkJKY0xaMTJfRnFIZmU2YmdDbjN0YXplbGVUWlVpUkRpclY4LThGd2pSSHRpSC1qd1VuVU5TdWF5Nzc4bElFSWoyOEdpLVRFX0otR0FPcU9zTmxTZjBCZ1FEa3BCMDNNU1Rra0RGRGU2bHFSNTVERQ?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 20:10:00 GMT",
-        "source": "神戸新聞"
-      },
-      {
-        "title": "京浜東北根岸線で人身事故 一部運転見合わせ（レスキューナウニュース） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yVERIZGdZZ1k1aURLdHI1NmpUbk45OG9pTVJNVVBsZnZzTHh2djRBSkpKYjNSQ3ZjYVlpRjNJWUJwR19aNDZBemFoMjItRTZsTnRVWThraEhCSnBBMURpSW82RUtkMUs0ZjFuUlE2X051SEU5Y28zc3cxeUdwZDQ?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 13:35:00 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "【注目馬動向】JBCレディスクラシック勝ち馬アンズアメは根岸Sからの始動が本線　トウカイマシェリはギャラクシーSへ | 競馬ニュース - netkeiba - netkeiba",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhUW1PVDFWX3NJS2YzTUNfc0tXRXR3cko3WmgzTEJEQTFDWjhPWm5ZcFNDYTF2UFBPY2JhN2dYZGJ4VjhOSS03NXl3WUdWaGF2R3VQbkt1a01RMURiLW9RWXNfaWRfdVVCWkN1SWppaEHSAXZBVV95cUxPSEtaTFdnUFFOdG5IMU1QbFVyb2ZuYVdkVl9xTE9qeVpIQnVtVnJ3dmhwMTEzMzVkTks0Y0JRVXFDZUtYRjRvamJxczd2a1NxVFVZU2FyeWdFME5oUzg3eG9HNkR1aGYyV01COUpoTnN2VVY3eWZ3?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 06:07:00 GMT",
-        "source": "netkeiba"
-      },
-      {
-        "title": "大原優乃カムバック&amp;根岸季衣シリーズ初参戦！ 市原隼人主演「おいしい給食 うまそげ王国」キービジュアル＆新特報完成 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GdHhlSjNHd2pPdlo4cnFXSnZ5UlQ4STJycmUyamRDTGtuVkdZZGVaUm5YOGoyU05aNFFoTUNzOEVSTXBxa0ZRR0tuUzYwV2JndnAtQzItY2ZxcTRJOE1FWTk3U3d4emtKd0ZoM1BTYkR6ZDQtazUtTDBZWEdFdnc?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 03:00:00 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "【注目馬動向】ＪＢＣレディスクラシック勝ち馬アンズアメは根岸Ｓからの始動が本線 トウカイマシェリはギャラクシーＳへ - 馬トク",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMGNIZm40UEJYVFZhcUxOclFwdG0yS0tRamZlS0x2OTNVa01SN210U0JwNlcwa2JaaEtvRXJMcnFual9BWTF4eUdlMDVsSjNNNkFFbUJCTDVzbXlBWkdVd2p2THFFYVpnWGFuUDF3?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 06:07:00 GMT",
-        "source": "馬トク"
-      },
-      {
-        "title": "西南学院大学教授根岸陽太さん講演会「国際人権法で語る死刑制度」 2027年1月9日(土) | 福岡おでかけ・イベント情報 - 西日本新聞me",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0ZFV5QUtwRnhTaWMyUkNaUzdmYXB0akc5RmF4UG5HZG9RMEFIZ055dkstZjN0bW42aWJSZFRSV3E2cHcwdVdIX2pFOEROdTdIbTlNSkVNVXEtZ0s0dEE?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 01:53:54 GMT",
-        "source": "西日本新聞me"
-      },
-      {
-        "title": "競馬トピ アンズアメは根岸Ｓへ - 福島民報デジタル",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MVkstRlNkOGhmWXR5SVZwRWktYk50T05TcFhfNkFnbHNwdzdJcHZXSXREVVh6U1VKUTU4N1BqODFZdk13OEdpRHVxTXdRcWc?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 08:59:00 GMT",
-        "source": "福島民報デジタル"
-      },
-      {
-        "title": "“人気RQ”根岸しおり ミニスカ・公団ちゃんコス姿披露に「カワ格好いい」「お似合いで超綺麗で美人」（スポニチアネックス） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hOHItTFhEdThPdjFDMllIazFPSEpwTU00alJFN0JveFZnT3RmWDNHWVBYVTF6SDVFUTh4cGJoUjdWWW5fQV9SckUzRUM1cFloeWlnMzZVNGJhZHNLWHcxXzNGR1dpNy1BV0VCZ2t4cDJrcHNLbXVZWHdlRnYxUTA?oc=5",
-        "pubDate": "Thu, 12 Nov 2026 07:27:08 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "根岸しおり公式インスタグラム(@negishio_lv)から - スポニチ Sponichi Annex",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdEpfLWxMRjZJRDZWRVh0VFFZVUpBX3lWV1AwbVVMMVVYa2Z1YjZTbVRsbllOemQ5NF9IYjFIN2JyRkkyQkNSdWNKTUNRMF9mb2pIVzNLM0RxWU1FRVVVWkc1UmNmV2pibDg2NFF4c1ZuYzllcHVKVFZYU1dKeVZXa3p6dUtxNHNjY1JJWjlkd3dRM2drUVE?oc=5",
-        "pubDate": "Thu, 12 Nov 2026 07:38:45 GMT",
-        "source": "スポニチ Sponichi Annex"
-      },
-      {
-        "title": "根岸交差点で車２台が衝突する「右直事故」 男女３人が負傷 宮沢橋開通後から事故が３倍以上に〈仙台市〉 - FNNプライムオンライン",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UbVM5RDZ6U1BNZDI5M1R3ZDloT1pEYlVSV3l1RjlBOU4xaGh3R3BhUEtXanhSakFqREdGVm42cngwM2pmU2EwNVNiOVFidw?oc=5",
-        "pubDate": "Tue, 10 Nov 2026 02:47:00 GMT",
-        "source": "FNNプライムオンライン"
-      },
-      {
-        "title": "新宮沢橋前でまた「右直事故」 男女3人けが 仙台・太白区 - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PcXN4cXAwaUdKNUo0cXNpc3o4eFJYVHJwcjFVUGVfakxlaTJ5WU05Q3hkUkx6M19qUVNQWndNbGJDUVFhaWpSRTR3N0EweVNZTHo1dVRmX1hUby1yVVJobFFZQkMxVVk?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 14:47:00 GMT",
-        "source": "TBS NEWS DIG"
-      },
-      {
-        "title": "仙台市の根岸交差点で右直事故 男女3人は胸の痛みを訴え病院搬送 ＜宮城＞（ミヤギテレビ） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EU2hxWThwUHdYck9rZ2Uxa2hmZ0wtWk81SmxmYWJaZExUX29KZWFHSi0xajBySFE3aXNOdHlrTW4tU0VYS3oxR0dGa0JFcEc0UC1Wck4xUUMwOU1Db01PdGNPZFlwLVk2akxiM0x0VTFiRTFlOWhzQ2djaGktbGs?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 13:50:01 GMT",
-        "source": "Yahoo!ニュース"
       }
     ]
   },
