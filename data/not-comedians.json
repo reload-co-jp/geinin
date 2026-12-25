@@ -388,5 +388,65 @@
     "url": "https://www.ohtapro.co.jp/talent/zopp.html",
     "name": "zopp",
     "job": "作詞家"
+  },
+  {
+    "agency": "jinrikisha",
+    "url": "https://www.p-jinriki.com/talent/izumiharuka/",
+    "name": "泉 春花",
+    "job": "俳優"
+  },
+  {
+    "agency": "jinrikisha",
+    "url": "https://www.p-jinriki.com/talent/matsumaruyuki/",
+    "name": "松丸友紀",
+    "job": "アナウンサー"
+  },
+  {
+    "agency": "jinrikisha",
+    "url": "https://www.p-jinriki.com/talent/niimikeisuke/",
+    "name": "新實 啓介",
+    "job": "俳優"
+  },
+  {
+    "agency": "jinrikisha",
+    "url": "https://www.p-jinriki.com/talent/ookouchihiroshi/",
+    "name": "大河内 浩",
+    "job": "俳優"
+  },
+  {
+    "agency": "jinrikisha",
+    "url": "https://www.p-jinriki.com/talent/ryougaharuhi/",
+    "name": "遼河はるひ",
+    "job": "俳優"
+  },
+  {
+    "agency": "jinrikisha",
+    "url": "https://www.p-jinriki.com/talent/takeokakei/",
+    "name": "竹岡 圭",
+    "job": "モータージャーナリスト"
+  },
+  {
+    "agency": "shochiku",
+    "url": "https://www.shochikugeino.co.jp/talents/asatotakuto/",
+    "name": "安里拓土",
+    "job": "俳優"
+  },
+  {
+    "agency": "shochiku",
+    "url": "https://www.shochikugeino.co.jp/talents/hamaguchiyoshiyuki/",
+    "name": "濱口善幸",
+    "job": "占い師"
+  },
+  {
+    "agency": "shochiku",
+    "url": "https://www.shochikugeino.co.jp/talents/kawaiiruka/",
+    "name": "河合いるか",
+    "job": "俳優・声優"
+  },
+  {
+    "agency": "shochiku",
+    "url": "https://www.shochikugeino.co.jp/talents/nakanousagi/",
+    "name": "中野うさぎ",
+    "job": "俳優・モデル"
   }
 ]
