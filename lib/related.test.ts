@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { db, nodeInfo } from "@/lib/db"
+import { costarsOf, db, nodeInfo, venues } from "@/lib/db"
 import {
   faqOf,
   recommendations,
@@ -41,7 +41,10 @@ test("よくある質問で相方・事務所・メンバーに答える", () =>
 })
 
 test("ライブ出演のある芸人は共演者と出演劇場をおすすめに出す", () => {
-  const id = personId("齋藤のようなもの")
+  // 公演データは取り直すたびに変わるので、劇場ページのある会場に出る芸人のうち共演者が最も多い人で確かめる
+  const [id] = [...new Set(venues.flatMap((v) => v.regulars.map((x) => x.id)))]
+    .filter((x) => x.startsWith("p:"))
+    .toSorted((a, b) => costarsOf(b).length - costarsOf(a).length)
   const r = recommendations(id)
   expect(r.live.length).toBeGreaterThan(0)
   expect(r.live[0].reason).toMatch(/共演/)
