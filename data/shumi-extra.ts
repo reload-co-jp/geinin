@@ -100,13 +100,14 @@ export const extraEpisodes = [
     date: "2017-12-30",
     url: "https://getnavi.jp/homeappliances/216586/",
     source: "GetNavi web",
-    // 土田晃之、品川祐、ユウキロック、松橋周太呂、かじがや卓哉
+    // 土田晃之、品川祐、ユウキロック、松橋周太呂、かじがや卓哉、劇団ひとり
     people: [
       "p:ohtapro-tsuchidateruyuki",
       "p:y55",
       "p:yuukirokku",
       "p:y2640",
       "p:y6537",
+      "p:ohtapro-gekidanhitori",
     ],
   },
 ]
