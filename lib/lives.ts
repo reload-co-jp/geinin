@@ -11,6 +11,8 @@ export type Live = {
 }
 export type LivesDump = {
   fetched_at: string
+  // 掲載元ごとの取得日。fetched_at はこの中で最も古い日
+  source_fetched_at?: Record<string, string>
   lives: Live[]
 }
 
