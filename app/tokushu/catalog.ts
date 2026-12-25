@@ -17,6 +17,7 @@ import * as r1 from "@/app/tokushu/r1-2027/model"
 import { feature as raceUnits } from "@/app/tokushu/race-units/data"
 import { leaders } from "@/app/tokushu/shared"
 import * as smallRaces from "@/app/tokushu/small-races/model"
+import { talents } from "@/app/tokushu/talents/data"
 import { feature as units } from "@/app/tokushu/units/data"
 import { hrefOf, worksOf, type Kind } from "@/app/tokushu/works/model"
 import { smallRaces as smallRaceList, WINNER_IDS } from "@/data/small-races"
@@ -26,6 +27,7 @@ export const CATEGORIES = [
   "賞レース",
   "コンビ・ユニット",
   "作品・仕事",
+  "特技・容姿",
   "プロフィール",
 ] as const
 
@@ -121,6 +123,7 @@ export const catalog: CatalogItem[] = [
       )}など、2027年が最後の挑戦になる見込みの${lastYear.next.length}組の成績。準決勝進出組のラストイヤー早見表も。`,
     photos: faces(lastYear.next.map((a) => a.id)),
   },
+  ...talents.map((f) => fromFeature(f, "特技・容姿")),
   {
     href: height.HREF,
     category: "プロフィール",

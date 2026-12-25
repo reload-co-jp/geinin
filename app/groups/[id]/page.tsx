@@ -7,6 +7,7 @@ import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { LastYearLink } from "@/app/tokushu/m1-last-year/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
+import { TalentLinks } from "@/app/tokushu/talents/link"
 import { WorksLinks } from "@/app/tokushu/works/link"
 import { xUrl } from "@/lib/x"
 import { groupMeta } from "@/lib/meta"
@@ -77,6 +78,7 @@ const Page = async ({ params }: Props) => {
       <LastYearLink nodeId={`g:${id}`} />
       <OmoshirosoLink nodeId={`g:${id}`} />
       <WorksLinks nodeId={`g:${id}`} />
+      <TalentLinks nodeId={`g:${id}`} />
       <AgeGapLink nodeId={`g:${id}`} />
       {g.dissolution_date && (
         <div className="page">

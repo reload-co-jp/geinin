@@ -6,7 +6,7 @@ import { cardCss, FeatureCard } from "./cards"
 import { catalog, CATEGORIES } from "./catalog"
 
 const TITLE = "お笑い芸人の特集記事一覧"
-const DESCRIPTION = `芸人データベースの特集記事${catalog.length}本の一覧。M-1グランプリなど賞レースの結果と記録、コンビの解散・脱退・ユニット、芸人の曲・映画・ドラマ・事業、身長ランキングをテーマ別にまとめています。`
+const DESCRIPTION = `芸人データベースの特集記事${catalog.length}本の一覧。M-1グランプリなど賞レースの結果と記録、コンビの解散・脱退・ユニット、芸人の曲・映画・ドラマ・事業、歌や演技がうまい芸人、身長ランキングをテーマ別にまとめています。`
 
 export const metadata = {
   title: TITLE,
@@ -26,7 +26,7 @@ const Page: FC = () => (
     />
     <h1 className="page-title">特集記事</h1>
     <p className="lead">
-      賞レースの記録、コンビの解散と再出発、舞台の外での仕事、身長などのプロフィール。登録データと報道をもとにまとめた
+      賞レースの記録、コンビの解散と再出発、舞台の外での仕事、歌や演技の実力、身長などのプロフィール。登録データと報道をもとにまとめた
       {catalog.length}本。
     </p>
     {CATEGORIES.map((c, i) => (

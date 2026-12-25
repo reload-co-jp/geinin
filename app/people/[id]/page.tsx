@@ -5,6 +5,7 @@ import { BloodLink } from "@/app/blood/link"
 import { HeightLink } from "@/app/tokushu/height/link"
 import { M1JudgesLink } from "@/app/tokushu/m1-judges/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
+import { TalentLinks } from "@/app/tokushu/talents/link"
 import { WorksLinks } from "@/app/tokushu/works/link"
 import { xUrl } from "@/lib/x"
 import { personMeta } from "@/lib/meta"
@@ -82,6 +83,7 @@ const Page = async ({ params }: Props) => {
       <M1JudgesLink nodeId={`p:${id}`} />
       <OmoshirosoLink nodeId={`p:${id}`} />
       <WorksLinks nodeId={`p:${id}`} />
+      <TalentLinks nodeId={`p:${id}`} />
       <HeightLink nodeId={`p:${id}`} />
     </>
   )
