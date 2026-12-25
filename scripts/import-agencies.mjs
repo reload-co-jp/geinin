@@ -101,12 +101,19 @@ export const AGENCIES = {
     links: (html) =>
       all(
         html,
-        /<a href="([\w-]+\.html)">[\s\S]*?<rb>([^<]+)<\/rb>\s*<rt>([^<]*)<\/rt>/g
-      ).map((m) => ({
-        url: `https://www.ohtapro.co.jp/talent/${m[1]}`,
-        name: decode(m[2]),
-        kana: decode(m[3]) || null,
-      })),
+        /<a href="([\w-]+\.html)">[\s\S]*?<ruby[^>]*>([\s\S]*?)<\/ruby>/g
+      ).map((m) => {
+        // 姓と名でふりがなが分かれている（<rb>土田</rb><rt>つちだ</rt><rb>晃之</rb>…）
+        const part = (tag) =>
+          all(m[2], new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "g")).map((x) =>
+            decode(x[1])
+          )
+        return {
+          url: `https://www.ohtapro.co.jp/talent/${m[1]}`,
+          name: part("rb").join(""),
+          kana: part("rt").filter(Boolean).join(" ") || null,
+        }
+      }),
     members: (html) =>
       names(
         html,

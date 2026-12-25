@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-10-25",
+  "fetched_at": "2026-12-25",
   "nodes": {
     "p:matsumoto": {
       "page": "松本人志",
@@ -94065,6 +94065,481 @@
           "status": "past"
         }
       ]
+    },
+    "g:uturn": {
+      "page": "U-turn",
+      "items": [
+        {
+          "title": "お笑い向上委員会 笑わせろ!",
+          "note": "テレビ朝日",
+          "status": null
+        },
+        {
+          "title": "ボキャブラ天国シリーズ",
+          "note": "キャッチコピーは回転禁止の青春",
+          "status": null
+        },
+        {
+          "title": "社会の窓→社会の窓2",
+          "note": "フジテレビ",
+          "status": null
+        },
+        {
+          "title": "アクセスJ 現代社会をみる",
+          "note": "NHK教育テレビ",
+          "status": null
+        },
+        {
+          "title": "笑売繁盛!",
+          "note": "日本テレビ、テレビ初出演",
+          "status": null
+        },
+        {
+          "title": "赤坂お笑いオールスターライブ",
+          "note": "TBS",
+          "status": null
+        },
+        {
+          "title": "爆笑BOOING",
+          "note": "関西テレビ、勝ち抜けず",
+          "status": null
+        },
+        {
+          "title": "GAHAHA王国",
+          "note": "テレビ朝日",
+          "status": null
+        },
+        {
+          "title": "新品部隊",
+          "note": "フジテレビ",
+          "status": null
+        },
+        {
+          "title": "BSヤングナイト・真夜中の王国",
+          "note": "NHK、渋谷発!お笑い宇宙計画第1部",
+          "status": null
+        },
+        {
+          "title": "MOGITATE!バナナ大使",
+          "note": "TBS、ゴジラと宣伝マンとして",
+          "status": null
+        },
+        {
+          "title": "学校では教えてくれないこと!!",
+          "note": "フジテレビ",
+          "status": null
+        },
+        {
+          "title": "年の初めの地獄絵図!芸能界ガマン王決定戦最も危険な耐久レース",
+          "note": "TBS、1995年1月3日",
+          "status": null
+        },
+        {
+          "title": "ビートたけしのお笑いウルトラクイズ",
+          "note": "日本テレビ、第17回",
+          "status": null
+        },
+        {
+          "title": "芸能界大ボケだらけの天才クイズ王決定戦",
+          "note": "フジテレビ、エキシビジョン若手戦",
+          "status": null
+        },
+        {
+          "title": "朝まで生スポ8H来て見てさわってフジテレビ",
+          "note": "フジテレビ、1997年1月2日",
+          "status": null
+        },
+        {
+          "title": "ウモクビ",
+          "note": "フジテレビ",
+          "status": null
+        },
+        {
+          "title": "AHERA",
+          "note": "テレビ朝日",
+          "status": null
+        },
+        {
+          "title": "オールスター感謝祭",
+          "note": "TBS",
+          "status": null
+        },
+        {
+          "title": "激突 なりきりスター天下とったる歌合戦!",
+          "note": "フジテレビ、1997年5月27日",
+          "status": null
+        },
+        {
+          "title": "ブレイクもの!",
+          "note": "フジテレビ、1998年",
+          "status": null
+        },
+        {
+          "title": "爆笑オンエアバトル",
+          "note": "NHK",
+          "status": null
+        },
+        {
+          "title": "いろもん",
+          "note": "日本テレビ、1999年",
+          "status": null
+        },
+        {
+          "title": "ダウンタウンDX",
+          "note": "よみうりテレビ",
+          "status": null
+        },
+        {
+          "title": "笑う子犬の生活",
+          "note": "フジテレビ",
+          "status": null
+        },
+        {
+          "title": "未来ナース",
+          "note": "TBS",
+          "status": null
+        },
+        {
+          "title": "ビッグ・ウェンズデイ",
+          "note": "TBS",
+          "status": null
+        },
+        {
+          "title": "めちゃ²イケてるッ!",
+          "note": "フジテレビ、1999年",
+          "status": null
+        },
+        {
+          "title": "恋愛倶楽部・ピュアピュア",
+          "note": "テレビ朝日",
+          "status": null
+        },
+        {
+          "title": "ものまね紅白歌合戦",
+          "note": "フジテレビ系列、1998年10月8日 - 2001年12月25日",
+          "status": "past"
+        },
+        {
+          "title": "アイドル2000.com",
+          "note": "東海テレビ、2000年4月 - 2000年9月",
+          "status": "past"
+        },
+        {
+          "title": "明石家マンション物語",
+          "note": "フジテレビ、1999年10月13日 - 2001年9月26日",
+          "status": "past"
+        },
+        {
+          "title": "新春かくし芸大会",
+          "note": "フジテレビ、1997年 - 2001年",
+          "status": "past"
+        }
+      ]
+    },
+    "p:ohtapro-tsuchidateruyuki": {
+      "page": "土田晃之",
+      "items": [
+        {
+          "title": "ジョブチューン アノ職業のヒミツぶっちゃけます!",
+          "note": "2014年1月11日 - 、TBS",
+          "status": "current"
+        },
+        {
+          "title": "にちようチャップリン → そろそろ にちようチャップリン → ぴったり にちようチャップリン",
+          "note": "2017年4月9日 - 、テレビ東京",
+          "status": "current"
+        },
+        {
+          "title": "欅って、書けない?→そこ曲がったら、櫻坂?",
+          "note": "2015年10月5日 - 、テレビ東京",
+          "status": "current"
+        },
+        {
+          "title": "アメトーーク!",
+          "note": "テレビ朝日",
+          "status": null
+        },
+        {
+          "title": "秘密のケンミンSHOW",
+          "note": "読売テレビ",
+          "status": null
+        },
+        {
+          "title": "ロンドンハーツ",
+          "note": "テレビ朝日",
+          "status": null
+        },
+        {
+          "title": "くりぃむナントカ",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "未来観測 つながるテレビ@ヒューマン",
+          "note": "NHK総合",
+          "status": "past"
+        },
+        {
+          "title": "ヴェルディが好きだ",
+          "note": "日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "フューチャーガールズ",
+          "note": "東海テレビ",
+          "status": "past"
+        },
+        {
+          "title": "YOU・遊・気分 土曜だ!ぴょん",
+          "note": "長野放送",
+          "status": "past"
+        },
+        {
+          "title": "カチンコ!",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "きになるオセロ",
+          "note": "ABC",
+          "status": "past"
+        },
+        {
+          "title": "銭形金太郎",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "リンカーン",
+          "note": "TBS",
+          "status": "past"
+        },
+        {
+          "title": "サラリーマンNEO",
+          "note": "NHK総合",
+          "status": "past"
+        },
+        {
+          "title": "人生もっと満喫アワー トキめけ!ウィークワンダー",
+          "note": "フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "朝までガンダム",
+          "note": "メ〜テレ",
+          "status": "past"
+        },
+        {
+          "title": "激安バラエティー",
+          "note": "TBS",
+          "status": "past"
+        },
+        {
+          "title": "中井正広のブラックバラエティ",
+          "note": "日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "内村プロデュース",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "学べる!!ニュースショー!",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "爆笑問題の検索ちゃん",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "カツケン 勝間経済研究所",
+          "note": "BSジャパン",
+          "status": "past"
+        },
+        {
+          "title": "オレたち!クイズMAN",
+          "note": "TBS",
+          "status": "past"
+        },
+        {
+          "title": "SUPER SURPRISE",
+          "note": "日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "さしこのくせに〜この番組はAKBとは全く関係ありません〜",
+          "note": "TBS",
+          "status": "past"
+        },
+        {
+          "title": "DON!",
+          "note": "日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "ぼいすた!",
+          "note": "BS-TBS",
+          "status": "past"
+        },
+        {
+          "title": "今すぐ使える豆知識 クイズ雑学王・『雑学王』",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "週刊育児ニュース",
+          "note": "テレビ大阪",
+          "status": "past"
+        },
+        {
+          "title": "業界トップニュース",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "ダチョ・リブレ「ばっかス」",
+          "note": "テレ朝チャンネル",
+          "status": "past"
+        },
+        {
+          "title": "爆笑学園ナセバナ〜ル!",
+          "note": "MBS",
+          "status": "past"
+        },
+        {
+          "title": "最高のクレーム",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "激論!どっちマニア",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "あっちマニア",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "ストライクTV",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "アレはスゴイはず!?",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "そうだったのか!池上彰の学べるニュース",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "てんとうむChu!の世界をムチューにさせます宣言!",
+          "note": "日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "恋愛総選挙",
+          "note": "フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "アレはスゴかった!!",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "※AKB調べ",
+          "note": "フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "そうだ旅",
+          "note": "どっか",
+          "status": "past"
+        },
+        {
+          "title": "僕らが考える夜",
+          "note": "フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "ネプ&イモトの世界番付",
+          "note": "日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "ヒルナンデス!",
+          "note": "2011年3月30日 - 2014年3月26日、日本テレビ",
+          "status": "past"
+        },
+        {
+          "title": "相葉マナブ",
+          "note": "2013年4月21日 - 2015年12月6日、テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "バイキング→バイキングMORE",
+          "note": "2014年4月4日 - 2022年4月1日、フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "直撃LIVE グッディ!",
+          "note": "2015年4月3日 - 2017年3月31日、フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "こそこそチャップリン → じわじわチャップリン",
+          "note": "2015年10月4日 - 2017年3月25日、テレビ東京",
+          "status": "past"
+        },
+        {
+          "title": "『ぷっ』すま",
+          "note": "テレビ朝日",
+          "status": "past"
+        },
+        {
+          "title": "この指と〜まれ!",
+          "note": "フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "さんまのお笑い向上委員会",
+          "note": "2015年4月18日 - 2021年1月16日、フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "この差って何ですか?",
+          "note": "2014年12月7日・2015年4月12日 - 2021年3月2日、TBS",
+          "status": "past"
+        },
+        {
+          "title": "VS嵐",
+          "note": "フジテレビ",
+          "status": "past"
+        },
+        {
+          "title": "発見!タカトシランド",
+          "note": "北海道文化放送",
+          "status": "past"
+        },
+        {
+          "title": "日立 世界・ふしぎ発見!",
+          "note": "TBS",
+          "status": "past"
+        },
+        {
+          "title": "ダウンタウンDX",
+          "note": "読売テレビ",
+          "status": "past"
+        }
+      ]
     }
   },
   "none": [
@@ -98803,7 +99278,6 @@
     "p:ohtapro-timemachinesangou-1",
     "p:ohtapro-timemachinesangou-2",
     "p:ohtapro-tomoya",
-    "p:ohtapro-tsuchidateruyuki",
     "p:ohtapro-unbalance_kurokawa-1",
     "p:ohtapro-utsumiseiko",
     "p:ohtapro-wagayusuke",
@@ -100819,6 +101293,7 @@
     "p:shochiku-toiretorening-2",
     "p:watanabe-4000098-1",
     "p:watanabe-4000098-2",
-    "p:watanabe-4000098-3"
+    "p:watanabe-4000098-3",
+    "p:tsushimamorihiro"
   ]
 }

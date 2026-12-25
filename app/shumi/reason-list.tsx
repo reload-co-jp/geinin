@@ -32,7 +32,7 @@ export const Reasons: FC<{
     )}
     {notes.map((n) => (
       <li key={n.url}>
-        <b>記事</b>
+        <b>{n.official ? "公式" : "記事"}</b>
         {n.text}（
         <a href={n.url} target="_blank" rel="noopener noreferrer">
           {n.source}

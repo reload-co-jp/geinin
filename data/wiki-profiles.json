@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-25",
   "nodes": {
     "g:100company-m1-16336": null,
     "g:100company-m1-19937": null,
@@ -3121,6 +3121,12 @@
       "formation_date": "2009",
       "dissolution_date": "2022",
       "members": ["阿諏訪泰義", "金子学"]
+    },
+    "g:uturn": {
+      "title": "U-turn",
+      "formation_date": "1991-04",
+      "dissolution_date": "2001-12",
+      "members": ["土田晃之", "対馬盛浩"]
     },
     "g:victor-m1-106": null,
     "g:victor-m1-11256": null,
@@ -11474,7 +11480,16 @@
     "p:ohtapro-timemachinesangou-1": null,
     "p:ohtapro-timemachinesangou-2": null,
     "p:ohtapro-tomoya": null,
-    "p:ohtapro-tsuchidateruyuki": null,
+    "p:ohtapro-tsuchidateruyuki": {
+      "title": "土田晃之",
+      "birth_date": "1972-09-01",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "U-turn"
+        }
+      ]
+    },
     "p:ohtapro-tsurunotakeshi": {
       "title": "つるの剛士"
     },
@@ -14139,6 +14154,7 @@
       ],
       "birthplace": "東京都"
     },
+    "p:tsushimamorihiro": null,
     "p:tsuyoshi": {
       "title": "剛 (お笑い芸人)",
       "birth_date": "1970-12-04",
