@@ -5,13 +5,16 @@ import { css, Section } from "@/app/tokushu/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
+import { Photo } from "@/components/photo"
+import { graph } from "@/lib/db"
 import { resolve, type Entry, type Feature } from "./feature"
 
 export const SITE = "https://geinin.reload.co.jp"
 
 export const listCss = `
 .ft { list-style: none; padding: 0; margin: .75rem 0; display: grid; }
-.ft li { padding: .75rem .25rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.ft li { padding: .75rem .25rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; display: flow-root; }
+.ft-photo { float: right; margin-left: .75rem; }
 .ft h3 { font-size: 1rem; margin: 0; }
 .ft p { margin: .3rem 0; }
 .ft small { display: block; color: var(--muted); font-size: .8rem; }
@@ -38,12 +41,34 @@ export const Sources: FC<{ sources: [string, string][] }> = ({ sources }) =>
     </Fragment>
   ))
 
-const Item: FC<{ entry: Entry }> = ({ entry: e }) => (
+// 項目が芸人・組そのものなら、同じ名前を2度出さずに見出しをリンクにする
+const isSelf = (e: Entry) =>
+  !e.href && e.who.length === 1 && resolve(e.who[0]).name === e.name
+
+const photoOf = (e: Entry) =>
+  e.who.flatMap((w) => graph.nodes.get(w)?.photo || [])[0]
+
+const Item: FC<{ entry: Entry; photo?: boolean }> = ({ entry: e, photo }) => (
   <li>
-    <h3>{e.href ? <Link href={e.href}>{e.name}</Link> : e.name}</h3>
-    <div className="pf-small">
-      <Who who={e.who} />
-    </div>
+    {photo && photoOf(e) && (
+      <span className="ft-photo">
+        <Photo src={photoOf(e)} size={72} />
+      </span>
+    )}
+    <h3>
+      {e.href ? (
+        <Link href={e.href}>{e.name}</Link>
+      ) : isSelf(e) ? (
+        <Who who={e.who} />
+      ) : (
+        e.name
+      )}
+    </h3>
+    {!isSelf(e) && (
+      <div className="pf-small">
+        <Who who={e.who} />
+      </div>
+    )}
     <small>{e.meta}</small>
     <p className="pf-small">{e.body}</p>
     {e.href && (
@@ -57,7 +82,11 @@ const Item: FC<{ entry: Entry }> = ({ entry: e }) => (
   </li>
 )
 
-export const FeaturePage: FC<{ feature: Feature }> = ({ feature: f }) => (
+// photos: 項目ごとに顔写真を添える。不利益な情報を扱う記事では使わない
+export const FeaturePage: FC<{ feature: Feature; photos?: boolean }> = ({
+  feature: f,
+  photos,
+}) => (
   <article className="page sfa">
     <style>{css + listCss}</style>
     <Breadcrumbs
@@ -100,7 +129,7 @@ export const FeaturePage: FC<{ feature: Feature }> = ({ feature: f }) => (
           {s.lead && <p>{s.lead}</p>}
           <ul className="ft">
             {s.entries.map((e) => (
-              <Item key={e.name} entry={e} />
+              <Item key={e.name} entry={e} photo={photos} />
             ))}
           </ul>
         </Section>
