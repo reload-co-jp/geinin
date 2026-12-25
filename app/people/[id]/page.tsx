@@ -2,7 +2,6 @@ import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
 import { BloodLink } from "@/app/blood/link"
-import { ShumiLinks } from "@/app/shumi/link"
 import { HeightLink } from "@/app/tokushu/height/link"
 import { M1JudgesLink } from "@/app/tokushu/m1-judges/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
@@ -79,7 +78,6 @@ const Page = async ({ params }: Props) => {
         }}
       />
       <NodeDetail nodeId={`p:${id}`} />
-      <ShumiLinks nodeId={`p:${id}`} />
       <BloodLink nodeId={`p:${id}`} />
       <M1JudgesLink nodeId={`p:${id}`} />
       <OmoshirosoLink nodeId={`p:${id}`} />

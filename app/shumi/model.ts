@@ -16,6 +16,8 @@ type TopicDef = {
   except?: RegExp
   // 観戦・応援を別の節に分ける（スポーツ・公営競技でないもの）
   watch?: boolean
+  // ほかの種類をまとめたもの。重なるのが当たり前なので、種類の数や組み合わせの集計には入れない
+  umbrella?: boolean
 }
 const MIMIC = /モノマネ|ものまね|物真似|模写|あるある/
 
@@ -24,7 +26,8 @@ const GAMES = "ゲーム・勝負事"
 const MUSIC = "音楽・表現"
 const CULTURE = "映画・読書・漫画"
 const LIFE = "暮らし・レジャー"
-export const CATEGORIES = [SPORTS, GAMES, MUSIC, CULTURE, LIFE]
+const EXPERT = "こだわり・くわしい分野"
+export const CATEGORIES = [SPORTS, GAMES, MUSIC, CULTURE, LIFE, EXPERT]
 
 const DEFS: TopicDef[] = [
   {
@@ -106,6 +109,14 @@ const DEFS: TopicDef[] = [
     label: "パチンコ・スロット",
     category: GAMES,
     match: /パチンコ|パチスロ|スロット/,
+  },
+  {
+    slug: "gamble",
+    label: "ギャンブル",
+    category: GAMES,
+    match:
+      /ギャンブル|カジノ|ポーカー|宝くじ|競馬|競艇|ボートレース|競輪|オートレース|パチンコ|パチスロ|スロット/,
+    umbrella: true,
   },
   {
     slug: "game",
@@ -212,6 +223,97 @@ const DEFS: TopicDef[] = [
     match: /キャンプ|アウトドア|登山/,
     except: /料理|プロ野球|ファイヤー/,
   },
+  {
+    slug: "gourmet",
+    label: "グルメ・食べ歩き",
+    category: LIFE,
+    match: /食べ歩き|グルメ|カフェ|喫茶|ラーメン|カレー|スイーツ/,
+    except:
+      /漫画|作り|づくり|ミルクティー|エスカレーター|カラオケ|ネットカフェ|再現|寿司|店員/,
+  },
+  {
+    slug: "ryoko",
+    label: "旅行",
+    category: LIFE,
+    match: /旅/,
+    except: /旅館|温泉|旅人/,
+  },
+  {
+    slug: "pet",
+    label: "犬・猫・動物",
+    category: LIFE,
+    match: /犬|猫|(?<!トラン)(?<!パ)ペット|動物/,
+    except:
+      /鳴き|威嚇|表現|マペット|カーペット|ペットボトル|動物占い|犬かき|バルーン|お面|性行為/,
+  },
+  {
+    slug: "soji",
+    label: "掃除・DIY",
+    category: LIFE,
+    match: /掃除|片付け|収納|洗濯|DIY/,
+    except: /ペットボトル/,
+  },
+  {
+    slug: "kaden",
+    label: "家電・パソコン",
+    category: EXPERT,
+    match: /家電|電化製品|ガジェット|パソコン|オーディオ|iPhone|プログラミング/,
+    except: /ゲーム/,
+  },
+  {
+    slug: "biyo",
+    label: "美容・コスメ",
+    category: EXPERT,
+    match: /美容|コスメ|メイク|化粧|スキンケア|美肌|エステ|ネイル/,
+    except: /美容院|美容整形|リメイク|ホクロメイク/,
+  },
+  {
+    slug: "fashion",
+    label: "ファッション",
+    category: EXPERT,
+    match: /ファッション|洋服|古着|スニーカー|コーディネート/,
+  },
+  {
+    slug: "kuruma",
+    label: "車・ドライブ",
+    category: EXPERT,
+    match: /車|ドライブ|カーレース|モータースポーツ/,
+    except:
+      /電車|列車|汽車|一輪車|自転車|三輪車|車椅子|車いす|車庫|駐車場|車掌|車内|風車|水車|歯車|台車|人力車|肩車|バイク/,
+  },
+  {
+    slug: "tetsudo",
+    label: "鉄道",
+    category: EXPERT,
+    match: /鉄道|電車|乗り鉄|撮り鉄/,
+  },
+  {
+    slug: "camera",
+    label: "カメラ・写真",
+    category: EXPERT,
+    match: /カメラ|写真/,
+    except: /顔写真|自撮り|ように写真|写真で|カメラ目線|比較写真|画像/,
+  },
+  {
+    slug: "idol",
+    label: "アイドル",
+    category: EXPERT,
+    match: /アイドル|ハロプロ|AKB|坂46/,
+    except: /ダンス|舞台|の部分|アイドル級/,
+  },
+  {
+    slug: "rekishi",
+    label: "歴史・城",
+    category: EXPERT,
+    match: /歴史|城|戦国|幕末/,
+    except: /ギャル|茨城|宮城|城島|根城/,
+  },
+  {
+    slug: "kaidan",
+    label: "怪談・占い",
+    category: EXPERT,
+    match: /怪談|心霊|オカルト|都市伝説|占い|手相/,
+  },
 ]
 
 const WATCH = /観戦|鑑賞|観賞|鑑戦|応援|ファン|サポーター|観ること|[観見]る/
@@ -270,8 +372,10 @@ export type Member = {
   name: string
   photo: string | null
   group: string | null
-  // 公式プロフィールの表記
+  // 公式プロフィールの表記。words は両方を合わせたもの
   words: string[]
+  skills: string[]
+  hobbies: string[]
 }
 export type Section = { key: string; title: string; members: Member[] }
 
@@ -304,6 +408,8 @@ const build = (t: TopicDef) => {
       photo: p.photo,
       group: p.group,
       words: [...new Set(all.map((w) => w.text))],
+      skills: [...new Set(skills.map((w) => w.text))],
+      hobbies: [...new Set(hobbies.map((w) => w.text))],
     })
   }
   const members = [...sections.skill, ...sections.hobby, ...sections.watch]
@@ -327,9 +433,9 @@ export const topics = DEFS.map(build)
 export type Topic = (typeof topics)[number]
 export const topicBySlug = new Map(topics.map((t) => [t.slug, t]))
 
-// 芸人ページに出す入口
+// 芸人から種類を引く。まとめの種類は、元の種類に入っているので含めない
 const topicsByPerson = new Map<string, Topic[]>()
-for (const t of topics)
+for (const t of topics.filter((x) => !x.umbrella))
   for (const m of t.members)
     topicsByPerson.set(m.id, [...(topicsByPerson.get(m.id) ?? []), t])
 export const topicsOf = (id: string) => topicsByPerson.get(id) ?? []

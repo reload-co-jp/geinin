@@ -228,7 +228,10 @@
     "fetched_at": "2026-12-22T08:28:01.472Z",
     "items": []
   },
-  "g:sma-m1-45635": { "fetched_at": "2026-12-22T08:34:46.913Z", "items": [] },
+  "g:sma-m1-45635": {
+    "fetched_at": "2026-12-22T08:34:46.913Z",
+    "items": []
+  },
   "g:watanabe-m1-19289": {
     "fetched_at": "2026-12-22T08:42:36.197Z",
     "items": [
@@ -404,7 +407,10 @@
       }
     ]
   },
-  "g:y15124": { "fetched_at": "2026-12-22T08:09:43.941Z", "items": [] },
+  "g:y15124": {
+    "fetched_at": "2026-12-22T08:09:43.941Z",
+    "items": []
+  },
   "g:y3525": {
     "fetched_at": "2026-12-22T07:41:49.814Z",
     "items": [
@@ -1331,77 +1337,6 @@
       }
     ]
   },
-  "p:ohtapro-arasawamamoru": {
-    "fetched_at": "2026-12-22T04:10:09.907Z",
-    "items": [
-      {
-        "title": "「この道場は甚深秘密の霊峰」 修験の行に見た、生まれ清まりの祈り - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZnFtaVhKWW5EUUhSakh1NThuck1NaTloMzBMc0EwcFlJakVYOWxjUHhQSDNwbXN4R3dBUkNrMGxLbEIzaFpaYUo1V1VSVmFPR2JsQndpSkY1dERmTllnakIxNkFPZUk?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
-        "source": "朝日新聞"
-      },
-      {
-        "title": "立川競輪 施設整備等協賛競輪Ｂｅｔｉｍｏ GIII 2026年11月12日 10R 一次予選 オッズ | 競輪レース情報 - netkeirin",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwLXpkSFVpNklBWG5QT0NjZFlWSXNrR1dZUnlMUXpTSmtBVFdjdXdPOHhid1NEMURoRjJyc3FlTktpREdqb2tid0I1cnBwWGFSc2VWY3FTNWM0aGhUc0E3YjU3RW5jQzFmY0lZ?oc=5",
-        "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-        "source": "netkeirin"
-      },
-      {
-        "title": "【羽黒山 荒澤寺】羽黒山 荒澤寺/山形県鶴岡市羽黒町手向【庄内を散歩908】 - YouTube",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtcWxZZWJqNnBkcmxoVWxGeGk5T09lSFhNQ0hiSTNyclhoUi1hNTRjVDVHYi1EamJER0F3Y2tyckhGQXB2cENVbXBONkF2MExjRkZXNnhTX1hHUEFB?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 10:00:12 GMT",
-        "source": "YouTube"
-      },
-      {
-        "title": "【羽黒山 荒澤寺 常火堂】羽黒山 荒澤寺 常火堂/山形県鶴岡市羽黒町手向【庄内を散歩909】 - YouTube",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QczFPNXYzbXVGcno1Z0NUd3RFc1lPaDRzZDZnZTE1Q2tzUG1vZWNVZlhHaWJxdVk4S1lPbWJsYmo0Z2QxSktnakZ6LVNfeEFXenZUUkx6OTNXbU91?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 11:00:17 GMT",
-        "source": "YouTube"
-      },
-      {
-        "title": "（語る 人生の贈りもの）北村皆雄：１１ 死と再生、修験で気づいた本質 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyUEEzRGN0dnFJX3BmdmhybHlpOWo1b1ZjaUFQeVBuVnFtZndFSFhWSjItcFVhY2VhRF9KbGFrV0UyYkw4NmY4b2NhOTdoNFFzUXF5a2dJTlhSZU5G?oc=5",
-        "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
-        "source": "朝日新聞"
-      },
-      {
-        "title": "大宮競輪 日刊スポーツ杯争奪戦 FI 2026年10月06日 9R 予 選 結果・払戻金 | 競輪レース情報 - netkeirin",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13U1NUd3FyTnN2MGUxMkNQTTI2WHB2R3JRWlFvSkRpVFdMNU9JbTVlTnowN01VZmF5NjVDanQ2dUpyRUdCNmUycUtiLWNNZkxsclRBbVMwYWhkVGFMZktINjJVVkkxenZjXzdsN2hn?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "source": "netkeirin"
-      },
-      {
-        "title": "札幌清田ベンチ入り＜2026秋＞ - ベースボール北海道ストライク",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pdkxRV1djSWNublpkNDdSTFlIU20ybVFUZGRGaFRwSmg2RW1VaTVYZlhtVUZndEdOZGFwWHJaVjRNRjkxdzRtb2dxNzktVHlD?oc=5",
-        "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
-        "source": "ベースボール北海道ストライク"
-      },
-      {
-        "title": "【競走】（73）法大対明大定期大会事後インタビュー②／荒澤朋希 – 明大スポーツ新聞部 - 明治大学体育会競走部",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XU3RXdGs1RFBISlhlQnRHeWlBWjJ2Mk5XOWlaaXZIVnNNNmZxQTRzMzFiMnpWeDBsX0JWcEFxQ2EybHNfYXZaYTJR?oc=5",
-        "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT",
-        "source": "明治大学体育会競走部"
-      },
-      {
-        "title": "サツキやマツの盆栽８０点 軽米で緑樹会が作品展 - デーリー東北",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44azBMeTVYanpNUjk3X1QwbXNjMllKUG1NZjBnS25GOVA3eURrWU9KUVhwZ01lbUxaZHViclk4VVo3VGoyT0FxYjdRR1ozd21TUF9CWW9aWkFMUlVDbTd5bXUwWlR4WHc?oc=5",
-        "pubDate": "Sat, 06 Jun 2026 07:00:00 GMT",
-        "source": "デーリー東北"
-      },
-      {
-        "title": "（27）六大学陸上事後インタビュー⑤／神戸毅裕、荒澤朋希、太田倖陽 – 明大スポーツ新聞部 - 明治大学体育会競走部",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fWGE5eG5tQVVhb05DSUlkejdJWnlVa0R4ZkhwN3IwdTBVRFRYSWdNZkpuZDUtYVdqREdNejhHVElCdHBHRVNYQWp3?oc=5",
-        "pubDate": "Sun, 19 Apr 2026 07:00:00 GMT",
-        "source": "明治大学体育会競走部"
-      },
-      {
-        "title": "155年ぶり「御戸開」が復活 羽黒山荒澤寺正善院「地蔵堂」 3本尊を安置 来月公開へ - 荘内日報",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zZTVUY0VQcDVyRExLcHMwNDhBS2FMZGpwYXZFLUhtSlY3bWN6SFJ0bloxZWh2ZWpwWHhSNkJOeDBwZTE3YnhIS2lJVno0QWVKYU9TQ2hraktvbkZEZk1KcU9rOWJfNldiS1BQREQyMmc?oc=5",
-        "pubDate": "Tue, 23 May 2023 07:00:00 GMT",
-        "source": "荘内日報"
-      }
-    ]
-  },
   "p:ohtapro-kojirasehusky-2": {
     "fetched_at": "2026-12-22T04:10:58.216Z",
     "items": [
@@ -2251,8 +2186,14 @@
       }
     ]
   },
-  "p:y13109": { "fetched_at": "2026-12-22T03:28:34.328Z", "items": [] },
-  "p:y13659": { "fetched_at": "2026-12-22T03:33:12.424Z", "items": [] },
+  "p:y13109": {
+    "fetched_at": "2026-12-22T03:28:34.328Z",
+    "items": []
+  },
+  "p:y13659": {
+    "fetched_at": "2026-12-22T03:33:12.424Z",
+    "items": []
+  },
   "p:y14463": {
     "fetched_at": "2026-12-22T03:39:28.174Z",
     "items": [
@@ -2335,7 +2276,10 @@
       }
     ]
   },
-  "p:y14690": { "fetched_at": "2026-12-22T03:41:55.785Z", "items": [] },
+  "p:y14690": {
+    "fetched_at": "2026-12-22T03:41:55.785Z",
+    "items": []
+  },
   "p:y14870": {
     "fetched_at": "2026-12-22T03:43:44.355Z",
     "items": [

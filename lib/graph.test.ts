@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest"
 import programs from "@/data/programs.json"
+import type { ProgramsDump } from "@/lib/programs"
 import { db } from "@/lib/db"
 import {
   buildGraph,
@@ -222,8 +223,8 @@ describe("toJSON / fromJSON", () => {
 
 describe("programSlug", () => {
   it("gives every program a unique URL-safe slug", () => {
-    const titles = Object.values(programs.nodes).flatMap((n) =>
-      n.items.map((p) => p.title)
+    const titles = Object.values((programs as ProgramsDump).nodes).flatMap(
+      (n) => n.items.map((p) => p.title)
     )
     const slugs = new Map(titles.map((t) => [programSlug(t), t]))
     expect(slugs.size).toBe(new Set(titles).size)

@@ -939,7 +939,10 @@
       }
     ]
   },
-  "g:y11072": { "fetched_at": "2026-12-22T07:53:05.225Z", "items": [] },
+  "g:y11072": {
+    "fetched_at": "2026-12-22T07:53:05.225Z",
+    "items": []
+  },
   "g:y12653": {
     "fetched_at": "2026-12-22T07:57:25.164Z",
     "items": [
@@ -2713,101 +2716,6 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XUzRzUW1KOXFWdnFmUzgxa1hwdVJMQ0hUMllIakh4blVRcVJnN0VfajhYelBJbDZBRkNYVWFnamJkVE83dWVzU1RwZnU?oc=5",
         "pubDate": "Wed, 21 Jan 2026 08:00:00 GMT",
         "source": "Smart Mag Web"
-      }
-    ]
-  },
-  "p:ohtapro-nomashinpei": {
-    "fetched_at": "2026-12-22T04:11:30.360Z",
-    "items": [
-      {
-        "title": "「野党勢力結集の一里塚に」野間健衆議院議員「小沢新党」参加へ - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RN3RUeUtIT2hFOFRmZzNvSV82QmJyWkdqdWZzcVBFT1lTYm9QWXJUOTBqbnh5aVBkVzFLejFoblJUcVo0VG93aGkzMlZXSFdQR1NmTVpfUQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 02:01:00 GMT",
-        "source": "TBS NEWS DIG"
-      },
-      {
-        "title": "「野党勢力結集の一里塚に」野間健衆議院議員「小沢新党」参加へ（MBC南日本放送） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sM3JVbjYza2FCSGhOVWNqby1OSFIwRzVwUXZjcVFlOV9WekNVa2NqSEVoeW1sb1pTWG1CUWR0eEdoYVg3Q1V5UDJVMUhQZmtJRVdJbUtraGhYQk9yWHFlOWF6MW5YNnlJVE1jbTh4dDNJeC1NS1dNRWl3R01NM2M?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 02:03:16 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "民主改革・野間氏が離党届＝新党「自由党」参加へ - 時事通信ニュース",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WSXQ3UnhwLXMxdWZKdzFtY25DRENTcVZUU0pveEt4M3JmNE1vT1I1VWhuVEpJVkJHUHVOQWV0eENnYTZORWJMZGJzMkFRWEFMbm1yUQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 03:24:00 GMT",
-        "source": "時事通信ニュース"
-      },
-      {
-        "title": "【速報】【写真】衆院鹿児島3区・野間氏が「自由党」参加へ 新党設立準備会に出席意向 - 南日本新聞",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WejgyYnRkd3duUXc4blRrQl9WbmlyVVIyWTZBWkI2emJWWWd1d0tab2UwOVJKTjhqMUZ1YmhNZmtIcjlmY3VNaTdPbjlQay1VWUlZeERBSQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 00:20:00 GMT",
-        "source": "南日本新聞"
-      },
-      {
-        "title": "衆院鹿児島3区・野間氏が「自由党」参加へ 新党設立準備会に出席意向 - 47NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQRTNoOEFweHpzMExfc2lLWWdoNUEzd0Y3Wk5aZ2tUdExUejBoRDlOTktyTnFRLUxRWHEzVTQwZkdyaWpWRHpDQngtUQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 00:20:00 GMT",
-        "source": "47NEWS"
-      },
-      {
-        "title": "広島・野間峻祥 危機感胸にレベルアップへ「しっかり守れないことには」／契約更改、覚悟の誓い（週刊ベースボールONLINE） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NeFIxU1Z6aThvWkpDaXZXSjN4V3ludlpISUxVSFl6ckp1ckdBdnk3d0swYUtvYUFyYVhDazFiWElIbDJibWFvRjRUT2l4bXVjTDJZZ3NhU3ZyLThhREQxeHFoblFlbFFid1g3VUc0ZXhEYjUzVUpLVmh5Y1IzTTg?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 03:02:00 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "事業再編で「選択と集中の罠」に陥らないために…一橋大・野間幹晴教授が説く企業価値向上の本質 - JBpress",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pbmxUR2dHSzVpV2pQMVJqbVgteDVnLTR6U3RhdzlOb0ZRWE95dzFCZERVbTd2U00tOGM1UEUyZHYyWk1WRjd2OXRRN1FTb01taWJJQkhR?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 21:00:00 GMT",
-        "source": "JBpress"
-      },
-      {
-        "title": "広島・野間峻祥　危機感胸にレベルアップへ　「しっかり守れないことには」／契約更改、覚悟の誓い | 野球コラム - 週刊ベースボールONLINE - 週刊ベースボールONLINE",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDY1UEc1VUFXdEdWQlQxUnVacUM0RXNYZE9KYXlqekg2X2Y2WTlPZ2FOdkpGazU1Y1M3dHl4RkdtYzBFS2R3eEFZVFpJaXVTekRSVkktZzRCZDNMazNzZjJseEtwWTR0SVUtRmtPaDliTW9uMU1TYXlHWDY5empCODNUejFaVGlPUEI0V0FlZ25SX3lkUEHSAYsBQVVfeXFMTzNKZWJnN3NqUGV4NTlsQVI3dUY5NlpnY2VHajhacVlEVmJubmcySTZEdmsxVE1vanpSM2VrZjlOSkJyNlpGRFRoTndPVllVenhXeHVJenFDdUdCQ1NVTUlMUi1DZUp2V2NQNzVQbjBNalFUY3hwN2I3dlBMR01rcXF3bTVCNk1NNjZBbw?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 02:02:00 GMT",
-        "source": "週刊ベースボールONLINE"
-      },
-      {
-        "title": "広島・野間峻祥 危機感胸にレベルアップへ「しっかり守れないことには」／契約更改、覚悟の誓い (週刊ベースボールONLINE) - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkNBNUQtR0ZuNXlLRXo1dVhQX01qbWVscExsWU5FenBnWjA2bFNZWTZKNUJmeWFmM2hHRlBtVUMwX2ZiUVJVRE40VHFvOWNNaUZWM1Z0VFJ0M2xmY1NnNDVRVVY3Tjh3QjRnS0FhdUpvX0dIYkhtdW04M0JNQnVNQWZxYVk5Vlh1azFwZkRn?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 03:02:00 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "［訃報］野間吉雄さん＝元松山市立味生第二小学校長 - 愛媛新聞",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CMU9fbV96akEyeUlNa0xja0FzbWM3SmxGLWd0RUhNSUF2Ul9ZcENKcEFZaWdYbG13Y1BfWG5MYldwMWpJNGdpYTBpVUMyOVlJemRfMThlamQ5aUhTYk1odQ?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 20:03:31 GMT",
-        "source": "愛媛新聞"
-      },
-      {
-        "title": "【福岡グルメ】毎日15時には完売！ザクザク食感のナポレオンパイ『MOMOTOSE 野間店』｜南区野間 - ふくおかナビ",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vbWw3Y1BRbkVPSkwzV2JOZzFxMldFWVFJaXN1SXNNa2RqZzdkS1hpMXd0bGFQdnhqU3ZTTDE2N3F0c2ZVSWhuMWF3?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 11:34:25 GMT",
-        "source": "ふくおかナビ"
-      },
-      {
-        "title": "「大人になっちゃった」江國香織さんの群像劇 野間文芸賞受賞「外の世界の話を聞かせて」 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRR0JFUkVQMzFtLWJUenpIWXh5dmV5MTVBYjRrbV9MX00zM09FbzV2YzJXSkhudnZERUpzdGxoMzdseGlMa3ZWYVFaS0JPeTJOYzg2eDZRREt1NUp4?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 07:30:00 GMT",
-        "source": "朝日新聞"
-      },
-      {
-        "title": "野間文芸新人賞に決まった芝夏子さん 「鳴かず飛ばずでもずっと書いてきた」注目集める52歳（西日本新聞me） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pMkRaZlNyT0tGRUhDci1qN280a2ZVTVVaUkNlMXFNbFlyYndnN0dLUlhoV0xqbHlubjR3UDZPTEdXMmtVR0NoQ2I3dGd2OE95WDNyMVZXNEw4eW5QUGF5ekt4R0h1VkZjd0xnelJvTldDODBCNDJnVU50cFJBYzg?oc=5",
-        "pubDate": "Tue, 10 Nov 2026 04:31:29 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "第48回野間文芸新人賞に決まった芝夏子さん 「少しは九州の皆さんに顔を向けられるかな」 52歳「新人」、受賞に喜び - 西日本新聞me",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5NTgwaWFtUzlJYU5mY2JrcHdfaXc1NnpVaE5nNkY1WV8weFJjbnRfOFlGRDFJUHBOcHRvZmVBanlrcVFoNl9lR2RKeDAzNHBtMG5rbS1R?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 21:00:00 GMT",
-        "source": "西日本新聞me"
-      },
-      {
-        "title": "ピアノとバイオリン美しく響く 市文アトコンに桐生出身・野間さんら出演 - 桐生タイムス",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iXzZIMEtVM2hQUFkxcFNpVWFqMXZWbnJUaWxqTl9GaFdhT3RpcDRaVGo0OUFxWDh0V1RWRDIxOVM1d3RJdXR0emp6SWd5czJw?oc=5",
-        "pubDate": "Mon, 09 Nov 2026 14:00:00 GMT",
-        "source": "桐生タイムス"
       }
     ]
   },

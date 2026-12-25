@@ -138,6 +138,8 @@ const statusOfLabel = (label: string): ProgramStatus =>
 export const extractPrograms = (wikitext: string): Program[] => {
   const items: Program[] = []
   let inTv = false
+  // 今いる節までの見出し（浅い順）と、それが番組の節かどうか
+  let path: { level: number; tv: boolean }[] = []
   let skip = false
   let status: ProgramStatus = null
   let stationParent = false
@@ -146,7 +148,12 @@ export const extractPrograms = (wikitext: string): Program[] => {
     const heading = line.match(/^(=+)\s*(.+?)\s*\1$/)
     if (heading) {
       const h = cleanWikitext(heading[2])
-      inTv = TV.test(h) && !NOT_TV.test(h)
+      const level = heading[1].length
+      path = path.filter((x) => x.level < level)
+      // 「テレビ」の節の下を「現在」「過去」に分けている記事では、その小見出しも番組の節とみなす
+      const inherited = statusOfLabel(h) !== null && path.at(-1)?.tv
+      inTv = !NOT_TV.test(h) && (TV.test(h) || !!inherited)
+      path.push({ level, tv: inTv })
       skip = false
       status = statusOfLabel(h)
       continue

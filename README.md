@@ -74,9 +74,13 @@ ISC
 - その他事務所（松竹芸能・ワタナベ・太田プロ・人力舎・SMA・グレープ・タイタン・マセキ・浅井企画・プライム・サンミュージック・ホリプロコム・ケイダッシュステージ）の公式サイト: `node scripts/import-agencies.mjs [事務所id...]`（`--all` で全件再取得、事務所ごとに1秒1リクエスト、約4分）。結果は `data/agencies.json`
   - 取り込むのは芸名・読み・メンバー名のみ。吉本統合後のデータと名前で統合する（`lib/agencies.ts`）
   - 芸人の id はメンバーの並び順から決まる。`--all` で取り直したときに公式のメンバー欄から外れた人は、消さずに `left`（脱退日。不明なら `true`）を付けて元メンバーにする。改名なら `left` の人と新しい人を1人にまとめ、旧名を `aliases` に入れる
+  - 俳優・スポーツ選手など芸人ではない所属者は `data/not-comedians.json`（事務所・公式ページの URL・名前・職業）に登録する。URL で照合し、取り込みの対象から外す。登録済みの人を外すときは、`data/agencies.json` の該当する人も消す
 - Wikipedia 日本語版の基礎情報（Infobox）: `npx tsx scripts/collect-wiki-profiles.ts [--limit 件数]` で未調査の芸人・グループを調べる（50件ずつ、2秒1リクエスト）。結果は `data/wiki-profiles.json`
   - 取り込むのは生年月日・没年月日・養成所と期・師匠（リンク先の記事名）・結成年・解散年のみ。本文は転載しない
   - 公式プロフィール等で埋まっていない項目だけを補い、師匠欄から師弟関係（確度 medium）を足す（`lib/wiki-profiles.ts`）
+- 「アメトーーク！」の放送回: `npx tsx scripts/collect-ametalk.ts` で WEBザテレビジョンの放送内容一覧から新しい回を足す（`--all` で全件、1秒1リクエスト、約1分）。結果は `data/ametalk.json`
+  - 取り込むのは題名・放送日・出演者名・URL のみ。番組内容の文章は保存しない
+  - 趣味・特技のページで載せている理由に使う。どの回をどの種類に当てるかは `app/shumi/reasons.ts` の `THEMES` で指定する
 - 賞レースの準決勝進出者（M-1 の2001〜2010年、キングオブコント、R-1）: `npx tsx scripts/collect-semifinals.ts <ディレクトリ>` で、ブラウザで保存したお笑いナタリーの大会ページ（`king-of-conte-2027.html` など）から名前だけを読み取る。結果は `data/semifinals.json`
   - ナタリーは自動取得に人間確認を求めるため、スクリプトからは取得しない
   - 公式サイトの名簿と照合して見つかった掲載漏れはスクリプトの `FIXES`、名前で引けない改名・表記ゆれは `lib/semifinals.ts` の `SEMIFINAL_ALIASES` で補う

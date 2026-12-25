@@ -2187,47 +2187,6 @@
       }
     ]
   },
-  "p:shochiku-asatotakuto": {
-    "fetched_at": "2026-12-22T04:18:31.418Z",
-    "items": [
-      {
-        "title": "大見拓土の画像 - ナタリー",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91a2ItZzlwaGlWcDByc0RWaEpoOWFUUzlSdGx5R1JPdHJGcUhObEFwbWRBSTFCUFZuZU9CaEcwdFZMV2FsZ1RQYWpxOXVmbmIwUVY0?oc=5",
-        "pubDate": "Thu, 03 Sep 2026 23:26:36 GMT",
-        "source": "ナタリー"
-      },
-      {
-        "title": "安里勇哉・伊崎龍次郎・大塚明夫・鈴木達央ら出演、朗読劇「銀河鉄道の夜」 - ナタリー",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00UHJUemUyOWU3VXRHd3cwWWFDaXpwdU1DQ0xkSDl5LW8wN1I4WVVZcFJNeDhqMndMVllhTEpGUzVLTWZyU1kyQkFLVlk?oc=5",
-        "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
-        "source": "ナタリー"
-      },
-      {
-        "title": "「ESCAPE －劇場型屋形船－」(2022年4月～開催) - 松竹株式会社",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5N2dMR3RUTVR2Y2g3UDExV2VQVW4za1NDWnpfUmJIa2h5X1VkSEkwOHhKVGI2TlcwemFpSE1hRHpJV3FMQmhGUmRiVHVpbTBOSl9jc1NEdi1TODVpYWVOMlY5OWZIM1FnZThPeHN3?oc=5",
-        "pubDate": "Wed, 13 Mar 2024 05:12:28 GMT",
-        "source": "松竹株式会社"
-      },
-      {
-        "title": "宝塚の同期は「人に見せたくないところを一番見せている人」 87 期のふたりが語った絆 - Hint-Pot | ヒントポット",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nVUE5UmlCelhBdGNRX1lTYlBudHY1UnEyNnJPMmtieGZxaVpSWUZHWC13SkVubE9DSENwa0FLczhOajZzMHNrRFNMLXlHUQ?oc=5",
-        "pubDate": "Mon, 01 May 2023 07:00:00 GMT",
-        "source": "Hint-Pot | ヒントポット"
-      },
-      {
-        "title": "ホームコメディ「CHICACO 2023」が3都市で、“ちかこ”役に池上季実子・嘉月絵理・藤田よしこ - ぴあエンタメ情報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sSllXb0htUjdlUWo4NEsxTllnMjl3U2haUnYxMjdZUndNbW5JWm82SEs0TXpxV0xfYVBFNUdfTldMSW9HMllzcmxFUGlNQ19Gbmwwa0RDX2RNdjM1NzZV?oc=5",
-        "pubDate": "Mon, 27 Mar 2023 07:00:00 GMT",
-        "source": "ぴあエンタメ情報"
-      },
-      {
-        "title": "渋谷PARCO屋上で狂気と熱気の究極のラブストーリーを上演　3組のカップルによる2人芝居『愛でる』 - エンタメ特化型情報メディア スパイス",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BX3ZkT2FBbUl3Z0gzQk1VaHhURDlQQWlGWmhlYjhPZkFxWUFBeTZJZmpWYWN1QVhNaWowdkR0M0RpRUxWLUpXbjduRm9HZzTSAVRBVV95cUxOVmRqRkNYLWJpVW51WGtsNHlKdzZFbUxhN19zX3lNejdETVp6dkFoY3pobHdGRjlhd2czRzR3cnZCZE01NlRqQlE0WS1qdEM1cEtZd2g?oc=5",
-        "pubDate": "Fri, 25 Mar 2022 07:00:00 GMT",
-        "source": "エンタメ特化型情報メディア スパイス"
-      }
-    ]
-  },
   "p:shochiku-m1-44163-2": {
     "fetched_at": "2026-12-22T04:18:01.295Z",
     "items": [
@@ -2859,7 +2818,10 @@
       }
     ]
   },
-  "p:y12913": { "fetched_at": "2026-12-22T03:26:45.903Z", "items": [] },
+  "p:y12913": {
+    "fetched_at": "2026-12-22T03:26:45.903Z",
+    "items": []
+  },
   "p:y13020": {
     "fetched_at": "2026-12-22T03:27:49.154Z",
     "items": [
@@ -3036,7 +2998,10 @@
       }
     ]
   },
-  "p:y14757": { "fetched_at": "2026-12-22T03:42:37.976Z", "items": [] },
+  "p:y14757": {
+    "fetched_at": "2026-12-22T03:42:37.976Z",
+    "items": []
+  },
   "p:y2758": {
     "fetched_at": "2026-12-22T02:36:02.252Z",
     "items": [

@@ -6237,14 +6237,6 @@
     },
     {
       "agency": "jinrikisha",
-      "url": "https://www.p-jinriki.com/talent/izumiharuka/",
-      "name": "泉 春花",
-      "kana": null,
-      "members": [],
-      "photo": null
-    },
-    {
-      "agency": "jinrikisha",
       "url": "https://www.p-jinriki.com/talent/jaguchiru/",
       "name": "ジャグチーる",
       "kana": null,
@@ -6552,14 +6544,6 @@
     },
     {
       "agency": "jinrikisha",
-      "url": "https://www.p-jinriki.com/talent/matsumaruyuki/",
-      "name": "松丸友紀",
-      "kana": null,
-      "members": [],
-      "photo": "/images/photos/jinrikisha-matsumaruyuki_mypage.webp"
-    },
-    {
-      "agency": "jinrikisha",
       "url": "https://www.p-jinriki.com/talent/meirin/",
       "name": "メイリン",
       "kana": null,
@@ -6682,14 +6666,6 @@
       "kana": null,
       "members": [],
       "photo": "/images/photos/jinrikisha-narahara_mypage.webp"
-    },
-    {
-      "agency": "jinrikisha",
-      "url": "https://www.p-jinriki.com/talent/niimikeisuke/",
-      "name": "新實 啓介",
-      "kana": null,
-      "members": [],
-      "photo": null
     },
     {
       "agency": "jinrikisha",
@@ -6822,14 +6798,6 @@
     },
     {
       "agency": "jinrikisha",
-      "url": "https://www.p-jinriki.com/talent/ookouchihiroshi/",
-      "name": "大河内 浩",
-      "kana": null,
-      "members": [],
-      "photo": null
-    },
-    {
-      "agency": "jinrikisha",
       "url": "https://www.p-jinriki.com/talent/osushikanegae/",
       "name": "おすし鐘ヶ江",
       "kana": null,
@@ -6903,14 +6871,6 @@
         }
       ],
       "photo": "/images/photos/jinrikisha-rubbergirl_mypage.webp"
-    },
-    {
-      "agency": "jinrikisha",
-      "url": "https://www.p-jinriki.com/talent/ryougaharuhi/",
-      "name": "遼河はるひ",
-      "kana": null,
-      "members": [],
-      "photo": null
     },
     {
       "agency": "jinrikisha",
@@ -7071,14 +7031,6 @@
       "agency": "jinrikisha",
       "url": "https://www.p-jinriki.com/talent/suzukigeronimo/",
       "name": "鈴木ジェロニモ",
-      "kana": null,
-      "members": [],
-      "photo": null
-    },
-    {
-      "agency": "jinrikisha",
-      "url": "https://www.p-jinriki.com/talent/takeokakei/",
-      "name": "竹岡 圭",
       "kana": null,
       "members": [],
       "photo": null
@@ -12425,17 +12377,9 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/arasawamamoru.html",
-      "name": "荒澤",
-      "kana": "あらさわ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-arasawamamoru.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/ariyoshihiroiki.html",
-      "name": "有吉",
-      "kana": "ありよし",
+      "name": "有吉弘行",
+      "kana": "ありよし ひろいき",
       "members": [],
       "photo": "/images/photos/ohtapro-ariyoshihiroiki.webp"
     },
@@ -12458,14 +12402,6 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/ayakinao.html",
-      "name": "彩輝",
-      "kana": "あやき",
-      "members": [],
-      "photo": "/images/photos/ohtapro-ayakinao.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/bankaradio.html",
       "name": "バンカラジオ",
       "kana": "ばんからじお",
@@ -12475,8 +12411,8 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/blackpinnersos.html",
-      "name": "ベル",
-      "kana": "べる",
+      "name": "ブラックパイナーSOS",
+      "kana": "ぶらっくぱいなーえすおうえす",
       "members": [
         {
           "name": "山野",
@@ -12521,8 +12457,8 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/daimonyosaku.html",
-      "name": "大門",
-      "kana": "だいもん",
+      "name": "大門与作",
+      "kana": "だいもん よさく",
       "members": [],
       "photo": "/images/photos/ohtapro-daimonyosaku.webp"
     },
@@ -12533,14 +12469,6 @@
       "kana": "でんじゃらす",
       "members": [],
       "photo": "/images/photos/ohtapro-dangerous.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/danserina.html",
-      "name": "壇",
-      "kana": "だん",
-      "members": [],
-      "photo": "/images/photos/ohtapro-danserina.webp"
     },
     {
       "agency": "ohtapro",
@@ -12579,8 +12507,8 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/gekidanhitori.html",
-      "name": "劇団",
-      "kana": "げきだん",
+      "name": "劇団ひとり",
+      "kana": "げきだん ひとり",
       "members": [],
       "photo": "/images/photos/ohtapro-gekidanhitori.webp"
     },
@@ -12603,14 +12531,6 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/gushikenyoko.html",
-      "name": "具志堅",
-      "kana": "ぐしけん",
-      "members": [],
-      "photo": "/images/photos/ohtapro-gushikenyoko.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/hanaichigo.html",
       "name": "ハナイチゴ",
       "kana": "はないちご",
@@ -12628,35 +12548,11 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/hatakeyamatakanori.html",
-      "name": "畑山",
-      "kana": "はたけやま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-hatakeyamatakanori.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/hatchgogo.html",
       "name": "はっちゴーゴー！！",
       "kana": "はっちごーごー！！",
       "members": [],
       "photo": "/images/photos/ohtapro-hatchgogo.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/hemmiemiri.html",
-      "name": "辺見",
-      "kana": "へんみ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-hemmiemiri.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/hikomaro.html",
-      "name": "彦摩呂",
-      "kana": "ひこまろ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-hikomaro.webp"
     },
     {
       "agency": "ohtapro",
@@ -12694,43 +12590,11 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/iidakisuke.html",
-      "name": "飯田",
-      "kana": "いいだ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-iidakisuke.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/instantjonson.html",
       "name": "インスタントジョンソン",
       "kana": "いんすたんとじょんそん",
       "members": [],
       "photo": "/images/photos/ohtapro-instantjonson.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/iriyamaanna.html",
-      "name": "入山",
-      "kana": "いりやま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-iriyamaanna.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/ishiitomoya.html",
-      "name": "石井",
-      "kana": "いしい",
-      "members": [],
-      "photo": "/images/photos/ohtapro-ishiitomoya.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/isobesachiyo.html",
-      "name": "磯部",
-      "kana": "いそべ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-isobesachiyo.webp"
     },
     {
       "agency": "ohtapro",
@@ -12743,32 +12607,16 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/jingujishishimaru.html",
-      "name": "神宮寺",
-      "kana": "じんぐうじ",
+      "name": "神宮寺しし丸",
+      "kana": "じんぐうじ ししまる",
       "members": [],
       "photo": "/images/photos/ohtapro-jingujishishimaru.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/joe.html",
-      "name": "丈",
-      "kana": "じょう",
-      "members": [],
-      "photo": "/images/photos/ohtapro-joe.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kagawakuronosuke.html",
-      "name": "賀川",
-      "kana": "かがわ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kagawakuronosuke.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/kanesadayukio.html",
-      "name": "かねさだ",
-      "kana": "かねさだ",
+      "name": "かねさだ雪緒",
+      "kana": "かねさだ ゆきお",
       "members": [],
       "photo": "/images/photos/ohtapro-kanesadayukio.webp"
     },
@@ -12800,64 +12648,24 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/kataokatsurutaro.html",
-      "name": "片岡",
-      "kana": "かたおか",
+      "name": "片岡鶴太郎",
+      "kana": "かたおか つるたろう",
       "members": [],
       "photo": "/images/photos/ohtapro-kataokatsurutaro.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kawadatoshiaki.html",
-      "name": "川田",
-      "kana": "かわだ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kawadatoshiaki.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kitabayashiasuka.html",
-      "name": "北林",
-      "kana": "きたばやし",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kitabayashiasuka.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kitahararie.html",
-      "name": "北原",
-      "kana": "きたはら",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kitahararie.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kobayashimarie.html",
-      "name": "小林",
-      "kana": "こばやし",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kobayashimarie.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/kogashu.html",
-      "name": "古賀",
-      "kana": "こが",
+      "name": "古賀シュウ",
+      "kana": "こが しゅう",
       "members": [],
       "photo": "/images/photos/ohtapro-kogashu.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/koidekosuke.html",
-      "name": "小出",
-      "kana": "こいで",
-      "members": [],
-      "photo": "/images/photos/ohtapro-koidekosuke.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/koidemaho.html",
-      "name": "こいで",
-      "kana": "こいで",
+      "name": "こいでまほ",
+      "kana": "こいで まほ",
       "members": [],
       "photo": "/images/photos/ohtapro-koidemaho.webp"
     },
@@ -12893,30 +12701,6 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kotaro.html",
-      "name": "鼓太郎",
-      "kana": "こたろう",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kotaro.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kubomari.html",
-      "name": "窪真理チャカローズ",
-      "kana": "くぼまりちゃかろーず",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kubomari.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/kunishimanaoki.html",
-      "name": "國島",
-      "kana": "くにしま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-kunishimanaoki.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/machineguns.html",
       "name": "マシンガンズ",
       "kana": "ましんがんず",
@@ -12943,56 +12727,24 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/matsumurakunihiro.html",
-      "name": "松村",
-      "kana": "まつむら",
+      "name": "松村邦洋",
+      "kana": "まつむら くにひろ",
       "members": [],
       "photo": "/images/photos/ohtapro-matsumurakunihiro.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/matsuokaemiko.html",
-      "name": "松岡",
-      "kana": "まつおか",
-      "members": [],
-      "photo": "/images/photos/ohtapro-matsuokaemiko.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/matsuokarinako.html",
-      "name": "松岡",
-      "kana": "まつおか",
-      "members": [],
-      "photo": "/images/photos/ohtapro-matsuokarinako.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/matsuzakikatsutoshi.html",
-      "name": "松崎",
-      "kana": "まつざき",
+      "name": "松崎克俊",
+      "kana": "まつざき かつとし",
       "members": [],
       "photo": "/images/photos/ohtapro-matsuzakikatsutoshi.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/memuchisato.html",
-      "name": "芽夢",
-      "kana": "めむ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-memuchisato.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/minaminohana.html",
-      "name": "南野",
-      "kana": "みなみの",
-      "members": [],
-      "photo": "/images/photos/ohtapro-minaminohana.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/miyashitakusanagi.html",
-      "name": "宮下",
-      "kana": "みやした",
+      "name": "宮下草薙",
+      "kana": "みやした くさなぎ",
       "members": [
         {
           "name": "草薙",
@@ -13007,43 +12759,11 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/mizusawashun.html",
-      "name": "水沢",
-      "kana": "みずさわ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-mizusawashun.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/mizushimamarina.html",
-      "name": "水島",
-      "kana": "みずしま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-mizushimamarina.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/mizutanimasako.html",
-      "name": "水谷",
-      "kana": "みずたに",
-      "members": [],
-      "photo": "/images/photos/ohtapro-mizutanimasako.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/monsieurpierr.html",
       "name": "ムッシュ・ピエール",
       "kana": "むっしゅ・ぴえーる",
       "members": [],
       "photo": "/images/photos/ohtapro-monsieurpierr.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/morisakoei.html",
-      "name": "森迫",
-      "kana": "もりさこ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-morisakoei.webp"
     },
     {
       "agency": "ohtapro",
@@ -13084,14 +12804,6 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nagaokanaohiko.html",
-      "name": "長岡",
-      "kana": "ながおか",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nagaokanaohiko.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/nagon.html",
       "name": "納言",
       "kana": "なごん",
@@ -13109,145 +12821,17 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nakairika.html",
-      "name": "中井",
-      "kana": "なかい",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nakairika.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nakamurahashinosuke.html",
-      "name": "中村",
-      "kana": "なかむら",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nakamurahashinosuke.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nakamurashikan.html",
-      "name": "中村",
-      "kana": "なかむら",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nakamurashikan.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nakamurashuri.html",
-      "name": "中村",
-      "kana": "なかむら",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nakamurashuri.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nakashi.html",
-      "name": "なかし",
-      "kana": "なかし",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nakashi.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nakashimadaisuke.html",
-      "name": "中島",
-      "kana": "なかしま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nakashimadaisuke.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nasusaya.html",
-      "name": "那須",
-      "kana": "なす",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nasusaya.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/negishidaisuke.html",
-      "name": "根岸",
-      "kana": "ねぎし",
-      "members": [],
-      "photo": "/images/photos/ohtapro-negishidaisuke.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/nobueyou.html",
-      "name": "信江",
-      "kana": "のぶえ",
+      "name": "信江勇",
+      "kana": "のぶえ ゆう",
       "members": [],
       "photo": "/images/photos/ohtapro-nobueyou.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nomashinpei.html",
-      "name": "野間",
-      "kana": "のま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nomashinpei.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/norokayo.html",
-      "name": "野呂",
-      "kana": "のろ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-norokayo.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/nozawahironobu.html",
-      "name": "野澤",
-      "kana": "のざわ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-nozawahironobu.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/okawayuha.html",
-      "name": "大川",
-      "kana": "おおかわ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-okawayuha.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/onishikenken.html",
-      "name": "大西",
-      "kana": "おおにし",
-      "members": [],
-      "photo": "/images/photos/ohtapro-onishikenken.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/onoteppei.html",
-      "name": "小野",
-      "kana": "おの",
-      "members": [],
-      "photo": "/images/photos/ohtapro-onoteppei.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/oshimayuko.html",
-      "name": "大島",
-      "kana": "おおしま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-oshimayuko.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/otayui.html",
-      "name": "太田",
-      "kana": "おおた",
-      "members": [],
-      "photo": "/images/photos/ohtapro-otayui.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/oyatakayasu.html",
-      "name": "大矢",
-      "kana": "おおや",
+      "name": "大矢剛康",
+      "kana": "おおや たかやす",
       "members": [],
       "photo": "/images/photos/ohtapro-oyatakayasu.webp"
     },
@@ -13294,14 +12878,6 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/saitokeiko.html",
-      "name": "斉藤",
-      "kana": "さいとう",
-      "members": [],
-      "photo": "/images/photos/ohtapro-saitokeiko.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/sanjyurokugousen.html",
       "name": "36号線",
       "kana": "さんじゅうろくごうせん",
@@ -13316,18 +12892,10 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/sanyuteirakumaro.html",
-      "name": "三遊亭",
-      "kana": "さんゆうてい",
+      "name": "三遊亭楽麻呂",
+      "kana": "さんゆうてい らくまろ",
       "members": [],
       "photo": "/images/photos/ohtapro-sanyuteirakumaro.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/sashihararino.html",
-      "name": "指原",
-      "kana": "さしはら",
-      "members": [],
-      "photo": "/images/photos/ohtapro-sashihararino.webp"
     },
     {
       "agency": "ohtapro",
@@ -13348,26 +12916,10 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/satohiromichi.html",
-      "name": "佐藤",
-      "kana": "さとう",
-      "members": [],
-      "photo": "/images/photos/ohtapro-satohiromichi.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/Seitenchan.html",
       "name": "晴天ちゃん",
       "kana": "せいてんちゃん",
       "members": []
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/sekiguchimai.html",
-      "name": "関口",
-      "kana": "せきぐち",
-      "members": [],
-      "photo": "/images/photos/ohtapro-sekiguchimai.webp"
     },
     {
       "agency": "ohtapro",
@@ -13388,14 +12940,6 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/shiraishisaori.html",
-      "name": "白石",
-      "kana": "しらいし",
-      "members": [],
-      "photo": "/images/photos/ohtapro-shiraishisaori.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/shirasunokougeki.html",
       "name": "しらすのこうげき！",
       "kana": "しらすのこうげき！",
@@ -13409,14 +12953,6 @@
       "kana": "すまいりーきくち",
       "members": [],
       "photo": "/images/photos/ohtapro-smilykikuchi.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/sonobekotoko.html",
-      "name": "園部",
-      "kana": "そのべ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-sonobekotoko.webp"
     },
     {
       "agency": "ohtapro",
@@ -13437,65 +12973,17 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/sudoukouichi.html",
-      "name": "須藤",
-      "kana": "すどう",
-      "members": [],
-      "photo": "/images/photos/ohtapro-sudoukouichi.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/takadachihiro.html",
-      "name": "高田",
-      "kana": "たかだ",
+      "name": "高田千尋",
+      "kana": "たかだ ちひろ",
       "members": [],
       "photo": "/images/photos/ohtapro-takadachihiro.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/takagikatsuya.html",
-      "name": "高木",
-      "kana": "たかぎ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-takagikatsuya.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/takaseryukichi.html",
-      "name": "髙瀬隆吉",
-      "kana": "たかせりゅうきち",
-      "members": [],
-      "photo": "/images/photos/ohtapro-takaseryukichi.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/takashimareiko.html",
-      "name": "高島",
-      "kana": "たかしま",
-      "members": [],
-      "photo": "/images/photos/ohtapro-takashimareiko.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/takemotosatoko.html",
-      "name": "竹本",
-      "kana": "たけもと",
-      "members": [],
-      "photo": "/images/photos/ohtapro-takemotosatoko.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/taniguchifumi.html",
-      "name": "谷口",
-      "kana": "たにぐち",
-      "members": [],
-      "photo": "/images/photos/ohtapro-taniguchifumi.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/tatekawatadashirou.html",
-      "name": "立川",
-      "kana": "たてかわ",
+      "name": "立川只四楼",
+      "kana": "たてかわ ただしろう",
       "members": [],
       "photo": "/images/photos/ohtapro-tatekawatadashirou.webp"
     },
@@ -13518,27 +13006,11 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/tomoya.html",
-      "name": "TOMOYA",
-      "kana": "ともや",
-      "members": [],
-      "photo": "/images/photos/ohtapro-tomoya.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/tsuchidateruyuki.html",
-      "name": "土田",
-      "kana": "つちだ",
+      "name": "土田晃之",
+      "kana": "つちだ てるゆき",
       "members": [],
       "photo": "/images/photos/ohtapro-tsuchidateruyuki.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/tsurunotakeshi.html",
-      "name": "つるの",
-      "kana": "つるの",
-      "members": [],
-      "photo": "/images/photos/ohtapro-tsurunotakeshi.webp"
     },
     {
       "agency": "ohtapro",
@@ -13547,25 +13019,18 @@
       "kana": "あんばらんす",
       "members": [
         {
-          "name": "黒川",
-          "kana": "くろかわ"
+          "name": "アンバランス黒川",
+          "kana": "あんばらんす くろかわ",
+          "left": "2024-06-14"
         }
       ],
       "photo": "/images/photos/ohtapro-unbalance_kurokawa.webp"
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/utsumiseiko.html",
-      "name": "内海",
-      "kana": "うつみ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-utsumiseiko.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/wagayusuke.html",
-      "name": "和賀",
-      "kana": "わが",
+      "name": "和賀勇介",
+      "kana": "わが ゆうすけ",
       "members": [],
       "photo": "/images/photos/ohtapro-wagayusuke.webp"
     },
@@ -13580,18 +13045,10 @@
     {
       "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/yamaguchiayako.html",
-      "name": "山口",
-      "kana": "やまぐち",
+      "name": "山口綾子",
+      "kana": "やまぐち あやこ",
       "members": [],
       "photo": "/images/photos/ohtapro-yamaguchiayako.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/yamamotokohei.html",
-      "name": "山本",
-      "kana": "やまもと",
-      "members": [],
-      "photo": "/images/photos/ohtapro-yamamotokohei.webp"
     },
     {
       "agency": "ohtapro",
@@ -13603,35 +13060,11 @@
     },
     {
       "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/yamazakitoru.html",
-      "name": "山咲",
-      "kana": "やまざき",
-      "members": [],
-      "photo": "/images/photos/ohtapro-yamazakitoru.webp"
-    },
-    {
-      "agency": "ohtapro",
       "url": "https://www.ohtapro.co.jp/talent/yanagiharakanako.html",
-      "name": "柳原",
-      "kana": "やなぎはら",
+      "name": "柳原可奈子",
+      "kana": "やなぎはら かなこ",
       "members": [],
       "photo": "/images/photos/ohtapro-yanagiharakanako.webp"
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/yokoyamayui.html",
-      "name": "横山",
-      "kana": "よこやま",
-      "members": [],
-      "photo": null
-    },
-    {
-      "agency": "ohtapro",
-      "url": "https://www.ohtapro.co.jp/talent/zopp.html",
-      "name": "zopp",
-      "kana": "ぞっぷ",
-      "members": [],
-      "photo": "/images/photos/ohtapro-zopp.webp"
     },
     {
       "agency": "okawa",
@@ -16566,14 +15999,6 @@
     },
     {
       "agency": "shochiku",
-      "url": "https://www.shochikugeino.co.jp/talents/asatotakuto/",
-      "name": "安里拓土",
-      "kana": null,
-      "members": [],
-      "photo": "/images/photos/shochiku-%E5%AE%89%E9%87%8C%E6%8B%93%E5%A3%AB%EF%BC%88%E3%83%90%E3%82%B9%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E2%91%A0%EF%BC%89-500x500.webp"
-    },
-    {
-      "agency": "shochiku",
       "url": "https://www.shochikugeino.co.jp/talents/atsuhito/",
       "name": "あつひと",
       "kana": null,
@@ -17039,14 +16464,6 @@
     },
     {
       "agency": "shochiku",
-      "url": "https://www.shochikugeino.co.jp/talents/hamaguchiyoshiyuki/",
-      "name": "濱口善幸",
-      "kana": null,
-      "members": [],
-      "photo": "/images/photos/shochiku-thumb-01-010-500x500.webp"
-    },
-    {
-      "agency": "shochiku",
       "url": "https://www.shochikugeino.co.jp/talents/hanainitohei/",
       "name": "華井二等兵",
       "kana": null,
@@ -17380,14 +16797,6 @@
     },
     {
       "agency": "shochiku",
-      "url": "https://www.shochikugeino.co.jp/talents/kawaiiruka/",
-      "name": "河合いるか",
-      "kana": null,
-      "members": [],
-      "photo": "/images/photos/shochiku-88%E5%8F%B7%E6%B2%B3%E5%90%88%E3%81%84%E3%82%8B%E3%81%8B-500x500.webp"
-    },
-    {
-      "agency": "shochiku",
       "url": "https://www.shochikugeino.co.jp/talents/kawamuramiku/",
       "name": "河邑ミク",
       "kana": null,
@@ -17718,14 +17127,6 @@
       "kana": null,
       "members": [],
       "photo": "/images/photos/shochiku-%E3%83%8A%E3%82%AB%E3%82%B4%E3%83%9F%E3%83%A6%E3%82%A6%E3%82%BF.webp"
-    },
-    {
-      "agency": "shochiku",
-      "url": "https://www.shochikugeino.co.jp/talents/nakanousagi/",
-      "name": "中野うさぎ",
-      "kana": null,
-      "members": [],
-      "photo": "/images/photos/shochiku-1A50BE44-B4F7-45A5-BF1C-397E29FD9B22-500x500.webp"
     },
     {
       "agency": "shochiku",

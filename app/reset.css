@@ -545,6 +545,8 @@ h2.pf-name {
 .pf-list {
   padding-left: 1.25rem;
   font-size: 0.875rem;
+  /* 長い URL が狭い画面からはみ出さないように折り返す */
+  overflow-wrap: anywhere;
 }
 .pf-list.pf-small {
   font-size: 0.8rem;

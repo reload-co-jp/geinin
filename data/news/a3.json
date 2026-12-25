@@ -513,7 +513,10 @@
       }
     ]
   },
-  "g:y12405": { "fetched_at": "2026-12-22T07:56:46.992Z", "items": [] },
+  "g:y12405": {
+    "fetched_at": "2026-12-22T07:56:46.992Z",
+    "items": []
+  },
   "g:y13770": {
     "fetched_at": "2026-12-22T08:00:49.963Z",
     "items": [
@@ -1760,83 +1763,6 @@
       }
     ]
   },
-  "p:shochiku-kawaiiruka": {
-    "fetched_at": "2026-12-22T04:20:09.044Z",
-    "items": [
-      {
-        "title": "「本当の前澤友作を知っているか」700億円のメガヨット、プライベートジェット、千葉の邸宅、ハワイの別荘など 51トピックでプライベートに潜入 - ライブドアニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqVEJtTUlYMTVCeG00ZnIyUHpJemxoekFPT2xNaUk2azhFenR3OFVJcWxwVDVYbVVsVmRDVGZBbHhEVFBOcHd3NHUweTExTVpneHBjMzU3Qnl3YVNoN3Jr?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 02:27:28 GMT",
-        "source": "ライブドアニュース"
-      },
-      {
-        "title": "【速報】タレント河合郁人さんとの専属契約を解除したとSTARTO社が発表 - 朝日放送テレビ",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iUWR4ZDFhVm14bDVCOXI4WDFudXk3LTBXOVZvXzlDMDRnMV9nRnhTR1FBTWpTQlpCNFk3SnZLSjVNWjlCcG40ZHVzbmNKQklFY2duMUZsX3l4N3BwUnlFbmIzUlJIMnc?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 12:54:13 GMT",
-        "source": "朝日放送テレビ"
-      },
-      {
-        "title": "＜画像5 / 10＞無防備な“猫の寝顔”のかわいさに悶絶！ WEB版「ねこにすと」で癒やされよう - ウォーカープラス",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CSURNV3M1ZGtDYU50RGZTQ1VTak1mTndjUnNnTDdLUVN2SWhxNWdCNWMxVVRIbUtBWGwtWFZUOEtGb3JxTjhTZGdwZHRpUHpLMXFlTDBzWElxbXpuYTd1UWIzYVZUYk9jN2tvaVdR?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 01:25:26 GMT",
-        "source": "ウォーカープラス"
-      },
-      {
-        "title": "画像12 / 50＞かわいすぎる森の妖精から日本最大の陸生動物まで！北海道固有種の“エゾ”な動物たち - ウォーカープラス",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOZFZNSXJpYXhhZFhBTFBCRWFyQnVxdmZTemlfc28tSFZqRXVrTl8tampERkRJbU5fd1I4aDlrR3Q1cDh1WVU5UG1HMV9LLTBZVU56cXdnREFBWmVTTlVmakdlMHFpdGZJQzVfYnJ3?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 07:21:08 GMT",
-        "source": "ウォーカープラス"
-      },
-      {
-        "title": "チリ産サーモン、ノルウェー産サーモンの1200倍の抗生物質が使われているか (2026年12月21日掲載) - ライブドアニュース",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkZlZiSl9mMjU4ZEV6ZUw0QjRwZVdQX2RleWJVU2lWTkZXUzk3bllIMFRTbFFzMXVka2NseTBJZmJNb1J2LUQ3N1hnVGMxcTUwRjlEem9kOUduR3VjMWc?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 09:40:25 GMT",
-        "source": "ライブドアニュース"
-      },
-      {
-        "title": "「謝罪劇場」の不毛 GMOの記者会見とノルスク・ハイドロの決定的な差 - 日経ビジネス電子版",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mYjFveDBsYVJBWkxIejQ0ZmdNMHI1VlV0M19FV0FWdENRYXp1VmZzdUN2TXZvT2NQanI5Sm1xTTZCNDV2RlBMRkVWbHZrRUkzaVpMLXlaMU1mRG9zTnpudndpWVA0Z00?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "source": "日経ビジネス電子版"
-      },
-      {
-        "title": "【開封レビュー】ぷっくり刺繍がかわいすぎる！ サンリオ新グッズ「ぬいピン」をローソンでゲット♪ - ぴあエンタメ情報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xRUYyTWNwVjA0bnNwS2lUYlAtcUNuLVItemhwLUhuT015cmtfQnQwTzAwQkZUb2Y4WEp3QV9ySGh2T2tPQzVYOEJLX1Y5cm10b3NQV3JrYjJTVzhtejlj?oc=5",
-        "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-        "source": "ぴあエンタメ情報"
-      },
-      {
-        "title": "「やんのか…？」子猫、高速連続《やんのかステップ》！「かわいすぎて涙出た」「1日中見ていられる」 - ニコニコニュース",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxU29jcjdBN1NqTFY2eENjTmk0NGRPOVVKRnRzSVN4TXRGNll4c3B0a2x6MkRweWx0THNkYlBlX1NUTEtxaFd4eUxtZG52RWd3S2dzSA?oc=5",
-        "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "source": "ニコニコニュース"
-      },
-      {
-        "title": "中島翔哉は、浦和にサッカーの楽しさを思い出させてくれた : 浦レポ by 浦和フットボール通信 - タグマ！",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZTV2dVg1TmtNTmVFQjAyWktodnFSeVFva3V4R0dPd2lyQ1hhMWJpT0M3TzVwdVllM0k1R0hxcXVqc3dQZUlDNlFrVW1JSDBFYVMwQ3VQclh3VmxjQXM0dk5sZVUwTFdReGdDWA?oc=5",
-        "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
-        "source": "タグマ！"
-      },
-      {
-        "title": "『イルカティーバッグ』がかわいすぎた ティーポットで本当に泳いで見える - grapee.jp",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1Wdzd4U3VPa1kxcUNmbDdpMjA1OTFMRVRkdTEtTlpCRUQybWtCY1RoODBNSVlOLUdaSE9oMA?oc=5",
-        "pubDate": "Mon, 20 Apr 2026 07:00:00 GMT",
-        "source": "grapee.jp"
-      },
-      {
-        "title": "「うれしすぎる内容」「グッズかわいすぎ」猿田彦珈琲の“2026年福袋”が見逃せない！　過去購入者は「お店で飲んでいるかのようなクオリティ」【予約受付中】（1/2） | バッグ ねとらぼリサーチ - ねとらぼ",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jT0F5UlowUWpCdlN4QzdUODhQbTRPX3RPRkdUOVJsMXhWRXBuOTBQRE5GbTZDdXA5TjZ5b1BXdjBiVGV2d2VTZU1vU1RyeEJuaXd5Z3RnaWowTHdrS3dNTDlEUdIBaEFVX3lxTE40d3VsMG5FWXF5eUJQOGh5LWZXOWpqbEUtVGFURk1TNU54V0d6bTRUQUpCc1lydkRnMFFxR0VQUEItMXoxdUxnb2VEOHRmbUZVMGc3LTZqYkI5NG1SVW5GSnFhc3hvZmY0?oc=5",
-        "pubDate": "Tue, 02 Dec 2025 08:00:00 GMT",
-        "source": "ねとらぼ"
-      },
-      {
-        "title": "河合優実、美麗ドレスで会場魅了「あんのこと」撮影時に意識していたこと「どれだけ心と体を捧げられているか」【第34回日本映画批評家大賞】 - モデルプレス",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBN2I5VDVWSmtnZVV3TENlVXdvanNieXczSG5ocUZINjNEYkpqTGxIRXFsLXB0RmdQcVBjU0NZT054TWo2N195TFVUcVVwZ9IBSkFVX3lxTE1SM1VMZlNkeU53MVBxVGNIbm44bk12a2piYlNheXlIS0xyZjZxakV2THU4QlR2ZF9NRzk1ZThiX2NkcXlLeERZcGNR?oc=5",
-        "pubDate": "Mon, 09 Jun 2025 07:00:00 GMT",
-        "source": "モデルプレス"
-      }
-    ]
-  },
   "p:sunmusic-m1-43807-2": {
     "fetched_at": "2026-12-22T05:20:49.513Z",
     "items": [
@@ -2428,7 +2354,10 @@
       }
     ]
   },
-  "p:y12426": { "fetched_at": "2026-12-22T03:22:23.835Z", "items": [] },
+  "p:y12426": {
+    "fetched_at": "2026-12-22T03:22:23.835Z",
+    "items": []
+  },
   "p:y12493": {
     "fetched_at": "2026-12-22T03:23:05.001Z",
     "items": [

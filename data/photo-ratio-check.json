@@ -1107,15 +1107,6 @@
     "original": "720x482"
   },
   {
-    "photo": "/images/photos/jinrikisha-matsumaruyuki_mypage.webp",
-    "source": "agencies",
-    "key": "jinrikisha https://www.p-jinriki.com/talent/matsumaruyuki/",
-    "name": "松丸友紀",
-    "url": "https://www.p-jinriki.com/talent/talent/img/matsumaruyuki_mypage.jpg",
-    "status": "fixed",
-    "original": "720x482"
-  },
-  {
     "photo": "/images/photos/jinrikisha-meirin_mypage.webp",
     "source": "agencies",
     "key": "jinrikisha https://www.p-jinriki.com/talent/meirin/",
@@ -1960,15 +1951,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-arasawamamoru.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/arasawamamoru.html",
-    "name": "荒澤",
-    "url": "https://www.ohtapro.co.jp/talent/images/arasawamamoru.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-ariyoshihiroiki.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/ariyoshihiroiki.html",
@@ -1983,15 +1965,6 @@
     "key": "ohtapro https://www.ohtapro.co.jp/talent/axolotl.html",
     "name": "アホロートル",
     "url": "https://www.ohtapro.co.jp/talent/images/axolotl.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-ayakinao.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/ayakinao.html",
-    "name": "彩輝",
-    "url": "https://www.ohtapro.co.jp/talent/images/ayakinao.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2059,15 +2032,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-danserina.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/danserina.html",
-    "name": "壇",
-    "url": "https://www.ohtapro.co.jp/talent/images/danserina.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-darlinhoney.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/darlinhoney.html",
@@ -2104,15 +2068,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-gushikenyoko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/gushikenyoko.html",
-    "name": "具志堅",
-    "url": "https://www.ohtapro.co.jp/talent/images/gushikenyoko.jpg",
-    "status": "square",
-    "original": "640x644"
-  },
-  {
     "photo": "/images/photos/ohtapro-hanaichigo.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/hanaichigo.html",
@@ -2122,38 +2077,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-hatakeyamatakanori.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/hatakeyamatakanori.html",
-    "name": "畑山",
-    "url": "https://www.ohtapro.co.jp/talent/images/hatakeyamatakanori.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-hatchgogo.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/hatchgogo.html",
     "name": "はっちゴーゴー！！",
     "url": "https://www.ohtapro.co.jp/talent/images/hatchgogo.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-hemmiemiri.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/hemmiemiri.html",
-    "name": "辺見",
-    "url": "https://www.ohtapro.co.jp/talent/images/hemmiemiri.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-hikomaro.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/hikomaro.html",
-    "name": "彦摩呂",
-    "url": "https://www.ohtapro.co.jp/talent/images/hikomaro.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2185,47 +2113,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-iidakisuke.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/iidakisuke.html",
-    "name": "飯田",
-    "url": "https://www.ohtapro.co.jp/talent/images/iidakisuke.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-instantjonson.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/instantjonson.html",
     "name": "インスタントジョンソン",
     "url": "https://www.ohtapro.co.jp/talent/images/instantjonson.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-iriyamaanna.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/iriyamaanna.html",
-    "name": "入山",
-    "url": "https://www.ohtapro.co.jp/talent/images/iriyamaanna.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-ishiitomoya.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/ishiitomoya.html",
-    "name": "石井",
-    "url": "https://www.ohtapro.co.jp/talent/images/ishiitomoya.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-isobesachiyo.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/isobesachiyo.html",
-    "name": "磯部",
-    "url": "https://www.ohtapro.co.jp/talent/images/isobesachiyo.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2244,24 +2136,6 @@
     "key": "ohtapro https://www.ohtapro.co.jp/talent/jingujishishimaru.html",
     "name": "神宮寺",
     "url": "https://www.ohtapro.co.jp/talent/images/jingujishishimaru.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-joe.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/joe.html",
-    "name": "丈",
-    "url": "https://www.ohtapro.co.jp/talent/images/joe.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-kagawakuronosuke.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kagawakuronosuke.html",
-    "name": "賀川",
-    "url": "https://www.ohtapro.co.jp/talent/images/kagawakuronosuke.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2302,56 +2176,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-kawadatoshiaki.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kawadatoshiaki.html",
-    "name": "川田",
-    "url": "https://www.ohtapro.co.jp/talent/images/kawadatoshiaki.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-kitabayashiasuka.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kitabayashiasuka.html",
-    "name": "北林",
-    "url": "https://www.ohtapro.co.jp/talent/images/kitabayashiasuka.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-kitahararie.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kitahararie.html",
-    "name": "北原",
-    "url": "https://www.ohtapro.co.jp/talent/images/kitahararie.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-kobayashimarie.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kobayashimarie.html",
-    "name": "小林",
-    "url": "https://www.ohtapro.co.jp/talent/images/kobayashimarie.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-kogashu.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/kogashu.html",
     "name": "古賀",
     "url": "https://www.ohtapro.co.jp/talent/images/kogashu.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-koidekosuke.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/koidekosuke.html",
-    "name": "小出",
-    "url": "https://www.ohtapro.co.jp/talent/images/koidekosuke.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2383,33 +2212,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-kotaro.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kotaro.html",
-    "name": "鼓太郎",
-    "url": "https://www.ohtapro.co.jp/talent/images/kotaro.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-kubomari.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kubomari.html",
-    "name": "窪真理チャカローズ",
-    "url": "https://www.ohtapro.co.jp/talent/images/kubomari.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-kunishimanaoki.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/kunishimanaoki.html",
-    "name": "國島",
-    "url": "https://www.ohtapro.co.jp/talent/images/kunishimanaoki.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-machineguns.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/machineguns.html",
@@ -2437,47 +2239,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-matsuokaemiko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/matsuokaemiko.html",
-    "name": "松岡",
-    "url": "https://www.ohtapro.co.jp/talent/images/matsuokaemiko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-matsuokarinako.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/matsuokarinako.html",
-    "name": "松岡",
-    "url": "https://www.ohtapro.co.jp/talent/images/matsuokarinako.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-matsuzakikatsutoshi.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/matsuzakikatsutoshi.html",
     "name": "松崎",
     "url": "https://www.ohtapro.co.jp/talent/images/matsuzakikatsutoshi.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-memuchisato.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/memuchisato.html",
-    "name": "芽夢",
-    "url": "https://www.ohtapro.co.jp/talent/images/memuchisato.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-minaminohana.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/minaminohana.html",
-    "name": "南野",
-    "url": "https://www.ohtapro.co.jp/talent/images/minaminohana.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2491,47 +2257,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-mizusawashun.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/mizusawashun.html",
-    "name": "水沢",
-    "url": "https://www.ohtapro.co.jp/talent/images/mizusawashun.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-mizushimamarina.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/mizushimamarina.html",
-    "name": "水島",
-    "url": "https://www.ohtapro.co.jp/talent/images/mizushimamarina.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-mizutanimasako.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/mizutanimasako.html",
-    "name": "水谷",
-    "url": "https://www.ohtapro.co.jp/talent/images/mizutanimasako.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-monsieurpierr.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/monsieurpierr.html",
     "name": "ムッシュ・ピエール",
     "url": "https://www.ohtapro.co.jp/talent/images/monsieurpierr.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-morisakoei.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/morisakoei.html",
-    "name": "森迫",
-    "url": "https://www.ohtapro.co.jp/talent/images/morisakoei.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2563,15 +2293,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-nagaokanaohiko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nagaokanaohiko.html",
-    "name": "長岡",
-    "url": "https://www.ohtapro.co.jp/talent/images/nagaokanaohiko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-nagon.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/nagon.html",
@@ -2581,155 +2302,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-nakairika.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nakairika.html",
-    "name": "中井",
-    "url": "https://www.ohtapro.co.jp/talent/images/nakairika.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nakamurahashinosuke.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nakamurahashinosuke.html",
-    "name": "中村",
-    "url": "https://www.ohtapro.co.jp/talent/images/nakamurahashinosuke.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nakamurashikan.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nakamurashikan.html",
-    "name": "中村",
-    "url": "https://www.ohtapro.co.jp/talent/images/nakamurashikan.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nakamurashuri.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nakamurashuri.html",
-    "name": "中村",
-    "url": "https://www.ohtapro.co.jp/talent/images/nakamurashuri.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nakashi.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nakashi.html",
-    "name": "なかし",
-    "url": "https://www.ohtapro.co.jp/talent/images/nakashi.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nakashimadaisuke.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nakashimadaisuke.html",
-    "name": "中島",
-    "url": "https://www.ohtapro.co.jp/talent/images/nakashimadaisuke.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nasusaya.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nasusaya.html",
-    "name": "那須",
-    "url": "https://www.ohtapro.co.jp/talent/images/nasusaya.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-negishidaisuke.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/negishidaisuke.html",
-    "name": "根岸",
-    "url": "https://www.ohtapro.co.jp/talent/images/negishidaisuke.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-nobueyou.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/nobueyou.html",
     "name": "信江",
     "url": "https://www.ohtapro.co.jp/talent/images/nobueyou.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nomashinpei.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nomashinpei.html",
-    "name": "野間",
-    "url": "https://www.ohtapro.co.jp/talent/images/nomashinpei.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-norokayo.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/norokayo.html",
-    "name": "野呂",
-    "url": "https://www.ohtapro.co.jp/talent/images/norokayo.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-nozawahironobu.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/nozawahironobu.html",
-    "name": "野澤",
-    "url": "https://www.ohtapro.co.jp/talent/images/nozawahironobu.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-okawayuha.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/okawayuha.html",
-    "name": "大川",
-    "url": "https://www.ohtapro.co.jp/talent/images/okawayuha.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-onishikenken.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/onishikenken.html",
-    "name": "大西",
-    "url": "https://www.ohtapro.co.jp/talent/images/onishikenken.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-onoteppei.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/onoteppei.html",
-    "name": "小野",
-    "url": "https://www.ohtapro.co.jp/talent/images/onoteppei.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-oshimayuko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/oshimayuko.html",
-    "name": "大島",
-    "url": "https://www.ohtapro.co.jp/talent/images/oshimayuko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-otayui.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/otayui.html",
-    "name": "太田",
-    "url": "https://www.ohtapro.co.jp/talent/images/otayui.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2779,15 +2356,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-saitokeiko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/saitokeiko.html",
-    "name": "斉藤",
-    "url": "https://www.ohtapro.co.jp/talent/images/saitokeiko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-sanjyurokugousen.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/sanjyurokugousen.html",
@@ -2806,15 +2374,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-sashihararino.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/sashihararino.html",
-    "name": "指原",
-    "url": "https://www.ohtapro.co.jp/talent/images/sashihararino.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-sasurairaby.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/sasurairaby.html",
@@ -2824,38 +2383,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-satohiromichi.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/satohiromichi.html",
-    "name": "佐藤",
-    "url": "https://www.ohtapro.co.jp/talent/images/satohiromichi.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-sekiguchimai.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/sekiguchimai.html",
-    "name": "関口",
-    "url": "https://www.ohtapro.co.jp/talent/images/sekiguchimai.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-shiina.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/shiina.html",
     "name": "シイナ",
     "url": "https://www.ohtapro.co.jp/talent/images/shiina.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-shiraishisaori.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/shiraishisaori.html",
-    "name": "白石",
-    "url": "https://www.ohtapro.co.jp/talent/images/shiraishisaori.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2878,15 +2410,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-sonobekotoko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/sonobekotoko.html",
-    "name": "園部",
-    "url": "https://www.ohtapro.co.jp/talent/images/sonobekotoko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-stretchees.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/stretchees.html",
@@ -2896,65 +2419,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-sudoukouichi.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/sudoukouichi.html",
-    "name": "須藤",
-    "url": "https://www.ohtapro.co.jp/talent/images/sudoukouichi.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-takadachihiro.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/takadachihiro.html",
     "name": "高田",
     "url": "https://www.ohtapro.co.jp/talent/images/takadachihiro.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-takagikatsuya.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/takagikatsuya.html",
-    "name": "高木",
-    "url": "https://www.ohtapro.co.jp/talent/images/takagikatsuya.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-takaseryukichi.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/takaseryukichi.html",
-    "name": "髙瀬隆吉",
-    "url": "https://www.ohtapro.co.jp/talent/images/takaseryukichi.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-takashimareiko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/takashimareiko.html",
-    "name": "高島",
-    "url": "https://www.ohtapro.co.jp/talent/images/takashimareiko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-takemotosatoko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/takemotosatoko.html",
-    "name": "竹本",
-    "url": "https://www.ohtapro.co.jp/talent/images/takemotosatoko.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-taniguchifumi.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/taniguchifumi.html",
-    "name": "谷口",
-    "url": "https://www.ohtapro.co.jp/talent/images/taniguchifumi.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -2977,15 +2446,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-tomoya.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/tomoya.html",
-    "name": "TOMOYA",
-    "url": "https://www.ohtapro.co.jp/talent/images/tomoya.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-tsuchidateruyuki.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/tsuchidateruyuki.html",
@@ -2995,29 +2455,11 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-tsurunotakeshi.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/tsurunotakeshi.html",
-    "name": "つるの",
-    "url": "https://www.ohtapro.co.jp/talent/images/tsurunotakeshi.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-unbalance_kurokawa.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/unbalance_kurokawa.html",
     "name": "アンバランス",
     "url": "https://www.ohtapro.co.jp/talent/images/unbalance_kurokawa.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-utsumiseiko.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/utsumiseiko.html",
-    "name": "内海",
-    "url": "https://www.ohtapro.co.jp/talent/images/utsumiseiko.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -3049,15 +2491,6 @@
     "original": "640x640"
   },
   {
-    "photo": "/images/photos/ohtapro-yamamotokohei.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/yamamotokohei.html",
-    "name": "山本",
-    "url": "https://www.ohtapro.co.jp/talent/images/yamamotokohei.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-yamazakimotors.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/yamazakimotors.html",
@@ -3067,29 +2500,11 @@
     "original": "640x653"
   },
   {
-    "photo": "/images/photos/ohtapro-yamazakitoru.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/yamazakitoru.html",
-    "name": "山咲",
-    "url": "https://www.ohtapro.co.jp/talent/images/yamazakitoru.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
     "photo": "/images/photos/ohtapro-yanagiharakanako.webp",
     "source": "agencies",
     "key": "ohtapro https://www.ohtapro.co.jp/talent/yanagiharakanako.html",
     "name": "柳原",
     "url": "https://www.ohtapro.co.jp/talent/images/yanagiharakanako.jpg",
-    "status": "square",
-    "original": "640x640"
-  },
-  {
-    "photo": "/images/photos/ohtapro-zopp.webp",
-    "source": "agencies",
-    "key": "ohtapro https://www.ohtapro.co.jp/talent/zopp.html",
-    "name": "zopp",
-    "url": "https://www.ohtapro.co.jp/talent/images/zopp.jpg",
     "status": "square",
     "original": "640x640"
   },
@@ -3301,15 +2716,6 @@
     "original": "500x500"
   },
   {
-    "photo": "/images/photos/shochiku-thumb-01-010-500x500.webp",
-    "source": "agencies",
-    "key": "shochiku https://www.shochikugeino.co.jp/talents/hamaguchiyoshiyuki/",
-    "name": "濱口善幸",
-    "url": null,
-    "status": "square",
-    "original": "500x500"
-  },
-  {
     "photo": "/images/photos/shochiku-thumb-6-500x500.webp",
     "source": "agencies",
     "key": "shochiku https://www.shochikugeino.co.jp/talents/hanainitohei/",
@@ -3485,15 +2891,6 @@
     "source": "agencies",
     "key": "shochiku https://www.shochikugeino.co.jp/talents/myochan/",
     "name": "みょーちゃん",
-    "url": null,
-    "status": "square",
-    "original": "500x500"
-  },
-  {
-    "photo": "/images/photos/shochiku-1A50BE44-B4F7-45A5-BF1C-397E29FD9B22-500x500.webp",
-    "source": "agencies",
-    "key": "shochiku https://www.shochikugeino.co.jp/talents/nakanousagi/",
-    "name": "中野うさぎ",
     "url": null,
     "status": "square",
     "original": "500x500"

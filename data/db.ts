@@ -372,6 +372,28 @@ export const db: Db = {
       source_ids: ["wiki", "ohtapro"],
     }),
     person("moriwaki", "森脇和成", "もりわき かずなり"),
+    // id は data/agencies.json から取り込んでいたときのものを保つ（ページの URL が変わらないように）。
+    // 生年月日・出身地・デビュー月は太田プロダクションの公式プロフィールと照合
+    person("ohtapro-tsuchidateruyuki", "土田晃之", "つちだ てるゆき", {
+      agency_id: "ohtapro",
+      birth_date: "1972-09-01",
+      birthplace: "埼玉県",
+      debut_date: "1992-02",
+      activity_status: "active",
+      source_ids: ["wiki", "ohtapro"],
+    }),
+    // M-1 のユニット「大門一丁」のメンバー欄と事務所の個人ページを、同じ人として扱う
+    person("ohtapro-daimonyosaku", "大門与作", "だいもん よさく", {
+      agency_id: "ohtapro",
+      source_ids: ["ohtapro"],
+    }),
+    person("ohtapro-m1-44699-2", "森一丁", "もり いっちょう", {
+      agency_id: "ohtapro",
+      source_ids: ["ohtapro"],
+    }),
+    person("tsushimamorihiro", "対馬盛浩", "つしま もりひろ", {
+      activity_status: "retired",
+    }),
     person("date", "伊達みきお", "だて みきお", { agency_id: "grape" }),
     person("tomizawa", "富澤たけし", "とみざわ たけし", { agency_id: "grape" }),
     person("wakabayashi", "若林正恭", "わかばやし まさやす", {
@@ -547,6 +569,15 @@ export const db: Db = {
     group("saruganseki", "猿岩石", "さるがんせき", {
       formation_date: "1994",
       dissolution_date: "2004",
+      activity_status: "disbanded",
+    }),
+    group("ohtapro-m1-44699", "大門一丁", "だいもんいっちょう", {
+      agency_id: "ohtapro",
+      source_ids: ["ohtapro"],
+    }),
+    group("uturn", "U-turn", "ゆーたーん", {
+      formation_date: "1991",
+      dissolution_date: "2001",
       activity_status: "disbanded",
     }),
     group("sandwichman", "サンドウィッチマン", "さんどうぃっちまん", {
@@ -787,6 +818,13 @@ export const db: Db = {
     member("tanaka", "bakumon"),
     member("ariyoshi", "saruganseki", { end_date: "2004", status: "former" }),
     member("moriwaki", "saruganseki", { end_date: "2004", status: "former" }),
+    member("ohtapro-daimonyosaku", "ohtapro-m1-44699"),
+    member("ohtapro-m1-44699-2", "ohtapro-m1-44699"),
+    member("ohtapro-tsuchidateruyuki", "uturn", {
+      end_date: "2001",
+      status: "former",
+    }),
+    member("tsushimamorihiro", "uturn", { end_date: "2001", status: "former" }),
     member("date", "sandwichman"),
     member("tomizawa", "sandwichman"),
     member("wakabayashi", "audrey"),

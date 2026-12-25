@@ -732,7 +732,7 @@ export const movieBlocks: Block[] = [
       {
         title: "青天の霹靂",
         date: "2014-05-24",
-        by: ["劇団ひとり"],
+        by: ["p:ohtapro-gekidanhitori"],
         credit: "監督: 劇団ひとり",
         role: "監督・出演",
         note: "自作の小説を自ら映画にした監督作。主演は大泉洋で、興行収入は11.8億円。",
@@ -750,7 +750,7 @@ export const movieBlocks: Block[] = [
       {
         title: "浅草キッド",
         date: "2021-12-09",
-        by: ["劇団ひとり"],
+        by: ["p:ohtapro-gekidanhitori"],
         credit: "監督: 劇団ひとり",
         role: "監督",
         note: "ビートたけしの自伝の映画化で、Netflixで配信された。師匠の深見千三郎を大泉洋、たけしを柳楽優弥が演じた。",

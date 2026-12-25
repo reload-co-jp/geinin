@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest"
 import { db } from "@/data/db"
+import agencies from "@/data/agencies.json"
+import notComedians from "@/data/not-comedians.json"
 import {
   mergeAgencies,
   mergeAgencyBirths,
@@ -147,5 +149,17 @@ describe("mergeAgencyBirths", () => {
     const p = merged.people.find((p) => p.name === "山田")!
     expect(p.birth_date).toBe("1990-01-02")
     expect(merged.people.find((p) => p.name === "鈴木")!.birth_date).toBe(null)
+  })
+})
+
+describe("芸人以外の除外リスト", () => {
+  it("リストの人は取り込み結果に含まれない", () => {
+    const urls = new Set(agencies.talents.map((t) => t.url))
+    expect(notComedians.filter((t) => urls.has(t.url))).toEqual([])
+  })
+  it("同じ人を二重に登録しない", () => {
+    expect(new Set(notComedians.map((t) => t.url)).size).toBe(
+      notComedians.length
+    )
   })
 })

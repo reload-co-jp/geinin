@@ -7,6 +7,16 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs"
 
 const OUT = new URL("../data/agencies.json", import.meta.url)
 const WAIT_MS = 1000
+// 事務所公式に載っているが芸人ではない人。取り込まず、取り込み済みなら外す
+const readExcluded = () =>
+  new Set(
+    JSON.parse(
+      readFileSync(
+        new URL("../data/not-comedians.json", import.meta.url),
+        "utf8"
+      )
+    ).map((t) => t.url)
+  )
 
 const decode = (s) =>
   s
@@ -101,12 +111,19 @@ export const AGENCIES = {
     links: (html) =>
       all(
         html,
-        /<a href="([\w-]+\.html)">[\s\S]*?<rb>([^<]+)<\/rb>\s*<rt>([^<]*)<\/rt>/g
-      ).map((m) => ({
-        url: `https://www.ohtapro.co.jp/talent/${m[1]}`,
-        name: decode(m[2]),
-        kana: decode(m[3]) || null,
-      })),
+        /<a href="([\w-]+\.html)">[\s\S]*?<ruby[^>]*>([\s\S]*?)<\/ruby>/g
+      ).map((m) => {
+        // 姓と名でふりがなが分かれている（<rb>土田</rb><rt>つちだ</rt><rb>晃之</rb>…）
+        const part = (tag) =>
+          all(m[2], new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "g")).map(
+            (x) => decode(x[1])
+          )
+        return {
+          url: `https://www.ohtapro.co.jp/talent/${m[1]}`,
+          name: part("rb").join(""),
+          kana: part("rt").filter(Boolean).join(" ") || null,
+        }
+      }),
     members: (html) =>
       names(
         html,
@@ -352,11 +369,11 @@ export const mergeMembers = (old, next) => {
   return [...kept, ...rest.values()]
 }
 
-const crawl = async (agency, conf, data, refetch, save) => {
+const crawl = async (agency, conf, data, excluded, refetch, save) => {
   const found = new Map()
   for (const url of conf.list) {
     for (const t of conf.links(await get(url)))
-      if (!found.has(t.url)) found.set(t.url, t)
+      if (!found.has(t.url) && !excluded.has(t.url)) found.set(t.url, t)
     await sleep(WAIT_MS)
   }
   console.log(`${agency}: 一覧 ${found.size}件`)
@@ -395,9 +412,12 @@ const main = async () => {
   const args = process.argv.slice(2)
   const refetch = args.includes("--all")
   const targets = args.filter((a) => !a.startsWith("--"))
+  const excluded = readExcluded()
   const data = new Map(
     existsSync(OUT)
-      ? JSON.parse(readFileSync(OUT, "utf8")).talents.map((t) => [t.url, t])
+      ? JSON.parse(readFileSync(OUT, "utf8"))
+          .talents.filter((t) => !excluded.has(t.url))
+          .map((t) => [t.url, t])
       : []
   )
   const save = () =>
@@ -418,7 +438,7 @@ const main = async () => {
     Object.entries(AGENCIES)
       .filter(([a]) => !targets.length || targets.includes(a))
       .map(([a, conf]) =>
-        crawl(a, conf, data, refetch, save).catch((e) =>
+        crawl(a, conf, data, excluded, refetch, save).catch((e) =>
           console.warn(`${a}: ${e.message}`)
         )
       )

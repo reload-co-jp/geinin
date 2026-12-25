@@ -1,23 +1,27 @@
 import Link from "next/link"
 import { FC } from "react"
-import { topicHref, topicsOf } from "./model"
+import { topicHref } from "./model"
+import { Reasons, reasonCss } from "./reason-list"
+import type { reasonsOf } from "./reasons"
 
-// 芸人ページから、同じ趣味・特技の芸人一覧への入口
-export const ShumiLinks: FC<{ nodeId: string }> = ({ nodeId }) => {
-  const topics = topicsOf(nodeId)
-  return topics.length ? (
-    <section className="page">
-      <h2 className="section-title">同じ趣味・特技の芸人</h2>
-      <ul className="nd-chips">
-        {topics.map((t) => (
-          <li key={t.slug}>
-            <Link className="chip" href={topicHref(t.slug)}>
-              {t.label}
-              <small>{t.members.length}人</small>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ) : null
-}
+const css = `
+.shumi-mine { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .6rem 1rem; }
+`
+
+// 芸人ページの「趣味・特技」の節。同じ趣味・特技の芸人一覧への入口に、載せている理由を添える
+export const ShumiLinks: FC<{ reasons: ReturnType<typeof reasonsOf> }> = ({
+  reasons,
+}) => (
+  <>
+    <style>{css + reasonCss}</style>
+    <ul className="shumi-mine">
+      {reasons.map(({ topic: t, member, tv, notes }) => (
+        <li key={t.slug}>
+          <Link href={topicHref(t.slug)}>{t.label}</Link>{" "}
+          <small className="pf-muted">{t.members.length}人</small>
+          <Reasons member={member} tv={tv} notes={notes} />
+        </li>
+      ))}
+    </ul>
+  </>
+)
