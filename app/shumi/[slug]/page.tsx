@@ -1,9 +1,20 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { BarList, ChartFigure } from "@/components/charts"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
+import { graph } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
+import { resultLabel } from "@/lib/race-stats"
+import {
+  decades,
+  details,
+  prefecturesOf,
+  relatedTopics,
+  topicNews,
+  topicStats,
+} from "../insights"
 import { HREF, topicBySlug, topicHref, topics } from "../model"
 
 type Props = { params: Promise<{ slug: string }> }
@@ -18,7 +29,9 @@ export const generateMetadata = async ({ params }: Props) => {
     description: `${t.label}を趣味・特技に挙げている吉本興業の芸人${t.members.length}人の一覧。${t.members
       .slice(0, 8)
       .map((m) => m.name)
-      .join("・")}ほか。公式プロフィールの表記と所属コンビも掲載`,
+      .join(
+        "・"
+      )}ほか。公式プロフィールの表記と所属コンビ、賞レース成績、年代・出身地の傾向も掲載`,
     alternates: { canonical: topicHref(t.slug) },
   }
 }
@@ -28,9 +41,24 @@ const css = `
 .shumi li { display: flex; gap: .5rem; align-items: center; }
 .shumi li > span { min-width: 0; overflow-wrap: anywhere; }
 .shumi small { display: block; color: var(--muted); font-size: .75rem; line-height: 1.5; }
+.shumi-stars { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .75rem; }
+.shumi-stars li { display: flex; gap: .7rem; padding: .7rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.shumi-stars li > span { min-width: 0; overflow-wrap: anywhere; }
+.shumi-stars small { display: block; color: var(--muted); font-size: .78rem; line-height: 1.6; }
+.shumi-stars b { color: var(--pop-text); }
+.shumi-quotes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .75rem; }
+.shumi-quotes li { padding: .2rem 0 .2rem .8rem; border-left: 3px solid var(--pop); overflow-wrap: anywhere; }
+.shumi-quotes small { display: block; font-size: .8rem; }
+.shumi-page .pf-muted.pf-small { margin-top: .6rem; }
+.shumi-news { list-style: none; padding: 0; }
+.shumi-news li { display: grid; gap: .2rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.shumi-news small { color: var(--muted); }
 .shumi-page h2 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
 .shumi-page section { scroll-margin-top: 7rem; }
 `
+
+const STARS = 8
+const labelOf = (id: string) => graph.nodes.get(id)?.label ?? id
 
 const MAX_WORDS = 60
 const short = (s: string) =>
@@ -39,6 +67,29 @@ const short = (s: string) =>
 const Page = async ({ params }: Props) => {
   const t = topicBySlug.get((await params).slug)
   if (!t) notFound()
+  const stats = topicStats(t)
+  const byId = new Map(t.members.map((m) => [m.id, m]))
+  const stars = stats.records
+    .filter((r) => r.finals > 0)
+    .slice(0, STARS)
+    .map((r) => ({ ...r, member: byId.get(r.id)! }))
+  const quotes = details(t)
+  const related = relatedTopics(t)
+  const news = topicNews(t)
+  const ages = decades(t.members)
+  const prefs = prefecturesOf(t.members)
+  const tiles: [string, number, string][] = [
+    ["芸人", t.members.length, "人"],
+    ...t.sections
+      .filter((s) => s.key === "skill")
+      .map((s): [string, number, string] => [
+        "特技に挙げる人",
+        s.members.length,
+        "人",
+      ]),
+    ["賞レース決勝進出者", stats.finalists, "人"],
+    ["賞レース優勝経験者", stats.champions, "人"],
+  ]
   return (
     <div className="page shumi-page">
       <style>{css}</style>
@@ -60,7 +111,23 @@ const Page = async ({ params }: Props) => {
         吉本興業の公式プロフィールの趣味・特技欄で{t.label}
         を挙げている芸人です。賞レース成績や共演の多い順に並べ、名前の下に公式プロフィールの表記を添えています。両方に挙げている人は特技に入れています。ほかの事務所の芸人は含みません。
       </p>
+      <div className="pf-stats">
+        {tiles.map(([label, n, unit]) => (
+          <div key={label} className="pf-stat">
+            <div className="pf-stat-label">{label}</div>
+            <span className="num">{n.toLocaleString()}</span>
+            <span className="pf-stat-unit">{unit}</span>
+          </div>
+        ))}
+      </div>
       <ul className="nd-chips">
+        {stars.length > 0 && (
+          <li>
+            <a className="chip" href="#stars">
+              賞レースで活躍した芸人
+            </a>
+          </li>
+        )}
         {t.sections.map((s) => (
           <li key={s.key}>
             <a className="chip" href={`#${s.key}`}>
@@ -76,7 +143,70 @@ const Page = async ({ params }: Props) => {
             </a>
           </li>
         )}
+        <li>
+          <a className="chip" href="#trend">
+            年代・出身地
+          </a>
+        </li>
+        {news.length > 0 && (
+          <li>
+            <a className="chip" href="#news">
+              ニュース
+            </a>
+          </li>
+        )}
       </ul>
+      {stars.length > 0 && (
+        <section id="stars">
+          <h2>{t.label}が趣味・特技で、賞レースで活躍した芸人</h2>
+          <ul className="shumi-stars">
+            {stars.map(({ id, best, finals, wins, member }) => (
+              <li key={id}>
+                <Photo src={member.photo} size={72} />
+                <span>
+                  <Link href={nodeHref(id)}>{member.name}</Link>
+                  {member.group && `（${member.group}）`}
+                  <small>{short(member.words.join("、"))}</small>
+                  <small>
+                    <b>
+                      {best.competition_name}
+                      {best.year} {resultLabel(best)}
+                    </b>
+                    {best.entrant_id.startsWith("g:") &&
+                      labelOf(best.entrant_id) !== member.group &&
+                      `（${labelOf(best.entrant_id)}）`}
+                  </small>
+                  <small>
+                    決勝進出{finals}回{wins > 0 && `・優勝${wins}回`}
+                  </small>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="pf-muted pf-small">
+            当サイトに登録されている賞レースの最高成績の良い順です。解散・脱退した組での成績も含みます。
+          </p>
+        </section>
+      )}
+      {quotes.length > 0 && (
+        <section id="details">
+          <h2>{t.label}のこだわり・実績</h2>
+          <ul className="shumi-quotes">
+            {quotes.map(({ member, word }) => (
+              <li key={member.id}>
+                「{word}」
+                <small>
+                  <Link href={nodeHref(member.id)}>{member.name}</Link>
+                  {member.group && `（${member.group}）`}
+                </small>
+              </li>
+            ))}
+          </ul>
+          <p className="pf-muted pf-small">
+            公式プロフィールの趣味・特技欄の表記から、経歴や記録などの補足があるものを抜き出しました。内容は掲載時点のものです。
+          </p>
+        </section>
+      )}
       {t.sections.map((s, i) => (
         <section key={s.key} id={s.key}>
           {i === 1 && <InArticleAd />}
@@ -106,6 +236,71 @@ const Page = async ({ params }: Props) => {
               </li>
             ))}
           </ul>
+        </section>
+      )}
+      <section id="trend">
+        <h2>{t.label}が趣味・特技の芸人の年代・出身地</h2>
+        <div className="ch-grid">
+          {ages.length > 0 && (
+            <ChartFigure title="生まれた年代">
+              <BarList unit="人" items={ages} />
+            </ChartFigure>
+          )}
+          {prefs.length > 0 && (
+            <ChartFigure title={`出身地（上位${prefs.length}）`}>
+              <BarList unit="人" items={prefs} />
+            </ChartFigure>
+          )}
+        </div>
+        <p className="pf-muted pf-small">
+          生年月日・出身地の分かる芸人だけを数えています。
+        </p>
+      </section>
+      {related.length > 0 && (
+        <section id="related">
+          <h2>{t.label}と一緒に挙げられやすい趣味・特技</h2>
+          <ul>
+            {related.map(({ topic, count, lift }) => (
+              <li key={topic.slug}>
+                <Link href={topicHref(topic.slug)}>{topic.label}</Link> {count}
+                人
+                <span className="pf-muted pf-small">
+                  （挙げる割合は全体の{lift.toFixed(1)}倍）
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {news.length > 0 && (
+        <section id="news">
+          <h2>{t.label}に関する芸人のニュース</h2>
+          <ul className="shumi-news">
+            {news.map((a) => (
+              <li key={a.link}>
+                <small>
+                  <time dateTime={a.date}>{a.date.replaceAll("-", "/")}</time>{" "}
+                  {a.source}
+                </small>
+                <a href={a.link} target="_blank" rel="noopener noreferrer">
+                  {a.title}
+                </a>
+                <small>
+                  {a.nodes.map((id, i) => (
+                    <span key={id}>
+                      {i > 0 && "・"}
+                      <Link href={nodeHref(id)}>{labelOf(id)}</Link>
+                    </span>
+                  ))}
+                </small>
+              </li>
+            ))}
+          </ul>
+          <p className="pf-muted pf-small">
+            Google Newsから取得した、このページの芸人の記事のうち、見出しに
+            {t.label}
+            に関する語があるものです。
+          </p>
         </section>
       )}
       <section>
