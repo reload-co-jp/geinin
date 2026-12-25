@@ -8,6 +8,7 @@ import {
   edgeIndex,
 } from "@/lib/db"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
 import { Pager } from "@/components/pager"
@@ -169,6 +170,13 @@ export const AgencyView = ({ id, page }: { id: string; page: number }) => {
         </section>
       )}
       {pager}
+      {page === 1 && (
+        <CrossLinks
+          name={`${name}所属の芸人`}
+          ids={all.flatMap((e) => (e.kind === "p" ? [`p:${e.p.id}`] : []))}
+          exclude={["agency"]}
+        />
+      )}
     </div>
   )
 }

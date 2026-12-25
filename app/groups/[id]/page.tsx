@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { CrossLinks } from "@/components/cross-links"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
 import { M1TokushuBanner } from "@/app/tokushu/m1-2026/banner"
@@ -75,6 +76,15 @@ const Page = async ({ params }: Props) => {
       />
       <M1TokushuBanner nodeId={`g:${id}`} />
       <NodeDetail nodeId={`g:${id}`} />
+      <div className="page">
+        <CrossLinks
+          name={g.name}
+          title={`${g.name}のメンバーと同じ出身地・世代の芸人を探す`}
+          ids={[`g:${id}`]}
+          exclude={["agency", "shumi", "blood"]}
+          min={1}
+        />
+      </div>
       <LastYearLink nodeId={`g:${id}`} />
       <OmoshirosoLink nodeId={`g:${id}`} />
       <WorksLinks nodeId={`g:${id}`} />

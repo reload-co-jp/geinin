@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
 import { nodeHref } from "@/lib/graph"
@@ -95,6 +96,11 @@ const Page = async ({ params }: Props) => {
           </ul>
         </section>
       )}
+      <CrossLinks
+        name={`${t.label}の芸人`}
+        ids={t.members.map((m) => m.id)}
+        exclude={["blood"]}
+      />
     </div>
   )
 }

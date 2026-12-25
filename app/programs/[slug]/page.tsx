@@ -1,8 +1,11 @@
+import Link from "next/link"
 import { notFound } from "next/navigation"
+import { CrossLinks } from "@/components/cross-links"
 import { JsonLd } from "@/components/json-ld"
 import { NodeDetail } from "@/components/node-detail"
 import { edgeIndex, graph, isThin, programIds } from "@/lib/db"
 import { nodeHref, programSlug } from "@/lib/graph"
+import { relatedPrograms } from "@/lib/program-links"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -29,6 +32,8 @@ export const generateMetadata = async ({ params }: Props) => {
 const Page = async ({ params }: Props) => {
   const id = bySlug.get((await params).slug)
   if (!id) notFound()
+  const name = graph.nodes.get(id)!.label
+  const related = relatedPrograms(id)
   return (
     <>
       <JsonLd
@@ -45,6 +50,27 @@ const Page = async ({ params }: Props) => {
         }}
       />
       <NodeDetail nodeId={id} />
+      <div className="page">
+        {related.length > 0 && (
+          <section>
+            <h2 className="section-title">「{name}」と出演芸人が重なる番組</h2>
+            <ul className="nd-chips">
+              {related.map((p) => (
+                <li key={p.id}>
+                  <Link className="chip" href={nodeHref(p.id)} prefetch={false}>
+                    {p.name}
+                    <small>{p.shared}組が共通</small>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        <CrossLinks
+          name={`「${name}」の出演芸人`}
+          ids={(edgeIndex.get(id) ?? []).map((e) => e.source)}
+        />
+      </div>
     </>
   )
 }

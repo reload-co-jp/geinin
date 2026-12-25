@@ -10,6 +10,7 @@ import {
   prefectures,
 } from "@/app/from/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Pager } from "@/components/pager"
 import { SummaryLink } from "@/components/race-summary"
@@ -99,6 +100,13 @@ export const FromView = ({ slug, page }: { slug: string; page: number }) => {
       {pager}
       <Names ps={pageSlice(ps, FROM_PAGE_SIZE, page)} />
       {pager}
+      {page === 1 && (
+        <CrossLinks
+          name={`${pref.name}出身の芸人`}
+          ids={ps.map((p) => p.id)}
+          exclude={["from"]}
+        />
+      )}
       {neighbors.length > 0 && (
         <nav
           aria-label={`${pref.region}のほかの都道府県`}

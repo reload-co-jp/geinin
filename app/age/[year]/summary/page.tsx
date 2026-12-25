@@ -38,6 +38,11 @@ const Page = async ({ params }: Props) => {
   const i = years.findIndex(([v]) => v === y)
   // years は若い順。前（←）を年上、次（→）を年下にする
   const [older, younger] = [years[i + 1]?.[0], years[i - 1]?.[0]]
+  // 前後3年。決勝進出者のいないまとめは noindex なので出さない
+  const near = years.filter(
+    ([v, xs]) =>
+      v !== y && Math.abs(v - y) <= 3 && ageStats(v, xs).finalists > 0
+  )
   return (
     <div className="page">
       <Breadcrumbs
@@ -57,6 +62,20 @@ const Page = async ({ params }: Props) => {
       </p>
       <InArticleAd />
       <RaceSummary stats={ageStats(y, ps)} people={samePersonIds(ps)} />
+      {near.length > 0 && (
+        <section>
+          <h2 className="section-title">近い世代のまとめ</h2>
+          <ul className="nd-chips">
+            {near.map(([v]) => (
+              <li key={v}>
+                <Link className="chip" href={ageSummaryHref(v)}>
+                  {v}年生まれの芸人の成績
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <nav
         aria-label="ほかの生まれ年のまとめ"
         style={{

@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { AdSlot } from "@/components/ad-slot"
 import { Footer, Header, Main, Title } from "@/components/elements/layout"
-import { NAV, TOKUSHU_HREF } from "@/lib/nav"
+import { FOOTER_NAV, NAV, TOKUSHU_HREF } from "@/lib/nav"
 import "./reset.css"
 
 export const metadata = {
@@ -70,6 +70,13 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
           />
         </Main>
         <Footer>
+          <nav aria-label="そのほかの一覧">
+            {FOOTER_NAV.map(({ href, label }) => (
+              <Link key={href} href={href} prefetch={false}>
+                {label}
+              </Link>
+            ))}
+          </nav>
           <p>
             掲載情報は公開情報の要約です。「出典未照合」の項目は確定情報ではありません。
           </p>

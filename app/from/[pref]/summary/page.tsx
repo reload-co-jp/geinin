@@ -35,6 +35,10 @@ const Page = async ({ params }: Props) => {
   if (!pref) notFound()
   const i = prefectures.indexOf(pref)
   const [prev, next] = [prefectures[i - 1], prefectures[i + 1]]
+  // 同じ地方のほかの都道府県。決勝進出者のいないまとめは noindex なので出さない
+  const neighbors = prefectures.filter(
+    (p) => p !== pref && p.region === pref.region && fromStats(p).finalists > 0
+  )
   return (
     <div className="page">
       <Breadcrumbs
@@ -54,6 +58,20 @@ const Page = async ({ params }: Props) => {
       </p>
       <InArticleAd />
       <RaceSummary stats={fromStats(pref)} people={pref.personIds} />
+      {neighbors.length > 0 && (
+        <section>
+          <h2 className="section-title">{pref.region}のほかの県のまとめ</h2>
+          <ul className="nd-chips">
+            {neighbors.map((p) => (
+              <li key={p.slug}>
+                <Link className="chip" href={fromSummaryHref(p.slug)}>
+                  {p.name}出身の芸人の成績
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <nav
         aria-label="ほかの都道府県のまとめ"
         style={{

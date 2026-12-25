@@ -10,6 +10,7 @@ import {
   years,
 } from "@/app/age/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Pager } from "@/components/pager"
 import { SummaryLink } from "@/components/race-summary"
@@ -94,6 +95,13 @@ export const AgeView = ({ year, page }: { year: string; page: number }) => {
       {pager}
       <Names ps={pageSlice(ps, AGE_PAGE_SIZE, page)} />
       {pager}
+      {page === 1 && (
+        <CrossLinks
+          name={`${y}年生まれの芸人`}
+          ids={ps.map((p) => p.id)}
+          exclude={["age"]}
+        />
+      )}
       <nav
         style={{
           display: "flex",
