@@ -382,6 +382,15 @@ export const db: Db = {
       activity_status: "active",
       source_ids: ["wiki", "ohtapro"],
     }),
+    // M-1 のユニット「大門一丁」のメンバー欄と事務所の個人ページを、同じ人として扱う
+    person("ohtapro-daimonyosaku", "大門与作", "だいもん よさく", {
+      agency_id: "ohtapro",
+      source_ids: ["ohtapro"],
+    }),
+    person("ohtapro-m1-44699-2", "森一丁", "もり いっちょう", {
+      agency_id: "ohtapro",
+      source_ids: ["ohtapro"],
+    }),
     person("tsushimamorihiro", "対馬盛浩", "つしま もりひろ", {
       activity_status: "retired",
     }),
@@ -561,6 +570,10 @@ export const db: Db = {
       formation_date: "1994",
       dissolution_date: "2004",
       activity_status: "disbanded",
+    }),
+    group("ohtapro-m1-44699", "大門一丁", "だいもんいっちょう", {
+      agency_id: "ohtapro",
+      source_ids: ["ohtapro"],
     }),
     group("uturn", "U-turn", "ゆーたーん", {
       formation_date: "1991",
@@ -805,6 +818,8 @@ export const db: Db = {
     member("tanaka", "bakumon"),
     member("ariyoshi", "saruganseki", { end_date: "2004", status: "former" }),
     member("moriwaki", "saruganseki", { end_date: "2004", status: "former" }),
+    member("ohtapro-daimonyosaku", "ohtapro-m1-44699"),
+    member("ohtapro-m1-44699-2", "ohtapro-m1-44699"),
     member("ohtapro-tsuchidateruyuki", "uturn", {
       end_date: "2001",
       status: "former",

@@ -82,7 +82,7 @@ export const kohaku: Kohaku[] = [
   {
     year: 2008,
     count: 59,
-    by: ["つるの剛士"],
+    by: ["p:ohtapro-tsurunotakeshi"],
     name: "羞恥心 with Pabo",
     song: "羞恥心〜陽は、また昇る紅白スペシャル",
   },
@@ -225,7 +225,7 @@ export const songBlocks: Block[] = [
       {
         title: "羞恥心",
         date: "2008-04-09",
-        by: ["つるの剛士"],
+        by: ["p:ohtapro-tsurunotakeshi"],
         credit: "羞恥心",
         note: "『クイズ!ヘキサゴンII』から生まれたユニットのデビュー曲。つるの剛士がリーダーを務めた。2008年のオリコン年間5位で、日本レコード大賞の特別賞も受けた。",
         award: "オリコン最高2位",
@@ -732,7 +732,7 @@ export const movieBlocks: Block[] = [
       {
         title: "青天の霹靂",
         date: "2014-05-24",
-        by: ["劇団ひとり"],
+        by: ["p:ohtapro-gekidanhitori"],
         credit: "監督: 劇団ひとり",
         role: "監督・出演",
         note: "自作の小説を自ら映画にした監督作。主演は大泉洋で、興行収入は11.8億円。",
@@ -750,7 +750,7 @@ export const movieBlocks: Block[] = [
       {
         title: "浅草キッド",
         date: "2021-12-09",
-        by: ["劇団ひとり"],
+        by: ["p:ohtapro-gekidanhitori"],
         credit: "監督: 劇団ひとり",
         role: "監督",
         note: "ビートたけしの自伝の映画化で、Netflixで配信された。師匠の深見千三郎を大泉洋、たけしを柳楽優弥が演じた。",
@@ -1071,7 +1071,7 @@ export const dramaBlocks: Block[] = [
       {
         title: "ウルトラマンダイナ",
         date: "1997-09-06",
-        by: ["つるの剛士"],
+        by: ["p:ohtapro-tsurunotakeshi"],
         credit: "毎日放送・TBS系",
         role: "アスカ・シン",
         note: "つるの剛士が主人公を演じた特撮ドラマ。『ヘキサゴン』で人気になる10年ほど前の出演作。",

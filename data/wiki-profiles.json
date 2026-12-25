@@ -1745,7 +1745,11 @@
       "title": "アホロートル (お笑いコンビ)",
       "formation_date": "2017"
     },
-    "g:ohtapro-blackpinnersos": null,
+    "g:ohtapro-blackpinnersos": {
+      "title": "ブラックパイナーSOS",
+      "formation_date": "1995",
+      "members": ["山野拓也", "内藤正樹"]
+    },
     "g:ohtapro-chime": null,
     "g:ohtapro-darlinhoney": {
       "title": "ダーリンハニー",
@@ -1891,7 +1895,6 @@
       "title": "マシンガンズ",
       "formation_date": "1998"
     },
-    "g:ohtapro-miyashitakusanagi": null,
     "g:ohtapro-moshimoshi": {
       "title": "モシモシ",
       "formation_date": "2019"
@@ -11043,7 +11046,6 @@
     "p:ohtapro-aoiroichigo-2": null,
     "p:ohtapro-aoiroichigo-3": null,
     "p:ohtapro-arasawamamoru": null,
-    "p:ohtapro-ariyoshihiroiki": null,
     "p:ohtapro-axolotl-1": null,
     "p:ohtapro-axolotl-2": null,
     "p:ohtapro-ayakinao": null,
@@ -11070,7 +11072,16 @@
     "p:ohtapro-darlinhoney-2": null,
     "p:ohtapro-futoumatsubara-1": null,
     "p:ohtapro-futoumatsubara-2": null,
-    "p:ohtapro-gekidanhitori": null,
+    "p:ohtapro-gekidanhitori": {
+      "title": "劇団ひとり",
+      "birth_date": "1977-02-02",
+      "birthplace": "千葉県",
+      "groups": [
+        {
+          "title": "スープレックス (お笑いコンビ)"
+        }
+      ]
+    },
     "p:ohtapro-greenpeace-1": null,
     "p:ohtapro-greenpeace-2": null,
     "p:ohtapro-gushikenyoko": null,
@@ -11078,7 +11089,9 @@
     "p:ohtapro-hanaichigo-2": null,
     "p:ohtapro-hatakeyamatakanori": null,
     "p:ohtapro-hatchgogo": null,
-    "p:ohtapro-hemmiemiri": null,
+    "p:ohtapro-hemmiemiri": {
+      "title": "辺見えみり"
+    },
     "p:ohtapro-hikomaro": {
       "title": "彦摩呂"
     },
@@ -11094,9 +11107,13 @@
     },
     "p:ohtapro-identity-1": null,
     "p:ohtapro-identity-2": null,
-    "p:ohtapro-iidakisuke": null,
+    "p:ohtapro-iidakisuke": {
+      "title": "飯田基祐"
+    },
     "p:ohtapro-instantjonson": null,
-    "p:ohtapro-iriyamaanna": null,
+    "p:ohtapro-iriyamaanna": {
+      "title": "入山杏奈"
+    },
     "p:ohtapro-isobesachiyo": null,
     "p:ohtapro-iwachan": {
       "title": "岩ちゃん",
@@ -11108,7 +11125,13 @@
       ],
       "birthplace": "鳥取県"
     },
-    "p:ohtapro-jingujishishimaru": null,
+    "p:ohtapro-jingujishishimaru": {
+      "title": "神宮寺しし丸",
+      "birth_date": "1975-11-12",
+      "birthplace": "大阪府",
+      "school": "NSC東京",
+      "term": 2
+    },
     "p:ohtapro-kagawakuronosuke": null,
     "p:ohtapro-kanesadayukio": null,
     "p:ohtapro-kannazuki": {
@@ -11119,11 +11142,35 @@
     },
     "p:ohtapro-kasaihochiki-1": null,
     "p:ohtapro-kasaihochiki-2": null,
-    "p:ohtapro-kataokatsurutaro": null,
-    "p:ohtapro-kitabayashiasuka": null,
-    "p:ohtapro-kitahararie": null,
-    "p:ohtapro-kogashu": null,
+    "p:ohtapro-kataokatsurutaro": {
+      "title": "片岡鶴太郎",
+      "birth_date": "1954-12-21",
+      "birthplace": "東京都",
+      "masters": ["片岡鶴八", "隼ジュン"]
+    },
+    "p:ohtapro-kitabayashiasuka": {
+      "title": "北林明日香"
+    },
+    "p:ohtapro-kitahararie": {
+      "title": "北原里英"
+    },
+    "p:ohtapro-kogashu": {
+      "title": "古賀シュウ",
+      "birth_date": "1967-10-06",
+      "birthplace": "愛知県"
+    },
     "p:ohtapro-koidekosuke": null,
+    "p:ohtapro-koidemaho": {
+      "title": "小出真保",
+      "birth_date": "1982-02-24",
+      "birthplace": "長野県",
+      "groups": [
+        {
+          "title": "麦芽 (お笑い)",
+          "former": true
+        }
+      ]
+    },
     "p:ohtapro-kojirasehusky-1": null,
     "p:ohtapro-kojirasehusky-2": null,
     "p:ohtapro-konomi-1": null,
@@ -11363,7 +11410,11 @@
       "birth_date": "1985-10-18",
       "birthplace": "神奈川県"
     },
-    "p:ohtapro-matsumurakunihiro": null,
+    "p:ohtapro-matsumurakunihiro": {
+      "title": "松村邦洋",
+      "birth_date": "1967-08-11",
+      "birthplace": "山口県"
+    },
     "p:ohtapro-matsuokaemiko": null,
     "p:ohtapro-matsuzakikatsutoshi": {
       "title": "松崎克俊",
@@ -11376,7 +11427,9 @@
       ]
     },
     "p:ohtapro-memuchisato": null,
-    "p:ohtapro-minaminohana": null,
+    "p:ohtapro-minaminohana": {
+      "title": "南野巴那"
+    },
     "p:ohtapro-miyashitakusanagi-1": null,
     "p:ohtapro-mizusawashun": null,
     "p:ohtapro-mizushimamarina": null,
@@ -11400,7 +11453,9 @@
     "p:ohtapro-nagaokanaohiko": null,
     "p:ohtapro-nagon-1": null,
     "p:ohtapro-nagon-2": null,
-    "p:ohtapro-nakairika": null,
+    "p:ohtapro-nakairika": {
+      "title": "中井りか"
+    },
     "p:ohtapro-nakashi": {
       "title": "なかし",
       "birth_date": "1993-07-07",
@@ -11415,15 +11470,23 @@
     "p:ohtapro-nakashimadaisuke": null,
     "p:ohtapro-nasusaya": null,
     "p:ohtapro-negishidaisuke": null,
-    "p:ohtapro-nobueyou": null,
+    "p:ohtapro-nobueyou": {
+      "title": "信江勇"
+    },
     "p:ohtapro-nomashinpei": null,
-    "p:ohtapro-norokayo": null,
+    "p:ohtapro-norokayo": {
+      "title": "野呂佳代"
+    },
     "p:ohtapro-okawayuha": null,
     "p:ohtapro-onishikenken": null,
     "p:ohtapro-onoteppei": null,
-    "p:ohtapro-oshimayuko": null,
+    "p:ohtapro-oshimayuko": {
+      "title": "大島優子"
+    },
     "p:ohtapro-otayui": null,
-    "p:ohtapro-oyatakayasu": null,
+    "p:ohtapro-oyatakayasu": {
+      "title": "大矢剛康"
+    },
     "p:ohtapro-paninikisaka": null,
     "p:ohtapro-permtaisa": {
       "title": "パーマ大佐",
@@ -11443,10 +11506,16 @@
       ],
       "birthplace": "東京都"
     },
-    "p:ohtapro-saitokeiko": null,
+    "p:ohtapro-saitokeiko": {
+      "title": "斉藤慶子"
+    },
     "p:ohtapro-sanjyurokugousen-1": null,
-    "p:ohtapro-sanyuteirakumaro": null,
-    "p:ohtapro-sashihararino": null,
+    "p:ohtapro-sanyuteirakumaro": {
+      "title": "三遊亭楽麻呂"
+    },
+    "p:ohtapro-sashihararino": {
+      "title": "指原莉乃"
+    },
     "p:ohtapro-sasurairaby-1": null,
     "p:ohtapro-sasurairaby-2": null,
     "p:ohtapro-sekiguchimai": null,
@@ -11463,7 +11532,11 @@
     "p:ohtapro-stretchees-1": null,
     "p:ohtapro-stretchees-2": null,
     "p:ohtapro-sudoukouichi": null,
-    "p:ohtapro-takadachihiro": null,
+    "p:ohtapro-takadachihiro": {
+      "title": "高田千尋",
+      "birth_date": "1985-04-16",
+      "birthplace": "青森県"
+    },
     "p:ohtapro-takagikatsuya": null,
     "p:ohtapro-takaseryukichi": null,
     "p:ohtapro-takashimareiko": null,
