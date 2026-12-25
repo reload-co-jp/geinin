@@ -21,6 +21,8 @@ import { birthdayHref } from "@/app/birthday/shared"
 import { prefectures as fromPrefectures } from "@/app/from/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
+import { ShumiLinks } from "@/app/shumi/link"
+import { reasonsOf } from "@/app/shumi/reasons"
 import { prelimYears } from "@/app/m1/shared"
 import {
   agencyName,
@@ -236,6 +238,7 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           name: p.name,
         }))
     : []
+  const shumi = nodeId.startsWith("p:") ? reasonsOf(nodeId) : []
   // 成績とメディア露出の推移（グラフ）
   const races = listed ? raceSeries(info.results, heldYearsOf) : []
   const tv =
@@ -372,6 +375,19 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         factHrefs={factHrefs}
         resultHref={resultHref}
         extra={[
+          ...(shumi.length > 0
+            ? [
+                {
+                  // 番組への出演だけでは本人の趣味と言い切れない
+                  title: shumi.some((r) => r.member)
+                    ? "趣味・特技"
+                    : "趣味・特技に関する番組出演",
+                  body: <ShumiLinks reasons={shumi} />,
+                  position: "top" as const,
+                  id: "shumi",
+                },
+              ]
+            : []),
           ...(races.length > 0
             ? [
                 {
