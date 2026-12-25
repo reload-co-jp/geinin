@@ -50,7 +50,7 @@ const Page = async ({ params }: Props) => {
         }}
       />
       <NodeDetail nodeId={id} />
-      <div className="page">
+      <div className="page" style={{ marginTop: "1.5rem" }}>
         {related.length > 0 && (
           <section>
             <h2 className="section-title">「{name}」と出演芸人が重なる番組</h2>
