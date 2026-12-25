@@ -270,8 +270,10 @@ export type Member = {
   name: string
   photo: string | null
   group: string | null
-  // 公式プロフィールの表記
+  // 公式プロフィールの表記。words は両方を合わせたもの
   words: string[]
+  skills: string[]
+  hobbies: string[]
 }
 export type Section = { key: string; title: string; members: Member[] }
 
@@ -304,6 +306,8 @@ const build = (t: TopicDef) => {
       photo: p.photo,
       group: p.group,
       words: [...new Set(all.map((w) => w.text))],
+      skills: [...new Set(skills.map((w) => w.text))],
+      hobbies: [...new Set(hobbies.map((w) => w.text))],
     })
   }
   const members = [...sections.skill, ...sections.hobby, ...sections.watch]

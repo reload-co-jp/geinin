@@ -1,8 +1,10 @@
 // 趣味・特技のページに添える読みもの（傾向・組み合わせ・成績・ニュース）。
 // どれも登録済みのデータと公式プロフィールの表記だけから組み立てる
 import { graph, personById } from "@/lib/db"
+import type { LatestArticle } from "@/lib/latest"
 import { isAbout, newsTimeline, onePerCast } from "@/lib/news-timeline"
 import { raceStats, type RaceStats } from "@/lib/race-stats"
+import { appearancesOf } from "./reasons"
 import {
   topicBySlug,
   topics,
@@ -153,22 +155,31 @@ export const topicStats = (t: Topic) => {
 const NOT_HOBBY = /改名|解散|脱退|がん|癌|治療|入院|手術|死去|逮捕|書類送検/
 
 // 見出しにその趣味・特技の語がある、本人の記事。芸名やコンビ名に含まれる語は数えない
-export const topicNews = (t: Topic, limit = 8) => {
+const articlesCache = new Map<string, LatestArticle[]>()
+const topicArticles = (t: Topic) => {
+  const hit = articlesCache.get(t.slug)
+  if (hit) return hit
   const ids = new Set(t.members.map((m) => m.id))
-  return onePerCast(
-    newsTimeline().articles.flatMap((a) => {
-      const title = a.nodes.reduce(
-        (s, id) => s.replaceAll(graph.nodes.get(id)?.label ?? id, " "),
-        a.title.normalize("NFKC")
-      )
-      if (
-        !t.match.test(title) ||
-        t.except?.test(title) ||
-        NOT_HOBBY.test(title)
-      )
-        return []
-      const nodes = a.nodes.filter((id) => ids.has(id) && isAbout(id, a.title))
-      return nodes.length ? [{ ...a, nodes }] : []
-    })
-  ).slice(0, limit)
+  for (const a of appearancesOf(t)) for (const id of a.people) ids.add(id)
+  const articles = newsTimeline().articles.flatMap((a) => {
+    const title = a.nodes.reduce(
+      (s, id) => s.replaceAll(graph.nodes.get(id)?.label ?? id, " "),
+      a.title.normalize("NFKC")
+    )
+    if (!t.match.test(title) || t.except?.test(title) || NOT_HOBBY.test(title))
+      return []
+    const nodes = a.nodes.filter((id) => ids.has(id) && isAbout(id, a.title))
+    return nodes.length ? [{ ...a, nodes }] : []
+  })
+  articlesCache.set(t.slug, articles)
+  return articles
+}
+export const topicNews = (t: Topic, limit = 8) =>
+  onePerCast(topicArticles(t)).slice(0, limit)
+// 芸人ごとの、いちばん新しい記事
+export const newsByPerson = (t: Topic) => {
+  const latest = new Map<string, LatestArticle>()
+  for (const a of topicArticles(t))
+    for (const id of a.nodes) if (!latest.has(id)) latest.set(id, a)
+  return latest
 }

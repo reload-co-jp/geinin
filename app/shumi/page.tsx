@@ -4,7 +4,9 @@ import { Breadcrumbs } from "@/components/breadcrumbs"
 import { BarList, ChartFigure } from "@/components/charts"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
+import { graph } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
+import { appearancesOf } from "./reasons"
 import { generations, likeMinded, strongPairs, versatile } from "./insights"
 import { CATEGORIES, HREF, topicHref, topics, total, type Topic } from "./model"
 
@@ -21,6 +23,12 @@ export const metadata = {
     )}など${topics.length}種類に分けた一覧。人数ランキング、年代別の傾向、趣味が共通するコンビも掲載`,
   alternates: { canonical: HREF },
 }
+
+const EPISODES = 10
+const episodes = topics
+  .flatMap((topic) => appearancesOf(topic).map((a) => ({ ...a, topic })))
+  .toSorted((a, b) => (a.date < b.date ? 1 : -1))
+  .slice(0, EPISODES)
 
 const css = `
 .shumi-top h2 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; }
@@ -65,11 +73,12 @@ const Page: FC = () => (
       {largest[0].members.length}人で、{largest[1].label}の
       {largest[1].members.length}人、{largest[2].label}の
       {largest[2].members.length}
-      人が続きます。ほかの事務所の芸人は含みません。
+      人が続きます。各ページでは、芸人ごとに載せている理由（公式プロフィールの表記、「アメトーーク！」のテーマ回への出演、関連する記事）も確かめられます。人数にほかの事務所の芸人は含みません。
     </p>
     <ul className="nd-chips">
       {[
         ["#topics", "種類から探す"],
+        ["#ametalk", "アメトーーク！のテーマ"],
         ["#ranking", "人数ランキング"],
         ["#generations", "年代別の傾向"],
         ["#pairs", "重なりやすい趣味"],
@@ -122,6 +131,40 @@ const Page: FC = () => (
     </section>
 
     <InArticleAd />
+
+    <section id="ametalk">
+      <h2>「アメトーーク！」で語られた趣味・特技</h2>
+      <ul className="shumi-rows">
+        {episodes.map((e) => (
+          <li key={e.url + e.topic.slug + e.theme}>
+            <span>
+              <Link href={`${topicHref(e.topic.slug)}#ametalk`}>
+                {e.topic.label}
+              </Link>
+              <small>
+                <time dateTime={e.date}>{e.date.replaceAll("-", "/")}</time>{" "}
+                <a href={e.url} target="_blank" rel="noopener noreferrer">
+                  「{e.theme}」
+                </a>{" "}
+                出演：
+                {e.people.map((id, i) => (
+                  <span key={id}>
+                    {i > 0 && "、"}
+                    <Link href={nodeHref(id)}>
+                      {graph.nodes.get(id)?.label ?? id}
+                    </Link>
+                  </span>
+                ))}
+              </small>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className="pf-muted pf-small">
+        テーマの合う回の新しいものから{EPISODES}
+        件です。出典はWEBザテレビジョンの放送内容一覧で、当サイトに登録のある出演者だけを載せています。聞き役やゲストとしての出演も含みます。
+      </p>
+    </section>
 
     <section id="ranking">
       <h2>芸人に多い趣味・特技ランキング</h2>

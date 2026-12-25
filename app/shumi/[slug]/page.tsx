@@ -10,11 +10,19 @@ import { resultLabel } from "@/lib/race-stats"
 import {
   decades,
   details,
+  newsByPerson,
   prefecturesOf,
   relatedTopics,
   topicNews,
   topicStats,
 } from "../insights"
+import { Reasons, reasonCss } from "../reason-list"
+import {
+  ametalkFetchedAt,
+  appearancesBy,
+  appearancesOf,
+  onlyOnTv,
+} from "../reasons"
 import { HREF, topicBySlug, topicHref, topics } from "../model"
 
 type Props = { params: Promise<{ slug: string }> }
@@ -31,7 +39,7 @@ export const generateMetadata = async ({ params }: Props) => {
       .map((m) => m.name)
       .join(
         "・"
-      )}ほか。公式プロフィールの表記と所属コンビ、賞レース成績、年代・出身地の傾向も掲載`,
+      )}ほか。公式プロフィールの表記と所属コンビ、アメトーーク！の出演回など載せている理由、賞レース成績、年代・出身地の傾向も掲載`,
     alternates: { canonical: topicHref(t.slug) },
   }
 }
@@ -76,6 +84,9 @@ const Page = async ({ params }: Props) => {
   const quotes = details(t)
   const related = relatedTopics(t)
   const news = topicNews(t)
+  const newsOf = newsByPerson(t)
+  const episodes = appearancesOf(t)
+  const guests = onlyOnTv(t)
   const ages = decades(t.members)
   const prefs = prefecturesOf(t.members)
   const tiles: [string, number, string][] = [
@@ -92,7 +103,7 @@ const Page = async ({ params }: Props) => {
   ]
   return (
     <div className="page shumi-page">
-      <style>{css}</style>
+      <style>{css + reasonCss}</style>
       <Breadcrumbs
         items={[
           ["トップ", "/"],
@@ -109,7 +120,7 @@ const Page = async ({ params }: Props) => {
       </h1>
       <p className="lead">
         吉本興業の公式プロフィールの趣味・特技欄で{t.label}
-        を挙げている芸人です。賞レース成績や共演の多い順に並べ、名前の下に公式プロフィールの表記を添えています。両方に挙げている人は特技に入れています。ほかの事務所の芸人は含みません。
+        を挙げている芸人です。賞レース成績や共演の多い順に並べ、名前の下に載せている理由（公式プロフィールの表記、テーマの合う番組への出演、関連する記事）を添えています。両方に挙げている人は特技に入れています。ほかの事務所の芸人は、番組のテーマ回に出演した人だけを分けて載せています。
       </p>
       <div className="pf-stats">
         {tiles.map(([label, n, unit]) => (
@@ -140,6 +151,13 @@ const Page = async ({ params }: Props) => {
           <li>
             <a className="chip" href="#groups">
               趣味・特技が同じコンビ
+            </a>
+          </li>
+        )}
+        {episodes.length > 0 && (
+          <li>
+            <a className="chip" href="#ametalk">
+              アメトーーク！のテーマ回
             </a>
           </li>
         )}
@@ -218,13 +236,68 @@ const Page = async ({ params }: Props) => {
                 <span>
                   <Link href={nodeHref(m.id)}>{m.name}</Link>
                   {m.group && `（${m.group}）`}
-                  <small>{short(m.words.join("、"))}</small>
+                  <Reasons
+                    member={m}
+                    tv={appearancesBy(t, m.id)}
+                    news={newsOf.get(m.id)}
+                  />
                 </span>
               </li>
             ))}
           </ul>
         </section>
       ))}
+      {episodes.length > 0 && (
+        <section id="ametalk">
+          <h2>{t.label}がテーマの「アメトーーク！」</h2>
+          <ul className="shumi-news">
+            {episodes.map((a) => (
+              <li key={a.url + a.theme}>
+                <small>
+                  <time dateTime={a.date}>{a.date.replaceAll("-", "/")}</time>{" "}
+                  放送
+                </small>
+                <a href={a.url} target="_blank" rel="noopener noreferrer">
+                  「{a.theme}」
+                </a>
+                <small>
+                  出演：
+                  {a.people.map((id, i) => (
+                    <span key={id}>
+                      {i > 0 && "、"}
+                      <Link href={nodeHref(id)}>{labelOf(id)}</Link>
+                    </span>
+                  ))}
+                </small>
+              </li>
+            ))}
+          </ul>
+          <p className="pf-muted pf-small">
+            WEBザテレビジョンの放送内容一覧（{ametalkFetchedAt}
+            取得、2018年以降）から、テーマの合う回を選びました。当サイトに登録があり、名前から本人と分かる出演者だけを載せています。聞き役やゲストとしての出演も含みます。
+          </p>
+        </section>
+      )}
+      {guests.length > 0 && (
+        <section id="guests">
+          <h2>{t.label}のテーマ回に出演した、ほかの芸人</h2>
+          <p>
+            公式プロフィールの趣味・特技欄からは確認できないものの、番組のテーマ回に出演している芸人です。聞き役やゲストの場合もあり、本人の趣味・特技とは限りません。上の人数や集計には含めていません。
+          </p>
+          <ul className="shumi">
+            {guests.map((m) => (
+              <li key={m.id}>
+                <Photo src={m.photo} size={44} />
+                <span>
+                  <Link href={nodeHref(m.id)}>{m.name}</Link>
+                  {m.group && `（${m.group}）`}
+                  <Reasons tv={m.appearances} news={newsOf.get(m.id)} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {t.groups.length > 0 && (
         <section id="groups">
           <h2>{t.label}が共通の趣味・特技のコンビ・グループ</h2>

@@ -10,6 +10,7 @@ import {
   topicStats,
   versatile,
 } from "./insights"
+import { appearancesOf } from "./reasons"
 import { topicBySlug, topics, topicsOf } from "./model"
 
 test("一緒に挙げられやすい種類は、自分を含まず全体より割合が高い", () => {
@@ -70,7 +71,11 @@ test("ニュースは芸名に含まれる語や、病気・改名などの記�
   const titles = topics.flatMap((t) => topicNews(t).map((a) => a.title))
   expect(titles.length).toBeGreaterThan(0)
   expect(titles.join()).not.toMatch(/改名|がん|治療/)
-  const ids = new Set(topicBySlug.get("yakyu")!.members.map((m) => m.id))
-  for (const a of topicNews(topicBySlug.get("yakyu")!))
+  const yakyu = topicBySlug.get("yakyu")!
+  const ids = new Set([
+    ...yakyu.members.map((m) => m.id),
+    ...appearancesOf(yakyu).flatMap((a) => a.people),
+  ])
+  for (const a of topicNews(yakyu))
     expect(a.nodes.every((id) => ids.has(id))).toBe(true)
 })
