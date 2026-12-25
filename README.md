@@ -144,4 +144,5 @@ ISC
 - 小さな賞レース（番組内の企画・芸人が仕掛けた大会・単発や若手の大会）は `data/small-races.ts` に、記事の説明文は `data/small-race-details.ts` に手入力する。特集は `/tokushu/small-races/`、ジャンル別の記事はその下の `program`・`comedian`・`oneoff`・`newcomer`、歴代優勝者は `/races/small/`。主要な大会の結果（`competitionResults`）とは分け、ランキングや戦績の集計には含めない。優勝者を足すときは、当サイトに登録があれば `WINNER_IDS` にも id を足す
 - 登録済みの芸人と同名の別人が事務所公式にいるときは、`data/agencies.json` のその人に `"distinct": true` を付ける。付けないと名前で統合される
 - 師弟関係の一覧は `/shitei/`。登録された師弟関係（`master`）だけを、師匠のいない師匠を起点に系譜として並べ、確度と根拠を添える。先輩・後輩や共演は含めない
+- 内部リンク: 一覧どうしは `components/cross-links.tsx`（載っている芸人を出身地・生まれ年・デビュー年・NSCの期・事務所・趣味・血液型で数え、多いものへつなぐ。集計は `app/cross-links.ts`）、番組どうしは `lib/program-links.ts`（出演芸人の重なり）、特集どうしは `app/tokushu/layout.tsx`（`catalog` に載せれば自動で相互にリンクされる）でつなぐ。noindex の一覧へはリンクしない。ヘッダーにない一覧は `lib/nav.ts` の `FOOTER_NAV` でフッターに出す
 - 件数の多い一覧（事務所・五十音・デビュー年・NSCの期）はページ分けする（`lib/paging.ts`）。1ページ目は従来の URL のまま、2ページ目以降は `<一覧のURL>page/<番号>/`。各ページの canonical は自分自身で、検索に出す一覧の2ページ目以降もサイトマップに載せる

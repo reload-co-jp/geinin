@@ -2,6 +2,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { BarList, ChartFigure } from "@/components/charts"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
 import { graph } from "@/lib/db"
@@ -383,6 +384,11 @@ const Page = async ({ params }: Props) => {
           </p>
         </section>
       )}
+      <CrossLinks
+        name={`${t.label}が趣味・特技の芸人`}
+        ids={t.members.map((m) => m.id)}
+        exclude={["shumi"]}
+      />
       <section>
         <h2>ほかの趣味・特技</h2>
         <ul className="nd-chips">

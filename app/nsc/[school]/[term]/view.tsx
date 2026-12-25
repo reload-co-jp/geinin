@@ -9,6 +9,7 @@ import {
   TERM_MIN_INDEXED,
 } from "@/app/nsc/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import { Photo } from "@/components/photo"
@@ -201,6 +202,13 @@ export const TermView = ({
             )}
           </ul>
         </section>
+      )}
+      {page === 1 && (
+        <CrossLinks
+          name={`${t.label}の芸人`}
+          ids={t.members.map((m) => `p:${m.id}`)}
+          exclude={["nsc"]}
+        />
       )}
       <nav
         aria-label="前後の期"

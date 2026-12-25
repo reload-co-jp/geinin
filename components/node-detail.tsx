@@ -64,6 +64,10 @@ import { formatFetchedAt } from "@/lib/news"
 const SITE = "https://geinin.reload.co.jp"
 const ageYearSet = new Set(ageYears.map(([y]) => y))
 
+const homeOrder = new Map(
+  fromPrefectures.map((p) => [p.slug, p.people.map((x) => x.id)])
+)
+
 // 出演番組数の推移を出すのに必要な、放送時期の分かる番組の数
 const MIN_DATED_PROGRAMS = 3
 
@@ -101,9 +105,9 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
   // 養成所（NSC）の同じ期の芸人。期の記載がある芸人だけ
   const self = nodeId.startsWith("p:") ? personById.get(nodeId.slice(2)) : null
   // 出身地の都道府県ページ（芸人のいる県だけページがある）
-  const fromSlug =
-    self?.birthplace &&
-    fromPrefectures.find((p) => p.name === self.birthplace)?.slug
+  const fromPref =
+    self?.birthplace && fromPrefectures.find((p) => p.name === self.birthplace)
+  const fromSlug = fromPref ? fromPref.slug : null
   const nscTerm =
     self?.training_school && self.training_school_term
       ? terms.find(
@@ -167,6 +171,32 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         relatedIds
       )
     : null
+  // 同じ都道府県出身の芸人。ほかの枠に出した人は除き、同期と同じく自分の直後の人も混ぜる
+  const shownIds = new Set([
+    nodeId,
+    ...relatedIds,
+    ...termPeers.slice(0, 8).map((m) => m.id),
+    ...(recs
+      ? [recs.near, recs.live, recs.agency, recs.prelim, recs.year, recs.age]
+          .flat()
+          .map((r) => r.id)
+      : []),
+  ])
+  const homePeers = fromPref
+    ? withRing(
+        fromPref.people.filter((p) => !shownIds.has(p.id)),
+        ringAfter(homeOrder.get(fromPref.slug)!, nodeId)
+      )
+        .slice(0, 8)
+        .map((p) => ({
+          id: p.id,
+          name: p.label,
+          photo: p.photo,
+          reason: [`${fromPref.name}出身`, agencyName(p.agencyId)]
+            .filter(Boolean)
+            .join("・"),
+        }))
+    : []
   // この芸人のつながり（芸人のみ）。件数はリンク先の一覧と同じ数え方
   const dokiSelf = doki?.[1].find((p) => p.id === nodeId)
   const summary = connectionSummary(nodeId, {
@@ -632,6 +662,30 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
                       <p className="pf-small">
                         <Link href={`/doki/${dokiYear}/`}>
                           {dokiYear}年デビューの同期芸人をすべて見る →
+                        </Link>
+                      </p>
+                    </>
+                  ),
+                  position: "bottom" as const,
+                },
+              ]
+            : []),
+          ...(fromPref && homePeers.length > 0
+            ? [
+                {
+                  title: `${info.name}と同じ${fromPref.name}出身の芸人`,
+                  body: (
+                    <>
+                      <Cards
+                        items={homePeers}
+                        size={48}
+                        source={nodeId}
+                        rel="hometown"
+                      />
+                      <p className="pf-small">
+                        <Link href={`/from/${fromPref.slug}/`}>
+                          {fromPref.name}出身の芸人をすべて見る（
+                          {fromPref.people.length}人）→
                         </Link>
                       </p>
                     </>

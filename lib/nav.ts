@@ -75,3 +75,14 @@ export const NAV = [
 export type NavHref = (typeof NAV)[number]["href"]
 
 export const TOKUSHU_HREF = "/tokushu/"
+
+// ヘッダーに載せていない一覧。全ページのフッターからリンクする
+export const FOOTER_NAV = [
+  { href: TOKUSHU_HREF, label: "特集記事" },
+  { href: "/nsc/", label: "NSCの期別" },
+  { href: "/geireki/", label: "芸歴早見表" },
+  { href: "/trio/", label: "トリオ芸人" },
+  { href: "/blood/", label: "血液型別" },
+  { href: "/races/small/", label: "小さな賞レース" },
+  { href: "/ranking/youtube/", label: "YouTube登録者数" },
+] as const

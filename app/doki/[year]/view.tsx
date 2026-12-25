@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { careerYear, HREF as GEIREKI_HREF, thisYear } from "@/app/geireki/model"
 import { css, ESTIMATED_NOTE, Names, years } from "@/app/doki/shared"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Pager } from "@/components/pager"
 import { extraPages, pageHref, pageSlice, pageTitle } from "@/lib/paging"
@@ -93,6 +94,13 @@ export const DokiView = ({ year, page }: { year: string; page: number }) => {
       {pager}
       <Names ps={pageSlice(ps, DOKI_PAGE_SIZE, page)} />
       {pager}
+      {page === 1 && (
+        <CrossLinks
+          name={`${y}年デビューの芸人`}
+          ids={ps.map((p) => p.id)}
+          exclude={["doki"]}
+        />
+      )}
       <nav
         style={{
           display: "flex",
