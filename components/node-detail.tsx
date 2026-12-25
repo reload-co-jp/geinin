@@ -378,8 +378,8 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           ...(shumi.length > 0
             ? [
                 {
-                  // 番組への出演だけでは本人の趣味と言い切れない
-                  title: shumi.some((r) => r.member)
+                  // 番組への出演だけでは本人の趣味と言い切れない。記事はくわしいことを伝えるものだけ
+                  title: shumi.some((r) => r.member || r.notes.length)
                     ? "趣味・特技"
                     : "趣味・特技に関する番組出演",
                   body: <ShumiLinks reasons={shumi} />,

@@ -4,7 +4,7 @@ import { graph, personById } from "@/lib/db"
 import type { LatestArticle } from "@/lib/latest"
 import { isAbout, newsTimeline, onePerCast } from "@/lib/news-timeline"
 import { raceStats, type RaceStats } from "@/lib/race-stats"
-import { appearancesOf } from "./reasons"
+import { others } from "./reasons"
 import {
   topicBySlug,
   topics,
@@ -63,6 +63,7 @@ export const relatedTopics = (t: Topic, limit = 5): Pair[] =>
 const MIN_PAIR = 10
 export const strongPairs = (limit = 8) =>
   topics
+    .filter((t) => !t.umbrella)
     .flatMap((a, i) =>
       relatedTopics(a, Infinity)
         .filter((p) => topics.indexOf(p.topic) > i && p.count >= MIN_PAIR)
@@ -83,7 +84,9 @@ export const likeMinded = (limit = 10) => {
   const seen = new Set<string>()
   return [
     ...Map.groupBy(
-      topics.flatMap((t) => t.groups.map((g) => ({ g, t }))),
+      topics
+        .filter((t) => !t.umbrella)
+        .flatMap((t) => t.groups.map((g) => ({ g, t }))),
       ({ g }) => [g.id, ...g.members.map((m) => m.id).toSorted()].join()
     ).values(),
   ]
@@ -160,7 +163,7 @@ const topicArticles = (t: Topic) => {
   const hit = articlesCache.get(t.slug)
   if (hit) return hit
   const ids = new Set(t.members.map((m) => m.id))
-  for (const a of appearancesOf(t)) for (const id of a.people) ids.add(id)
+  for (const p of others(t)) ids.add(p.id)
   const articles = newsTimeline().articles.flatMap((a) => {
     const title = a.nodes.reduce(
       (s, id) => s.replaceAll(graph.nodes.get(id)?.label ?? id, " "),

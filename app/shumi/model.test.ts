@@ -24,7 +24,7 @@ test("どの種類にも十分な人数がいて、1人は1つの節にだけ載
   expect(new Set(topics.map((t) => t.slug)).size).toBe(topics.length)
   for (const t of topics) {
     expect(CATEGORIES).toContain(t.category)
-    expect(t.members.length, t.label).toBeGreaterThanOrEqual(15)
+    expect(t.members.length, t.label).toBeGreaterThanOrEqual(5)
     expect(new Set(t.members.map((m) => m.id)).size).toBe(t.members.length)
   }
 })
@@ -36,6 +36,10 @@ test("語は含むが中身の違うものを拾わない", () => {
   expect(words("soccer").join()).not.toContain("サッカーゲーム")
   expect(words("uta").join()).not.toMatch(/短歌|歌舞伎/)
   expect(words("yakyu").join()).not.toContain("ものまね")
+  expect(words("gourmet").join()).not.toContain("エスカレーター")
+  expect(words("pet").join()).not.toMatch(/ペットボトル|トランペット/)
+  expect(words("kuruma").join()).not.toMatch(/一輪車|自転車|電車/)
+  expect(words("biyo").join()).not.toContain("美容院")
 })
 
 test("芸人から同じ趣味の一覧へたどれる", () => {

@@ -21,7 +21,8 @@ import {
   ametalkFetchedAt,
   appearancesBy,
   appearancesOf,
-  onlyOnTv,
+  notesBy,
+  others,
 } from "../reasons"
 import { HREF, topicBySlug, topicHref, topics } from "../model"
 
@@ -86,7 +87,7 @@ const Page = async ({ params }: Props) => {
   const news = topicNews(t)
   const newsOf = newsByPerson(t)
   const episodes = appearancesOf(t)
-  const guests = onlyOnTv(t)
+  const guests = others(t)
   const ages = decades(t.members)
   const prefs = prefecturesOf(t.members)
   const tiles: [string, number, string][] = [
@@ -120,7 +121,7 @@ const Page = async ({ params }: Props) => {
       </h1>
       <p className="lead">
         吉本興業の公式プロフィールの趣味・特技欄で{t.label}
-        を挙げている芸人です。賞レース成績や共演の多い順に並べ、名前の下に載せている理由（公式プロフィールの表記、テーマの合う番組への出演、関連する記事）を添えています。両方に挙げている人は特技に入れています。ほかの事務所の芸人は、番組のテーマ回に出演した人だけを分けて載せています。
+        を挙げている芸人です。賞レース成績や共演の多い順に並べ、名前の下に載せている理由（公式プロフィールの表記、テーマの合う番組への出演、関連する記事）を添えています。両方に挙げている人は特技に入れています。ほかの事務所の芸人は、番組や記事で確認できた人だけを分けて載せています。
       </p>
       <div className="pf-stats">
         {tiles.map(([label, n, unit]) => (
@@ -239,6 +240,7 @@ const Page = async ({ params }: Props) => {
                   <Reasons
                     member={m}
                     tv={appearancesBy(t, m.id)}
+                    notes={notesBy(t, m.id)}
                     news={newsOf.get(m.id)}
                   />
                 </span>
@@ -256,6 +258,7 @@ const Page = async ({ params }: Props) => {
                 <small>
                   <time dateTime={a.date}>{a.date.replaceAll("-", "/")}</time>{" "}
                   放送
+                  {a.source && `（出演者は${a.source}より）`}
                 </small>
                 <a href={a.url} target="_blank" rel="noopener noreferrer">
                   「{a.theme}」
@@ -280,9 +283,9 @@ const Page = async ({ params }: Props) => {
       )}
       {guests.length > 0 && (
         <section id="guests">
-          <h2>{t.label}のテーマ回に出演した、ほかの芸人</h2>
+          <h2>{t.label}の番組・記事に登場した、ほかの芸人</h2>
           <p>
-            公式プロフィールの趣味・特技欄からは確認できないものの、番組のテーマ回に出演している芸人です。聞き役やゲストの場合もあり、本人の趣味・特技とは限りません。上の人数や集計には含めていません。
+            公式プロフィールの趣味・特技欄からは確認できないものの、くわしい芸人として紹介した記事や、番組のテーマ回への出演がある芸人です。番組は聞き役やゲストの場合もあり、本人の趣味・特技とは限りません。上の人数や集計には含めていません。
           </p>
           <ul className="shumi">
             {guests.map((m) => (
@@ -291,7 +294,11 @@ const Page = async ({ params }: Props) => {
                 <span>
                   <Link href={nodeHref(m.id)}>{m.name}</Link>
                   {m.group && `（${m.group}）`}
-                  <Reasons tv={m.appearances} news={newsOf.get(m.id)} />
+                  <Reasons
+                    tv={m.appearances}
+                    notes={m.notes}
+                    news={newsOf.get(m.id)}
+                  />
                 </span>
               </li>
             ))}

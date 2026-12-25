@@ -15,11 +15,11 @@ export const ShumiLinks: FC<{ reasons: ReturnType<typeof reasonsOf> }> = ({
   <>
     <style>{css + reasonCss}</style>
     <ul className="shumi-mine">
-      {reasons.map(({ topic: t, member, tv }) => (
+      {reasons.map(({ topic: t, member, tv, notes }) => (
         <li key={t.slug}>
           <Link href={topicHref(t.slug)}>{t.label}</Link>{" "}
           <small className="pf-muted">{t.members.length}人</small>
-          <Reasons member={member} tv={tv} />
+          <Reasons member={member} tv={tv} notes={notes} />
         </li>
       ))}
     </ul>

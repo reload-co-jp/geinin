@@ -3,9 +3,10 @@
 import dump from "@/data/ametalk.json"
 import { score } from "@/app/doki/shared"
 import { currentGroups } from "@/lib/current-groups"
+import { extraEpisodes, experts } from "@/data/shumi-extra"
 import { db, graph, membersOfGroup } from "@/lib/db"
 import { normalize } from "@/lib/graph"
-import { topics, type Member, type Topic } from "./model"
+import { topics, topicsOf, type Member, type Topic } from "./model"
 
 export const ametalkFetchedAt = dump.fetched_at
 
@@ -36,6 +37,16 @@ const THEMES: Record<string, RegExp> = {
   tsuri: /釣り大好き/,
   bike: /バイク芸人/,
   camp: /キャンプたのしい/,
+  gourmet:
+    /蒙古タンメン|兆楽|鳥貴族|洋食屋|喫茶店大好き|甘い物大好き|揚げ物大好き|ひとり飯/,
+  pet: /猫メロメロ/,
+  kaden: /家電芸人/,
+  fashion:
+    /古着大好き|スニーカー芸人|ジーンズ大好き|革ジャン大好き|洋服リメイク/,
+  kuruma: /^車大好き|旧車|ハイエース/,
+  tetsudo: /^鉄道ファンクラブ/,
+  idol: /BiSH/,
+  rekishi: /神社仏閣/,
 }
 
 // 出演者名 → 登録のある芸人。同じ名前が複数あるときは、誰のことか分からないので使わない
@@ -72,6 +83,8 @@ export type Appearance = {
   url: string
   // 登録のある出演者
   people: string[]
+  // 出演者の出典（WEBザテレビジョン以外のとき）
+  source?: string
 }
 
 const appearances = new Map<string, Appearance[]>(
@@ -88,7 +101,9 @@ const appearances = new Map<string, Appearance[]>(
             people: [...new Set(x.cast.flatMap(peopleOf))],
           }))
       )
-      .filter((a) => a.people.length > 0),
+      .concat(extraEpisodes.filter((e) => e.topic === t.slug))
+      .filter((a) => a.people.length > 0)
+      .toSorted((a, b) => (a.date < b.date ? 1 : -1)),
   ])
 )
 // その趣味・特技をテーマにした回（新しい順）
@@ -96,11 +111,20 @@ export const appearancesOf = (t: Topic) => appearances.get(t.slug)!
 export const appearancesBy = (t: Topic, id: string) =>
   appearancesOf(t).filter((a) => a.people.includes(id))
 
-// 公式プロフィールからは一覧に入らないが、テーマの回に出演している芸人（他事務所を含む）。
-// 出演回数の多い順
-export const onlyOnTv = (t: Topic) => {
+// くわしいことを伝える記事（手入力）
+export const notesBy = (t: Topic, id: string) =>
+  experts.filter((e) => e.topic === t.slug && e.person === id)
+
+// 公式プロフィールからは一覧に入らないが、記事やテーマの回への出演がある芸人（他事務所を含む）。
+// 記事のある人を先に、出演回数の多い順
+export const others = (t: Topic) => {
   const listed = new Set(t.members.map((m) => m.id))
-  return [...new Set(appearancesOf(t).flatMap((a) => a.people))]
+  return [
+    ...new Set([
+      ...experts.filter((e) => e.topic === t.slug).map((e) => e.person),
+      ...appearancesOf(t).flatMap((a) => a.people),
+    ]),
+  ]
     .filter((id) => !listed.has(id))
     .map((id) => ({
       id,
@@ -108,9 +132,11 @@ export const onlyOnTv = (t: Topic) => {
       photo: graph.nodes.get(id)?.photo ?? null,
       group: currentGroups(id)[0]?.name ?? null,
       appearances: appearancesBy(t, id),
+      notes: notesBy(t, id),
     }))
     .toSorted(
       (a, b) =>
+        b.notes.length - a.notes.length ||
         b.appearances.length - a.appearances.length ||
         score(b.id) - score(a.id) ||
         (a.id < b.id ? -1 : 1)
@@ -129,5 +155,11 @@ export const reasonsOf = (id: string) =>
   topics.flatMap((topic) => {
     const member = topic.members.find((m) => m.id === id) ?? null
     const tv = appearancesBy(topic, id)
-    return member || tv.length ? [{ topic, member, tv }] : []
+    const notes = notesBy(topic, id)
+    // ギャンブルは、競馬やパチンコに入っていればそちらだけを出す
+    if (topic.umbrella && topicsOf(id).some((x) => topic.match.test(x.label)))
+      return []
+    return member || tv.length || notes.length
+      ? [{ topic, member, tv, notes }]
+      : []
   })

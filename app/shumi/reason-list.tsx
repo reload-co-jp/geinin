@@ -1,5 +1,6 @@
 import { FC } from "react"
 import type { LatestArticle } from "@/lib/latest"
+import type { Expert } from "@/data/shumi-extra"
 import { profileReason, type Appearance } from "./reasons"
 import type { Member } from "./model"
 
@@ -19,8 +20,9 @@ export const reasonCss = `
 export const Reasons: FC<{
   member?: Pick<Member, "skills" | "hobbies"> | null
   tv: Appearance[]
+  notes?: Expert[]
   news?: LatestArticle
-}> = ({ member, tv, news }) => (
+}> = ({ member, tv, notes = [], news }) => (
   <ul className="shumi-why">
     {member && (
       <li>
@@ -28,6 +30,16 @@ export const Reasons: FC<{
         {short(profileReason(member))}
       </li>
     )}
+    {notes.map((n) => (
+      <li key={n.url}>
+        <b>記事</b>
+        {n.text}（
+        <a href={n.url} target="_blank" rel="noopener noreferrer">
+          {n.source}
+        </a>
+        ）
+      </li>
+    ))}
     {tv.slice(0, SHOWN).map((a) => (
       <li key={a.url + a.theme}>
         <b>番組</b>
