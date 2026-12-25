@@ -105,8 +105,8 @@ export const AGENCIES = {
       ).map((m) => {
         // 姓と名でふりがなが分かれている（<rb>土田</rb><rt>つちだ</rt><rb>晃之</rb>…）
         const part = (tag) =>
-          all(m[2], new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "g")).map((x) =>
-            decode(x[1])
+          all(m[2], new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "g")).map(
+            (x) => decode(x[1])
           )
         return {
           url: `https://www.ohtapro.co.jp/talent/${m[1]}`,
