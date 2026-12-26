@@ -102,8 +102,9 @@ const Page = () => (
 
     <InArticleAd />
 
-    {byKind.map((k) => (
+    {byKind.map((k, i) => (
       <section key={k.kind}>
+        {i > 0 && <InArticleAd />}
         <h2>{k.title}</h2>
         {k.races.map((r) => (
           <section key={r.id}>

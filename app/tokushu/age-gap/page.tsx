@@ -86,6 +86,8 @@ const Page = () => (
       </p>
     </Section>
 
+    <InArticleAd />
+
     <Section id="classmates" title="同い年（同学年）の決勝経験コンビ">
       <p>
         4月2日から翌年4月1日までを同じ学年として数えました。決勝経験のある

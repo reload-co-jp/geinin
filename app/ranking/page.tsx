@@ -43,6 +43,7 @@ const Page: FC = () => (
     <InArticleAd />
     {rankings.map((r, i) => (
       <section key={r.slug} id={r.slug} style={{ marginTop: "1.5rem" }}>
+        {i > 0 && i % 3 === 0 && <InArticleAd />}
         <h2 style={{ fontSize: "1rem" }}>
           <Link href={`/ranking/${r.slug}/`}>{r.title}</Link>
         </h2>

@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { Photo } from "@/components/photo"
 import { score } from "@/app/doki/shared"
 import { agencyName, db, graph } from "@/lib/db"
@@ -66,15 +67,19 @@ export const css = `
 `
 
 export const Names: FC<{ ps: FromPerson[] }> = ({ ps }) => (
-  <ul className="from">
-    {ps.map((p) => (
-      <li key={p.id}>
-        <Photo src={p.photo} size={40} />
-        <span>
-          <Link href={nodeHref(p.id)}>{p.label}</Link>
-          {p.agencyId && <small>{agencyName(p.agencyId)}</small>}
-        </span>
-      </li>
-    ))}
-  </ul>
+  <AdSplit items={ps} size={150}>
+    {(part) => (
+      <ul className="from">
+        {part.map((p) => (
+          <li key={p.id}>
+            <Photo src={p.photo} size={40} />
+            <span>
+              <Link href={nodeHref(p.id)}>{p.label}</Link>
+              {p.agencyId && <small>{agencyName(p.agencyId)}</small>}
+            </span>
+          </li>
+        ))}
+      </ul>
+    )}
+  </AdSplit>
 )

@@ -7,6 +7,7 @@ import {
   db,
   edgeIndex,
 } from "@/lib/db"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -136,37 +137,45 @@ export const AgencyView = ({ id, page }: { id: string; page: number }) => {
       {groups.length > 0 && (
         <section>
           <h2 className="section-title">グループ（{groupTotal}組）</h2>
-          <ul className="pf-cast">
-            {groups.map((g) => (
-              <li key={g.id}>
-                <Photo src={g.photo_url} size={64} />
-                <span className="pf-cast-body">
-                  <Link href={`/groups/${g.id}/`}>{g.name}</Link>
-                  {g.dissolution_date && (
-                    <span className="pf-muted pf-small">
-                      {g.dissolution_date}解散
+          <AdSplit items={groups} size={80}>
+            {(part) => (
+              <ul className="pf-cast">
+                {part.map((g) => (
+                  <li key={g.id}>
+                    <Photo src={g.photo_url} size={64} />
+                    <span className="pf-cast-body">
+                      <Link href={`/groups/${g.id}/`}>{g.name}</Link>
+                      {g.dissolution_date && (
+                        <span className="pf-muted pf-small">
+                          {g.dissolution_date}解散
+                        </span>
+                      )}
                     </span>
-                  )}
-                </span>
-              </li>
-            ))}
-          </ul>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </AdSplit>
         </section>
       )}
       <InArticleAd />
       {people.length > 0 && (
         <section>
           <h2 className="section-title">芸人（{all.length - groupTotal}人）</h2>
-          <ul className="pf-cast">
-            {people.map((p) => (
-              <li key={p.id}>
-                <Photo src={p.photo_url} size={64} />
-                <span className="pf-cast-body">
-                  <Link href={`/people/${p.id}/`}>{p.name}</Link>
-                </span>
-              </li>
-            ))}
-          </ul>
+          <AdSplit items={people} size={80}>
+            {(part) => (
+              <ul className="pf-cast">
+                {part.map((p) => (
+                  <li key={p.id}>
+                    <Photo src={p.photo_url} size={64} />
+                    <span className="pf-cast-body">
+                      <Link href={`/people/${p.id}/`}>{p.name}</Link>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </AdSplit>
         </section>
       )}
       {pager}

@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { Photo } from "@/components/photo"
 import { db, edgeIndex, graph, groupById, personById } from "@/lib/db"
 import { nodeHref, termYear } from "@/lib/graph"
@@ -101,21 +102,25 @@ export const css = `
 `
 
 export const Names: FC<{ ps: (typeof years)[number][1] }> = ({ ps }) => (
-  <ul className="doki">
-    {ps.map((p) => {
-      const s = school(p.id)
-      return (
-        <li key={p.id}>
-          <Photo src={p.photo} size={40} />
-          <span>
-            <Link href={nodeHref(p.id)}>{p.label}</Link>
-            {p.estimated && <abbr title={ESTIMATED}>*</abbr>}
-            {s && <small>{s}</small>}
-          </span>
-        </li>
-      )
-    })}
-  </ul>
+  <AdSplit items={ps} size={150}>
+    {(part) => (
+      <ul className="doki">
+        {part.map((p) => {
+          const s = school(p.id)
+          return (
+            <li key={p.id}>
+              <Photo src={p.photo} size={40} />
+              <span>
+                <Link href={nodeHref(p.id)}>{p.label}</Link>
+                {p.estimated && <abbr title={ESTIMATED}>*</abbr>}
+                {s && <small>{s}</small>}
+              </span>
+            </li>
+          )
+        })}
+      </ul>
+    )}
+  </AdSplit>
 )
 
 export const ESTIMATED_NOTE =

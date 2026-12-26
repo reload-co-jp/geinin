@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
@@ -117,18 +118,25 @@ const Page: FC = () => (
       「確度中」は事典の基礎情報などに師匠として挙げられているものの、出典との照合が済んでいない関係で、確定情報ではありません。
     </p>
     <InArticleAd />
-    {roots.map((id) => (
-      <section key={id} className="sh-root">
-        <h2>
-          <Photo src={graph.nodes.get(`p:${id}`)?.photo ?? null} size={40} />
-          <span>
-            <Person id={id} />
-            の一門
-          </span>
-        </h2>
-        <Pupils id={id} seen={new Set([id])} />
-      </section>
-    ))}
+    <AdSplit items={roots} size={20}>
+      {(part) =>
+        part.map((id) => (
+          <section key={id} className="sh-root">
+            <h2>
+              <Photo
+                src={graph.nodes.get(`p:${id}`)?.photo ?? null}
+                size={40}
+              />
+              <span>
+                <Person id={id} />
+                の一門
+              </span>
+            </h2>
+            <Pupils id={id} seen={new Set([id])} />
+          </section>
+        ))
+      }
+    </AdSplit>
   </div>
 )
 

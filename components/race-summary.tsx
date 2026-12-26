@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { InArticleAd } from "@/components/in-article-ad"
 import { BarList, ChartFigure, CountChart } from "@/components/charts"
 import { Photo } from "@/components/photo"
 import { programYears } from "@/lib/charts"
@@ -16,6 +17,8 @@ import type { CompetitionResult } from "@/lib/types"
 const RECORD_LIMIT = 100
 const NEWS_LIMIT = 20
 const BEST_LIMIT = 3
+// ニュースの前に広告を置く記事の件数
+const MIN_NEWS_FOR_AD = 5
 // 出演番組数の推移を出すのに必要な、放送時期の分かる番組の数
 const MIN_DATED_PROGRAMS = 5
 
@@ -214,6 +217,7 @@ export const RaceSummary: FC<{
 
       {stats.records.length > 0 && (
         <>
+          <InArticleAd />
           <h2>芸人ごとの最高成績</h2>
           <div className="rs-scroll">
             <table>
@@ -287,6 +291,7 @@ export const RaceSummary: FC<{
         </>
       )}
 
+      {news.length >= MIN_NEWS_FOR_AD && <InArticleAd />}
       <h2>ニュースまとめ</h2>
       {news.length > 0 ? (
         <>

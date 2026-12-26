@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -70,19 +71,23 @@ const Page = async ({ params }: Props) => {
           ))}
       </ul>
       <InArticleAd />
-      <ul className="blood">
-        {t.members.map((m) => (
-          <li key={m.id}>
-            <Photo src={m.photo} size={40} />
-            <span>
-              <Link href={nodeHref(m.id)} prefetch={false}>
-                {m.name}
-              </Link>
-              {m.group && <small>{m.group}</small>}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <AdSplit items={t.members} size={150}>
+        {(part) => (
+          <ul className="blood">
+            {part.map((m) => (
+              <li key={m.id}>
+                <Photo src={m.photo} size={40} />
+                <span>
+                  <Link href={nodeHref(m.id)} prefetch={false}>
+                    {m.name}
+                  </Link>
+                  {m.group && <small>{m.group}</small>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </AdSplit>
       {t.groups.length > 0 && (
         <section>
           <h2>{t.label}同士のコンビ・グループ</h2>

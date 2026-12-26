@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { Photo } from "@/components/photo"
@@ -79,18 +80,22 @@ const Section: FC<{
       <h2 className="section-title" id={id}>
         {title}
       </h2>
-      {days.map(([date, es]) => (
-        <div className="tv-day" key={date} id={`d-${date}`}>
-          <h3>
-            <time dateTime={date}>{shortDate(date)}</time>
-          </h3>
-          <ul className="tv-list">
-            {es.map((e) => (
-              <Card key={e.url} e={e} />
-            ))}
-          </ul>
-        </div>
-      ))}
+      <AdSplit items={days} size={3}>
+        {(part) =>
+          part.map(([date, es]) => (
+            <div className="tv-day" key={date} id={`d-${date}`}>
+              <h3>
+                <time dateTime={date}>{shortDate(date)}</time>
+              </h3>
+              <ul className="tv-list">
+                {es.map((e) => (
+                  <Card key={e.url} e={e} />
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </AdSplit>
     </section>
   )
 

@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -133,14 +134,20 @@ const Page: FC = () => (
             )}{" "}
             <small className="pf-muted">{a.trios.length}組</small>
           </h3>
-          <ul className="trio">
-            {a.trios.map((t) => (
-              <Item key={t.id} trio={t} />
-            ))}
-          </ul>
+          <AdSplit items={a.trios} size={50}>
+            {(part) => (
+              <ul className="trio">
+                {part.map((t) => (
+                  <Item key={t.id} trio={t} />
+                ))}
+              </ul>
+            )}
+          </AdSplit>
         </div>
       ))}
     </section>
+
+    <InArticleAd />
 
     <section id="year">
       <h2>結成年別のトリオ芸人</h2>

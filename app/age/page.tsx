@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { FC } from "react"
+import { FC, Fragment } from "react"
 import {
   AGE_NOTE,
   ageOf,
@@ -41,45 +41,48 @@ const Page: FC = () => (
       ))}
     </nav>
     <InArticleAd />
-    {decades.map(([d, ys]) => (
-      <section key={d} id={`age${d}`} style={{ marginTop: "1.5rem" }}>
-        <h2 style={{ fontSize: "1rem" }}>
-          {d}代
-          <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
-            {" "}
-            {ys.reduce((n, [, ps]) => n + ps.length, 0).toLocaleString()}人
-          </span>
-        </h2>
-        {ys.map(([year, ps]) => (
-          <section
-            key={year}
-            style={{
-              background: "var(--surface)",
-              borderBottom: "1px solid var(--line)",
-              padding: ".5rem",
-              fontSize: ".875rem",
-              display: "grid",
-              gap: ".25rem",
-            }}
-          >
-            <h3 style={{ fontSize: "inherit" }}>
-              <Link href={`/age/${year}/`}>
-                {year}年生まれ（{ageOf(year)}歳）
-              </Link>
-              <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
-                {" "}
-                {ps.length.toLocaleString()}人
-              </span>
-            </h3>
-            <Names ps={ps.slice(0, SHOWN)} />
-            {ps.length > SHOWN && (
-              <Link href={`/age/${year}/`} style={{ fontSize: ".8rem" }}>
-                ほか{(ps.length - SHOWN).toLocaleString()}人を見る →
-              </Link>
-            )}
-          </section>
-        ))}
-      </section>
+    {decades.map(([d, ys], i) => (
+      <Fragment key={d}>
+        {i > 1 && i % 2 === 0 && <InArticleAd />}
+        <section id={`age${d}`} style={{ marginTop: "1.5rem" }}>
+          <h2 style={{ fontSize: "1rem" }}>
+            {d}代
+            <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
+              {" "}
+              {ys.reduce((n, [, ps]) => n + ps.length, 0).toLocaleString()}人
+            </span>
+          </h2>
+          {ys.map(([year, ps]) => (
+            <section
+              key={year}
+              style={{
+                background: "var(--surface)",
+                borderBottom: "1px solid var(--line)",
+                padding: ".5rem",
+                fontSize: ".875rem",
+                display: "grid",
+                gap: ".25rem",
+              }}
+            >
+              <h3 style={{ fontSize: "inherit" }}>
+                <Link href={`/age/${year}/`}>
+                  {year}年生まれ（{ageOf(year)}歳）
+                </Link>
+                <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
+                  {" "}
+                  {ps.length.toLocaleString()}人
+                </span>
+              </h3>
+              <Names ps={ps.slice(0, SHOWN)} />
+              {ps.length > SHOWN && (
+                <Link href={`/age/${year}/`} style={{ fontSize: ".8rem" }}>
+                  ほか{(ps.length - SHOWN).toLocaleString()}人を見る →
+                </Link>
+              )}
+            </section>
+          ))}
+        </section>
+      </Fragment>
     ))}
   </div>
 )

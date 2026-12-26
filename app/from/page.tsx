@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { FC } from "react"
+import { FC, Fragment } from "react"
 import {
   css,
   FROM_NOTE,
@@ -49,44 +49,47 @@ const Page: FC = () => (
       ))}
     </nav>
     <InArticleAd />
-    {regions.map(([region, ps]) => (
-      <section key={region} style={{ marginTop: "1.5rem" }}>
-        <h2 style={{ fontSize: "1rem" }}>
-          {region}
-          <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
-            {" "}
-            {ps.reduce((n, p) => n + p.people.length, 0).toLocaleString()}人
-          </span>
-        </h2>
-        {ps.map((p) => (
-          <section
-            key={p.slug}
-            id={p.slug}
-            style={{
-              background: "var(--surface)",
-              borderBottom: "1px solid var(--line)",
-              padding: ".5rem",
-              fontSize: ".875rem",
-              display: "grid",
-              gap: ".25rem",
-            }}
-          >
-            <h3 style={{ fontSize: "inherit" }}>
-              <Link href={fromHref(p.slug)}>{p.name}出身の芸人</Link>
-              <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
-                {" "}
-                {p.people.length.toLocaleString()}人
-              </span>
-            </h3>
-            <Names ps={p.people.slice(0, SHOWN)} />
-            {p.people.length > SHOWN && (
-              <Link href={fromHref(p.slug)} style={{ fontSize: ".8rem" }}>
-                ほか{(p.people.length - SHOWN).toLocaleString()}人を見る →
-              </Link>
-            )}
-          </section>
-        ))}
-      </section>
+    {regions.map(([region, ps], i) => (
+      <Fragment key={region}>
+        {i > 1 && i % 2 === 0 && <InArticleAd />}
+        <section style={{ marginTop: "1.5rem" }}>
+          <h2 style={{ fontSize: "1rem" }}>
+            {region}
+            <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
+              {" "}
+              {ps.reduce((n, p) => n + p.people.length, 0).toLocaleString()}人
+            </span>
+          </h2>
+          {ps.map((p) => (
+            <section
+              key={p.slug}
+              id={p.slug}
+              style={{
+                background: "var(--surface)",
+                borderBottom: "1px solid var(--line)",
+                padding: ".5rem",
+                fontSize: ".875rem",
+                display: "grid",
+                gap: ".25rem",
+              }}
+            >
+              <h3 style={{ fontSize: "inherit" }}>
+                <Link href={fromHref(p.slug)}>{p.name}出身の芸人</Link>
+                <span style={{ color: "var(--muted)", fontWeight: "normal" }}>
+                  {" "}
+                  {p.people.length.toLocaleString()}人
+                </span>
+              </h3>
+              <Names ps={p.people.slice(0, SHOWN)} />
+              {p.people.length > SHOWN && (
+                <Link href={fromHref(p.slug)} style={{ fontSize: ".8rem" }}>
+                  ほか{(p.people.length - SHOWN).toLocaleString()}人を見る →
+                </Link>
+              )}
+            </section>
+          ))}
+        </section>
+      </Fragment>
     ))}
   </div>
 )

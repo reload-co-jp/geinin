@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { CONFIDENCE_LABEL, db, personById } from "@/lib/db"
 import { EDGE_KINDS } from "@/lib/graph"
 import { KanaNav } from "./nav"
@@ -42,52 +43,56 @@ const Page: FC = () => (
       </p>
       <div style={{ overflowX: "auto" }}>
         <style>{tableCss}</style>
-        <table
-          className="stack-table lt"
-          style={{
-            borderCollapse: "collapse",
-            width: "100%",
-            background: "var(--surface)",
-          }}
-        >
-          <thead>
-            <tr>
-              <th>種類</th>
-              <th>人物</th>
-              <th>内容</th>
-              <th>確度・確認</th>
-            </tr>
-          </thead>
-          <tbody>
-            {db.relationships.map((r) => (
-              <tr key={r.id}>
-                <td data-label="種類">
-                  {EDGE_KINDS[r.relationship_type].label}
-                </td>
-                <td data-label="人物">
-                  <Link href={`/people/${r.source_person_id}/`}>
-                    {name(r.source_person_id)}
-                  </Link>{" "}
-                  →{" "}
-                  <Link href={`/people/${r.target_person_id}/`}>
-                    {name(r.target_person_id)}
-                  </Link>
-                </td>
-                <td data-label="内容">{r.description}</td>
-                <td data-label="確度・確認">
-                  {CONFIDENCE_LABEL[r.confidence]} /{" "}
-                  {r.last_verified_at ? (
-                    `確認日 ${r.last_verified_at}`
-                  ) : (
-                    <span className="pf-badge" data-tone="warn">
-                      出典未照合
-                    </span>
-                  )}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <AdSplit items={db.relationships} size={60}>
+          {(part) => (
+            <table
+              className="stack-table lt"
+              style={{
+                borderCollapse: "collapse",
+                width: "100%",
+                background: "var(--surface)",
+              }}
+            >
+              <thead>
+                <tr>
+                  <th>種類</th>
+                  <th>人物</th>
+                  <th>内容</th>
+                  <th>確度・確認</th>
+                </tr>
+              </thead>
+              <tbody>
+                {part.map((r) => (
+                  <tr key={r.id}>
+                    <td data-label="種類">
+                      {EDGE_KINDS[r.relationship_type].label}
+                    </td>
+                    <td data-label="人物">
+                      <Link href={`/people/${r.source_person_id}/`}>
+                        {name(r.source_person_id)}
+                      </Link>{" "}
+                      →{" "}
+                      <Link href={`/people/${r.target_person_id}/`}>
+                        {name(r.target_person_id)}
+                      </Link>
+                    </td>
+                    <td data-label="内容">{r.description}</td>
+                    <td data-label="確度・確認">
+                      {CONFIDENCE_LABEL[r.confidence]} /{" "}
+                      {r.last_verified_at ? (
+                        `確認日 ${r.last_verified_at}`
+                      ) : (
+                        <span className="pf-badge" data-tone="warn">
+                          出典未照合
+                        </span>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </AdSplit>
       </div>
     </section>
   </div>

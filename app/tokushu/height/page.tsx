@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { nodeHref } from "@/lib/graph"
 import { css, leaders, Section } from "@/app/tokushu/shared"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { ChartFigure, CountChart } from "@/components/charts"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -146,6 +147,8 @@ const Page = () => (
       </p>
     </Section>
 
+    <InArticleAd />
+
     <Section
       id="finalists-tall"
       title="賞レース決勝経験者の身長が高い順"
@@ -166,6 +169,8 @@ const Page = () => (
     >
       <p>同じ{finalistCount}人を、低い順に並べました。</p>
     </Section>
+
+    <InArticleAd />
 
     <Section id="gap" title="コンビの身長差ランキング" rows={gaps} unit="cm差">
       <p>
@@ -216,28 +221,34 @@ const Page = () => (
       </ChartFigure>
     </section>
 
+    <InArticleAd />
+
     <section id="all">
       <h2>身長別の芸人一覧（全{total}人）</h2>
       <p>
         1cmごとに全員を載せています。小数で公表している人は、小数点以下を切り捨てた欄に入れています。
       </p>
-      <dl className="hgt-cm">
-        {byCm.map(([cm, ts]) => (
-          <div key={cm} id={`cm${cm}`}>
-            <dt>
-              {cm}cm<small>{ts.length}人</small>
-            </dt>
-            <dd>
-              {ts.map((t) => (
-                <Link key={t.id} href={nodeHref(t.id)} prefetch={false}>
-                  {t.name}
-                  {t.groups.length > 0 && `（${t.groups[0]}）`}
-                </Link>
-              ))}
-            </dd>
-          </div>
-        ))}
-      </dl>
+      <AdSplit items={byCm} size={12}>
+        {(part) => (
+          <dl className="hgt-cm">
+            {part.map(([cm, ts]) => (
+              <div key={cm} id={`cm${cm}`}>
+                <dt>
+                  {cm}cm<small>{ts.length}人</small>
+                </dt>
+                <dd>
+                  {ts.map((t) => (
+                    <Link key={t.id} href={nodeHref(t.id)} prefetch={false}>
+                      {t.name}
+                      {t.groups.length > 0 && `（${t.groups[0]}）`}
+                    </Link>
+                  ))}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+      </AdSplit>
     </section>
 
     <section>

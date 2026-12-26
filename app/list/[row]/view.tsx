@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { AdSplit } from "@/components/ad-split"
 import { agencyName, db, edgeIndex, graph } from "@/lib/db"
 import { linksOf } from "@/lib/graph"
 import { KanaNav } from "../nav"
@@ -133,50 +134,54 @@ export const ListView = ({ row, page }: { row: string; page: number }) => {
           </h2>
           <div style={{ overflowX: "auto" }}>
             <style>{tableCss}</style>
-            <table
-              className="stack-table lt"
-              style={{
-                borderCollapse: "collapse",
-                width: "100%",
-                background: "var(--surface)",
-              }}
-            >
-              <thead>
-                <tr>
-                  <th>芸名</th>
-                  <th>所属グループ</th>
-                  <th>事務所</th>
-                  <th>養成所</th>
-                </tr>
-              </thead>
-              <tbody>
-                {people.map((p) => (
-                  <tr key={p.id}>
-                    <td data-label="芸名">
-                      <Link href={`/people/${p.id}/`}>{p.name}</Link>
-                    </td>
-                    <td data-label="所属グループ">
-                      {linksOf(edgeIndex, `p:${p.id}`)
-                        .filter(
-                          (l) =>
-                            l.edge.kind === "member" ||
-                            l.edge.kind === "former_member"
-                        )
-                        .map(
-                          (l) =>
-                            `${graph.nodes.get(l.other)?.label}${l.edge.kind === "former_member" ? "（元）" : ""}`
-                        )
-                        .join("、")}
-                    </td>
-                    <td data-label="事務所">{agencyName(p.agency_id)}</td>
-                    <td data-label="養成所">
-                      {p.training_school &&
-                        `${p.training_school} ${p.training_school_term ?? "?"}期`}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+            <AdSplit items={people} size={80}>
+              {(part) => (
+                <table
+                  className="stack-table lt"
+                  style={{
+                    borderCollapse: "collapse",
+                    width: "100%",
+                    background: "var(--surface)",
+                  }}
+                >
+                  <thead>
+                    <tr>
+                      <th>芸名</th>
+                      <th>所属グループ</th>
+                      <th>事務所</th>
+                      <th>養成所</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {part.map((p) => (
+                      <tr key={p.id}>
+                        <td data-label="芸名">
+                          <Link href={`/people/${p.id}/`}>{p.name}</Link>
+                        </td>
+                        <td data-label="所属グループ">
+                          {linksOf(edgeIndex, `p:${p.id}`)
+                            .filter(
+                              (l) =>
+                                l.edge.kind === "member" ||
+                                l.edge.kind === "former_member"
+                            )
+                            .map(
+                              (l) =>
+                                `${graph.nodes.get(l.other)?.label}${l.edge.kind === "former_member" ? "（元）" : ""}`
+                            )
+                            .join("、")}
+                        </td>
+                        <td data-label="事務所">{agencyName(p.agency_id)}</td>
+                        <td data-label="養成所">
+                          {p.training_school &&
+                            `${p.training_school} ${p.training_school_term ?? "?"}期`}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              )}
+            </AdSplit>
           </div>
         </section>
       )}

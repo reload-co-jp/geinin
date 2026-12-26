@@ -8,6 +8,7 @@ import {
   terms,
   TERM_MIN_INDEXED,
 } from "@/app/nsc/shared"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { CrossLinks } from "@/components/cross-links"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -136,30 +137,34 @@ export const TermView = ({
         同じ年にデビューしただけの芸人は含めていません。賞レースの成績が良い順に並べています。
       </p>
       {pager}
-      <ul className="nsc-members">
-        {members.map((m) => (
-          <li key={m.id}>
-            <Photo src={m.photo} size={48} />
-            <span>
-              <Link href={nodeHref(`p:${m.id}`)} className="nsc-name">
-                {m.name}
-              </Link>
-              {m.groups.length > 0 && (
-                <small>
-                  {m.groups.map((g, i) => (
-                    <span key={g.id}>
-                      {i > 0 && "・"}
-                      {g.former && "元"}
-                      <Link href={nodeHref(`g:${g.id}`)}>{g.name}</Link>
-                    </span>
-                  ))}
-                </small>
-              )}
-              {m.best && <small>{m.best}</small>}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <AdSplit items={members} size={70}>
+        {(part) => (
+          <ul className="nsc-members">
+            {part.map((m) => (
+              <li key={m.id}>
+                <Photo src={m.photo} size={48} />
+                <span>
+                  <Link href={nodeHref(`p:${m.id}`)} className="nsc-name">
+                    {m.name}
+                  </Link>
+                  {m.groups.length > 0 && (
+                    <small>
+                      {m.groups.map((g, i) => (
+                        <span key={g.id}>
+                          {i > 0 && "・"}
+                          {g.former && "元"}
+                          <Link href={nodeHref(`g:${g.id}`)}>{g.name}</Link>
+                        </span>
+                      ))}
+                    </small>
+                  )}
+                  {m.best && <small>{m.best}</small>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </AdSplit>
       {pager}
       {t.inTerm.length > 0 && (
         <section>
