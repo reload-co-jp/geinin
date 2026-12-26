@@ -35,6 +35,11 @@ const Page: FC = () => (
       番組のうち）。出演情報は各芸人の Wikipedia
       記事から集めたもので、出典との照合はしていません。
     </p>
+    <p>
+      <Link href="/programs/latest/">
+        最新の番組の出演芸人（今日・これから・最近の放送）→
+      </Link>
+    </p>
     <InArticleAd />
     <ul
       style={{

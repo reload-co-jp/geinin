@@ -5,7 +5,7 @@ on:
     branches:
       - main
   workflow_dispatch:
-  # 劇場・ライブの出演予定を毎日取り直す（6:00 JST）
+  # 劇場・ライブの出演予定と番組の出演者を毎日取り直す（6:00 JST）
   schedule:
     - cron: "0 21 * * *"
 
@@ -39,6 +39,11 @@ jobs:
       # 取得に失敗してもコミット済みの data/lives.json でビルドする
       - name: Collect live schedules
         run: npx tsx scripts/collect-lives.ts
+        continue-on-error: true
+
+      # 番組の放送回と出演者。取得に失敗した番組は data/tv.json の前回分でビルドする
+      - name: Collect TV appearances
+        run: npx tsx scripts/collect-tv.ts
         continue-on-error: true
 
       - name: Build application
