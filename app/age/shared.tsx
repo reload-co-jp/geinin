@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { Photo } from "@/components/photo"
 import { score } from "@/app/doki/shared"
 import { db, graph, today } from "@/lib/db"
@@ -89,17 +90,21 @@ export const css = `
 const md = (d: string) => `${Number(d.slice(5, 7))}/${Number(d.slice(8))}`
 
 export const Names: FC<{ ps: AgePerson[] }> = ({ ps }) => (
-  <ul className="age">
-    {ps.map((p) => (
-      <li key={p.id}>
-        <Photo src={p.photo} size={40} />
-        <span>
-          <Link href={nodeHref(p.id)}>{p.label}</Link>
-          <small>
-            {p.age}歳・{md(p.birth)}生
-          </small>
-        </span>
-      </li>
-    ))}
-  </ul>
+  <AdSplit items={ps} size={150}>
+    {(part) => (
+      <ul className="age">
+        {part.map((p) => (
+          <li key={p.id}>
+            <Photo src={p.photo} size={40} />
+            <span>
+              <Link href={nodeHref(p.id)}>{p.label}</Link>
+              <small>
+                {p.age}歳・{md(p.birth)}生
+              </small>
+            </span>
+          </li>
+        ))}
+      </ul>
+    )}
+  </AdSplit>
 )

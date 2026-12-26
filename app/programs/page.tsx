@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { AdSplit } from "@/components/ad-split"
 import { edgeIndex, graph, programIds } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
 import { InArticleAd } from "@/components/in-article-ad"
@@ -41,24 +42,28 @@ const Page: FC = () => (
       </Link>
     </p>
     <InArticleAd />
-    <ul
-      style={{
-        display: "flex",
-        flexWrap: "wrap",
-        gap: ".4rem",
-        listStyle: "none",
-        padding: 0,
-      }}
-    >
-      {list.map((p) => (
-        <li key={p.id}>
-          <Link className="chip" href={nodeHref(p.id)}>
-            {p.name}
-            <small>{p.count}組</small>
-          </Link>
-        </li>
-      ))}
-    </ul>
+    <AdSplit items={list} size={150}>
+      {(part) => (
+        <ul
+          style={{
+            display: "flex",
+            flexWrap: "wrap",
+            gap: ".4rem",
+            listStyle: "none",
+            padding: 0,
+          }}
+        >
+          {part.map((p) => (
+            <li key={p.id}>
+              <Link className="chip" href={nodeHref(p.id)}>
+                {p.name}
+                <small>{p.count}組</small>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </AdSplit>
   </div>
 )
 

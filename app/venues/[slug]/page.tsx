@@ -6,6 +6,9 @@ import { Photo } from "@/components/photo"
 import { graph, livesFetchedAt, today, venueBySlug, venues } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
 
+// 公演の一覧の後にも広告を置く公演数
+const MIN_LIVES_FOR_AD = 20
+
 type Props = { params: Promise<{ slug: string }> }
 
 const SITE = "https://geinin.reload.co.jp"
@@ -165,6 +168,7 @@ const Page = async ({ params }: Props) => {
             ` ほか${upcoming.length - SCHEDULE_SHOWN}件。`}
         </p>
       </section>
+      {upcoming.length >= MIN_LIVES_FOR_AD && <InArticleAd />}
       {nearby.length > 0 && (
         <section className="pf-sec">
           <h2 className="pf-section">{v.prefecture}のほかの劇場</h2>

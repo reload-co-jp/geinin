@@ -2,6 +2,7 @@ import Link from "next/link"
 import { FC } from "react"
 import { entityHref, rankings, type RankRow } from "@/app/ranking/shared"
 import { css } from "@/app/ranking/table"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
@@ -37,45 +38,49 @@ const localCss = `
 `
 
 const Rows: FC<{ rows: RankRow[] }> = ({ rows }) => (
-  <ol className="rk">
-    {rows.map((r) => {
-      const c = byUrl.get(r.id)!
-      return (
-        <li key={r.id}>
-          <span className="num rk-n">{r.rank}</span>
-          <Photo src={r.photo} size={40} />
-          <span className="rk-body">
-            <a
-              href={c.url}
-              target="_blank"
-              rel="noreferrer"
-              style={{ fontWeight: "bold" }}
-            >
-              {c.title}
-            </a>
-            <small>
-              {c.owners.length
-                ? c.owners.slice(0, 3).map((id, i) => (
-                    <span key={id}>
-                      {i > 0 && "・"}
-                      <Link href={entityHref({ id })!}>
-                        {c.name.split("・").length === c.owners.length
-                          ? c.name.split("・")[i]
-                          : c.name}
-                      </Link>
-                    </span>
-                  ))
-                : c.name}
-              {c.agency && ` / ${c.agency}`}
-            </small>
-          </span>
-          <span className="rk-v">
-            <b className="num">{r.value}</b>万人
-          </span>
-        </li>
-      )
-    })}
-  </ol>
+  <AdSplit items={rows} size={60}>
+    {(part) => (
+      <ol className="rk">
+        {part.map((r) => {
+          const c = byUrl.get(r.id)!
+          return (
+            <li key={r.id}>
+              <span className="num rk-n">{r.rank}</span>
+              <Photo src={r.photo} size={40} />
+              <span className="rk-body">
+                <a
+                  href={c.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ fontWeight: "bold" }}
+                >
+                  {c.title}
+                </a>
+                <small>
+                  {c.owners.length
+                    ? c.owners.slice(0, 3).map((id, i) => (
+                        <span key={id}>
+                          {i > 0 && "・"}
+                          <Link href={entityHref({ id })!}>
+                            {c.name.split("・").length === c.owners.length
+                              ? c.name.split("・")[i]
+                              : c.name}
+                          </Link>
+                        </span>
+                      ))
+                    : c.name}
+                  {c.agency && ` / ${c.agency}`}
+                </small>
+              </span>
+              <span className="rk-v">
+                <b className="num">{r.value}</b>万人
+              </span>
+            </li>
+          )
+        })}
+      </ol>
+    )}
+  </AdSplit>
 )
 
 const Page: FC = () => (

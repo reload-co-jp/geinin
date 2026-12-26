@@ -305,6 +305,8 @@ const Page: FC = () => (
       <Directory />
     </section>
 
+    <InArticleAd />
+
     <section className="sec">
       <style>{cardCss}</style>
       <SecHead

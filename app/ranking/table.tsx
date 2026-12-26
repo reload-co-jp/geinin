@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { FC } from "react"
 import { COMPETITIONS, SEMI_PERIODS, type Ranking } from "@/app/ranking/shared"
+import { AdSplit } from "@/components/ad-split"
 import { Photo } from "@/components/photo"
 
 export const css = `
@@ -17,31 +18,35 @@ export const RankTable: FC<{
   ranking: Pick<Ranking, "rows" | "unit" | "href">
   limit: number
 }> = ({ ranking, limit }) => (
-  <ol className="rk">
-    {ranking.rows.slice(0, limit).map((r) => {
-      const href = ranking.href(r)
-      return (
-        <li key={r.id}>
-          <span className="num rk-n">{r.rank}</span>
-          <Photo src={r.photo} size={40} />
-          <span className="rk-body">
-            {href ? (
-              <Link href={href} style={{ fontWeight: "bold" }}>
-                {r.name}
-              </Link>
-            ) : (
-              <b>{r.name}</b>
-            )}
-            <small>{r.detail}</small>
-          </span>
-          <span className="rk-v">
-            <b className="num">{r.value}</b>
-            {ranking.unit}
-          </span>
-        </li>
-      )
-    })}
-  </ol>
+  <AdSplit items={ranking.rows.slice(0, limit)} size={50}>
+    {(part) => (
+      <ol className="rk">
+        {part.map((r) => {
+          const href = ranking.href(r)
+          return (
+            <li key={r.id}>
+              <span className="num rk-n">{r.rank}</span>
+              <Photo src={r.photo} size={40} />
+              <span className="rk-body">
+                {href ? (
+                  <Link href={href} style={{ fontWeight: "bold" }}>
+                    {r.name}
+                  </Link>
+                ) : (
+                  <b>{r.name}</b>
+                )}
+                <small>{r.detail}</small>
+              </span>
+              <span className="rk-v">
+                <b className="num">{r.value}</b>
+                {ranking.unit}
+              </span>
+            </li>
+          )
+        })}
+      </ol>
+    )}
+  </AdSplit>
 )
 
 const TIE =

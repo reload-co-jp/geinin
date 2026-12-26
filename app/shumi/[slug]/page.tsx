@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { AdSplit } from "@/components/ad-split"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { BarList, ChartFigure } from "@/components/charts"
 import { CrossLinks } from "@/components/cross-links"
@@ -231,23 +232,27 @@ const Page = async ({ params }: Props) => {
         <section key={s.key} id={s.key}>
           {i === 1 && <InArticleAd />}
           <h2>{s.title}</h2>
-          <ul className="shumi">
-            {s.members.map((m) => (
-              <li key={m.id}>
-                <Photo src={m.photo} size={44} />
-                <span>
-                  <Link href={nodeHref(m.id)}>{m.name}</Link>
-                  {m.group && `（${m.group}）`}
-                  <Reasons
-                    member={m}
-                    tv={appearancesBy(t, m.id)}
-                    notes={notesBy(t, m.id)}
-                    news={newsOf.get(m.id)}
-                  />
-                </span>
-              </li>
-            ))}
-          </ul>
+          <AdSplit items={s.members} size={50}>
+            {(part) => (
+              <ul className="shumi">
+                {part.map((m) => (
+                  <li key={m.id}>
+                    <Photo src={m.photo} size={44} />
+                    <span>
+                      <Link href={nodeHref(m.id)}>{m.name}</Link>
+                      {m.group && `（${m.group}）`}
+                      <Reasons
+                        member={m}
+                        tv={appearancesBy(t, m.id)}
+                        notes={notesBy(t, m.id)}
+                        news={newsOf.get(m.id)}
+                      />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </AdSplit>
         </section>
       ))}
       {episodes.length > 0 && (

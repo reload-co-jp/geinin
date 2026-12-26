@@ -95,8 +95,9 @@ const Page: FC = () => (
 
     <section id="topics">
       <h2>種類から探す</h2>
-      {CATEGORIES.map((c) => (
+      {CATEGORIES.map((c, i) => (
         <section key={c}>
+          {i > 0 && i % 2 === 0 && <InArticleAd />}
           <h3>{c}</h3>
           <ul className="shumi-cards">
             {topics
@@ -180,6 +181,8 @@ const Page: FC = () => (
         1人が複数の種類に入ることがあります。スポーツには観戦・応援が趣味の人も含みます。ギャンブルは競馬やパチンコなどをまとめた人数です。
       </p>
     </section>
+
+    <InArticleAd />
 
     <section id="generations">
       <h2>生まれた年代別に多い趣味・特技</h2>
