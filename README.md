@@ -35,7 +35,7 @@ pnpm dev
 - `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/geireki/`（芸歴）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/birthday/`（誕生日）・`/shumi/`（趣味・特技）・`/blood/`（血液型）・`/trio/`（トリオ）・`/from/`（出身地）
 - `/from/<県>/summary/`・`/age/<年>/summary/` 出身地・生まれ年ごとの賞レース成績の統計、最高成績、ニュースのまとめ
 - `/races/`・`/finals/`・`/m1/<年>/`・`/ranking/` 賞レース
-- `/shitei/` 師弟関係 / `/programs/` 番組 / `/schedule/`・`/venues/` 劇場・ライブの出演予定 / `/tokushu/` 特集
+- `/shitei/` 師弟関係 / `/programs/` 番組・`/programs/latest/` 最新の番組の出演芸人 / `/schedule/`・`/venues/` 劇場・ライブの出演予定 / `/tokushu/` 特集
 
 ## ディレクトリ構成
 
@@ -52,7 +52,7 @@ pnpm dev
 ## デプロイ
 
 - main への push と毎日 6:00 JST に GitHub Actions（`.github/workflows/deploy.yml`）で GitHub Pages へデプロイ
-  - 定期実行では劇場・ライブの出演予定（`scripts/collect-lives.ts`）を取り直してからビルド
+  - 定期実行では劇場・ライブの出演予定（`scripts/collect-lives.ts`）と番組の出演者（`scripts/collect-tv.ts`）を取り直してからビルド
 - push 時に ESLint / Prettier チェック（`.github/workflows/lint.yml`）
 
 ## ライセンス
@@ -81,6 +81,10 @@ ISC
 - 「アメトーーク！」の放送回: `npx tsx scripts/collect-ametalk.ts` で WEBザテレビジョンの放送内容一覧から新しい回を足す（`--all` で全件、1秒1リクエスト、約1分）。結果は `data/ametalk.json`
   - 取り込むのは題名・放送日・出演者名・URL のみ。番組内容の文章は保存しない
   - 趣味・特技のページで載せている理由に使う。どの回をどの種類に当てるかは `app/shumi/reasons.ts` の `THEMES` で指定する
+- 最新の番組の出演者（`/programs/latest/`）: `npx tsx scripts/collect-tv.ts` で `data/tv-programs.ts` に登録した番組の放送回を WEBザテレビジョンから取り直す（1秒1リクエスト、約1分半）。結果は `data/tv.json`
+  - 取り込むのは題名・放送日・局・出演者名・URL のみ。番組内容の文章は保存しない。直近4週間とこれからの放送だけを残し、ページには直近14日とこれからの放送を出す
+  - 番組を足すときは、`https://thetv.jp/program/<id>/plot/` に放送日と出演者が載り続けていることを確かめて id を登録する。シーズンごとに id が変わる番組は、新しい id に直す
+  - 出演者は名前で照合する。登録のない人と、同じ名前の登録が複数あって1人に決まらない人は、リンクなしの「そのほかの出演者」に入る。同名の別人（アイドルなど）にリンクしていたら `app/programs/latest/model.ts` の `NOT_THEM` に足す
 - 賞レースの準決勝進出者（M-1 の2001〜2010年、キングオブコント、R-1）: `npx tsx scripts/collect-semifinals.ts <ディレクトリ>` で、ブラウザで保存したお笑いナタリーの大会ページ（`king-of-conte-2027.html` など）から名前だけを読み取る。結果は `data/semifinals.json`
   - ナタリーは自動取得に人間確認を求めるため、スクリプトからは取得しない
   - 公式サイトの名簿と照合して見つかった掲載漏れはスクリプトの `FIXES`、名前で引けない改名・表記ゆれは `lib/semifinals.ts` の `SEMIFINAL_ALIASES` で補う

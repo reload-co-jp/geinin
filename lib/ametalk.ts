@@ -15,7 +15,7 @@ export type AmetalkDump = { fetched_at: string; episodes: AmetalkEpisode[] }
 
 const HOSTS = ["雨上がり決死隊", "蛍原徹", "宮迫博之"]
 
-const text = (html: string) =>
+export const plainText = (html: string) =>
   html
     .replace(/<[^>]*>/g, "")
     .replace(/&quot;|&#34;/g, '"')
@@ -46,17 +46,17 @@ export const parsePlots = (html: string): AmetalkEpisode[] =>
       const cast = [
         ...block.matchAll(/talentlist__item"?>\s*<a[^>]*>([^<]+)<\/a>/g),
       ]
-        .map((m) => text(m[1]))
+        .map((m) => plainText(m[1]))
         .filter((n) => !HOSTS.includes(n))
-      const plot = text(
+      const plot = plainText(
         block.match(/item-text"?>([\s\S]*?)(?:<ul|<\/p>|<\/div>)/)?.[1] ?? ""
       )
-      const names = themesOf(text(title))
+      const names = themesOf(plainText(title))
       const starts = names.map((n) => plot.indexOf(`「${n}`))
       return [
         {
           url: `https://thetv.jp${path}`,
-          title: text(title),
+          title: plainText(title),
           date: `${d[1]}-${d[2].padStart(2, "0")}-${d[3].padStart(2, "0")}`,
           themes: names.map((name, i) => {
             if (names.length === 1) return { name, cast }

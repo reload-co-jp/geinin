@@ -79,6 +79,7 @@ export const TOKUSHU_HREF = "/tokushu/"
 // ヘッダーに載せていない一覧。全ページのフッターからリンクする
 export const FOOTER_NAV = [
   { href: TOKUSHU_HREF, label: "特集記事" },
+  { href: "/programs/latest/", label: "最新の番組の出演芸人" },
   { href: "/nsc/", label: "NSCの期別" },
   { href: "/geireki/", label: "芸歴早見表" },
   { href: "/trio/", label: "トリオ芸人" },

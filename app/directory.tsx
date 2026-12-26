@@ -106,10 +106,12 @@ const guides: Record<NavHref, Guide> = {
   },
   "/programs/": {
     count: [programIds.length, "番組"],
-    links: top(programIds, (id) => edgeIndex.get(id)?.length ?? 0).map((id) => [
-      label(id),
-      nodeHref(id),
-    ]),
+    links: [
+      ["最新の放送", "/programs/latest/"],
+      ...top(programIds, (id) => edgeIndex.get(id)?.length ?? 0).map(
+        (id): [string, string] => [label(id), nodeHref(id)]
+      ),
+    ],
   },
   "/agencies/": {
     count: [db.agencies.length, "社"],

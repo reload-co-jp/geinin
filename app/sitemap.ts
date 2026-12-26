@@ -16,6 +16,7 @@ import { indexedTerms } from "@/app/nsc/shared"
 import { catalog } from "@/app/tokushu/catalog"
 import { unitHref, units } from "@/app/tokushu/units/list"
 import { kindHref, KINDS } from "@/app/tokushu/small-races/model"
+import { HREF as LATEST_HREF } from "@/app/programs/latest/model"
 import { rankings } from "@/app/ranking/shared"
 import { HREF as YOUTUBE_HREF } from "@/app/ranking/youtube/model"
 import { HREF as TRIO_HREF } from "@/app/trio/model"
@@ -93,6 +94,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
       pageHref(`/nsc/${school}/${term}/`, n)
     ),
     "/programs/",
+    LATEST_HREF,
     ...programIds.filter((id) => !isThin(id)).map(nodeHref),
     "/agencies/",
     ...db.agencies

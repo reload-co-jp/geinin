@@ -4,8 +4,8 @@ import dump from "@/data/ametalk.json"
 import { score } from "@/app/doki/shared"
 import { currentGroups } from "@/lib/current-groups"
 import { extraEpisodes, experts } from "@/data/shumi-extra"
-import { db, graph, membersOfGroup } from "@/lib/db"
-import { normalize } from "@/lib/graph"
+import { graph, membersOfGroup } from "@/lib/db"
+import { nodeOfName } from "@/lib/node-of-name"
 import { topics, topicsOf, type Member, type Topic } from "./model"
 
 export const ametalkFetchedAt = dump.fetched_at
@@ -49,27 +49,10 @@ const THEMES: Record<string, RegExp> = {
   rekishi: /神社仏閣/,
 }
 
-// 出演者名 → 登録のある芸人。同じ名前が複数あるときは、誰のことか分からないので使わない
-const idsByName = Map.groupBy(
-  [
-    ...db.people.map((p) => ({
-      id: `p:${p.id}`,
-      names: [p.name, ...p.aliases],
-    })),
-    ...db.groups.map((g) => ({
-      id: `g:${g.id}`,
-      names: [g.name, ...g.aliases],
-    })),
-  ].flatMap(({ id, names }) =>
-    [...new Set(names.map(normalize))].map((name) => ({ id, name }))
-  ),
-  (x) => x.name
-)
 // 組の名前で載っている回は、いまのメンバー全員の出演とみなす
 export const peopleOf = (name: string): string[] => {
-  const hits = idsByName.get(normalize(name)) ?? []
-  if (hits.length !== 1) return []
-  const { id } = hits[0]
+  const id = nodeOfName(name)
+  if (!id) return []
   return id.startsWith("p:")
     ? [id]
     : (membersOfGroup.get(id.slice(2)) ?? [])
