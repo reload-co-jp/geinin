@@ -866,6 +866,41 @@
       }
     ]
   },
+  "g:yojigennaifu": {
+    "fetched_at": "2026-12-27T12:12:35.236Z",
+    "items": [
+      {
+        "title": "【プレゼント】《第48回ぴあフィルムフェスティバル／PFFアワード2026》入場チケット 5組10名様！ - ぴあ映画 - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01aTJYeHdfQm5NXzZxWHhRcnRiSF9SWUJRbDd0MFp4WkwyVGVQN0VlRE1KRmpWdjNjR19FUG1WeUFNOHpuUktJT0w5N3NkSGJOd1hIa21UaVFlZVBnVHZTSW9TbjI5bWRHMTR2eHFsRQ?oc=5",
+        "pubDate": "Tue, 01 Sep 2026 07:00:00 GMT",
+        "source": "ぴあエンタメ情報"
+      },
+      {
+        "title": "【パズドラ】 オリィ装備の評価と使い道 - 神ゲー攻略",
+        "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOTXFLZldYSVNhVmVhWHVnSHAwTmZpbV9ON1hhWkpyZnlUQmxYSHZaSFpOUl9GYWVFRGxkbnozQWpqeUxlMzZSOGEzeXlKanlXSDBHOWkxUUprd0ZHbHJZVmtITS1TMTRPRGNxVkJadnVISWJvVDJvaUx4bkhCVmZfd0kzRlgxR1RjM25BNGQwYk5HaDZxV3dMOGk3ZWpTMkVGSUpQMGZDME1xeDNMTGdtLW9ITzk5ZWJ1aGEyZDFSb2VqTVdGY1N0MFlpODA1SzJfeFpyTnB4NWN3MWI3M05GaUJfRDdLUHZZUThiWnRCZGk0VWNVMDZ5Njh5d0luREY2cHBEXzd2dE84aUNHNF9kTWtMSFByaThOSjFZOUx2bEQxXzZKRkZldHZFckpHN0lZTmpZVHFBTQ?oc=5",
+        "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
+        "source": "神ゲー攻略"
+      },
+      {
+        "title": "園田競馬場で「串勝や」を営む元芸人・山内祥聖氏 園田愛はとどまるところを知らない - スポニチ競馬Web",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BNTYwQ0xKOFlYSU9sT1BPUE8yT3FuaWlGZzhFWUZUSFdwY0VtVTd2THRBczBvT0NLZ1o0ZlFOMEJ5cmlaUjlHR1hsemFKOVA0V3kyS1dXYXZFN3pEcVd5U2NzcFQ1S3JhM3c?oc=5",
+        "pubDate": "Mon, 24 Jun 2024 07:00:00 GMT",
+        "source": "スポニチ競馬Web"
+      },
+      {
+        "title": "園田競馬場で「串勝や」を営む元芸人・山内祥聖氏　園田愛はとどまるところを知らない | 競馬ニュース - netkeiba - netkeiba",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdDByRXNEZVhrUFM0aFJVZjBBeGFGWEZGbEhQOXVQVWJuM25CR3RJaTZKdXI2Z2thV3hTSGV6WEpQVkpVZFlielEtTk01dmpGZzQ4Y3lfWV9Kd29zaENibE00el9sR3NMXzFlV2pBcXbSAXZBVV95cUxQOG52LXhVb05Mc09XdFpWOUxIT3Fmb01lb1cxOU9iS3BMMDhvWFdMV0NQXy1IS2ZBLUtHWUFfNFo4d0Q4R0RpdHo1aWltaHVfTkpXX3NHSExFUndrMWhsYzVNcEhHMUYxay11cTRmRkxGWnVWRk1n?oc=5",
+        "pubDate": "Mon, 24 Jun 2024 07:00:00 GMT",
+        "source": "netkeiba"
+      },
+      {
+        "title": "M-1グランプリ2003の優勝者・決勝進出者まとめ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45SkgySFYwY2Y3c3JWV3Nhd0RERkFYT0pFZVlDYlZ6elVQaDZNRlcwcEJRMVQ4eUFVRy0yc1RtcXhRQkkzcUhERFlqYmRULW53S2dudQ?oc=5",
+        "pubDate": "Wed, 06 Dec 2023 08:05:08 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "g:yoshimoto-m1-26214": {
     "fetched_at": "2026-12-22T08:48:27.429Z",
     "items": [
@@ -2380,7 +2415,10 @@
       }
     ]
   },
-  "p:y11323": { "fetched_at": "2026-12-22T03:16:45.464Z", "items": [] },
+  "p:y11323": {
+    "fetched_at": "2026-12-22T03:16:45.464Z",
+    "items": []
+  },
   "p:y12212": {
     "fetched_at": "2026-12-22T03:21:36.583Z",
     "items": [

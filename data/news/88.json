@@ -20,6 +20,41 @@
     "fetched_at": "2026-12-22T08:15:54.959Z",
     "items": []
   },
+  "g:m1-4465": {
+    "fetched_at": "2026-12-27T12:14:40.746Z",
+    "items": [
+      {
+        "title": "バカリズムのプロフィール・作品情報 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIaWVxSVBxTDNBOVpqb2xOVWpocGxISjhJMEZKX25yVlhrV0g3WU5nd3FjalhsWlhaRldZZWpqTFZFMm1Pc1E?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 16:29:38 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "「M-1」3回戦敗退で「へし折れてしまいました」 マリオネットブラザーズが解散発表 それぞれ芸人活動は継続 - デイリースポーツ",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpMFhVT1JZczk1akRzQ2haZFpqLW8zeGtFOUNfckVQLTJ5RlJOaVNiY0VzSEU4N0RGeHU1Y0x2OTh1VlNBaTNDQWJ0d0wybGdpenl5UmpxS0hUWHRaaXFCUUpsZzhPWEFwQ0ZUaTZFb0dobjRFN3NJZw?oc=5",
+        "pubDate": "Thu, 05 Dec 2024 08:00:00 GMT",
+        "source": "デイリースポーツ"
+      },
+      {
+        "title": "お笑いコンビ「マリオネットブラザーズ」が解散 今後もお互い芸人活動は継続 - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHdYZXdqRTdEMGw0elNkUjV2ZXJMTUFyQ21UWjNfQW5HSWxkemVtVWU0aldtdGdlaDQyUDhQb2dGT0NyNTU1OVUyOEstZGk5bWNndlk4SThtX2ltTWhHa1JPclJjMDQ0ZHFIOGRMNG1TSGZXdEFtSm1BOWJPakNRQ0NidmNKZ3kydTd3bkRUTU9ES1V1bFE?oc=5",
+        "pubDate": "Wed, 04 Dec 2024 08:00:00 GMT",
+        "source": "スポニチ Sponichi Annex"
+      },
+      {
+        "title": "マリオネットブラザーズが年内で解散 2人とも芸人続ける - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xZEJLODhGT3Axbi1FR2hvaWE0YXJEakxYU3lDemp6T1hIeHBFazZPT1doalpma05paEFqaURTOUlKRzRJeWd2SGVNWGphZw?oc=5",
+        "pubDate": "Wed, 04 Dec 2024 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "モシモシあきちゃんが漫才賞レース3連単的中を目指す、金の国・桃沢らの意見を参考に - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPZEUxWVRMNGNJR2t2WUExQkhJMEhwaGFvcFZGY0NWUEw4RU5yeXBSR2oxMGZLVlk0S1p4NEJxWFQ5bWVfRGJwYkRrbWpjdw?oc=5",
+        "pubDate": "Thu, 21 Nov 2024 08:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "g:watanabe-m1-17520": {
     "fetched_at": "2026-12-22T08:42:34.195Z",
     "items": [
@@ -1713,7 +1748,10 @@
       }
     ]
   },
-  "p:y13327": { "fetched_at": "2026-12-22T03:30:27.785Z", "items": [] },
+  "p:y13327": {
+    "fetched_at": "2026-12-22T03:30:27.785Z",
+    "items": []
+  },
   "p:y14322": {
     "fetched_at": "2026-12-22T03:38:04.846Z",
     "items": [
@@ -2135,7 +2173,10 @@
       }
     ]
   },
-  "p:y7546": { "fetched_at": "2026-12-22T02:51:25.062Z", "items": [] },
+  "p:y7546": {
+    "fetched_at": "2026-12-22T02:51:25.062Z",
+    "items": []
+  },
   "p:y77": {
     "fetched_at": "2026-12-22T02:29:06.609Z",
     "items": [

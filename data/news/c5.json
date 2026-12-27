@@ -165,6 +165,35 @@
       }
     ]
   },
+  "g:ojinozubon": {
+    "fetched_at": "2026-12-27T12:11:58.031Z",
+    "items": [
+      {
+        "title": "「鬱」って漢字はどう覚える？ “漢字芸人”オジンオズボーン篠宮に聞く、漢字の覚え方のコツ〈漢字の日〉 - AERA DIGITAL",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXhiWTB6Q2h2SHFkRXBqU3ZsT3MwZ2haQzRCRGNoc1dlUEJWa2ZhTHpyOVA4eHFwWDJCRGpFbjYyaUljcV82elR5QzZxOEh5Q2Q2ZmROT1pJUEFKZWxUeEFTYmtrQW1XdlU5UnlxRDNwNC1GMEtjTDhIMkZVSzY5aUh0VjJCVEtRMDNJRzRCclBqLVpxNDhVVWNGTQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 10:24:50 GMT",
+        "source": "AERA DIGITAL"
+      },
+      {
+        "title": "『仮面ライダー電王』イベントレポート！！楽屋でのエピソードも紹介 - CINEMAS＋ -",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0TDhUTV9ZOEY3Z2U1ekp5WVkxYUlYX3dQc1ZXc0RGN25fb3JUbk12dXgyc1cxM2RVaUtGRG01UGtPcnR1c1A3NlQ4NkNZNVpvUERN?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "CINEMAS＋ -"
+      },
+      {
+        "title": "篠宮暁、妻が二重詐欺被害に！？「それ見て僕はひっくり返った」 - サンスポ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNNjc3d09OY080UmJJTHptMTFxeEtnZzhhcHdNWnNsSFlWSV9NV1o3M293aUlCMnE4aW56X1dmckpUUWhNTjF6OWFmYnRJcldkSTBZSzV1Qk5uQkJjalJXN3pZaloxdmRNY0dZS2NxTnc2bW1OU2c?oc=5",
+        "pubDate": "Mon, 07 Sep 2026 07:00:00 GMT",
+        "source": "サンスポ"
+      },
+      {
+        "title": "「え？ネタかと」松竹ピン芸人 家族がＷ詐欺被害 靴屋の偽サイトで注文→カード会社の偽サイトに連絡 「そんなことごとく！？」ＳＮＳ心配の声（デイリースポーツ） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mV1ZKTklyX0hlSTM4WUYwZDZRTTlZX0RvcXNTUFgzZ0M0ZDE4VVdHQ01leC1NRjFGTi13cjJYLW1hamoyYVlaV3ZVZFBrX2pKWW9nMXhsSS1ETldmQjRhMjRqVi1Od2RWYVl6cU9zb28xYzhtLWZCVVpqOUFVUVU?oc=5",
+        "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      }
+    ]
+  },
   "g:sma-10004": {
     "fetched_at": "2026-12-22T08:30:43.264Z",
     "items": [
@@ -425,7 +454,10 @@
       }
     ]
   },
-  "g:y13457": { "fetched_at": "2026-12-22T07:59:16.673Z", "items": [] },
+  "g:y13457": {
+    "fetched_at": "2026-12-22T07:59:16.673Z",
+    "items": []
+  },
   "g:y14012": {
     "fetched_at": "2026-12-22T08:03:39.586Z",
     "items": [
@@ -848,7 +880,45 @@
       }
     ]
   },
-  "p:asai-sleemy-1": { "fetched_at": "2026-12-22T03:48:26.679Z", "items": [] },
+  "p:asai-dodon-2": {
+    "fetched_at": "2026-12-27T12:03:39.418Z",
+    "items": [
+      {
+        "title": "モトチャンプ杯全国大会【FNクラス】歴代優勝者リスト - モーターファン",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54bzhOZFdQTDNLek41bFpIWTdtdV9UMjVHMV9iSGI3blRXZVRIbFM4aTVVQjBQQTNrMzd4TVlUeU9wNWhoN2ZFNVRrVE4wdw?oc=5",
+        "pubDate": "Sat, 25 Jul 2026 07:00:00 GMT",
+        "source": "モーターファン"
+      },
+      {
+        "title": "【TOP】安田好隆氏 監督就任のお知らせ - 東京23FC",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ORG4tRXFGQV81QlpDZGZqdHhxcXN4UGs0a0hlR3hRZ1ZHNEZqRmxJQzVIYXJLS2oxajFrclFhQmx1OGJNZ241QUpDWQ?oc=5",
+        "pubDate": "Wed, 19 Nov 2025 08:00:00 GMT",
+        "source": "東京23FC"
+      },
+      {
+        "title": "10月浅井企画お笑いライブ『55NEXT』ライブレポート！！ - 浅井企画",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UdkZ4eHJtZjZsczBvYmJKZll5emJlRm9idTZTLXVLWVlzeko3V3FQdW5HaFg1ajhRZVVlam9KQkIwMGJNZFk0TnpodWRidklOVzQ4NFRlcWE?oc=5",
+        "pubDate": "Wed, 12 Nov 2025 08:00:00 GMT",
+        "source": "浅井企画"
+      },
+      {
+        "title": "『THE SECOND～漫才トーナメント～2025』ファイナリスト8組が決まる大一番!「ノックアウトステージ16→8」の詳細決定! - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xejZBOWt0NmpSYS00aWdrcGU1TmNkdGJmTC1VbzBIR0JfdG9rQ3hnalAxdldVcVVqU0RVNkdLaVU5WjZQdXhGUg?oc=5",
+        "pubDate": "Fri, 28 Mar 2025 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "【公式】鹿児島 vs 北九州の試合結果・データ（明治安田Ｊ３リーグ：2025年3月23日） - Ｊリーグ公式サイト",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OdzVhV1dJbTNJRk1XNm4zMTAtQ2NWMnp3MEFBOHAwTU0xYW56eWNZOEJ2TUxUbnRGSFQtZERkamRaclYxbUVxd3NlZG5ud0xGRlcyLUU1RUotMGVsdS1idw?oc=5",
+        "pubDate": "Sun, 23 Mar 2025 07:00:00 GMT",
+        "source": "Ｊリーグ公式サイト"
+      }
+    ]
+  },
+  "p:asai-sleemy-1": {
+    "fetched_at": "2026-12-22T03:48:26.679Z",
+    "items": []
+  },
   "p:dormitream-m1-41883-1": {
     "fetched_at": "2026-12-22T03:49:33.967Z",
     "items": [
@@ -919,6 +989,10 @@
         "source": "Sirabee"
       }
     ]
+  },
+  "p:hayashidaryuuji": {
+    "fetched_at": "2026-12-27T12:08:39.346Z",
+    "items": []
   },
   "p:jinrikisha-fukudareach": {
     "fetched_at": "2026-12-22T03:57:47.251Z",
@@ -1159,6 +1233,41 @@
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CTmVLelJtWml4aUR1VXJickVEYzEwblEtWmVDQTBfOXJKb1ladmtuN1ZVaDM0LVNHV202VEgwUU5XQ0t2VHRPMndxUmktZw?oc=5",
         "pubDate": "Sun, 19 Jul 2026 07:00:00 GMT",
         "source": "ナタリー"
+      }
+    ]
+  },
+  "p:miyamotomasahiko": {
+    "fetched_at": "2026-12-27T12:07:46.214Z",
+    "items": [
+      {
+        "title": "【ドラフト2026】リーグ連覇の阪神が次に狙うべき逸材は？ 織田翔希から第２の近本光司、坂本誠志郎の後継者まで - webスポルティーバ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ja1VCaTE0NEdvdUpYc3JIU1VPRVhaVkFUVjVaXzhtLUZqNjZKSUYtZlVzSXB5SW03bHh2b19kNUhVTTNkT3lIMVNIdHdZQXNkOHZKS1JTdFVfa1J1VllVQkdRWUprU1dXbVU3aXFXUThtejlVVEpj?oc=5",
+        "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT",
+        "source": "webスポルティーバ"
+      },
+      {
+        "title": "【ドラフト2026】中日の「不可解な指名」は変わるのか？ フロント主導で狙いたい３年後、５年後の主力候補たち (4ページ目) - webスポルティーバ",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFR1a05XQUJoMlM4SWExQVBUa003LUpuMmQ5UHFrcDllQ1VobUxKM2pnSExrSU9EdGdBallhdDhCSWUza3QtVkE1VWtGUHdzNFFIbEJ4TGxhcl9fZXpUTUIyWGZIVXFNdkpvUEhoaWZCUmxyWlhySEd4cVNFaE15LQ?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "source": "webスポルティーバ"
+      },
+      {
+        "title": "（人事・銀行）千葉興業銀行 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15YVpnV1VBZGhjNWlfQmNxQ3ViSm0wNkhQNTVCc1laMGRfdlNJbWpCS0M5dWRtZFk5T0pCaHgyZ3dtOGk0TlA4aS1ObUZjRW1oX0s1bGpLWVpBbVpqc2pqTGVuaHFEazZnMTkwbw?oc=5",
+        "pubDate": "Fri, 03 Apr 2026 07:00:00 GMT",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "お笑いコンビ「かりんとう」 解散を発表 かわばたくんは当面の間ピン芸人として活動予定 宮本昌彦さんは引退 - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82WXVKQVFiOGllU0lVajE4b2prUGFNclNnX1JuV2FhTlZpaDZ0WEktZjA3T2lhbGRtaFJxeXNQcXpVRHhHdGxDanN3UXNDWnZETjktNTZmU2tsSmREcXo4?oc=5",
+        "pubDate": "Mon, 24 Jun 2024 07:09:00 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
+        "title": "かりんとう、コンビ解散を発表 宮本昌彦が安定収入得られる就職を希望「家族4人を養うため」 - ENCOUNT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMnIzRFZYV3hNRFR0SUxTSmFlUEZISVZINDJ2ZUdzTEpXNTB2bnpCaEVLYlBmSkg4djkwcjN1QnlsMU0tQld1T3MyOFZUWVk?oc=5",
+        "pubDate": "Mon, 24 Jun 2024 07:00:00 GMT",
+        "source": "ENCOUNT"
       }
     ]
   },
@@ -1800,7 +1909,10 @@
       }
     ]
   },
-  "p:y11577": { "fetched_at": "2026-12-22T05:15:37.550Z", "items": [] },
+  "p:y11577": {
+    "fetched_at": "2026-12-22T05:15:37.550Z",
+    "items": []
+  },
   "p:y13517": {
     "fetched_at": "2026-12-22T03:31:47.092Z",
     "items": [
@@ -1824,7 +1936,10 @@
       }
     ]
   },
-  "p:y13944": { "fetched_at": "2026-12-22T03:35:38.057Z", "items": [] },
+  "p:y13944": {
+    "fetched_at": "2026-12-22T03:35:38.057Z",
+    "items": []
+  },
   "p:y14101": {
     "fetched_at": "2026-12-22T03:36:30.316Z",
     "items": [
@@ -2974,7 +3089,10 @@
       }
     ]
   },
-  "p:y8290": { "fetched_at": "2026-12-22T02:57:03.264Z", "items": [] },
+  "p:y8290": {
+    "fetched_at": "2026-12-22T02:57:03.264Z",
+    "items": []
+  },
   "p:y8687": {
     "fetched_at": "2026-12-22T02:59:45.830Z",
     "items": [

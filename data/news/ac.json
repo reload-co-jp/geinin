@@ -206,6 +206,29 @@
       }
     ]
   },
+  "g:wachuwanadu": {
+    "fetched_at": "2026-12-27T12:13:05.411Z",
+    "items": [
+      {
+        "title": "ORANGE RANGE『UN ROCK STAR』MV - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ucjg3S0lUYkdRai13QVlOa256UGlXZ1AzRjZnTUZtQU9ycDMwZFBWUUN5MkhuZ3k4eFZYWVNpWngzV19rSlYzUzMzc0lobkJj?oc=5",
+        "pubDate": "Fri, 21 Jul 2023 07:00:00 GMT",
+        "source": "YouTube"
+      },
+      {
+        "title": "堀江貴文も参加するネタバトル「ホリエモン-1」にアマレス兄弟や銀座ポップら - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBESlpFTkU5TThnYnMzLUszSWVZUDA5c2o3SnJiZEFvN0tyTVlza2ZQdVhRdFBlSHF4WlE0REo4dFhCOW4ybWlQc29JZjNPQQ?oc=5",
+        "pubDate": "Mon, 29 Jan 2018 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "磁石がMC、「エンタの神様リターンズ」開催 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRbjVST3pReGRWSUlaME43R3AzNTFDQjNURG8yNldxQ05ZdWpNM3ZmUmt6bHdtQ0JwZDVUVy1QTGFzQmNyVVNYM1JyMVo?oc=5",
+        "pubDate": "Sun, 01 Aug 2010 07:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "g:y12949": {
     "fetched_at": "2026-12-22T07:58:07.349Z",
     "items": [
@@ -378,7 +401,10 @@
       }
     ]
   },
-  "g:y14248": { "fetched_at": "2026-12-22T08:04:56.790Z", "items": [] },
+  "g:y14248": {
+    "fetched_at": "2026-12-22T08:04:56.790Z",
+    "items": []
+  },
   "g:y2735": {
     "fetched_at": "2026-12-22T07:40:28.512Z",
     "items": [
@@ -1334,6 +1360,41 @@
       }
     ]
   },
+  "p:m1-1709-2": {
+    "fetched_at": "2026-12-27T12:09:47.677Z",
+    "items": [
+      {
+        "title": "大前りょうすけ、妻・松原朋美アナの第2子妊娠を報告「父ちゃんがむしゃらに働きます!!」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MeTNWSnNvakZRbWJvTnJ1VmluRHhTUGlHbUt4YjdQX2x5ZHgySF9NbXFfQnh1ZHctdWM3aXJNOEJacHdlaHpjOFlqSU1yZE9VSllCTVpfZzd5VFdyMXc?oc=5",
+        "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "大前りょうすけ、女児誕生報告「より一層攻めの姿勢で」 妻は中京テレビ・松原朋美アナ - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZS3lrUU1aWWhySTR0OG5maTkwbzUwb1ZFREZObmh4SjdZSkFtOUFfUm9RT3B4VHB5NmRFN0xsREZXdHlRNjhuTUF3dGJ4TTE0SDRESlJR?oc=5",
+        "pubDate": "Wed, 13 Mar 2024 07:00:00 GMT",
+        "source": "オリコンニュース"
+      },
+      {
+        "title": "【2024年】結婚した有名人・芸能人を総まとめ 出産＆妊娠も随時更新！ 2ページ目｜eltha（エルザ） - eltha",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53U0NuT2hxMVVseUJfX1N5WE1sSlNNZ21JMVQ1UWtQeHQwRmN0WExzWGVtVXYyaW54dF9ZY1Y1TE8xSzlwS3JBMEZaQW93eFNFSnAzREZyXy1Tdw?oc=5",
+        "pubDate": "Tue, 02 Jan 2024 08:00:00 GMT",
+        "source": "eltha"
+      },
+      {
+        "title": "名古屋で活躍の大前りょうすけ、中京テレビ・松原朋美アナと結婚「笑顔の絶えない家庭を築いていけたら」 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Tb0pjRjhIRURDMnpfaTJ6Tjdad0NrOTlvNUEtQkljQVJWbHlJcWdfVDc3MDRBZDhNTUNuZk5wSXZhZ2hrbGxYendZVFQ5dEFGS0VqampB?oc=5",
+        "pubDate": "Mon, 08 Aug 2022 07:00:00 GMT",
+        "source": "オリコンニュース"
+      },
+      {
+        "title": "大前りょうすけ、中京テレビ・松原朋美アナと結婚「笑顔の絶えない家庭を築いていけたら」 - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QRVgzdlpWT1JubXc5c2o1VzdBbGFiczRFeFlxRi14SmNyNkVNSUhKTmNRQnR1UnloMG04UjkzY2VJRHNyQjEwaUZHTW9WbzBSTG9xYW5RcWs3cXRq?oc=5",
+        "pubDate": "Mon, 08 Aug 2022 07:00:00 GMT",
+        "source": "マイナビニュース"
+      }
+    ]
+  },
   "p:shochiku-jio-1": {
     "fetched_at": "2026-12-22T04:19:57.021Z",
     "items": [
@@ -1863,6 +1924,41 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPVG1wb0dBbFIySEpMYldCcFhyYlExME5yNVhFbmthNjF3dkg5WGczRFFNMGw5T1c5bUpuczdjbWZtaDVqYmU2U1Z5bHJhTnNRaUM2UExLSlk?oc=5",
         "pubDate": "Mon, 29 Apr 2024 07:00:00 GMT",
         "source": "映画.com"
+      }
+    ]
+  },
+  "p:watanabeeriko": {
+    "fetched_at": "2026-12-27T12:05:39.921Z",
+    "items": [
+      {
+        "title": "阿佐ヶ谷姉妹・渡辺江里子、「私事ですが…」“報告”にネット祝福「知らなかった」「運命の出会いだったんですね」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mc3B2VE56OFNOOXhwTkxmaEhITmVMZnNqdkRfbGFtU2lKZXVzeFlkU00yRy0zZXdIaVNvVldzWWtoVWZHWDNGUUZwbkNYVVd2RXNPMGpWUUh2YVBiVmc?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 20:38:03 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "【記事全文】阿佐ヶ谷姉妹 収録中に起こったハプニング！「飲んじゃった」ものは - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0pHX0FoSGd0X3ZacDFDaDBDU0lxMk1BVWFlYlA3b1BKVUhCQjIwWUNrQmtSbTZKbUItRUJRSlduT3YtbUtHRzFRYmE1d2VHeHhNRk9ibEozUElOMWNWWXVtemVfSG9iLUUxRmJoMjEteDhWRk1oX3VPV2laR2JJcUx4QmdKemNGT242SjFQLWtfVmJfWnVfZUh1Yw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 05:54:00 GMT",
+        "source": "スポニチ Sponichi Annex"
+      },
+      {
+        "title": "阿佐ケ谷姉妹・渡辺江里子の「おばシュン」は「押し寿司を食べている時に…」仮歯とれて飲み込む - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DWGljbE13bDF0bG1vTXlyY3dHOW10dVlXQjI0bXptZkJrYV9Jeld1cUJFQURINVBudG16ZDFRbWpCY2lyOE96RjFSTGJmc0xVRzdhQ2phMjRUZHZYTUd0aTVfNUdOOFZUeFNYdS12d3ZPajVGVGdN0gF_QVVfeXFMT252SUpqTnpuM0kxb0EyNF8zN2FCV0YzWnBRZGtQZ2tvaV9zd1hWN1c2TmVxLU9qOFc4YV9qU1gtTll5SmJHMXVVckNDeFoyQTh4Z1pwOFhlRDlMUFdKbGxtLW8tcGdOMWZ0Ny1NREdibVg5eXU3TkdqNDBlZkpjVQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "阿佐ケ谷姉妹・渡辺江里子の「おばシュン」は「押し寿司を食べている時に…」仮歯とれて飲み込む (日刊スポーツ) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1hTTjFhZFZ0LUEwemhVWjhvY1pnX3ZHZ0R2eWpaaXkxNlp4SW8tR0VMMkxmT0I4ajNkYzFJZmVQMzdwQU5wdG5BUVJkSW9xR2NlNDlDYjkxb0dRNUUtU2xZWHlZQ1JpdDJidmNFN29ZbGNiSXd5a1VwNUZrXzlJOWdjLXk1WkxSczVGSjNn?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 07:03:15 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "阿佐ケ谷姉妹・渡辺江里子の「おばシュン」は「押し寿司を食べている時に…」仮歯とれて飲み込む (2026年12月15日掲載) - ライブドアニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTURqemdTZUdwQ1YtclNkVVJQNFY5aU5Ub2hVb2pXQTJseXhQUkRWWTJ3aGZmc2szd2FfQVlsT19YdlVhbGdLV2ZzV1J0RHEtS200eVNhMGdUcy1uOHc?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 07:03:14 GMT",
+        "source": "ライブドアニュース"
       }
     ]
   },

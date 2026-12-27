@@ -236,7 +236,10 @@
       }
     ]
   },
-  "g:y13970": { "fetched_at": "2026-12-22T08:02:52.476Z", "items": [] },
+  "g:y13970": {
+    "fetched_at": "2026-12-22T08:02:52.476Z",
+    "items": []
+  },
   "g:y37": {
     "fetched_at": "2026-12-22T07:37:38.934Z",
     "items": [
@@ -1504,6 +1507,41 @@
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QZElHblhyYUN5ZUNScVFvNnBGbWZJWWMwMktUZFZjbmVYUEJEY25FeG5WQzVxQW5QTnFiY3djUzRuYnMzczdhd18yZw?oc=5",
         "pubDate": "Fri, 12 Jun 2015 07:00:00 GMT",
         "source": "電通報"
+      }
+    ]
+  },
+  "p:shinoharachikku": {
+    "fetched_at": "2026-12-27T12:08:37.345Z",
+    "items": [
+      {
+        "title": "パンチドランク・ウーマン −脱獄まであと××日− Season2 - 日本テレビ",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjTWJLNW5FR1kyaWlRRU9iMktlQjROd2oxcURrSjAyR0FYWFRqMXhaRnd6aE1SLU96elc1RS11eEhIXzhBUnF4VFln?oc=5",
+        "pubDate": "Sun, 16 Nov 2025 20:19:22 GMT",
+        "source": "日本テレビ"
+      },
+      {
+        "title": "『推しの子』原菜乃華、衝撃の写真公開 雪だるまチックなドデカ白衣装…ネット「ベイマックスかと…」「激かわすぎ」「ツボってしまった」 - 中日新聞Web",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TNEFtSEEtQi1TWTNBSFhVWXpGVXpVWTFHcWdZeFVDcEJkTjA0THBPQndCZlRWSDBxN2JMSzdMeFExT0FFZTZaekprajFnMldnTDRWSw?oc=5",
+        "pubDate": "Thu, 26 Dec 2024 08:00:00 GMT",
+        "source": "中日新聞Web"
+      },
+      {
+        "title": "前田佳織里、篠原侑、守屋亨香、富田美憂ら出演！ “えきぞちっく・あにま～る”のリアルイベントが2023年1月開催 - アニメ！アニメ！",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XR3pGZF93XzN6V1kzOGw1c0ZldUIyTU9DcjVFallWYzlvdWxDeG1NS3dGUkpVRHpSTm9Ba2sxMk5ZZ2FobzhIdUpiWWE1WUNSRk1MQnZrR0lQN0NHOUFWRnlyZw?oc=5",
+        "pubDate": "Thu, 08 Dec 2022 08:00:00 GMT",
+        "source": "アニメ！アニメ！"
+      },
+      {
+        "title": "種田梨沙、篠原侑は“アニマル”枠？あの妖精も大暴れした「＜音泉＞祭り2022夏 PREMIUM」後半戦レポート！ - 超！アニメディア",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDOXYzZUFKTE5HMW1tTkhXSS1INlFnYUp2Zkd0OE9zei03NlRGSTAzUVVaM2Z4b0NaeDBJTHJqMkNvczZ6Z1BYVTBKa3NfN3BxN1NzR1BSQ2Fnb2o0MVBfdUNtWQ?oc=5",
+        "pubDate": "Mon, 03 Oct 2022 07:00:00 GMT",
+        "source": "超！アニメディア"
+      },
+      {
+        "title": "「＜音泉＞祭り2022夏 PREMIUM」最速レポート！「音泉」出演の豪華声優陣が集結！ - 超！アニメディア",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ObmVjOHAwZVBtRThIZ3dJSUgyR1Iyc2RfOGh5enZ4OWt6eGRHaTFtVll6ODFrR2hFWUUxN3NRemUxVW1ZSGkwbmRpVG44Zmg0NFFtVGJFcHZxbUhRTndiZmVTMA?oc=5",
+        "pubDate": "Sun, 24 Jul 2022 07:00:00 GMT",
+        "source": "超！アニメディア"
       }
     ]
   },

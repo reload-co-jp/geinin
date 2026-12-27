@@ -1466,6 +1466,23 @@
       }
     ]
   },
+  "p:meitounagatsuka": {
+    "fetched_at": "2026-12-27T12:04:05.512Z",
+    "items": [
+      {
+        "title": "R-1グランプリ2006の優勝者・決勝進出者まとめ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VekNkSGUyNVo2aHh6cWFKZzlnNjU2LUxRc0V4SS16MG1wX1RiampVbU0xdDZlMGFFX3FpOXdqcEhaX3U5Z24xTUlmZThsMkZERlJTNw?oc=5",
+        "pubDate": "Tue, 05 Mar 2024 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "浅草演芸ホール 東洋館 雷ライブVolumｅ36 Ｐｌａｙ Ｌｏｕｄ Ｍｏｒｅ，｜レッツエンジョイ東京 - レッツエンジョイ東京",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kM0FVWFNnVVNxQjAtcDVqVGliNXJ6VERfUTVQRUdlXzYwVE1HY3dfWnNIQ00za0VoSHVfUGRMN3FyYXdrdC0tUG1LNFNFQTRh?oc=5",
+        "pubDate": "Mon, 13 Dec 2021 19:10:24 GMT",
+        "source": "レッツエンジョイ東京"
+      }
+    ]
+  },
   "p:ohtapro-moshimoshi-1": {
     "fetched_at": "2026-12-22T04:11:16.324Z",
     "items": [
@@ -2484,7 +2501,10 @@
       }
     ]
   },
-  "p:y14864": { "fetched_at": "2026-12-22T03:43:40.292Z", "items": [] },
+  "p:y14864": {
+    "fetched_at": "2026-12-22T03:43:40.292Z",
+    "items": []
+  },
   "p:y3257": {
     "fetched_at": "2026-12-22T02:37:25.597Z",
     "items": [

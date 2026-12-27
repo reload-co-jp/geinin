@@ -200,6 +200,76 @@
       }
     ]
   },
+  "g:oowakisatomurazeminaru": {
+    "fetched_at": "2026-12-27T12:12:14.119Z",
+    "items": [
+      {
+        "title": "鉄筋base ＃7【2008年5月27日放送】 - Lemino",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXlTQTBjQW9sYXl6dGVpN0ttRmVXZ2pWWTZhOWFwVTdqeHhOaVFWZFRsel9KeHA5dkRYUUlRNzNTaXlLaXJJd0FtcERDWHZRRDhwRjZjT2NldndNVmd3b3hYMndZZjFzS1Z0bTN2aTE4SnQ0UmlpZVNWZGJ2MmY4ZmdMbXFSMUVmU3l4X01hR2hGMzBDVWZXQTRQNFRYQ2hoQ1Aw?oc=5",
+        "pubDate": "Tue, 01 Jul 2025 09:49:08 GMT",
+        "source": "Lemino"
+      },
+      {
+        "title": "M-1グランプリ2004の優勝者・決勝進出者まとめ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NTmhxNFRRcUdRSEJrODIwU2RCUnp4RjZITWhSTEVGMFAzcTB1cjNYQ05peFBONGg1ZXVxU1Vic0Q5cWlTUW53TXI0UGdMTlVTbTZNXw?oc=5",
+        "pubDate": "Wed, 06 Dec 2023 08:21:14 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "M-1グランプリ2007の優勝者・決勝進出者まとめ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ETmk4WlFFZklTU0x3ZDdxRDBMOEFXSzZyOFlESEMxQ3NrSjExWVI2N1BYUVQxcm1WM09zSlV3WExTM0VxaHFSQzBLMTVjcXpQMVdVdQ?oc=5",
+        "pubDate": "Wed, 06 Dec 2023 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "大脇里村ゼミナールのプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSV9XSnR0aVhWZEJadnlLd1hKTC1HaWZiNVZscDZQTXk3Q2lmOWdiSTNpLWlybkJzRnFhLVFBdXVMLW9PdmJuUlFJYw?oc=5",
+        "pubDate": "Tue, 02 Feb 2021 20:46:47 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "里村仁志のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1saDN0QUtQOEtVS2dsNmhSZGt4VzZqUzFrYXlHblhlUE03UEdxWjFDU01rTThiZGlBTjJkdDhHY3lCbUdnSEREdE42cw?oc=5",
+        "pubDate": "Wed, 27 Jan 2021 15:01:05 GMT",
+        "source": "WEBザテレビジョン"
+      }
+    ]
+  },
+  "g:panini": {
+    "fetched_at": "2026-12-27T12:12:59.337Z",
+    "items": [
+      {
+        "title": "＜画像9 / 16＞ステキな雰囲気もポイントが高い！一日中使えるパンカフェ3選 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CM3BsMGd0WW1aR01JczRuaUs4WDEwV1lpWnR3akpLTzlPNUhoaFpydXhnSzI1ZHJTenZzU2o3NllnZm9BSERmUHRndy1wT3JmbU1Fc1ZIS0lXMy1CMmtSRV84dmMzLVYteGc?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 10:34:00 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "＜画像6 / 6＞新作ドリンクから新定番フードまで！エクセルシオールカフェから春色メニューが登場 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZEdXcVF6S2xPQXhJTm40Y25WVGswN1VaZ1NrQ3VjSDR0eWxkRE16SnhQZUJGLW5QdXpZYmJ5b2NTbDk4TXV2U2stWXA2NWVQSmpjUGo4YTZsRmg1TlB6ME90a2wtT3IycXc?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 21:01:01 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "＜画像3 / 4＞エクセルシオールに春を彩るパニーニやドリンクが登場 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CeTc2ay1MNHhoZFNfS1NYdmNkQngxRFp1NDhoRkMyZWJDTWgyalBHTDJqckZSLTBEZEluUHJVYzFaZGNLbWw3U3ZhTlBzTjJ2cy1OZC1DelRCS0QtaEpIekRMc1dQQTZL?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 03:55:20 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "＜画像2 / 9＞待望のウエハース版も！PANINI FOOTBALL LEAGUE2014第1弾発売 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEY3lnYS13NVFZcTduRFd2a01uVzNQVkhLUDcyMU1DQUc1bGJVcUZpMnZyazFmLWhrWXZUQzQ2aV9QY0tGbmNVa0lYaFlpZEU5Q1NBM0xkamlIRHFYS2xMeXgzNU95WDB2?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 18:16:27 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "＜画像3 / 12＞福岡の人気エリア！糸島のおすすめパン屋さん4軒 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IU1V5a25RVTROWExDdHN3bHBaR0I1M1pxNEVJa010SHo0YkNaQnZhMGpPS1kxX1R0MTdUQm1pQTNjQXhYU2R5TTJsaFZSclZVcUEwTFJHVjFRczhsRjcxdkZDUlg2a1JBR3dTUjZtQjVUT3BtRDVFbThycw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 02:33:30 GMT",
+        "source": "ウォーカープラス"
+      }
+    ]
+  },
   "g:shochiku-battamon": {
     "fetched_at": "2026-12-22T08:29:24.889Z",
     "items": [
@@ -1166,6 +1236,41 @@
       }
     ]
   },
+  "p:m1-6864-2": {
+    "fetched_at": "2026-12-27T12:10:45.809Z",
+    "items": [
+      {
+        "title": "2027年は恐竜年!? 漆山拓実が恐竜の仮面ライダーに変身！｜ニュース｜仮面ライダーマイス - テレビ朝日",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42ejk3S0l6WGJSczhxN0ZJaHhDRzI2clJpSW5lTUItWktnM0gzb0g5Z2p5LVFva2ZuQ19UbXlnUXk5U2hta3M3QU9qNkx4anRkQXpHVlFB?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 05:17:56 GMT",
+        "source": "テレビ朝日"
+      },
+      {
+        "title": "真瀬拓海選手 京都サンガF.C.へ完全移籍のお知らせ - 水戸ホーリーホック公式サイト",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DcXJPM0hVUW9iXzUycllta29HbDhISE9YTmJ2M3Y5T2dXS19iOUxzc0hic3ZkNXJ3eHBOTUhXbGdLNVhxbzZQYjhuNVozekt6Q21VV0J2cw?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 01:00:19 GMT",
+        "source": "水戸ホーリーホック公式サイト"
+      },
+      {
+        "title": "【倒産】ショッピングモール内の歯科医院を運営していた医療法人が破産開始決定 売上高5億4000万円に伸ばすも赤字計上 負債総額は約3億6000万円か【東京商工リサーチ】（RKB毎日放送） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10X3lRVF8tSWN4SVJTTXBTSmprUmF5ZE5EOURIS2pKUTJETUZKV3p1aTZTb1lCSDlZSS1acnFrRm83Z0pzNUIyUXJDTUZBQTVxMWVPWHZOdkI5YWdicWVLZTRfQzRpRGRzTXBSVzRNX0N3YnFnanVTZFR0MGswaVU?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 21:00:37 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "京都が水戸DF真瀬拓海獲りへ J1リーグ4位のスプリント回数誇る右サイドの矢（スポニチアネックス） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13TVZlMHFmclNEQ0FDcFBvUTdOUTFIajBBNW1PSUw5WF9OMWF3WFZBbWJ6bmtwaktaWWZJVXB5Y0tqZnVKcWExMl9YbmJfT3dqNTlhd0ZmXy10Nm9MY2MxMkdSUFlCQkE5UGo4N2kza1oxeEdneUJSaDh3aFJpQVk?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 01:15:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "京都が水戸DF真瀬拓海の獲得を発表「勝利に貢献できるように全力で戦います」 - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUxfM3FYUWJ1bnFkc2VYY1BvOW50QzRlQlFVVTJrMmpCWHc5cmIwZURhZGJRSnQ0QjRfLUYtZjNrMlZPY3dudmVOUFliVnlHa3BTMnhMYjdSclhOa21VSEp0enQ3OVlUUjNVU2lSdDJIcXQzTzM4QUwzVXNjdGFrT2lGSmFUUU1KdHNSaw?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 01:10:00 GMT",
+        "source": "スポニチ Sponichi Annex"
+      }
+    ]
+  },
   "p:ohtapro-m1-37137-1": {
     "fetched_at": "2026-12-22T04:08:02.314Z",
     "items": [
@@ -1882,7 +1987,10 @@
       }
     ]
   },
-  "p:sma-m1-36790-1": { "fetched_at": "2026-12-22T04:26:35.570Z", "items": [] },
+  "p:sma-m1-36790-1": {
+    "fetched_at": "2026-12-22T04:26:35.570Z",
+    "items": []
+  },
   "p:universe-m1-41115-2": {
     "fetched_at": "2026-12-22T05:28:48.983Z",
     "items": [
@@ -1898,8 +2006,14 @@
     "fetched_at": "2026-12-22T05:33:54.652Z",
     "items": []
   },
-  "p:y10309": { "fetched_at": "2026-12-22T03:08:59.884Z", "items": [] },
-  "p:y10459": { "fetched_at": "2026-12-22T03:10:19.970Z", "items": [] },
+  "p:y10309": {
+    "fetched_at": "2026-12-22T03:08:59.884Z",
+    "items": []
+  },
+  "p:y10459": {
+    "fetched_at": "2026-12-22T03:10:19.970Z",
+    "items": []
+  },
   "p:y10565": {
     "fetched_at": "2026-12-22T03:11:17.176Z",
     "items": [
@@ -2675,7 +2789,10 @@
       }
     ]
   },
-  "p:y7886": { "fetched_at": "2026-12-22T02:53:59.632Z", "items": [] },
+  "p:y7886": {
+    "fetched_at": "2026-12-22T02:53:59.632Z",
+    "items": []
+  },
   "p:y8278": {
     "fetched_at": "2026-12-22T02:56:55.256Z",
     "items": [

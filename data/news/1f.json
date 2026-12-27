@@ -1,4 +1,39 @@
 {
+  "g:m1-260": {
+    "fetched_at": "2026-12-27T12:13:54.605Z",
+    "items": [
+      {
+        "title": "グローブ・トロッターから象づくしの新コレクション、生息地のアースカラー×ゾウの行進デザイン - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUkpMbTc0RFQ4VWJtS2ZFR05BUlkwNWtrQU1aMkNMLURTUjZsUlJUdXphemhRYW5iTUgzVTZpMnJpWTc3RXRUMU1TYjZkRVlhTlhLN3hWM1NnTHR0UTV6NF9DQ2pEVnc?oc=5",
+        "pubDate": "Tue, 20 May 2025 07:00:00 GMT",
+        "source": "マイナビニュース"
+      },
+      {
+        "title": "元エレファントジョン加藤憲、今はリングアナ コンビ解散への分岐点も語る「僕たちは多分打ち負けたタイプ」 - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04M3luRWh0VkMzWU1YX0ZvQlRtYzdRTl9haTJuckF1M01ndmtXZ0JYdm5NVjJLdGF4UTgyWVBSZENGM1JoY19POUNEemlYclMtdzlaTUVodTZQY0FI?oc=5",
+        "pubDate": "Sat, 18 Mar 2023 07:00:00 GMT",
+        "source": "マイナビニュース"
+      },
+      {
+        "title": "東京03「リーダーは東京若手芸人の“親戚のおじさん”」、ガッテン森枝も登場しラママ語る - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nUEhfTl9JM3dtMmtXWjViOXVURDFOaWkzZDVzX3M4T1Y3T1NfbzFJUGVhUW5VU2VBVEhQeGxIZndYRVQtZDQzeVRSeFJfZw?oc=5",
+        "pubDate": "Thu, 05 Nov 2020 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "アンタ柴田と元エレジョン森枝が語る、芸人18組のネタDVD「超ワロタ」 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wdl9ubFJUQU1mVVBPVHY2Sm1FVEo4M3luZzVvNkZEamZidHNBNW12cmlwNjI1WjYwWTAzcTRIZ1hvVXJBZXFQQ192aVZjdw?oc=5",
+        "pubDate": "Tue, 28 Jan 2020 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "アンタ柴田と元エレジョン森枝が語る、芸人18組のネタDVD「超ワロタ」 - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LRnNNbUpXYTQyamdsbjhIMG1OVTVKSDlDV2RQckV6U3lKTXdVWkV2RTVnV1lsSGZPUFVtTEYwTFM0TUVOYzNCZnJaLURKLS14c2h6eU1EeEFxdDNQb3c?oc=5",
+        "pubDate": "Tue, 28 Jan 2020 08:00:00 GMT",
+        "source": "ぴあエンタメ情報"
+      }
+    ]
+  },
   "g:spunky-m1-4373": {
     "fetched_at": "2026-12-22T08:35:00.928Z",
     "items": [
@@ -2019,7 +2054,10 @@
       }
     ]
   },
-  "p:y12682": { "fetched_at": "2026-12-22T03:24:44.414Z", "items": [] },
+  "p:y12682": {
+    "fetched_at": "2026-12-22T03:24:44.414Z",
+    "items": []
+  },
   "p:y12804": {
     "fetched_at": "2026-12-22T03:25:48.661Z",
     "items": [

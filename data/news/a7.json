@@ -46,7 +46,10 @@
       }
     ]
   },
-  "g:kpro-m1-34873": { "fetched_at": "2026-12-22T08:20:02.888Z", "items": [] },
+  "g:kpro-m1-34873": {
+    "fetched_at": "2026-12-22T08:20:02.888Z",
+    "items": []
+  },
   "g:shochiku-m1-42900": {
     "fetched_at": "2026-12-22T08:28:48.650Z",
     "items": [
@@ -1284,6 +1287,35 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdzJsWWQtd2ZLaXZuYVNONGc2MFYxNGpScV9fNTlDUjBWcjBWdUxhdkdSaTd5blBZX3k3ZFhtNjNEd0pwazBNZmJ1RTZSUjBzQl9WSEhDZU9DRFpsbHpzcnptWWo4cVluenc?oc=5",
         "pubDate": "Mon, 20 Oct 2025 07:00:00 GMT",
         "source": "PR TIMES"
+      }
+    ]
+  },
+  "p:nagatomomitsuhiro": {
+    "fetched_at": "2026-12-27T12:07:35.143Z",
+    "items": [
+      {
+        "title": "＜画像1 / 10＞お笑いコンビ“響”が謝罪会見!? 「肉ハミ出しちゃってすみません！」 - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52RzlkRFdHb09FblpaTXJVWVFtUWdBaXllbFE3TG53OWFwaU9hM2JrVy0wU2JzR1MwV3haNHNJMTJyeWJrOV9GdEVlTjBzb2dvU21VR21EQlVQSnEtT2VNTEU1dk9pTWc?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 01:45:50 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "47歳芸人「癌がみつかって２カ月でした」死去した父の葬儀報告「最高のお父さんでした！！」 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2o4emxvdXZqdUpNSFpjNmRXZ1hpcTRybXdSUFVvd3hfNzExWXpvc0NNTE5YMWNKYVhBSWpOZkhBZzFXNTRCTFIxNUlTcEFvSzhXWXdZREhTUU55a3I3MTBBTUUyRHZpVHNfWHMwU3E5QTMyc0U0RjdfQ3NpM0tsTV9jSThyMkNJZWJWOVdVYTVXWkp0Q0E?oc=5",
+        "pubDate": "Fri, 05 Dec 2025 08:00:00 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "響・長友光弘、父の死去を報告 癌発見から2か月「自慢の息子でいられるように頑張るからね」 - ENCOUNT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtbjBaQm9ySzExcV9pWEsyTGIwWU03Qm1odG0tQTdJOU1Obk9rT1VfekJoWmN1ck9SamprWkZlUG5MS1cyQmtMNDJlbFpFTjg?oc=5",
+        "pubDate": "Wed, 03 Dec 2025 08:00:00 GMT",
+        "source": "ENCOUNT"
+      },
+      {
+        "title": "舞台『ゲゲゲの鬼太郎 2025』ビジュアル＆追加キャストに 長友光弘 砂川脩弥＿ - シアターテイメントNEWS",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKekJpUkZsSjZoUzVsTzNZamo5VlhyRV9FZGczckZZZ1dUUENTRkZhb1NWb01KLXptdFdpNklVTmxFTlF6N3ZFNDI4bE42eW1KUEItZjJpdmlMbmpB?oc=5",
+        "pubDate": "Fri, 09 May 2025 07:00:00 GMT",
+        "source": "シアターテイメントNEWS"
       }
     ]
   },

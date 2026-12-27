@@ -532,7 +532,10 @@
       }
     ]
   },
-  "g:y12596": { "fetched_at": "2026-12-22T07:57:15.147Z", "items": [] },
+  "g:y12596": {
+    "fetched_at": "2026-12-22T07:57:15.147Z",
+    "items": []
+  },
   "g:y14547": {
     "fetched_at": "2026-12-22T08:06:45.172Z",
     "items": [
@@ -1255,6 +1258,41 @@
       }
     ]
   },
+  "p:masudahiroyuki": {
+    "fetched_at": "2026-12-27T12:05:22.836Z",
+    "items": [
+      {
+        "title": "ルート33 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54YllHNWtjdkNBRkRxVHd3dFNuOW45MGlOT3duMU5BVHplU0lYcHFlVURCNm9mdHdOcGZrakxFSTRFRFVKZlE?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 20:32:31 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "写真：中川家「爆笑オンエアバトル」連覇の５１歳同期芸人が始めるまさかのバイト明かす「時給１１４０円」 - 東スポWEB",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuZUdKRDF1cTZ5dTM3MEYxdXFsbElvUUo5MXRmclVNU18zcmh1UU1OcU16V2M4MlVwX1ZuZVVrak1MbUlvTFdJTFRLQUdOX0ZJSER4N01RbmMxeEx3STJNaVZn?oc=5",
+        "pubDate": "Fri, 30 May 2025 06:01:44 GMT",
+        "source": "東スポWEB"
+      },
+      {
+        "title": "【1ページ目】中川家「爆笑オンエアバトル」連覇の５１歳同期芸人が始めるまさかのバイト明かす「時給１１４０円」 - 東スポWEB",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tdG9YUkFGVVVJcHNqRlhCeVZBbV9SaUpvbHVzbi1qcjNDSEZyaEE4SktLNUZuV213Y2VCT2NoanQ4TlhIWURpV2xZWi0yVUNtUjdJLUo0ajlQcHRHTV95MzFsQ1p0dw?oc=5",
+        "pubDate": "Fri, 30 May 2025 07:00:00 GMT",
+        "source": "東スポWEB"
+      },
+      {
+        "title": "キチ４ #64 - www.allnightnippon.com",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZVmFNTHN2ZlYwb1ZOWlRDdkJPRVdXRW15d1k2UlVaQm05WmVodmVQVUZGODVIdGVITjFld1JSQW9kSVRldzQ5Rk5IOGZMWExMZ3hWRlNoRTVuMDNvUm04Z2ljQ1g2Tml3dURxNGNlUE1xcjl0SW9tZXc0TQ?oc=5",
+        "pubDate": "Fri, 10 Jul 2020 07:00:00 GMT",
+        "source": "www.allnightnippon.com"
+      },
+      {
+        "title": "あの子だけは味方でいてくれた…マスダヒロユキ代表のCorneliusCockBlue(s)最新作 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Vkhsbmt6X1VTVTdWa3JvVFFGc2JkR3RLN0tzT3ZFazFKTEJad002cV9sUGRoVXFXTTM4azExRGJ2SnhNanZwQWQ4Y2s?oc=5",
+        "pubDate": "Mon, 30 Mar 2020 07:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "p:sma-10059-1": {
     "fetched_at": "2026-12-22T04:24:05.844Z",
     "items": [
@@ -1876,7 +1914,10 @@
       }
     ]
   },
-  "p:y14542": { "fetched_at": "2026-12-22T03:40:20.343Z", "items": [] },
+  "p:y14542": {
+    "fetched_at": "2026-12-22T03:40:20.343Z",
+    "items": []
+  },
   "p:y14656": {
     "fetched_at": "2026-12-22T03:41:35.683Z",
     "items": [
@@ -2676,7 +2717,10 @@
       }
     ]
   },
-  "p:y8367": { "fetched_at": "2026-12-22T02:57:43.408Z", "items": [] },
+  "p:y8367": {
+    "fetched_at": "2026-12-22T02:57:43.408Z",
+    "items": []
+  },
   "p:y8837": {
     "fetched_at": "2026-12-22T03:00:43.206Z",
     "items": [

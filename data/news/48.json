@@ -852,6 +852,41 @@
       }
     ]
   },
+  "g:yasashiiame": {
+    "fetched_at": "2026-12-27T12:13:23.438Z",
+    "items": [
+      {
+        "title": "住んでいた広島の実家が“古民家カフェ”に!? 有吉、弟から聞いたうわさに苦笑い - TOKYO FM",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbVZMNG1RUFZ3eDZ5Mmo0ZktwQ1V1OUJ3Y0tiSmFyanp0djJIbHhMZHM0Z2FtSGZidUhYN1I1S0xWV0lGcllMMk9yRExRb0prWU53RW5R?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 20:14:47 GMT",
+        "source": "TOKYO FM"
+      },
+      {
+        "title": "「借金120万円」の後輩芸人に公開説教!? 有吉が考案した驚異的な“返済計画”とは？ - TOKYO FM",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByRG5qOFR5Sjd4WnNPODFHWHo2WGtpdjRucHBQUm5vRHlZSFlfcDVQQlRyaTRJcV95NlBTdFlkdzU5azlYem14ODBHb0U0Nkxma1VTSm5n?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:55:59 GMT",
+        "source": "TOKYO FM"
+      },
+      {
+        "title": "『クリスマスの約束』 2011年、2012年、2013年 Blu-ray発売決定！ | 小田和正 | ソニーミュージックオフィシャルサイト - ソニーミュージックオフィシャルサイト",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yd1NKZ3Bibm9fYmh1NTF2OFBWcU9xSFRNaF9MazZyOURxVW1HQ2hEd01FUTFzR2taS1lOWDlRSXZGLUEtWVZJS0Y3SFFrU2ZwaEFkTXlSbmdObFRtTkpv?oc=5",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "source": "ソニーミュージックオフィシャルサイト"
+      },
+      {
+        "title": "有吉弘行、小嶋陽菜の結婚・出産をXで祝福 「松崎には報告したのか？」にファンは困惑 - Sirabee",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hSEhSMUk4c0RkbVprOWRNcUU5NlZaZlFZeXA5eW9HYUdYbld4LVJDamtWZjNiTC1qWUhFYy00NlZVVTV3Mjh3MHluTXFEaFdPZ0F4MGRB?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "source": "Sirabee"
+      },
+      {
+        "title": "松崎克俊のプロフィール - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SUWNYaTlXV05ZbjZudENfT1F4N1c0aGUxQU5uYlVZYkp4czlGc0ZBM3ZLOFFWSVI0bnEyMW8xY05DX3c2V3dDUw?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 22:13:45 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "g:yoshimoto-m1-33562": {
     "fetched_at": "2026-12-22T08:53:30.382Z",
     "items": []
@@ -1721,7 +1756,10 @@
     "fetched_at": "2026-12-22T05:29:19.069Z",
     "items": []
   },
-  "p:y11347": { "fetched_at": "2026-12-22T03:16:57.531Z", "items": [] },
+  "p:y11347": {
+    "fetched_at": "2026-12-22T03:16:57.531Z",
+    "items": []
+  },
   "p:y12236": {
     "fetched_at": "2026-12-22T03:21:40.643Z",
     "items": [
@@ -2422,6 +2460,10 @@
         "source": "日本経済新聞"
       }
     ]
+  },
+  "p:yokoyamatomokatsu": {
+    "fetched_at": "2026-12-27T12:06:50.095Z",
+    "items": []
   },
   "p:yoshimoto-m1-19363-1": {
     "fetched_at": "2026-12-22T05:40:56.151Z",

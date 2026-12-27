@@ -1222,6 +1222,41 @@
       }
     ]
   },
+  "p:kunisakiemi": {
+    "fetched_at": "2026-12-27T12:04:08.515Z",
+    "items": [
+      {
+        "title": "友池創作プロジェクト、再起を図るレストランが舞台の「注意書きの多い料理店」開幕 - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuSzUyMFY2dVdLUTBWajZYRzJMUi1NUVgyd3FuRXlDYl9IU0E1alh0MTNVNEQxanEwMDFrUzBCNlNrVEZjUnBDLXp2YUNFZU1LWGN4ZzRfSU9OZ3dheUY4?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "source": "ぴあエンタメ情報"
+      },
+      {
+        "title": "友池創作プロジェクト 第11回本公演「注意書きの多い料理店」 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Pb29CbENtWWxMVk1Ea1hsYzFDd05FNEc1OXBDVXJ4eVhjWUxSd0JIWEtMOFFUWllrQVhyclQtaGlkd1Q2OU16QlFR?oc=5",
+        "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "総選挙Top7＆殿堂入りアキの限定グッズ発売＆座員総出のお楽しみ企画が決定！『吉本新喜劇まつり2026』限定グッズ販売 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HblBRNmh1NTFLTHdYR3VTYnc0aEx1c2RTYktIUnE1MVRQLWE1N0NsREdXVDBRSU0tdHd2VTZRNnlJTDZKZmlCVnpLTUpjYkN2bjJqUw?oc=5",
+        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "吉本新喜劇、93人一挙にビジュアル激変で反響「みんなカッコ良すぎる」「ビジュたけー」 座員総選挙が開幕【立候補一覧】 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBleUZXWFNzaXVTUGxFSnBQUlREZ1RxUHZ5MHd0RUNwdjhmWnI2cWhjOUJOeFg3S2dlSXhhNVBLQjdLcnhiNW92SnZGR0FzSkVpRHc?oc=5",
+        "pubDate": "Thu, 31 Jul 2025 07:00:00 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "よしもと新喜劇(2006〜) #68「ラーメン一筋平山さん」 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56U2dsZnFVNVZDak9zZ1ktRmxoeExHcENudUotc3pUVFAwZmFSeUZEbjNpTnFBOWVJLWtDemJoelRXd1FYbVZ2Wk43d1B1WTZJ?oc=5",
+        "pubDate": "Fri, 25 Apr 2025 23:58:22 GMT",
+        "source": "WEBザテレビジョン"
+      }
+    ]
+  },
   "p:maseki-m1-20700-2": {
     "fetched_at": "2026-12-22T04:03:33.872Z",
     "items": [
@@ -2311,7 +2346,10 @@
       }
     ]
   },
-  "p:y11074": { "fetched_at": "2026-12-22T03:14:20.845Z", "items": [] },
+  "p:y11074": {
+    "fetched_at": "2026-12-22T03:14:20.845Z",
+    "items": []
+  },
   "p:y11540": {
     "fetched_at": "2026-12-22T03:18:58.970Z",
     "items": [

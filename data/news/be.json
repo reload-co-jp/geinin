@@ -2428,7 +2428,10 @@
       }
     ]
   },
-  "p:sma-10029-2": { "fetched_at": "2026-12-22T04:23:36.729Z", "items": [] },
+  "p:sma-10029-2": {
+    "fetched_at": "2026-12-22T04:23:36.729Z",
+    "items": []
+  },
   "p:sunmusic-penguins-1": {
     "fetched_at": "2026-12-22T05:22:41.842Z",
     "items": [
@@ -2921,7 +2924,10 @@
       }
     ]
   },
-  "p:y12397": { "fetched_at": "2026-12-22T03:22:06.746Z", "items": [] },
+  "p:y12397": {
+    "fetched_at": "2026-12-22T03:22:06.746Z",
+    "items": []
+  },
   "p:y12832": {
     "fetched_at": "2026-12-22T03:26:00.726Z",
     "items": [
@@ -3058,7 +3064,10 @@
       }
     ]
   },
-  "p:y13660": { "fetched_at": "2026-12-22T03:33:13.425Z", "items": [] },
+  "p:y13660": {
+    "fetched_at": "2026-12-22T03:33:13.425Z",
+    "items": []
+  },
   "p:y13714": {
     "fetched_at": "2026-12-22T03:33:43.586Z",
     "items": [
@@ -3124,7 +3133,10 @@
       }
     ]
   },
-  "p:y13783": { "fetched_at": "2026-12-22T03:34:26.787Z", "items": [] },
+  "p:y13783": {
+    "fetched_at": "2026-12-22T03:34:26.787Z",
+    "items": []
+  },
   "p:y14395": {
     "fetched_at": "2026-12-22T03:38:46.003Z",
     "items": [
@@ -3361,7 +3373,10 @@
       }
     ]
   },
-  "p:y14782": { "fetched_at": "2026-12-22T03:42:53.065Z", "items": [] },
+  "p:y14782": {
+    "fetched_at": "2026-12-22T03:42:53.065Z",
+    "items": []
+  },
   "p:y14922": {
     "fetched_at": "2026-12-22T03:44:08.442Z",
     "items": [
@@ -4836,6 +4851,41 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02anBkYmNoRF9hR0wtX21NN1pjZjMwekxLOXN3NzBhR1daQ1A2WWNhYm1xZnhBSi1TaTFtTThwV3A4Z29pd2VkbEFKNHZjdW4xQjhsM0I2OHAyVVhFd0RZSVlkSVRIVlBnQUtR?oc=5",
         "pubDate": "Mon, 08 Aug 2016 07:00:00 GMT",
         "source": "岩下食品"
+      }
+    ]
+  },
+  "p:yukki": {
+    "fetched_at": "2026-12-27T12:05:12.752Z",
+    "items": [
+      {
+        "title": "住之江12｜ゆっきー先生@予想teacher - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NUkRVVFk3eEowa3lpZWhGVUZjX1ZjUjhfVzBKMzA2aU5BYXppVGJPVUdnWWZkaGt4a2xz?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 08:23:24 GMT",
+        "source": "Howl.link"
+      },
+      {
+        "title": "若松10｜ゆっきー先生@予想teacher - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDMGhFeHVWNU5MX3dpdnIwZkM4TU9RVUVfR3diR0V4VDR1eXB2ZTZZOGotbWtIWHVpWmtr?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 10:34:42 GMT",
+        "source": "Howl.link"
+      },
+      {
+        "title": "住之江2｜ゆっきー先生@予想teacher - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Pd0JzQUxRR0VvTXM2QktYR1dtZ0U1Vkg4ZEY1aGFfeGNadE9OVGdTSHpBek00Mnp6S1VN?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 03:16:39 GMT",
+        "source": "Howl.link"
+      },
+      {
+        "title": "住之江10｜ゆっきー先生@予想teacher - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2WEZGREdRTV8tcHdNOVE3OU9adnFkSzBVMkNfbjEtTDlfTlkzRzk1Vmphb0JJdHAzM2lN?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 07:12:55 GMT",
+        "source": "Howl.link"
+      },
+      {
+        "title": "住之江9｜ゆっきー先生@予想teacher - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WMElwZzBzZVlvbDN3clAwUnlzLTNWNThJMG5xbUNEQWpsUkdaY0ZPMzg3RjRsTXgzSEhN?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 06:36:10 GMT",
+        "source": "Howl.link"
       }
     ]
   }

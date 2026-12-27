@@ -1510,6 +1510,29 @@
       }
     ]
   },
+  "p:nakayasuguru": {
+    "fetched_at": "2026-12-27T12:07:51.219Z",
+    "items": [
+      {
+        "title": "麻雀『MJ』シリーズと『戦国乙女』がコラボ中！ アガリ演出や卓背景アイテムなど限定アイテムを入手可能 - 電撃オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nT096UHd6eFhKT3N1Yks0Y2lEMFZFWjNVcGdKMzdmVEVfWWdrSmE3S2hROHZZQUcyNkRGa3U1T3ZEMEdkMzMwY0pObDZWWVBGU2JUNV9ja25ZRDJxOE5sdjNR?oc=5",
+        "pubDate": "Tue, 28 Jun 2022 07:00:00 GMT",
+        "source": "電撃オンライン"
+      },
+      {
+        "title": "能勢浩のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nWUVWYllzU3czZHctWWRZOWo2dEFRLWhITWZROHl0c2JIcU81al82ZzR6NFNOZkZ2Xzh1SHBjZFBTbG02T1NSZHUwWQ?oc=5",
+        "pubDate": "Sun, 31 Jan 2021 05:54:47 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "画像・写真 | RC人気芸人ビーグル38加藤が肺結核に罹患 ハリセンボン箕輪以来 1枚目 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ybDhrNzFoSGtOcnJfTU15UEY5N3UwQzFxV19lWHMyQ1h5QzBvMHRjNmlIWFV6ZjJsMm50Mnh4RWdlc2hCYlFheEw1MUU0ZGw3QzFzQmNMQQ?oc=5",
+        "pubDate": "Wed, 18 Oct 2017 11:03:54 GMT",
+        "source": "オリコンニュース"
+      }
+    ]
+  },
   "p:risingup-m1-23845-2": {
     "fetched_at": "2026-12-22T04:14:43.309Z",
     "items": [
@@ -1828,7 +1851,10 @@
     "fetched_at": "2026-12-22T05:29:12.054Z",
     "items": []
   },
-  "p:y11348": { "fetched_at": "2026-12-22T03:16:58.532Z", "items": [] },
+  "p:y11348": {
+    "fetched_at": "2026-12-22T03:16:58.532Z",
+    "items": []
+  },
   "p:y126": {
     "fetched_at": "2026-12-22T02:29:32.721Z",
     "items": [
@@ -1912,7 +1938,10 @@
       }
     ]
   },
-  "p:y12936": { "fetched_at": "2026-12-22T03:26:58.920Z", "items": [] },
+  "p:y12936": {
+    "fetched_at": "2026-12-22T03:26:58.920Z",
+    "items": []
+  },
   "p:y13650": {
     "fetched_at": "2026-12-22T03:33:11.424Z",
     "items": [

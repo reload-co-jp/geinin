@@ -1749,6 +1749,41 @@
       }
     ]
   },
+  "p:satomi": {
+    "fetched_at": "2026-12-27T12:04:59.731Z",
+    "items": [
+      {
+        "title": "【さとみ セトリ】 SATOMI UTATTEMITA TOUR 10thセットリストまとめ - もとりょこblog -",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CSmJJY0VPWGxpRnFmYXhpajNiQy1uVXlJc1Vic2tBNHJjdVNiemh1UjRoWUVucEFhRWJramN2ZGgxbkN5dngxNS1R?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:32:23 GMT",
+        "source": "もとりょこblog -"
+      },
+      {
+        "title": "画像3 / 12＞目指せ、日本一のHOOTERS GIRL！福岡店のファイナリスト・AYAKAとSATOMIに注目！ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10cjE3QlF0bmJaUnNkMlBKWl9WLU1hNUl5VzZ0SHhwY0d3ZHhSWUd0cjVrNU1tLUhSTjZQUTdrczVtOHRCUEpmak5FODN3V3hlNUVVNURrbE5vVUxWYWczNnJuU0h1NGlfQkE?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 05:01:53 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "さとみ Satomi ONE MAN LIVE 2025 セットリストまとめ - もとりょこblog -",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CbGRlSHR6M3hZVlZ0cmw2OHM0UVUxeWJ5cTRqZXViSkpxTjVYb19OWUxtZXVqRTlGSFNGdDNVbVpqWnhwX3RtWGRn?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:32:20 GMT",
+        "source": "もとりょこblog -"
+      },
+      {
+        "title": "さとみ ワンマンライブ『Memories』セットリストまとめ - もとりょこblog -",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tWjBIbFMzeUhNdmFGWXFMb1FzUkZiQU5zb2VvR3QxZzBWcnFfeWhfaXJRU0dFNEk5VmRXVWtKS1dUQlFXSEQtNGlR?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:32:17 GMT",
+        "source": "もとりょこblog -"
+      },
+      {
+        "title": "さとみ さとはぴ！〜新年早々すいません！〜 セットリストまとめ - もとりょこblog -",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GVllwZ1AzYVd6aVllOWRCSXktRWFNR3JhTVk3ZFJzZkxjbHNEM2JVNnlVZjhyTGhzczJMRDVwOU9PQThObEQtYnFR?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:32:14 GMT",
+        "source": "もとりょこblog -"
+      }
+    ]
+  },
   "p:shochiku-m1-3850-2": {
     "fetched_at": "2026-12-22T04:16:15.772Z",
     "items": [
@@ -2608,7 +2643,10 @@
       }
     ]
   },
-  "p:y12665": { "fetched_at": "2026-12-22T03:24:34.323Z", "items": [] },
+  "p:y12665": {
+    "fetched_at": "2026-12-22T03:24:34.323Z",
+    "items": []
+  },
   "p:y12759": {
     "fetched_at": "2026-12-22T03:25:22.571Z",
     "items": [
@@ -2875,8 +2913,14 @@
       }
     ]
   },
-  "p:y13785": { "fetched_at": "2026-12-22T03:34:27.788Z", "items": [] },
-  "p:y14393": { "fetched_at": "2026-12-22T03:38:45.003Z", "items": [] },
+  "p:y13785": {
+    "fetched_at": "2026-12-22T03:34:27.788Z",
+    "items": []
+  },
+  "p:y14393": {
+    "fetched_at": "2026-12-22T03:38:45.003Z",
+    "items": []
+  },
   "p:y14407": {
     "fetched_at": "2026-12-22T03:38:55.015Z",
     "items": [

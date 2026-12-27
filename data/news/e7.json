@@ -2499,7 +2499,10 @@
       }
     ]
   },
-  "p:y12970": { "fetched_at": "2026-12-22T03:27:20.058Z", "items": [] },
+  "p:y12970": {
+    "fetched_at": "2026-12-22T03:27:20.058Z",
+    "items": []
+  },
   "p:y13173": {
     "fetched_at": "2026-12-22T05:15:41.556Z",
     "items": [
@@ -4423,6 +4426,41 @@
         "title": "2023年4月14日(金)～4月20日(木) よしもとおススメ配信コンテンツご紹介 - PR TIMES",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HWFcwLTlQN2M2aEFIblFnQ0I1OTRKMkdMOVplWnI5RzBILXNlSXBDYUNxZmh1TzgtNW1Sdk4xcW1LeThPMU54VGJpS2lnU3dSdVhOX1h5X29ubEFEMXlJNlVvcmpIc0I1blNB?oc=5",
         "pubDate": "Wed, 12 Apr 2023 07:00:00 GMT",
+        "source": "PR TIMES"
+      }
+    ]
+  },
+  "p:yoshimotojun": {
+    "fetched_at": "2026-12-27T12:08:52.414Z",
+    "items": [
+      {
+        "title": "【2023年 2月】『純喫茶よしもと』～あの芸人がオンライン喫茶のマスターに～ - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSRjBUN01qZXBRaHNHVmRiel8teHI1RjR5RGFDRWNkSFFDNmhVVC1RQ2p6bThZdklBeTlB?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 13:37:21 GMT",
+        "source": "Howl.link"
+      },
+      {
+        "title": "しずるのプロフィール・作品情報 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqaVh5U2ZQemhuek9sOWJzMWZ5UWt3QkxESEo1OGVqbUxzTjA4NkJ0Y2VYRmtrRkVnaGMxaXEycHFhSUZXaGc?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 16:34:31 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "戸塚純貴のプロフィール（身長、生年月日、出身地 など） - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iblRCNUtmUTJHUlNnM2JkeURRQmNiSWx2QTUybTdSVHNDUUxtXy05emhVZUxERlF1TEZwbmxxUEdwVEllSWF6eDlFWjRGUQ?oc=5",
+        "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "source": "オリコンニュース"
+      },
+      {
+        "title": "2025年に改名した吉本芸人 インディアンス→「ちょんまげラーメン」 しずる・村上純→「純」 しずる・KAZMA→「池田一真」など - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5cWVqSXpkMGxyWUlZZFhtYkN2SG9TNS1qWXdQY0lrdzBvbEhtcTluOVNuODFSSVdfVzVYM3pUVnpLSVRxMTBsTUc0emhZeVJlSkFUVS1yZDkxV2FwWWd2NA?oc=5",
+        "pubDate": "Mon, 29 Dec 2025 08:00:00 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "KOC2025ファイナリスト しずる単独ライブ 作・演出 純 vol.6「白々しく燃ゆる」12月25日（木）よりチケット一般発売開始 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZemlyRXJ0azJBWmtaVWZMc1VFaWdkTE5PLWxMbWNyUGRuRGE4eGlBMzF5M3FGTHBMZEdMbDd2cnQtLU5CeTBGX21uaWhudlU5SWR5cGVHQ2FwTjF2UkN1dURWbjhzT3NyNUE?oc=5",
+        "pubDate": "Thu, 25 Dec 2025 08:00:00 GMT",
         "source": "PR TIMES"
       }
     ]

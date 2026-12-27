@@ -2391,6 +2391,41 @@
       }
     ]
   },
+  "p:sunmusic-kyonomurawo": {
+    "fetched_at": "2026-12-27T12:03:52.437Z",
+    "items": [
+      {
+        "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 07:25:39 GMT",
+        "source": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "野村不動産ホールディングス(株)【3231】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Rl9HTGtNcW9xS0tPUWlmSzVTUlFkZFpXcGNuOVBHV1VvbGpzQTlkT0g2a2hCMDFjbTlJS2NqR2FtTmMtRkN4d09ISjNVWTFIdUE?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "【今日の仮想通貨】銀行停止でもJPYCは使える？野村が仮想通貨子会社の売却検討か - CRYPTO TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qcXNLdzdLOHpMR2p5SzdkYnBlN1hPMHR6ZnVFcldSdVExNE5HdUhpNEh4czhlbXNVeDcydFRVUEIzdU0zZ1RiV1JmNzUwTmx3RjM2SXA5NE92TVZ3M2hNN3J3?oc=5",
+        "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+        "source": "CRYPTO TIMES"
+      },
+      {
+        "title": "11月9日の「アサザイ 今日の1社」は、野村マイクロ・サイエンス（6254）を放送しました。 - ラジオNIKKEI",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qcTRrTy1jZHV2TnItanU1UFVYWXYzODJnazYtZm50bWM5QWVGY3p3M2lERUFrMXF3ODJrV0dOcW93akxJMmJZU2tYQ3BqYWxvZzNmSE9PbkJ4NFhKT3BR?oc=5",
+        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
+        "source": "ラジオNIKKEI"
+      },
+      {
+        "title": "【野村勇が腰を手術】きょうのパ・リーグ【10月26日】 - パ・リーグ.com",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FcWhlTmUzUDhxVnV1d0h4SXhwZDNYcDlFZG5mcnlCX3VQendmVkNWRWJ5RmFZSXljZGRtU3NPQzRvbGpxWENmdnpRcElUYklvUGdkY0N1RdIBUkFVX3lxTE1qUUZiZUpJY3hzc3NmZUdlQmtvZC14d3lzRHRWekU3My1sV09aWW5ZTzlyR3FXcm51UmZHcmNhZWdpNkppeVh1NUJuMmhnTDFrY1E?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "source": "パ・リーグ.com"
+      }
+    ]
+  },
   "p:sunmusic-m1-42828-1": {
     "fetched_at": "2026-12-22T05:20:38.451Z",
     "items": [
@@ -2869,7 +2904,10 @@
       }
     ]
   },
-  "p:y13882": { "fetched_at": "2026-12-22T03:35:09.960Z", "items": [] },
+  "p:y13882": {
+    "fetched_at": "2026-12-22T03:35:09.960Z",
+    "items": []
+  },
   "p:y14308": {
     "fetched_at": "2026-12-22T03:37:52.770Z",
     "items": [

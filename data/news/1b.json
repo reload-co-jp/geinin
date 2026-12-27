@@ -163,6 +163,41 @@
       }
     ]
   },
+  "g:kaitenhassuru": {
+    "fetched_at": "2026-12-27T12:13:12.417Z",
+    "items": [
+      {
+        "title": "フワちゃんの“プロレス復帰”は本当に正解？過去にプロレスで再出発した「3人の有名人」の“その後の人生” - 日刊SPA!",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5nZm5yalo1NnBKRnE2ZjRvZTA2NVJjdm1wVHl6TFhzU3ZDMmFCLTE4Nm1HNTRkYWNMNzA0ZlZBUDQ0ajZ3SEE?oc=5",
+        "pubDate": "Sat, 15 Nov 2025 08:00:00 GMT",
+        "source": "日刊SPA!"
+      },
+      {
+        "title": "【巨人】123キロ巨体リチャードが１回転　ファウルゾーン飛球で観客席に飛び込む - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PT3ZnZU0zMnlfYlRGcnNlNnViUnJRdjhXbV9STnZnYzNJQnhZTXpjRV9aVzI3SzJpTXMtRktUWXVhaVRCNTlobjNickotSUtWN3pTVGF3TmpUQVVVOWhSWERzTmZlUDNBVUZJVF8ta0nSAXhBVV95cUxQVElveHdsS3BjV1pYZGdTei04a2ZWNlhGRldQRGJsaGVLaHV4TElCemNOVzlmZnhhLXZFMExLa3NKbkEyLU9sRzZVbnVCUE5FdWhBNmlRU2tWVUNkRVBVUk5SNnZXa2JUbDRPaEpoT2pzN0ZPSDFXOUU?oc=5",
+        "pubDate": "Fri, 15 Aug 2025 07:00:00 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "河村勇輝、粘りのスティール＆アシストに味方から喝采 体格差なんの…いきなり6アシストの躍動 - the-ans.jp",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NWnl0S0oxYjlKLUd3VnJQdzNGRS1GYVJyMUJ5RFZxMjc4azlrMnotRmNTWDV3emROVncxMy0wbWJKd0ZRSEE?oc=5",
+        "pubDate": "Wed, 27 Nov 2024 08:00:00 GMT",
+        "source": "the-ans.jp"
+      },
+      {
+        "title": "河村勇輝の華麗プレー失敗に「学校に来い」 同僚スターがまさかの指摘「やるべきことがある」 - THE ANSWER",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kekN3ZE0xekx5WHRURmhCRmU1M2tvUElWTFZWU1dKalZiTWkxb2M2N0tRXzczRUJBdEpIVWxVX0g0cmJwTkE?oc=5",
+        "pubDate": "Sun, 17 Nov 2024 08:00:00 GMT",
+        "source": "THE ANSWER"
+      },
+      {
+        "title": "ももクロ・百田夏菜子『ももクロChan』のヤラセを告発!? 玉井詩織びいきなスタッフに抗議！ - テレ朝POST",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XcUVKZ2o3QVJOR1ltUkJOdlBxRU1wM0VsVFBvbFYzTjVwOUhxUUhUNjFQcDRZY3lGS3FEUGVmLXNfM3YzZkJKX2NKaTNiY21TYlHSAVdBVV95cUxNdmNzYU1JRVY0TWVMdVZxY3VDSm9IQUl2aXcxY01vNFEwX1dWT0RxSzhYa09UVHRyM2kySUtSUnEya3ByeHlUTkZ1N1QydVNWNld4V0x1ems?oc=5",
+        "pubDate": "Thu, 20 Jun 2024 07:00:00 GMT",
+        "source": "テレ朝POST"
+      }
+    ]
+  },
   "g:newstaff-m1-43699": {
     "fetched_at": "2026-12-22T08:22:32.325Z",
     "items": []
@@ -2821,7 +2856,10 @@
       }
     ]
   },
-  "p:y8520": { "fetched_at": "2026-12-22T02:58:38.621Z", "items": [] },
+  "p:y8520": {
+    "fetched_at": "2026-12-22T02:58:38.621Z",
+    "items": []
+  },
   "p:y8915": {
     "fetched_at": "2026-12-22T03:01:20.324Z",
     "items": [

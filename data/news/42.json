@@ -271,6 +271,41 @@
       }
     ]
   },
+  "g:tsuinzu": {
+    "fetched_at": "2026-12-27T12:12:12.117Z",
+    "items": [
+      {
+        "title": "ロッテJr　石井ツインズが攻守で活躍　兄・裕翔は3回無失点　弟・陸翔は捕手で好リード - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmdaQ3lIdFFZZ2hCNmlqTnlXa1duSTlOdnJYaVFPM2ppenpnWDhqLWlnTUwxVHRib3pKMl9ycE8tMWdpa2NndHhJNXpiTm5TLVF4R1dNR0FZbGdrUG5CYi1TbmEtQ3RLTkJWOXJaWmtrbUVjYmlJZDIzZ0xSXzVUVWhNcVFYeDN1Um52TTVR0gGTAUFVX3lxTE1pNjFuWHBGODlnMGlrUmNwMlUxT0ZpYzJlSmQtSDRsZHpvNEo4dF9fbWZHcDNvX2txbXJDSGd6SmY5RGpOLUh2Tkh6d2dlbXA3dXhuM0Q3WHA3RzczQmZvTmZ5UUtsS3Y2enZSckt1UnFRaDVoM1d0SXBDVFJuZ1RqSlVMLVpJTDZweEZxMmxTVVg1SQ?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 03:16:00 GMT",
+        "source": "ｄメニューニュース"
+      },
+      {
+        "title": "【オフィシャル】LGツインズ、FA移籍のパク・ドンウォン補償選手にパク・ジフン指名 - 스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yNXNvUVRybXYxb1pSYk56cU11SE9hZmJIQU1Qb3pXUGRBUmUwVkk3TkloMFFOZmxwZkRCczV5RFBlYzhrVjlndDJBZUN0aUdZSk5nVjNXM0RUV1lmUndLVXFCVnlwcUYyTzBhd0dZZHNiUm42R1IxSExR?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 05:56:28 GMT",
+        "source": "스타뉴스"
+      },
+      {
+        "title": "ロッテJr 石井ツインズが攻守で活躍 兄・裕翔は3回無失点 弟・陸翔は捕手で好リード（スポニチアネックス） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lMzI4TklsN3cxRHgzLW8yMVhiNGlEaVhyLXY1di1MZ1hDbnJXMHY1bkgzU21mYVZiR1duYzRMWWpVSFVGRnlQaHpSUHFaME5JMEFySkQ3Tk1hU1FtbEl0Y2NLMHlKcVFRZE52UldVOEpIQkt0eVdBVlMzNGJCOW8?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 03:15:45 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "ロッテJr 石井ツインズが攻守で活躍 兄・裕翔は3回無失点 弟・陸翔は捕手で好リード (2026年12月27日掲載) - ライブドアニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iSHhvbTBmY2FkeUlpT0hvMDh2ekNiNks4QUJiNE9hLWViVC00NGRyVTFpWHYxVzBxTmswS3R4UTUxcWEwMnY2cTB5N28wRWFCY1E5UFluMkpHWldDTFE?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 03:15:45 GMT",
+        "source": "ライブドアニュース"
+      },
+      {
+        "title": "ソフトバンクJr・ロッテJr＞双子揃ってチームを勝利に導く活躍を見せた石井裕翔（左）と石井陸翔（撮影・須田 麻祐子） - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVotdmtNQUZtRGs4aHVjbkg5WURSdDF0V2czQ3MzSkpLWG5zRzN1empPM3FwQXFYQ2RnYUZGQ1l5TTJQamgySWUtWWFhTC1rSG9SZXktQWVCaS1IRG9wMlBSVjdkVGMyX1lKVmdGdUFBc3lQM043ZnZ6bzBURjdMQ2NDVUxOX1pxOUMtdHgzYw?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 08:21:31 GMT",
+        "source": "スポニチ Sponichi Annex"
+      }
+    ]
+  },
   "g:untouchable": {
     "fetched_at": "2026-12-22T07:33:57.282Z",
     "items": [
@@ -2200,7 +2235,10 @@
       }
     ]
   },
-  "p:y12951": { "fetched_at": "2026-12-22T03:27:07.982Z", "items": [] },
+  "p:y12951": {
+    "fetched_at": "2026-12-22T03:27:07.982Z",
+    "items": []
+  },
   "p:y13246": {
     "fetched_at": "2026-12-22T03:29:41.633Z",
     "items": [

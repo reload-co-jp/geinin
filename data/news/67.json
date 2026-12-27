@@ -329,7 +329,10 @@
       }
     ]
   },
-  "g:y10920": { "fetched_at": "2026-12-22T07:52:28.054Z", "items": [] },
+  "g:y10920": {
+    "fetched_at": "2026-12-22T07:52:28.054Z",
+    "items": []
+  },
   "g:y11013": {
     "fetched_at": "2026-12-22T07:52:44.143Z",
     "items": [
@@ -1040,6 +1043,41 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05Q0dYNDJmTnZKWDFfTU9FSEZMZm10ZVVRQUF1X0EyMDFCT1cwMUpOaE1kdnkyelFsMmt6bXc2WFVvdWQ0U1dSUFRzUVZKXzIyLXVHck1XTjMxOThBVFY1MGxqemNmRVYwNy1lWEc0TlhLNzc1NnpPTFdKbjdHaVE?oc=5",
         "pubDate": "Wed, 11 Nov 2026 06:50:21 GMT",
         "source": "Yahoo!ニュース"
+      }
+    ]
+  },
+  "p:m1-2795-1": {
+    "fetched_at": "2026-12-27T12:09:59.691Z",
+    "items": [
+      {
+        "title": "「 やっばヤマトはいい」ヤマトよ永遠に REBEL3199 第七章 虹色の輪廻 しおくんさんの映画レビュー（感想・評価） - 映画.com",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85R1VRMUV2dFRDY20tcFhfaHFNbVlKQzdTNjAzcjJvWGlyeDVXWmpjR3JFdXJLbGpEcXlMRjhuZk9oUGtrbzZBUHBnOWluUUVTTWl3eUdaX2w2dw?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 00:02:08 GMT",
+        "source": "映画.com"
+      },
+      {
+        "title": "災害時物資輸送、東村山市が協定 ヤマト運輸と ／東京 - 毎日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CLXRsNE50YW8xMjZGUVpNd0pCNndiMUJDNUZ3YWEyejBQTEZxS3JoVVBSNEJwUmpERzVJMmdaSmhScTdfMzhEd1RPRVBBV2JVU0N2XzQ4dzBYVmJHc29pQ2FGNDR6d2ZB?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 17:00:59 GMT",
+        "source": "毎日新聞"
+      },
+      {
+        "title": "国分グループ本社とヤマトHDが青森県と協定締結 県産品の流通拡大へ - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBbnp6OEFWaEU4VjZkU0lUVy0xb1pHeXphUkJnVURfczBEUHk3Tk1EdXBXXzRCcW9lVFpHUEQ2eU0yclotMVJod3NHcldJSHllN21GYkp3SQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 03:06:00 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
+        "title": "国分グループ本社とヤマトHDが青森県と協定締結 県産品の流通拡大へ （ＡＴＶ青森テレビ） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWaFhLaVNDclU3ZzExT20ycWN6QVUyaE01Xzk1SjhOR3BtM3BrblRWYWlGSXFIQU9TQk9mTW11dkQwMFZJX0toWTA4dk15ZHVHaDFKLVpCVzM3YTZiWThJemE2c3d5RXhsZTFUQkFKT3JDZjZjWS1lSVdWMGxSMm8?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 03:36:19 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "青森県、ヤマト・国分と距離の壁に挑む - LOGISTICS TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01cEZRSWdmWVQ0Rmo4bTROVUtlLTVKeERtOE1JZV9oeWNEUnVfc2FzWldybXVTUkdzazU0V0xVYjBRQnZyY2lkcm5n?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 22:18:53 GMT",
+        "source": "LOGISTICS TODAY"
       }
     ]
   },
@@ -2048,7 +2086,10 @@
       }
     ]
   },
-  "p:y11395": { "fetched_at": "2026-12-22T03:17:28.611Z", "items": [] },
+  "p:y11395": {
+    "fetched_at": "2026-12-22T03:17:28.611Z",
+    "items": []
+  },
   "p:y12556": {
     "fetched_at": "2026-12-22T03:23:32.090Z",
     "items": [

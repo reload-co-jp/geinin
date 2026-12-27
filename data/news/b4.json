@@ -1,4 +1,33 @@
 {
+  "g:bifukeki": {
+    "fetched_at": "2026-12-27T12:12:06.105Z",
+    "items": [
+      {
+        "title": "《“デコピンクッキー”は真美子さんお手製か》大谷翔平がクリスマスに公開「ツヤのあるチョコケーキ」「お肉ごろっとビーフシチュー」が紹介されたことも - NEWSポストセブン",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcWhlYk1VSnYzb3AzNF9Sdk5JUmZTRlNvSWZmLV9hdlhSbmhUTGZlVVpvQXk1OHRhRHNCVU5GejFidkxRWVJ3cFUyaDBWSHNNdjRibzdBd0J3WXB4VDdicm5hNkpHUWpOc1AzQzV6MVZVZWtwa2JZ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 10:30:00 GMT",
+        "source": "NEWSポストセブン"
+      },
+      {
+        "title": "＜画像1 / 3＞お笑いコンビ・チョップリンとビーフケーキの絶品コントライブ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nRUVuUUJQZzJTUE5Wa2ZDakVFd0J0THh0bVI0UzJReFJQcjE2YUFzQ041ajZQLUFPeFdiQ1Fmb2lxWTkwUXpseHNKOTFSS3lLa0xmT2ppNFR3UnN1YURZR25ZQWhuSHF2c1E?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 10:44:58 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "【記念日スペシャルランチ】和牛肉ケーキや熟成タン3種盛り全7皿+乾杯ドリンク+アニバサリープレート - オズモール",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZUJCVDd4VjRxcmNkYWtDMWJqRS1WVnJ3d09QZm1ab08wUVV2OGlnQXdXR2R0eG1sdXdhaFNnd3BFb3JBVkQ4a1N2OEJQQmhMYmRZQ3h5YzBfNlo3WjZuVmxR?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 07:02:07 GMT",
+        "source": "オズモール"
+      },
+      {
+        "title": "【食べ放題】ビーフステーキもケーキも食べ放題！クリスマスのごちそうをホテルビュッフェで堪能しよう♪ - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DenJZWmdEWEphTXRobC1TN1FKUUNNQXliNEEzMnBFcHFVbWRIY3FpVHZ4RUx2SGxlbHhQNDVGdDUwdG5vREZ6Y3Q1NzhIQkZkbUM5VXVTaW9sSk5KZ3hxSElWUTM5d2FyMW52Vy1wZzkwWmVkcDNVbg?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 13:32:21 GMT",
+        "source": "ぴあエンタメ情報"
+      }
+    ]
+  },
   "g:horipro-com-m1-45624": {
     "fetched_at": "2026-12-22T08:15:38.935Z",
     "items": []
@@ -691,7 +720,10 @@
       }
     ]
   },
-  "g:y14899": { "fetched_at": "2026-12-22T08:08:40.606Z", "items": [] },
+  "g:y14899": {
+    "fetched_at": "2026-12-22T08:08:40.606Z",
+    "items": []
+  },
   "g:y15157": {
     "fetched_at": "2026-12-22T08:09:47.948Z",
     "items": [
@@ -2203,6 +2235,29 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZT2RHZXN1NUt1a1hwRFN0WjRlVjZjSUZicUxWc0gxQUFtdGQzeTJyb0dQb3RfdUVERUNnNkd2eENCT1Q4R3k5Wm9qQ0lheEZwZUlDZWU0S1M2bG1RaWV2ZUU1Q2Vjdw?oc=5",
         "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
         "source": "tenki.jp"
+      }
+    ]
+  },
+  "p:takeuchiyasuaki": {
+    "fetched_at": "2026-12-27T12:04:46.663Z",
+    "items": [
+      {
+        "title": "テレビ放送25周年記念『地球少女アルジュナ』BD BOXが発売決定 - アニメイトタイムズ",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ncFhZbzJGb1diSzBEQWVTZXpKVzN1cjAzZmhXbkpXTUl0emhJWkFZMnNIM25MaVlMWDZ1WmVLbmpJMFdFd2RYcV9wYkowQ2VUSGNEV1plTC15QVlpajNOOXZjWW1pVGE4ZUxZ?oc=5",
+        "pubDate": "Thu, 13 Nov 2025 08:00:00 GMT",
+        "source": "アニメイトタイムズ"
+      },
+      {
+        "title": "九州の各社、大雨で浸水相次ぐ 盆休み返上で復旧作業 - 日刊工業新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ydFd4WkQ0YnBZcVVySWo1cm1nYlQyNHVEWjZDUThxZnQ3b3NWMU5Sa29iaWhVbGs2YmhETmlpRmE4OVhnVVFqOVc3amxCTTlUbVAxR1BCcU4?oc=5",
+        "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+        "source": "日刊工業新聞"
+      },
+      {
+        "title": "困りごと“ばね”で解決してみせます - RKB毎日放送",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UeXJ0amJXb29QN3dXZGRkam9VUEVBejl5aXd4ek5wR2hsdkNoMzg4MEFLT1hTeGZBWWVzTXdYSzI0bF81?oc=5",
+        "pubDate": "Sun, 24 Jul 2022 07:00:00 GMT",
+        "source": "RKB毎日放送"
       }
     ]
   },

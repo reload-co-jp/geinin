@@ -206,6 +206,41 @@
       }
     ]
   },
+  "g:remuiro": {
+    "fetched_at": "2026-12-27T12:12:16.121Z",
+    "items": [
+      {
+        "title": "「これ一枚で冬は大丈夫」 ワークマンの“防水防寒コート”が好評 「北海道で使えるから本物です！」「0度でも着込まず問題 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpajVDMVBBdDlUbGszR3RUZHpWWkg1RkxyX2ZUNWFIa09SY08tLXB4SXNfVmc0cHE3bTVYcDduV1VZRVI5QzNKTS12YU9UTU9pTFEtTFJwd1ZzZTZsRlBaS1BkdG9taXozUV9PTF9DRnF1SVE?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:30:47 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "【差がつく大人のモスコット】普通の「レムトッシュ」じゃ物足りない人へ。ポーカーフェイス別注の傑作アイウェアを手に入れるチャンスが再び！ - UOMO",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93a0tYdmZVek5IWVdDZTJIb044NHZ6WWh4Yk1yV21QZHVjWm4yRXBPWDBWN09UWlMzeDkwbXpHOVo5MzlaV1Vmc1JadmNUMHZYbUZhb19n?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 01:00:00 GMT",
+        "source": "UOMO"
+      },
+      {
+        "title": "「この機能とカラーでこの安さは凄え」ワークマンの最新“軽防寒レインウェア”に反響。高耐水圧＆2WAY仕様 - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSlBfTVpsTmJnbVRvNkx4dk9Kejl4VnQ0RHh1V2gyclVjaTNDMEg3WmFMaTdrRXhZT3BuaFdPemk1V1VDOVRCRnJBMUNHa1FBTWRuTzU0RVc3SVRua1cxQXdhdkh1bkJoNEpNOGlB?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "source": "au Webポータル"
+      },
+      {
+        "title": "「この機能とカラーでこの安さは凄え」ワークマンの最新“軽防寒レインウェア”に反響。高耐水圧＆2WAY仕様 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSkExYmdTc0xhVkxMel9yTkdMRmxKSjBONkpWTF92eTMtdENXNWlwWHRsUzRYRzVHZFNsRW9BLWxjcnpNQkN0aUJfa2V5NDczcG1CWkVvLVktUk42c1o1TFZ3?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "source": "Infoseek"
+      },
+      {
+        "title": "「雨が怖くなくなりました」　ワークマンの“高撥水レインポンチョ”が大好評　「2色購入」「自転車通勤に大活躍です」（1/2） | ウェア ねとらぼリサーチ - ねとらぼ",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LTFE4dXJPX0dwSVF5ZTJDbUdiM0pJM3pmTWJnUlJ0WkZsb0Q2LVlvb0V5Vm5XZjdzYmdaem50Q1ZzZERCUVVrcWFYT3ZoMk80VFZUaHBiTDkyakpsTk12Q2owRdIBaEFVX3lxTE9JNFVDRkx6Y0gyZ09DanR3RVdyZjhnQlRXbDNHem1PdDhhR1hfQ1hYY0N3bTZkbWFMUWU0cGs5Q2UtaHNxY2NGcEdLOG9MM21lbkdCdXpDd0c5UjJHRnVBYmotM0E4VVZF?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "source": "ねとらぼ"
+      }
+    ]
+  },
   "g:saruganseki": {
     "fetched_at": "2026-12-22T07:33:06.161Z",
     "items": [
@@ -680,7 +715,10 @@
       }
     ]
   },
-  "g:y14759": { "fetched_at": "2026-12-22T08:08:03.479Z", "items": [] },
+  "g:y14759": {
+    "fetched_at": "2026-12-22T08:08:03.479Z",
+    "items": []
+  },
   "g:y28": {
     "fetched_at": "2026-12-22T07:37:35.927Z",
     "items": [
@@ -1521,7 +1559,10 @@
       }
     ]
   },
-  "p:sma-10078-1": { "fetched_at": "2026-12-22T04:24:23.934Z", "items": [] },
+  "p:sma-10078-1": {
+    "fetched_at": "2026-12-22T04:24:23.934Z",
+    "items": []
+  },
   "p:sma-h016-2": {
     "fetched_at": "2026-12-22T04:24:44.038Z",
     "items": [
@@ -1959,7 +2000,10 @@
       }
     ]
   },
-  "p:y10291": { "fetched_at": "2026-12-22T03:08:47.822Z", "items": [] },
+  "p:y10291": {
+    "fetched_at": "2026-12-22T03:08:47.822Z",
+    "items": []
+  },
   "p:y10350": {
     "fetched_at": "2026-12-22T03:09:23.977Z",
     "items": [
@@ -2215,7 +2259,10 @@
       }
     ]
   },
-  "p:y11425": { "fetched_at": "2026-12-22T03:17:44.675Z", "items": [] },
+  "p:y11425": {
+    "fetched_at": "2026-12-22T03:17:44.675Z",
+    "items": []
+  },
   "p:y11858": {
     "fetched_at": "2026-12-22T03:20:30.328Z",
     "items": [

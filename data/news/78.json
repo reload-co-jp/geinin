@@ -2380,6 +2380,41 @@
       }
     ]
   },
+  "p:sunmusic-mountains-2": {
+    "fetched_at": "2026-12-27T12:03:54.440Z",
+    "items": [
+      {
+        "title": "「J２ではもう敵なしだと言われるくらい」高校２冠からもうすぐ１年。高卒ルーキーでいわきの守備の要となった中野陽斗が見据えるさらなる高み - サッカーダイジェストWeb",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NdGdWMDYxM05scmtLU0FGeG80Y3Q5S3V1a3ROVlJsY25SVUhoNEtCeFE3c25FRU11TzNDUUlucWgyYXRQMEpCYV8yLThDdWFzVEFDYUo1QzRoUjZfTW45RU1aWdIBc0FVX3lxTE40M0xPbnZ3UTZEYlRNSzBIcExOYjBNM0FES0lUUnlQa3pvalF1Ujh3dDBhZklGRkFYbzRQMkZXX1dyQXFhRTV1NThtM05wbGp2dTNDRE5wWUVuSG9GR0NYa1hPeFgxZC04cWZhWHlOY1VDZTg?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 00:31:00 GMT",
+        "source": "サッカーダイジェストWeb"
+      },
+      {
+        "title": "J1クラブが大注目！？ J2で輝きを放つ選手5人（フットボールチャンネル） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFUtRnpKdUhJZW8tdG5xWGtuRXA4Q3p6VTJBVl85cDdHU09RSThyNkpGbDBSd2ZpZGgwdWk4dHFfdHdQOVpZZEdBODd2RXg0QlBoSnU0dWVlLTNUUkZsWG1KNVZ1M2ZZbWE5ZXZidS1ZckJqYzhBM0E2bDg4cmpkNWhHM1JwLVhR?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 11:51:43 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "「J２ではもう敵なしだと言われるくらい」高校２冠からもうすぐ１年。高卒ルーキーでいわきの守備の要となった中野陽斗が見据えるさらなる高み - ライブドアニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wLVlLVTlpZ3RxdUd0bWkzNTdPNkhxYW16aHhSa2lQcDIzeHY1VW05Q1ZNb0NkVjcxRnJqck9ORlltMGh5Z2hWTFE5dDFiWE5URjJhdzJOSm03Z3ZLbGxR?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 00:31:00 GMT",
+        "source": "ライブドアニュース"
+      },
+      {
+        "title": "選手権制覇から一年…いわきで研鑽積むU-19日本代表CB中野陽斗(6枚) - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55VzBiZDZtYlY3RHloNHFOQUppd29WajB5eEU0RkZuUlJKQ2R4QXF5WGJiTjJUcm05SnNFbEZxbDM5bXd2ZEhReDZqSjBScWhKVW1Gcmd2Wnc0U253RzEyVC1n?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 12:51:00 GMT",
+        "source": "Infoseek"
+      },
+      {
+        "title": "神村学園元主将・U-19日本代表DF中野陽斗(いわき)、選手権制覇で始まった「怒涛の1年」の締めくくりへ - ゲキサカ",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsTUhfTmlpX25PeEZaeDV1WFBGaEczcWQxWEFIa1ZUcUY0NnJTNUp1bFYyT0FKT1JLT216TFlHVG1NRVFHZXlwMmtwcHktLWU5eWlDWUotOFloNFdjVy1jdURWem1UaDlZS2Fz?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 22:30:00 GMT",
+        "source": "ゲキサカ"
+      }
+    ]
+  },
   "p:twinplanet-m1-7647-2": {
     "fetched_at": "2026-12-22T05:28:42.935Z",
     "items": [
@@ -2564,7 +2599,10 @@
       }
     ]
   },
-  "p:y13006": { "fetched_at": "2026-12-22T03:27:41.144Z", "items": [] },
+  "p:y13006": {
+    "fetched_at": "2026-12-22T03:27:41.144Z",
+    "items": []
+  },
   "p:y13217": {
     "fetched_at": "2026-12-22T03:29:29.555Z",
     "items": [
@@ -2825,7 +2863,10 @@
       }
     ]
   },
-  "p:y13961": { "fetched_at": "2026-12-22T03:35:50.124Z", "items": [] },
+  "p:y13961": {
+    "fetched_at": "2026-12-22T03:35:50.124Z",
+    "items": []
+  },
   "p:y15084": {
     "fetched_at": "2026-12-22T03:45:24.801Z",
     "items": [

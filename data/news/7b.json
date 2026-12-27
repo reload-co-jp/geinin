@@ -319,6 +319,41 @@
       }
     ]
   },
+  "g:tenshitoakuma": {
+    "fetched_at": "2026-12-27T12:13:11.415Z",
+    "items": [
+      {
+        "title": "システムサービスより「リラックマ」「すみっコぐらし」の12月展開プライズが登場！ - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHeUx0Q1kyN0RIOU9OVzgxejZqdTlEWEowYXgzbWgzeVlSWlJ4RENVSUozbmhFN29YVlB6ZzhPUlBLNXg3WEpQcDE3czJVazJDT1NyZEwweGVmekZHeXZERnJlQkhIVUY0cmVv?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "すみっコぐらし てんしとあくまなしっぽず ふわふわ大判ブランケットの入荷日・価格｜プライズ - キャラグー",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QTG51WWhxTGFWUXM4bFZFclYzOVl5YVhoZHl1NDJBamNJMTVFVHFkZS11bzZXYmNqSlhMX1E3QW9JcjBxQi1ZYVQ3MVdHOG1uQTlLaFlvNA?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "source": "キャラグー"
+      },
+      {
+        "title": "12月登場！「すみっコぐらし」「リラックマ」プライズ☆ | San-xネット - San-xネット",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43bU9pN3dsSi1YVGpiZTBtYnFQMW9KcXJPM28xcEtSYjRWT1M0TGNVNnRIT0RTSTk0UWppcjZXWWVsd0tMeW1pV0hoU3lXcnFGQ2k0VEYzcTRUUjR3cUdXS3NRdw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "source": "San-xネット"
+      },
+      {
+        "title": "すみっコぐらし「フィットバー」第3弾は“てんしとあくまなしっぽず”のギャザートート付き！ - グルメ Watch",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXMmROT0FRSkR0M1hfdm9PbXdHa3p0QU8yVkl5VnBHX3FoZjFFUFVCZXRZQk5hVl9fc0VpLTJ5YzllUDZVZTYwaHF4d3U1V3hoSUs4aXpFd09GM200Um13UEZ2cl8tTVUxeEE?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "グルメ Watch"
+      },
+      {
+        "title": "「すみっコぐらし Fitbar」特別エディション第3弾が11月18日発売！選べる2色の「てんしとあくまなしっぽず」ギャザートート付き - Excite エキサイト",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aMkhxTHFmOWp6QWhCalFBZThOOElqVWpadnBqQ2NpUWdHaTBOMTdQbkFDR3hYMEJ1LVBtdS1tZHVuM2ltNC1iTlU1dTl2X1dYczgtWkxHWTJVeV8tNk1SQWYwM05Mb0lYM2JfUTVyVQ?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "Excite エキサイト"
+      }
+    ]
+  },
   "g:y11044": {
     "fetched_at": "2026-12-22T07:52:55.213Z",
     "items": [
@@ -497,7 +532,10 @@
       }
     ]
   },
-  "g:y13406": { "fetched_at": "2026-12-22T07:58:58.594Z", "items": [] },
+  "g:y13406": {
+    "fetched_at": "2026-12-22T07:58:58.594Z",
+    "items": []
+  },
   "g:y14036": {
     "fetched_at": "2026-12-22T08:03:48.653Z",
     "items": [
@@ -592,7 +630,10 @@
       }
     ]
   },
-  "g:y15048": { "fetched_at": "2026-12-22T08:09:19.789Z", "items": [] },
+  "g:y15048": {
+    "fetched_at": "2026-12-22T08:09:19.789Z",
+    "items": []
+  },
   "g:y7283": {
     "fetched_at": "2026-12-22T07:45:00.618Z",
     "items": [
@@ -2568,7 +2609,10 @@
       }
     ]
   },
-  "p:y11777": { "fetched_at": "2026-12-22T03:19:59.213Z", "items": [] },
+  "p:y11777": {
+    "fetched_at": "2026-12-22T03:19:59.213Z",
+    "items": []
+  },
   "p:y11900": {
     "fetched_at": "2026-12-22T03:20:48.407Z",
     "items": [
@@ -2669,8 +2713,14 @@
       }
     ]
   },
-  "p:y13810": { "fetched_at": "2026-12-22T03:34:37.797Z", "items": [] },
-  "p:y14271": { "fetched_at": "2026-12-22T03:37:32.688Z", "items": [] },
+  "p:y13810": {
+    "fetched_at": "2026-12-22T03:34:37.797Z",
+    "items": []
+  },
+  "p:y14271": {
+    "fetched_at": "2026-12-22T03:37:32.688Z",
+    "items": []
+  },
   "p:y14583": {
     "fetched_at": "2026-12-22T03:40:45.483Z",
     "items": [

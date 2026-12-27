@@ -82,6 +82,41 @@
       }
     ]
   },
+  "g:m1-1709": {
+    "fetched_at": "2026-12-27T12:13:43.531Z",
+    "items": [
+      {
+        "title": "7/11開催「関西Twitterサミット女子部※今回は男子もありよ♪」に飛び入りゲスト決定なう！ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aOWJrem41eUdFV1dJV3JVZ2ZISTMtbkVQSW1rcWxIQkRHUzVJSS1aaVZwZzh5d01NLTV6OTd2NGI1eFJ3ZVhIVmMtdUZhU2R5UHRNLXNzd1E4NkpvMXI2VGpBenBuT0U?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 00:34:34 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "夫は４年前にコンビ解散した男前芸人！３６歳美人アナ お宮参りで家族ショット「産着を長女、次女にも…」松原朋美アナが公開 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaGg1RFk2WWhLRmVFalRxYjZKMm50Sm9TZUhyVHY3d1RpeWRRRjQ2M2hFLUVCVmMtWUxkR0w5SlRRekIwb0U3bTB1R2wxS25NMExqUDRIOHhwTW1WUnp3RHcyTmlUNERIVDZPQXlpeU9mamxPWjlIa2p4bXJ4LWc?oc=5",
+        "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "さらば青春の光森田、松竹時代の芸人仲間を祝いに名古屋へ! 道中でハプニング続出⁉︎ - AppBank",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02c2owMzBEa2dBMjhIaGRSdVYzcWYzYllMZjZTR3FXRlR2UkZOdDJUVkw2c0JkUFd1dFZWYVVXTGJBWXNHSXFYeFdkQm1ReEpWRmFNd0UwSUZ6ekRpc3NjZnJYYldqN3VzY1o0?oc=5",
+        "pubDate": "Sat, 04 Feb 2023 08:00:00 GMT",
+        "source": "AppBank"
+      },
+      {
+        "title": "お笑いコンビ・プリンセス金魚の大前りょうすけ、中京テレビの松原朋美アナとの入籍を発表 - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HQWVuZXB6dGQ1Q3hldUdrdnhnUENyUy15dFBfckI3ZlJLRnM1c2luV3U3b0dmMVgtRmF2SHVrRHBjUzBwUm1pSEw2cUFyLXRiZmlTZnVSVFNoZlM0YXltdTlR?oc=5",
+        "pubDate": "Mon, 08 Aug 2022 07:00:00 GMT",
+        "source": "スポーツ報知"
+      },
+      {
+        "title": "元プリンセス金魚の大前りょうすけ、中京テレビ松原朋美アナウンサーと結婚「一層攻めの姿勢で」 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwbEpNTUp5WHh6Y2JHajRSY1FUbGhsdGpDRTVEZ2txNm9lT3dLYzFuV2NtenEwS3dKLTJYSmZjUWU4SVdxLVF2U2h5QnR3Y29BeE9OVFd6T1JRblNDa3dTUy1aN2VCcTR0YmpnajliS2FBMlNXSmZz0gF_QVVfeXFMTldXT0tDQ2I5VGZWTUZKaXlza05KaDZ0c1hKcnJlRVdVYzFnNEtUZlVvSFByVGx2U1BVUHpRWlk2bGZ2RkFRUmRvckhmRHdEdm1JSlhDQVBVWUU4bXZDczdZdVBxelpMNC1fc3h1Wi11MFgzZTVMODZqZW9mTnFERQ?oc=5",
+        "pubDate": "Mon, 08 Aug 2022 07:00:00 GMT",
+        "source": "日刊スポーツ"
+      }
+    ]
+  },
   "g:maseki-m1-14728": {
     "fetched_at": "2026-12-22T08:21:25.033Z",
     "items": [
@@ -141,7 +176,10 @@
       }
     ]
   },
-  "g:sma-m1-32596": { "fetched_at": "2026-12-22T08:32:55.617Z", "items": [] },
+  "g:sma-m1-32596": {
+    "fetched_at": "2026-12-22T08:32:55.617Z",
+    "items": []
+  },
   "g:y11700": {
     "fetched_at": "2026-12-22T07:55:31.702Z",
     "items": [
@@ -2155,7 +2193,10 @@
       }
     ]
   },
-  "p:y12612": { "fetched_at": "2026-12-22T03:24:05.235Z", "items": [] },
+  "p:y12612": {
+    "fetched_at": "2026-12-22T03:24:05.235Z",
+    "items": []
+  },
   "p:y12825": {
     "fetched_at": "2026-12-22T03:25:59.726Z",
     "items": [
