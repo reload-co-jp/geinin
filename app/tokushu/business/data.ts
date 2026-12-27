@@ -1,14 +1,28 @@
-import type { Feature } from "@/app/tokushu/feature"
+import type { Entry, Feature } from "@/app/tokushu/feature"
+import { HREF, shopHref, shops } from "./shops"
+
+const entriesOf = (closed: boolean): Entry[] =>
+  shops
+    .filter((s) => !!s.closed === closed)
+    .map((s) => ({
+      name: s.name,
+      href: shopHref(s),
+      more: "店の詳細と年表を見る",
+      who: s.who,
+      meta: s.meta,
+      body: s.summary,
+      sources: s.sources,
+    }))
 
 export const feature: Feature = {
-  href: "/tokushu/business/",
+  href: HREF,
   title:
     "芸人の飲食店・ブランド・会社まとめ｜店を営む芸人とプロデュースブランド【2026年】",
   label: "芸人の飲食店・ブランド",
   description:
     "お笑い芸人が営む飲食店、プロデュースするアパレル・食品ブランド、立ち上げた会社を紹介。ヒコロヒーのワインバー、槙尾ユウスケのマキオカリー、たむらけんじの炭火焼肉たむら、餅田コシヒカリのモチュレなどを、本人の関わり方とともにまとめました。",
   published: "2026-12-23",
-  lead: "カレー店の店主、焼肉店のオーナー、アパレルのデザイナー、清掃会社の社長。舞台の外でも事業を手がける芸人と、その店やブランドをまとめました。",
+  lead: "カレー店の店主、焼肉店のオーナー、アパレルのデザイナー、清掃会社の社長。舞台の外でも事業を手がける芸人と、その店やブランドをまとめました。飲食店には、基本情報や開業の経緯をまとめた個別ページがあります。",
   points: [
     "2026年はヒコロヒーが歌舞伎町でワインバーを始め、餅田コシヒカリとバービーがアパレルブランドを立ち上げた",
     "オモロー山下（現・インタビューマン山下）が始めた山下本気うどんは、上場企業の運営で国内24店舗に広がった",
@@ -18,107 +32,7 @@ export const feature: Feature = {
     {
       id: "food",
       title: "飲食店",
-      entries: [
-        {
-          name: "ツレの墓bar",
-          who: ["p:shochiku-hikorohi"],
-          meta: "ビストロワインバー / 東京・歌舞伎町 / 2026年1月開業",
-          body: "ヒコロヒーがオーナーを務める完全予約制の店。通っていた店の店主が亡くなったことを受けて、店を買い取った。2026年12月には、開店でできた借金が減ってきたと話している。",
-          sources: [
-            [
-              "デイリースポーツ",
-              "https://www.daily.co.jp/gossip/2026/12/08/0021116864.shtml",
-            ],
-            [
-              "スポーツ報知（Yahoo!ニュース）",
-              "https://news.yahoo.co.jp/articles/641cba201aaafbe2be20ed366eef5af1f0f307a7",
-            ],
-          ],
-        },
-        {
-          name: "カリガリ マキオカリー",
-          who: ["p:sunmusic-kamomental-2"],
-          meta: "スパイスカレー / 東京・三軒茶屋、新宿三丁目 / 2020年開業",
-          body: "かもめんたるの槙尾ユウスケが店主のカレー店。バーが営業しない昼の時間を借りる「間借り」で始めた。2026年11月24日には、新宿三丁目に「35号店」を開いた。",
-          sources: [
-            ["favy", "https://www.favy.jp/topics/29688"],
-            [
-              "新宿三丁目ドットコム",
-              "https://shinjuku-sanchome.com/makiocurry35.html/",
-            ],
-          ],
-        },
-        {
-          name: "馬肉屋たけし",
-          who: ["p:maseki-6"],
-          meta: "馬肉料理 / 東京・恵比寿 / 2007年開業",
-          body: "ドロンズ石本がオーナーの馬肉専門店。自ら仕込みや調理をして接客にも立つ。2026年11月の取材では、年末で20年目に入ると話している。",
-          sources: [
-            [
-              "日刊ゲンダイDIGITAL",
-              "https://www.nikkan-gendai.com/articles/view/geino/395156",
-            ],
-            ["馬肉屋たけし 公式サイト", "https://ba29takeshi.tokyo/"],
-          ],
-        },
-        {
-          name: "炭火焼肉たむら",
-          who: ["p:y660"],
-          meta: "焼肉 / 大阪・兵庫・和歌山 / 2006年11月開業",
-          body: "たむらけんじが大阪市城東区で始めた焼肉店。経営の悪化で店舗を減らし、2024年11月の時点では4店舗。たむらは同じ時期に移住先のアメリカから帰国し、立て直しに取り組んだ。",
-          sources: [
-            [
-              "Wikipedia「炭火焼肉たむら」",
-              "https://ja.wikipedia.org/wiki/%E7%82%AD%E7%81%AB%E7%84%BC%E8%82%89%E3%81%9F%E3%82%80%E3%82%89",
-            ],
-          ],
-        },
-        {
-          name: "山下本気うどん",
-          who: ["p:intabyumanyamashita"],
-          meta: "うどん / 関東中心に国内24店舗、タイ1店舗 / 2012年創業",
-          body: "元ジャリズムのオモロー山下（現・インタビューマン山下）が目黒で始めた。2017年に株式会社ガーデンとライセンス契約を結び、その後に商標も同社へ移った。現在は同社が運営する。",
-          sources: [
-            [
-              "ガーデン プレスリリース（2026年11月30日）",
-              "https://prtimes.jp/main/html/rd/p/000000393.000027681.html",
-            ],
-          ],
-        },
-        {
-          name: "違う家",
-          who: ["p:y2539"],
-          meta: "家系ラーメン / 東京・早稲田",
-          body: "ものいいの吉田サラダが営むラーメン店。店内には有名人のサイン色紙が並ぶ。",
-          sources: [
-            [
-              "Smart FLASH（ライブドアニュース、2026年1月）",
-              "https://news.livedoor.com/article/detail/30351143/",
-            ],
-          ],
-        },
-        {
-          name: "でびっとラーメン・伊藤商店",
-          who: ["デビット伊東"],
-          meta: "ラーメン / 東京・神奈川",
-          body: "元B21スペシャルのデビット伊東のラーメン店。テレビ番組の企画での修業から始まった。公式サイトには中延、桜新町、大和鶴間と、真鶴の伊藤商店の4店舗が載っている。",
-          sources: [
-            ["でびっとラーメン 公式サイト", "https://www.davidramen.com/"],
-          ],
-        },
-        {
-          name: "はまやねんのキッチンカー",
-          who: ["p:y5756"],
-          meta: "移動販売 / 2022年にキッチンカーを購入",
-          body: "8.6秒バズーカーのはまやねんが、キッチンカーで各地のイベントに出店している。2026年5月には神戸の「こうべアグリパーク」に参加した。",
-          sources: [
-            [
-              "Wikipedia「8.6秒バズーカー」",
-              "https://ja.wikipedia.org/wiki/8.6%E7%A7%92%E3%83%90%E3%82%BA%E3%83%BC%E3%82%AB%E3%83%BC",
-            ],
-          ],
-        },
-      ],
+      entries: entriesOf(false),
     },
     {
       id: "brands",
@@ -240,33 +154,7 @@ export const feature: Feature = {
     {
       id: "closed",
       title: "閉店した店",
-      entries: [
-        {
-          name: "牛宮城",
-          who: ["宮迫博之"],
-          meta: "焼肉 / 東京・渋谷 / 2022年3月開業、2026年11月28日閉店と発表",
-          body: "元雨上がり決死隊の宮迫博之がプロデュースした焼肉店。2024年8月に店の株を売却したと説明していた。閉店の理由には、設備の不具合が見つかったことを挙げている。",
-          sources: [
-            [
-              "ENCOUNT（Yahoo!ニュース）",
-              "https://news.yahoo.co.jp/articles/cd825798a925079d33b1c290e7799e557b8c9036",
-            ],
-          ],
-        },
-        {
-          name: "せじけん",
-          who: ["p:y21"],
-          meta: "居酒屋・ローストビーフ丼など / 東京・幡ヶ谷、吉祥寺ほか",
-          body: "千原せいじが展開した店。芸人が店員として働く幡ヶ谷の居酒屋で知られた。吉祥寺の「せじけんビーフ酒場」は2018年に閉店し、幡ヶ谷の店も閉店している。",
-          sources: [
-            [
-              "ナリナリドットコム",
-              "https://www.narinari.com/Nd/20180649974.html",
-            ],
-            ["食べログ", "https://tabelog.com/tokyo/A1318/A131807/13114210/"],
-          ],
-        },
-      ],
+      entries: entriesOf(true),
     },
   ],
   notes: [

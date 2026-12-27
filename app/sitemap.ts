@@ -14,6 +14,7 @@ import { fromExtraPages } from "@/app/from/[pref]/view"
 import { HREF as GEIREKI_HREF } from "@/app/geireki/model"
 import { indexedTerms } from "@/app/nsc/shared"
 import { catalog } from "@/app/tokushu/catalog"
+import { shopHref, shops } from "@/app/tokushu/business/shops"
 import { unitHref, units } from "@/app/tokushu/units/list"
 import { kindHref, KINDS } from "@/app/tokushu/small-races/model"
 import { HREF as LATEST_HREF } from "@/app/programs/latest/model"
@@ -111,6 +112,7 @@ const sitemap = (): MetadataRoute.Sitemap =>
     TOKUSHU_HREF,
     ...catalog.map((c) => c.href),
     ...units.map(unitHref),
+    ...shops.map(shopHref),
     ...KINDS.map((k) => kindHref(k.kind)),
     "/venues/",
     ...venues.map((v) => `/venues/${v.slug}/`),
