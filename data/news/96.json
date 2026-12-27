@@ -1501,6 +1501,41 @@
       }
     ]
   },
+  "p:hoshinotakuya": {
+    "fetched_at": "2026-12-27T12:04:00.504Z",
+    "items": [
+      {
+        "title": "都区部版・消費者物価のコア指標（2026/12） - 第一ライフ資産運用経済研究所",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zMlhxREswSEIzSWFKaFlieS0tSFZYTlp2bjgwXzBEdl95VW1iY3gwSnBPNGJNMWJVQjl1VWs5bThtd0hxZDZqVml0aW5JZ2RtcmMyQ21MbkF5dUE?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 06:55:55 GMT",
+        "source": "第一ライフ資産運用経済研究所"
+      },
+      {
+        "title": "資金循環統計（2026年7-9月期） ～家計では投信とともに国債へのフローが拡大～ | 星野 卓也 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tUGNCRmhuV1NFeHRMbldtYVh3a1IyY3lFMkNFenAzLTBnX0kyS1FFdXFDcG96bU5hT1doYkJjS0pmUlQxVU9oZGtJMVNmR1hvS0JUNGVmRHRWUjg?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+        "source": "第一ライフ資産運用経済研究所"
+      },
+      {
+        "title": "人口減だから消費減でも仕方ないのか？ ～インフレ転換で変わる日本の家計③～ | 星野 卓也 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcUJjS1k5c3RrV0I1a1pIamZ4ZHNodUZYTU1uck84Zm5mT0pyTEQ5V3hwUEl0elUyTlk5VFhyNl95TXNGRVRiN1pqTi1RUVY0aVNEanB6Mzd6Qkk?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "source": "第一ライフ資産運用経済研究所"
+      },
+      {
+        "title": "都区部版・消費者物価のコア指標（2026/11） ～全般的に底堅く推移～ | 星野 卓也 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uOExxY2llNXVBR0RLMUVPQXdTTlF1OXNGUzFUbXI0MUJtLXpLdldZQjZqdDNhcUNCYktybEEwdm0xa1oxWGIwODI4M2RMdWROSDByalQ3NTJCV28?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "source": "第一ライフ資産運用経済研究所"
+      },
+      {
+        "title": "内外経済ウォッチ『日本～春闘は「上げ方」も焦点に～』(2026年12月号) | 星野 卓也 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRmVVRlhIVkFWVURHWlFXMHZlWWlaMW5lT2pJT0E3ZnQ0SDMwM2NycjBiMUdsLXNqMmFNcTQwZTVQVUpCUU5LOVdyOW1HOGFEXzNyN1QwMGxSQQ?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "第一ライフ資産運用経済研究所"
+      }
+    ]
+  },
   "p:jinrikisha-m1-26613-2": {
     "fetched_at": "2026-12-22T03:54:59.510Z",
     "items": [
@@ -2510,7 +2545,10 @@
       }
     ]
   },
-  "p:y13927": { "fetched_at": "2026-12-22T03:35:28.046Z", "items": [] },
+  "p:y13927": {
+    "fetched_at": "2026-12-22T03:35:28.046Z",
+    "items": []
+  },
   "p:y14131": {
     "fetched_at": "2026-12-22T03:36:44.506Z",
     "items": [
@@ -3292,7 +3330,10 @@
       }
     ]
   },
-  "p:y8729": { "fetched_at": "2026-12-22T03:00:06.058Z", "items": [] },
+  "p:y8729": {
+    "fetched_at": "2026-12-22T03:00:06.058Z",
+    "items": []
+  },
   "p:y93": {
     "fetched_at": "2026-12-22T02:29:16.636Z",
     "items": [

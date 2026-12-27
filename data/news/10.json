@@ -384,6 +384,41 @@
       }
     ]
   },
+  "g:meme": {
+    "fetched_at": "2026-12-27T12:12:57.334Z",
+    "items": [
+      {
+        "title": "メメフェリーチェの写真一覧 | メメフェリーチェ - Meme Felice - 競走馬データベース - 競馬ラボ",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmc0ppNUZoRXRsclpPa3dKRkVxaktQbUktU2RhMEstSWJaTjZSWU9uUGVMdkprSEtWTjM1Q0Rhbms5X3BVMG56QlMxNy1EalpoeWNfTC1rYnJXVlpCSVVWMm9pb0E?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 09:20:01 GMT",
+        "source": "競馬ラボ"
+      },
+      {
+        "title": "目黒蓮が“赤いほっぺた”でにっこり！『FNS歌謡祭』仮装オフショットを公開し「手が短くて赤ちゃんみたい」「この姿でもイケメン炸裂してる」と反響。渡辺翔太とのやりとりも明かす「めめなべ…最高だよ」（THE FIRST TIMES） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtWTF5R2NQamxXQkhuZjZvZHpCTW9TbmVwcWRVOXpXZU5HaDhyT3A0Qk1FZFRLcG9fSm9pTi1nR1hjVzJHT2VkNHVMT1lZazUzOVdLVWpmSVBRS2RXbUZ2Q0g4cVdDVExwbWMtRU83VXRDTlRJc3h3clJVNDJab0U?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "目黒蓮との“距離感”懸念の翌日に向けられたラウールの“温か視線”にファンも安堵（SmartFLASH） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VZXVWWkhhNTVFcnlxUGRTbXI3V1F2emY5U3hvZ0Z5TDdQYjAya0VibEtZMjBkR0E3YktpVkF2VDVqU1RvakxCejFGQVFNZUh5dElFajhjd0dwd3VqMWJEN1lEaTNPZlgwZlpZZ0FvTHd4UHhnVTZLX0h2Z0ZleUk?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "「本当に何があったの」の声も…目黒蓮とラウールの“距離感”に一部ファン心配 「週4くらいでうちに」発言から3年半 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94YVhtcnNsVFJ4bHFuZERlWkRBZVhyNmNna1FFZGw0Nl9tZG15TTNvdmR0UWZsV0x0bUtGTXZTTnJkeXlpaXhKQkVaWXliTkpvLS1nRUxyY0ZkQVlsZFlpX2JTc3U5U2NPZk9jVUVCNTI0T0h0RDFEdHBlYzM3TW8?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "「翔太さん裸で助けて」Snow Man、ライブ直後の姿にファン歓喜！ 「最後めめのドアップだと!?!?」（All About） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NbVdsUFN1ZkN3MnJrVVd5THJxRzVRVTB3ZDNCMU1hdlUwdm84cE9NckN5SkpnazcwZXI5NG9WV2VTbVBieEIxNDV6NmhQT1dDWHlpeHM1cnRaOEZSUjNIako2dmtDMHAzVW1VSkNjQlBraXRkeFoweEsyOUJnNTA?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      }
+    ]
+  },
   "g:ohtapro-m1-13115": {
     "fetched_at": "2026-12-22T08:22:46.403Z",
     "items": [
@@ -1692,7 +1727,10 @@
       }
     ]
   },
-  "p:sma-m1-34361-2": { "fetched_at": "2026-12-22T04:26:26.560Z", "items": [] },
+  "p:sma-m1-34361-2": {
+    "fetched_at": "2026-12-22T04:26:26.560Z",
+    "items": []
+  },
   "p:titan-xxclub-1": {
     "fetched_at": "2026-12-22T05:26:44.603Z",
     "items": [
@@ -1980,7 +2018,10 @@
       }
     ]
   },
-  "p:y11251": { "fetched_at": "2026-12-22T03:16:03.317Z", "items": [] },
+  "p:y11251": {
+    "fetched_at": "2026-12-22T03:16:03.317Z",
+    "items": []
+  },
   "p:y11329": {
     "fetched_at": "2026-12-22T03:16:50.475Z",
     "items": [
@@ -2153,7 +2194,10 @@
       }
     ]
   },
-  "p:y12625": { "fetched_at": "2026-12-22T03:24:14.247Z", "items": [] },
+  "p:y12625": {
+    "fetched_at": "2026-12-22T03:24:14.247Z",
+    "items": []
+  },
   "p:y12791": {
     "fetched_at": "2026-12-22T03:25:40.651Z",
     "items": [
@@ -2367,7 +2411,10 @@
       }
     ]
   },
-  "p:y14623": { "fetched_at": "2026-12-22T05:16:38.690Z", "items": [] },
+  "p:y14623": {
+    "fetched_at": "2026-12-22T05:16:38.690Z",
+    "items": []
+  },
   "p:y14858": {
     "fetched_at": "2026-12-22T03:43:37.287Z",
     "items": [
@@ -2445,7 +2492,10 @@
       }
     ]
   },
-  "p:y14964": { "fetched_at": "2026-12-22T03:44:27.515Z", "items": [] },
+  "p:y14964": {
+    "fetched_at": "2026-12-22T03:44:27.515Z",
+    "items": []
+  },
   "p:y3209": {
     "fetched_at": "2026-12-22T02:37:14.542Z",
     "items": [

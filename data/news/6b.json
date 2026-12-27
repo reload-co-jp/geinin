@@ -1,4 +1,62 @@
 {
+  "g:asakurakomatsuzaki": {
+    "fetched_at": "2026-12-27T12:12:52.324Z",
+    "items": [
+      {
+        "title": "ハナイチゴのプロフィール - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FM3RycXJ4RlNEcXd3SFVHOVZ4SU9XNF9vTGtvUTdUcXJKaFZTdFJmTGlTRndUb1hkTzI1NDFqemtPdEVINjNNbw?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 20:08:51 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "M-1グランプリ2009の優勝者・決勝進出者まとめ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RWjJTTDhXMGFITlRqTW00U1A0clRKd1VoWVJZaThCRTVHNzJTWUNSWlRPWENmOXE4UzA4QWJzWWx5UmpNSFJvZ3NvNkFCaUZwdEtYUQ?oc=5",
+        "pubDate": "Wed, 06 Dec 2023 08:11:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "「歌ネタ王決定戦2015」75組が準決勝進出 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zWU9FT0FycXZCZG9pYlVONGlMT3FSdDQ4VjlLT1pvU2daMDNnTDU3TXFpanRTS2VnRmEtdTNaM3otLTlreW1lYkRGY2REUQ?oc=5",
+        "pubDate": "Fri, 10 Jul 2015 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "70-75kg級王座はSB一樹がトーナメントを制して王座返り咲き！世界対抗戦に向けてセレクションマッチで選手を選抜！ - バトル・ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoOTRka2tZWENfNXo5NTgtbEtscjRkbi1TSWdJdklFOXJnU29mdjZrekVMcVNxQjBDcVpabGh4OTZoRDlySDhWZ01hZDllWTdKekpzUmF6TW1DWEg5?oc=5",
+        "pubDate": "Sun, 21 Apr 2013 07:00:00 GMT",
+        "source": "バトル・ニュース"
+      },
+      {
+        "title": "優勝はエレジョン、白熱の「漫才新人大賞」レポート - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xUm42NGdXdjNMSm94c0xnRm56UVF4WnJGbTJXZmlFYmd0X0x3TDFUazZMd2hjak1MWnZseUxGOFY5Z1pINE00eGdBMlo?oc=5",
+        "pubDate": "Wed, 28 Jul 2010 07:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
+  "g:izaberutobene": {
+    "fetched_at": "2026-12-27T12:12:29.220Z",
+    "items": [
+      {
+        "title": "M-1グランプリ2001の優勝者・決勝進出者まとめ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45NE01WTJ0RVVmTDEwc3M5Z0tHWDExNFZEYTRKeVRoY3k1STdiU19YN0ZpZXg4TzVTRVhiRVlBUEttSUEyLVlIU0xVZjQ4bVM5U0R4aw?oc=5",
+        "pubDate": "Wed, 06 Dec 2023 08:06:16 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "ディア・ベネディクトのプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDSy02ekhaR1BPYlpZcHpkTXFRTmlQVEVuY0hfczhYVTZ4TXRodDBhdk9TU25qZnZ3WjJDamlNS3g3RFJoUXpFTUpVWQ?oc=5",
+        "pubDate": "Sun, 31 Jan 2021 19:39:23 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "「イザベル ベネナート」2019-20年秋冬ミラノ・メンズ・コレクション - WWDJAPAN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ydzlNcUFUX3hFeWVtVm55MTU1YzNoX05PVkh1V1FUN1ZlY0JpUkRyOGVVcE5yVTFDT1lrdGpzbDdHc2RTTnVVT1EyQzhxRnNTOEE?oc=5",
+        "pubDate": "Mon, 03 Jun 2019 22:35:10 GMT",
+        "source": "WWDJAPAN"
+      }
+    ]
+  },
   "g:jinrikisha-pabun": {
     "fetched_at": "2026-12-22T08:18:17.502Z",
     "items": [
@@ -31,6 +89,76 @@
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44WFdxRHpiRXpMUG12Z0piU1pnMkl0U1E1NUprM2JXay0tellSR215NlVEVUhlSmcxUEFZTDM3cUF1czdURGtJTThVWFhoUQ?oc=5",
         "pubDate": "Tue, 21 Nov 2023 08:00:00 GMT",
         "source": "ナタリー"
+      }
+    ]
+  },
+  "g:karintou": {
+    "fetched_at": "2026-12-27T12:13:01.345Z",
+    "items": [
+      {
+        "title": "ココチャ(CocoCha)｜甘く、ほろ苦い浪人道中～かりんとうを添えて～ - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oTWtGRTdleDY2clRCTTVXR0lEYm9CdTBrMkRHN0k3cU5SVUU3VUEtckxRV3V1OExEc284?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 04:11:54 GMT",
+        "source": "Howl.link"
+      },
+      {
+        "title": "『薬屋のひとりごと』×日本橋錦豊琳、猫猫＆壬氏の限定パッケージ「ローズかりんとう」12月20日発売 - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FajFSTzc0cFdselQzMWdkazhXWTVNVWU5TmFiMFRiRWFfMXdzVDBNX0dVcFQ5aHg1YzZDZXoyb24xRnp2NERqeWVUNWZPbXlvTmM4VUFxNlh6ZVFS?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 07:43:32 GMT",
+        "source": "マイナビニュース"
+      },
+      {
+        "title": "大ヒット上映中！『劇場版 薬屋のひとりごと 亡妃の秘宝』×「日本橋錦豊琳」コラボレーション決定！特典シール付き「ローズかりんとう」を期間限定・数量限定で販売 - valuepress",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nemR2bXRxMWw2NmtLRjJFS3hKYmVNYlc1clBBX2drZGxPY1NjQ1JTalhKVUllMFl2VkZZaGFzVFhrLWZiMW9iRjVFb0JFa0JfZGpOY1ZSVEdyaDA?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
+        "source": "valuepress"
+      },
+      {
+        "title": "とまらない！「きんぴらごぼうかりんとう」ミーナ&amp;垣花（前編） - TVer",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SWU4wYzFtb0tRRGIxX2hMZGtHZXBZSzdPLVVWcVNISnE3MG9wWk9MMU9YUENIclFSVE11SGpRRkFHOTk1NG41cnlyYw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 14:01:43 GMT",
+        "source": "TVer"
+      },
+      {
+        "title": "【かりんとう ゆしま花月】ひつじ柄の年末年始限定パッケージが登場！お年始の挨拶やプチギフトに♪ - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xOVl5d0gwWTdsbEJmOUdnUkV2R1dWXzhqc1o5Y0Zza1RMaFJDbHVTT1dnVzZ0bkFXdWpjWDhYN1Z0RThGN21pSlRnaTNPbnRNaktuQlZOdFo2RkhHSTY1R0VmSTdtb3ViVlAzQU5tT0lpX3l10gF6QVVfeXFMTnZqWTRXWU9uMDd1dk11elIyOU1IcU1aVGhacnlaNlAxRTh4R0QydVE0aXFpX3Azbk9hMGdQajFOT0xXM1FaN0ZJNDEzZkFaaHIzejBPekJPYmNCRlJPZ0RQR1ZnVUVZcGdzNHpaajJfeHpkMFpibzI3aEE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+        "source": "ｄメニューニュース"
+      }
+    ]
+  },
+  "g:randizu": {
+    "fetched_at": "2026-12-27T12:11:46.007Z",
+    "items": [
+      {
+        "title": "【福袋2027】ランディーズドーナツ、ブランド初の福袋登場 “紅白”トッピングの新作も - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RSkpHYm9kVXBTNWVXSEhEQ3QtemV1amhPZVVMS2NSdmJTN1pNdXpIODhwWC1EeGNFeU5qb0liREZGSmFQdldoZ2U4c2c4d1lYNW16eW5QaW55NEIyV18wRUhESkR1dllxY1BOV3pn?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 21:52:35 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "画像7 / 25＞LA発の「ランディーズドーナツ」が代官山に初上陸！でっかくてカラフル、写真映えバッチリ！ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KTld6MjI4aTgzT1JiNXdadFIyYmZUR2w5Z0d3UGtlYnpuYkY1Z20xVUtKSkpTUlJyUTlIaEoxRFNta2taYXdXRTk5M1dWX2tYaElsUkJCTFhGOGlFal9JVTFHVUE0djZiajJLdzFR?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 18:45:42 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "【うちの福袋はここがスゴイ！】ランディーズドーナツ福袋「RANDY’S HAPPY BAG」 - グルメ Watch",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WZUhJaGljd2sxZ3lqcThkcVR1ZURDOGZaNzl1SEczVDJMWU1uZWFfLTNPcG9DZGVRN1ZieWxWVVA2Uzd2WmdlalB5T2xiajFaSmRtemoxbkdlRF9LeVlDZUZkT0hid04wM0JxSXlEOHd0c3lDdTlYbA?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 19:00:00 GMT",
+        "source": "グルメ Watch"
+      },
+      {
+        "title": "【うちの福袋はここがスゴイ！】ランディーズドーナツ福袋「RANDY’S HAPPY BAG」 - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UR3lIeE91bmEtMnZ5Ri02SHo3RUctOEhZREJGakVrX2JuVEtFUHUxRXJtVC1SaTEyTmdfMkhpT3VGeVBja0NYOVp3a0w1aWs2aF9Vc1pQc0Z5eHFsX3JxRFRxZ0lKV3FLaXpwQnJn?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 19:00:00 GMT",
+        "source": "au Webポータル"
+      },
+      {
+        "title": "画像24 / 25＞LA発の「ランディーズドーナツ」が代官山に初上陸！でっかくてカラフル、写真映えバッチリ！ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcDk0alVhVG5HdkZRTkFVay1aeW1rVU1SY2ROc1NKYVhTcDlsNXh2OUJuS1JNemVrYTZSUnpsZDBKLVdaNmpidnhMNm5pZUotZl9RV3Z3eFZQUzdkNnhicUdFYWVlVGNPVDdJbTFB?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 19:26:23 GMT",
+        "source": "ウォーカープラス"
       }
     ]
   },
@@ -108,6 +236,41 @@
   "g:sunmusic-m1-19590": {
     "fetched_at": "2026-12-22T08:35:23.085Z",
     "items": []
+  },
+  "g:supanyuunyuu": {
+    "fetched_at": "2026-12-27T12:12:28.218Z",
+    "items": [
+      {
+        "title": "ベルナルドのプロフィール - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yZ3ZJR2lBQnVORExDSlpvZEItbmMwdWJERllrV1VYTzdSVVdja0tHenpybXlpbF9FX2I5eGNZenZxZUNabzljcw?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 20:09:57 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "「かが屋 vs スーパーニュウニュウ」 - NHK ONE",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SUTJVSE5SWlBaMjN0YU1WZ21JYko3cUJJX2lILXA5Nm5sOVBGLWc0d2pRcDRDMlNhUVNmdFpNVm1wbHc3WHBRRnZMenBWWTJfSm11aktqeU9zWHVZbXF5andwM1BnOURFTHJOLUpFcHNwQU15YkhsRlN2UjBPQQ?oc=5",
+        "pubDate": "Sun, 05 Oct 2025 08:40:45 GMT",
+        "source": "NHK ONE"
+      },
+      {
+        "title": "ライブ「四十路と三十路」にベルナルド、加藤ミリガン、生ファラオ、金魚番長、フランツ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NYVNWRnphU0tsZGs5YVVuQVhDdFhzWVhRREJ4dlc4MzVOS1NSTUVvUVoyaTN4WkZkNXJOZjh6ZnhnSjdwRkltS18wLWZTUQ?oc=5",
+        "pubDate": "Tue, 08 Oct 2024 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "スーパーニュウニュウ、10月10日をもって解散 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yelU1Vi0zYnVRanZtaTI4X0x3a1ZUWGwtUVJLSE5aQ213WWFXNGdGd0ZMWjZoNmFsTHkyN282VURRWVQ4MGtPU2NYUUZfUQ?oc=5",
+        "pubDate": "Tue, 01 Oct 2024 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "「スーパーニュウニュウ」解散 KOC準決勝2度進出の実力派男女お笑いコンビ 結成12年「楽しかった」 - スポニチ Sponichi Annex",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2VyY3BVb1NxUjdnSWF1NFM0Ulhia0MzTjRPTTBuYTZ5VEY2dV93eWJyU3RBV0xHSHVZYmlIbUx5T3hZNHotbS1ERzdMTmhxX3ZHSGRVY183STh1VVNxTUVROFRwcVY1a0c4VFFVUXdJZXhackF0bEJjSXBaeWNTNGJIVnljNTZhMGJDU2tiU0JkWDJueGVKdkNxYw?oc=5",
+        "pubDate": "Tue, 01 Oct 2024 07:00:00 GMT",
+        "source": "スポニチ Sponichi Annex"
+      }
+    ]
   },
   "g:watanabe-m1-10928": {
     "fetched_at": "2026-12-22T08:41:52.151Z",

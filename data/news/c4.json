@@ -1,4 +1,39 @@
 {
+  "g:hikarigoke": {
+    "fetched_at": "2026-12-27T12:12:45.313Z",
+    "items": [
+      {
+        "title": "【あつ森】ヒカリゴケ(ひかりごけ)家具レシピと入手方法・増やし方【あつまれどうぶつの森】 - GameWith",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04eUJUNlBPdzlkc2F3RUJlVlo2UHdYT0dER21JMVVFYnlLbXZlWGEtOEFwUV9zSVRwTXFfWjZKNWstMmhXZklJajRvX0UtSGRjb0JRQ0IwZXJFS3g4?oc=5",
+        "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "source": "GameWith"
+      },
+      {
+        "title": "元ヒカリゴケの國澤一誠が悪質なDM＆つきまとい被害に警告 スクショも掲載し「お願いです。こちらに来ないでください」 - テレ朝NEWS",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wYm1FaVltM2hMdE5MVTF3TUNqTkVYQ054N1lOdTRjOE16ZmFJTWhlNXl0RDE3VE1TZWd4dHBpRGZrNDZHRGFFeXoxeFY3ZmQyanhZVjlRNTJ4OG1zWllxMG82TVFxa1VRcUpjYlEwNFQ?oc=5",
+        "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT",
+        "source": "テレ朝NEWS"
+      },
+      {
+        "title": "【あつ森】ヒカリゴケのバルーンドレスのレシピ入手方法とリメイク・色違い【あつまれどうぶつの森】 - GameWith",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53NzFOYjl4bWZPc094VXNsbWloMkRBMm5EdGVzTDk1VnI2VUxFYmo2T0NldzJKTGs4ZUpIcU1iQlJsQ2NTbldLbk5BOU1QaGlFcHpvX3hQekRHV1dX?oc=5",
+        "pubDate": "Fri, 30 Jan 2026 08:00:00 GMT",
+        "source": "GameWith"
+      },
+      {
+        "title": "【あつ森】つる(ツル)のレシピ一覧と集め方 | 使い道まとめ【あつまれどうぶつの森】 - GameWith",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rX2NScTFIbjdmd2sxYTJRdGZyMjZPOU13blNoVjRzcWNKbnJTMGdFLUd4UmF5M3lkc01MT3p0clAyS3BFSmI3VVlRUjVLNkhiSmdVcl9Kd0FOYkhR?oc=5",
+        "pubDate": "Thu, 10 Jul 2025 07:00:00 GMT",
+        "source": "GameWith"
+      },
+      {
+        "title": "【あつ森】かっぺいのボートツアーの離島（レア島）の種類一覧と入手できるアイテムまとめ【あつまれどうぶつの森】 - 攻略大百科",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1USTYzT2VMU0JqRGc5Y2lReXctcjM1MW44SHNVWEVNNFNlODNrY0FPN1RuU2tBZlJnM09UbS14ZzJjNFg4LThLUkRfSkd6UjFESXJDVlkyR2E?oc=5",
+        "pubDate": "Sun, 27 Apr 2025 07:00:00 GMT",
+        "source": "攻略大百科"
+      }
+    ]
+  },
   "g:horipro-com-yonbunnosan": {
     "fetched_at": "2026-12-22T08:14:52.834Z",
     "items": [
@@ -1777,7 +1812,10 @@
       }
     ]
   },
-  "p:y13396": { "fetched_at": "2026-12-22T03:31:12.947Z", "items": [] },
+  "p:y13396": {
+    "fetched_at": "2026-12-22T03:31:12.947Z",
+    "items": []
+  },
   "p:y13859": {
     "fetched_at": "2026-12-22T03:34:56.884Z",
     "items": [
@@ -2688,7 +2726,10 @@
       }
     ]
   },
-  "p:y8499": { "fetched_at": "2026-12-22T02:58:30.554Z", "items": [] },
+  "p:y8499": {
+    "fetched_at": "2026-12-22T02:58:30.554Z",
+    "items": []
+  },
   "p:y9885": {
     "fetched_at": "2026-12-22T03:07:22.432Z",
     "items": [

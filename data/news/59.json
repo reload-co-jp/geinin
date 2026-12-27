@@ -1085,6 +1085,29 @@
       }
     ]
   },
+  "p:hasegawakouki": {
+    "fetched_at": "2026-12-27T12:08:47.354Z",
+    "items": [
+      {
+        "title": "お笑いコンビ・アナクロニスティック 解散を発表 - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtNEJHZXdMd01ucWVHUHBLUlNIVHlNZmo2SE1qZzBNOTZIQTdSVTBBM2NuOTdjNXNFVUd5YzBHZ0o4eDNRRnNfSVRwSHQ5TzVvNDkxXw?oc=5",
+        "pubDate": "Tue, 14 Jun 2022 07:00:00 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
+        "title": "関西国際大学が2022年新入部員を発表 - 高校サッカードットコム",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ1FDTDNSaHBPLUhsU3poWS12eWpfN284REY0VVctLWhsQ0JDX3B3ek1jNVlzNVNpWHpxcm1hTnlkRFRuSjBVMGlNUjVZazhINVRBeGM1c3pvNW42T0dwdjhjVDgweV94NmstanBScHpsenB3WHZ2eWViOWZPLWhWREFITlQ?oc=5",
+        "pubDate": "Tue, 12 Apr 2022 07:00:00 GMT",
+        "source": "高校サッカードットコム"
+      },
+      {
+        "title": "人力舎初の飛び級、アナクロニスティックは希望の光 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QQm5xaHBHZU9TaEVpT3dlRHlfdmpSa3hnaG5jMkIzQ21TVzNTd296YmptaDZKTjdzTHBiMXBHa2g4RHVnYVhpbFZPeVB2dzFLVjZPOVRfMTY2Rm1V?oc=5",
+        "pubDate": "Thu, 17 Dec 2015 08:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "p:j-kikaku-m1-19935-1": {
     "fetched_at": "2026-12-22T03:54:46.427Z",
     "items": [
@@ -2142,8 +2165,14 @@
       }
     ]
   },
-  "p:y11313": { "fetched_at": "2026-12-22T03:16:39.456Z", "items": [] },
-  "p:y14268": { "fetched_at": "2026-12-22T03:37:30.686Z", "items": [] },
+  "p:y11313": {
+    "fetched_at": "2026-12-22T03:16:39.456Z",
+    "items": []
+  },
+  "p:y14268": {
+    "fetched_at": "2026-12-22T03:37:30.686Z",
+    "items": []
+  },
   "p:y14314": {
     "fetched_at": "2026-12-22T03:37:56.775Z",
     "items": [
@@ -2298,7 +2327,10 @@
       }
     ]
   },
-  "p:y14817": { "fetched_at": "2026-12-22T03:43:18.164Z", "items": [] },
+  "p:y14817": {
+    "fetched_at": "2026-12-22T03:43:18.164Z",
+    "items": []
+  },
   "p:y6559": {
     "fetched_at": "2026-12-22T02:45:18.534Z",
     "items": [

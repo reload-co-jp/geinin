@@ -174,7 +174,10 @@
       }
     ]
   },
-  "g:tap-m1-35759": { "fetched_at": "2026-12-22T08:37:37.425Z", "items": [] },
+  "g:tap-m1-35759": {
+    "fetched_at": "2026-12-22T08:37:37.425Z",
+    "items": []
+  },
   "g:watanabe-4000037": {
     "fetched_at": "2026-12-22T08:44:37.678Z",
     "items": [
@@ -329,7 +332,10 @@
       }
     ]
   },
-  "g:y11063": { "fetched_at": "2026-12-22T07:53:02.220Z", "items": [] },
+  "g:y11063": {
+    "fetched_at": "2026-12-22T07:53:02.220Z",
+    "items": []
+  },
   "g:y13177": {
     "fetched_at": "2026-12-22T07:58:35.502Z",
     "items": [
@@ -997,6 +1003,41 @@
       }
     ]
   },
+  "p:jentoru": {
+    "fetched_at": "2026-12-27T12:06:40.025Z",
+    "items": [
+      {
+        "title": "140話「全設定を投入した『バジリスク4』の結果と気になる設定6の勝率は!?」 - DMMぱちタウン",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRktwNmhhNFEtNWdUWVRORHVWMHJCdmFWanNLc2lPMTZwLXUxdW5sMll2M1RSVDdtclF4SVZ5enZrRzJaZ2djV0Q3R2ZEOFhCX1hIOUV3?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 03:52:56 GMT",
+        "source": "DMMぱちタウン"
+      },
+      {
+        "title": "つるをワンタップでGeminiが日本語応答！ Gentle Monster製スマートグラス「Intelligent Eyewear」を発売日に購入＆体験 - ASCII.jp",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JT29UQzZQdVlZbUJ2bG9ZdkxYTjRfcjNhczg5a3k3NVhEYnNxcFVZUjlnMXFCSmJmWFJTSHJmaFNwV25aZVVrdy1LbVlsNkNueVk3OQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 03:00:00 GMT",
+        "source": "ASCII.jp"
+      },
+      {
+        "title": "ジェントルモンスター、スマートグラス予約店を13カ所に拡大 - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jMjhvT3FWbkpBb0FhUzlUZG5CY205Zm42Wl9qU0o3bXl3ZDVJQ2lLeGttZkdtT0ZzaGNjbEMzeEF5OUV4d3VvblNRd2J4bkJ3S25lWkx3S3FqSHFaQUZVS1VmcFEzM3VkZWxyUWRKNWN2ejhhNHoyM3NTam5HZjjSAZMBQVVfeXFMT2FsVklKWWtleHZjN3hSVi02WklUVWN1RlhWUlRqV0UxNjg3M3ZWWTdyU3ZNVHB3WXg2ZWIwRW0wWlpwYXFucTJSaERpMnBRVXpRRldVY25MS1BERnBQSExFaG51aC00bHVhWnUwamZ1SzdZcU44cjVKVmJCQmZISjVPUGJwRXJBU0RJZlpVNE1YSjJV?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:37:00 GMT",
+        "source": "Chosunbiz"
+      },
+      {
+        "title": "洗うたび、肌も心もリラックス！ OF クリアジェントルクレンズと過ごす心地よい毎日 - anan",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkSElOTUNkc3N2Y01GQ2FSQ0VEQkZXbC1ibko3MGlRSUFLekZJMUhzbFh1eEhoRTJqOGFic2JJTHRvclV0bDNSZjRCYWl5SVlsUk91MFBB?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
+        "source": "anan"
+      },
+      {
+        "title": "ジェントルモンスターのAIスマートグラス「インテリジェントアイウェア」がついに発売！──実際に使って驚いた3つのポイント - GQ Japan",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5VDFHczFBSkVWb2NNS2E1enowRElKamhNRHN0dy1WNVo1cUpqdFYzOVdISlNXbEhXQ2xmVTlnZEVLZnYxWEJKMF91UEtwWURmakE5Z3BYcDNRQUN0R1haY3RFbjZFVnNNblBFM0ZrV09aOFdqaUpKbGxIVQ?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 11:00:00 GMT",
+        "source": "GQ Japan"
+      }
+    ]
+  },
   "p:kpro-m1-44253-2": {
     "fetched_at": "2026-12-22T04:02:53.675Z",
     "items": [
@@ -1121,6 +1162,41 @@
       }
     ]
   },
+  "p:m1-702-2": {
+    "fetched_at": "2026-12-27T12:10:46.811Z",
+    "items": [
+      {
+        "title": "巨人ドラフト1位オダ・ショウキ、施設見学で見せた礼儀正しさにファン称賛 - 스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zbDNucnVVWVhUV2NoSXkwOEFUM0tHMnctdzNxVXpWYzk5a0dlaVQ4anNlRm9KZjZvbUdTU24wYXJ5bW1JYVJwOFk5Q3ZBYl9vS1RBLXdQam5iOUJVS2toMEpmdmNnX3ZGS2J5R2puenpZQl9mQVF5eWJ3?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 06:52:00 GMT",
+        "source": "스타뉴스"
+      },
+      {
+        "title": "「オダが待ち続けるとは限らない」ヤンキースの“日本人Ｗ獲り”構想に暗雲 ロックアウトで契約期間“消滅”の可能性を米メディア主張「『投げるか、投げないか』の選択を迫られたら…」（CoCoKARAnext）のコメント一覧 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZW9WcllRNkFCNzV2NGxMTTdoSU11MFhxak5xV3hjdTRHazVhSEZaaW1XZmZCeHF4d0RrczljTzI3SWZHNWNBMnJXbXRWTzNrUzM3UUg1WFNBUFVBbXEtd3VSSU5nSkVHUjFIbzc4S3BKcjB4cnJRQzVyeWQ1VmJuS1dkX0F0SmgtOC0w?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 09:09:34 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "巨人史上最高条件で入団のオダ・ショウキ、エルメス巡り賛否 - 스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16OWh3NFVHVU9OVnkxcnpnTDBZQzhYSlhsMWtYZFBqVlFJVFBFOEw0eEdtVDhrRlRZTUl0cXNqNXZKU3dEM3ZieDFpLVZ6dDB4emdPYnhoM1Nhc3h3RmJsZ0ZnUjhfLVo3SUNkNFZVVUE4MXdydGpjUWt3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 18:53:26 GMT",
+        "source": "스타뉴스"
+      },
+      {
+        "title": "巨人、18歳右腕オダ・ショウキと最高条件で契約 球団初の高卒選手 - 스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuTXp6aW51b0hicTc2VldQb1dQS3VxNnhlMGZ1YWpLU0JTWFhCekhFSGRodmRDdnNDSXBtT3ZQeWhNVXRwc2JGRnNZTGZqT09iZ1FoQnVLMmstRF9LQ1dKNGhUdmpYTm9KUzJqdVBMU3BSWXJGRm1lVVhR?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 11:15:27 GMT",
+        "source": "스타뉴스"
+      },
+      {
+        "title": "「彼が市場に出る際には…再び最有力候補」織田翔希の巨人入り決断報道にドジャース地元メディア見解「オダの成長から目が離せない」 - ココカラネクスト",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BTXQyRnVGTDVHc1hTeUZLclRGdnFOUkdKdGhNcGlEUjRHcWVqb2Z0RFpGbzZNUTlxcG4yaE5QZWlUYWZyYlFRQlN6bDd0Vm9ORHhVUkNDOFRMSVRqOTYzZGZQc0lDcmx3OVQ3b1Itc2VQTGtGdjdjS0R0MWVGdw?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+        "source": "ココカラネクスト"
+      }
+    ]
+  },
   "p:maseki-m1-39766-1": {
     "fetched_at": "2026-12-22T04:04:14.066Z",
     "items": [
@@ -1216,6 +1292,41 @@
       }
     ]
   },
+  "p:mominotaiki": {
+    "fetched_at": "2026-12-27T12:05:43.929Z",
+    "items": [
+      {
+        "title": "金魚番長が“伝説”作る、NHKネタ番組「ピン・ツー・スリー」今後も語り継がれる最低得点 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNQUFiWDY3TXdOb3AzUTlZTHJMV0x2MUxFSFU0NmVaVjUwS3lMTUhzVHhRa2xsTnBWVWl6U2wwOTdKazNDRkFiYjF5aHVOQQ?oc=5",
+        "pubDate": "Mon, 02 Jun 2025 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "NHKで新たなネタ番組誕生！ピン・コンビ・トリオのチーム戦、各キャプテンはエバースとかが屋 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwdVJILTdKS3ZPLVF0NnFleTJxYXBmYUtHT3dpNkdUbTJPWl82ZC1hZmwteFN4RE4zZE1hMzk5S3NyQlFrTXNtdW5ENGdmUQ?oc=5",
+        "pubDate": "Mon, 26 May 2025 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "とろサーモン久保田が「岡山ぶちあげラジオ」最終回に出演、樅野太紀とトーク - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DMkNfbENBRFhWTlVZYU5FalJGal9MVkJfMWJiVUNXSU1PSndBVjB3d1h1a21qYjdackVPN0NvaEVab0pwdWpFVVNnX3JiZw?oc=5",
+        "pubDate": "Fri, 24 Dec 2021 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "『脱力タイムズ』誕生秘話…有田哲平の緻密さ＆速さとは 【令和テレビ談義】～お笑いディレクター＆放送作家編～＜4 - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IUWdmY05XRHc4RTVmUVd3c29mOU9UVmlMMklpdUJjel9odzdlaEJ4Yy0xNVF6R2taX2RPRWFITHdjbkR1YmZjS3JkVnFQSUdEZGtPUjdEeXUtVUYyaGw2OV9GRVhfZFFqbkxaRGNwakV0QQ?oc=5",
+        "pubDate": "Fri, 19 Nov 2021 08:00:00 GMT",
+        "source": "マイナビニュース"
+      },
+      {
+        "title": "『新しいカギ』“面白ければ見てくれる”と信じてコント作り 【令和テレビ談義】～お笑いディレクター＆放送作家編～＜3 - マイナビニュース",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11VFljYno2VlNrSE12N1RvVlVUd2VhREJadUdJdTN2b2k2VkVUOHJoNWY5ZXY3OTY3bjMzblFVWktJN3lkUnVoTGNNLUE2QVdaUWxFSkRvaWlWT0wxUTdSeUlISXF4aWJIalRtamEtRk82Zw?oc=5",
+        "pubDate": "Sat, 13 Nov 2021 08:00:00 GMT",
+        "source": "マイナビニュース"
+      }
+    ]
+  },
   "p:ohtapro-m1-10081-1": {
     "fetched_at": "2026-12-22T04:06:18.863Z",
     "items": []
@@ -1288,6 +1399,76 @@
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9qTEVXN1VDOTdxS2RYRHlwTE5Hel9Lb2gwZkN3LWkxbFFSQVNYMzdhV01YQ3plWW16RHVoNFppekpQM2M?oc=5",
         "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
         "source": "日刊SPA!"
+      }
+    ]
+  },
+  "p:takeiteruhiko": {
+    "fetched_at": "2026-12-27T12:04:34.606Z",
+    "items": [
+      {
+        "title": "お笑い芸人・竹井さん「古里阿南元気に」北の脇海水浴場でライブ 次回27日午後2時 - 徳島新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JX2pXeUtPWF9qNzh1eTBVbU9sOTRrb3hhNlBmbTltNGxsbkZFbXpjNkRwM3dxTENSa3ZYNG9xTnQ2bk45aVh6dUhwd3dTZ3dMQ3NZUw?oc=5",
+        "pubDate": "Sat, 26 Aug 2023 07:00:00 GMT",
+        "source": "徳島新聞デジタル"
+      },
+      {
+        "title": "映画の撮影に行ってきました瞬きぐらいの出演 何の映画かは一切言えません 撮影風景画像映像は無いです★第422回竹井輝彦てんチャンネル - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1oMno2dUxlci1YMzdLdmh3NS0tQlZfa0VjbFNFaDNtZkVwV1dlT3p2bVl0bEdqZDlDWHdGR2hESkw4Zw?oc=5",
+        "pubDate": "Wed, 21 Dec 2022 08:00:00 GMT",
+        "source": "YouTube"
+      },
+      {
+        "title": "★復活呼び込みお笑いライブフライヤー完成★第409回竹井輝彦てんチャンネル - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBXZk13eGdLVlpfLUU3dE5leFVBblVJQ0VLTmtGcTdaTFdYZDRZOEVqUThqNHFvZ09FNTYxOExjVm9JUQ?oc=5",
+        "pubDate": "Tue, 06 Dec 2022 08:00:00 GMT",
+        "source": "YouTube"
+      },
+      {
+        "title": "矢沢永吉さんの漫談ネタを修正しながらの熱い矢沢永吉さんを語る★第26回竹井輝彦てんチャンネル - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBEM3BzSmRSWFpYWVNFUW9nM1RNZUk1WEFsTEZfYmN1R1F6T1hKbk9WLVUwWkQyQUgtbWl5ZjZESG5kQQ?oc=5",
+        "pubDate": "Wed, 27 Oct 2021 07:00:00 GMT",
+        "source": "YouTube"
+      },
+      {
+        "title": "竹井輝彦のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNVE0SXczVmZJQUlob1MyMHJoS2tVR0l0TmlhLW5WakkxSXZsMHp2RlZkbGotVTVwTXFPXzgtSjN0TG9rRVNJdk5RWQ?oc=5",
+        "pubDate": "Wed, 27 Jan 2021 13:01:06 GMT",
+        "source": "WEBザテレビジョン"
+      }
+    ]
+  },
+  "p:teganumajun": {
+    "fetched_at": "2026-12-27T12:04:17.579Z",
+    "items": [
+      {
+        "title": "手賀沼ジュンのプロフィール・作品情報 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PWkdqQTFyOGZhYmViRmttYnh5SmFmLVpKalp4RHhab056cEw4RFZ2YmMtX2pEanZ1UDBtSV9uZE5HLU5vRUhr?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 17:28:48 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "SNS話題の回文さがし「稲垣、隙がない」など独特の世界観 - 女性自身",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5saU15clROMlJubEtwTzU5TVFrNjU0SHdfWWllcWpqSlo2U0JqM1pUYVZQQk4zNXg4amdGaVhKOW9POGtMelVUallhdmU3dw?oc=5",
+        "pubDate": "Wed, 11 Mar 2020 07:00:00 GMT",
+        "source": "女性自身"
+      },
+      {
+        "title": "登場回文400以上！ 限りなく知的なのに、驚くほどおバカでシュールなサカサ言葉ワールド『回文さがし だんぱつパンダの冒険』が好評発売中！ - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04cm1LLWg1bDFEbTg1Tk1RY3ZUQUtmeHRCZmRLOVFGdFFidS03MEYwYTJmX2M2MzUwMkg2cjZpOHpmTFdSc2dsRjFwVEMwZjFqT2NrS3ZoZW1fSHRXYmxQVlppTU9RMVdFZGc?oc=5",
+        "pubDate": "Fri, 24 Jan 2020 08:00:00 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "三拍子MCネタバトル「虎笑門」チャンピオン大会、ぺこぱや手賀沼ジュンが激突 - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRXN3Q1Z1c2lORURoRlI5Q2pySnVfa2pOYU0zS3YwWk1VOUJZOG1HNW5VTVNnYXRodFMxcUhsbXR0V3J3aHZnTFp6ZHJLMzEySFhqS04xdHB3TkxiMmc?oc=5",
+        "pubDate": "Fri, 22 Nov 2019 08:00:00 GMT",
+        "source": "ぴあエンタメ情報"
+      },
+      {
+        "title": "鳥居みゆき、妖怪ユニットで紅白狙う「CDデビューうれしい！」 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUSGlESzRkdm01NkVkYVJsRHhURXMzRzlRdDFxNVBSSEdiQkkybnhtdmdsUnRVVkt6XzkxV0V1WDdkRkR5eUViYkxUeGg2bGIzNlFPdHF3?oc=5",
+        "pubDate": "Sun, 23 Jun 2019 07:00:00 GMT",
+        "source": "オリコンニュース"
       }
     ]
   },

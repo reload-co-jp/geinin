@@ -1545,6 +1545,41 @@
       }
     ]
   },
+  "p:shimadayoushichi": {
+    "fetched_at": "2026-12-27T12:04:21.585Z",
+    "items": [
+      {
+        "title": "ビートたけし5億、島田洋七4億5000万…漫才ブーム時の衝撃ギャラ事情「ゼロが違うねん。桁が」 (ENCOUNT) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQXVMQnQ1MzJGYW9pZV9ZbmJ2cEZYVVJrb1lkU1QwQ0xMeUxFejdCbkwwd3FldVV0eEFScDlXQTBQeGlCWnNMNFZpd3kyN2NmZklVbUU2T2hPYTl6dzNvNWpKTkNYSTZXZ2ZRZUVlRExDZHRvRERhWG55QlVBUjJodjFHeTZhLU9tLXJfMVp3?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "ビートたけし5億、島田洋七4億5000万…漫才ブーム時の衝撃ギャラ事情「ゼロが違うねん。桁が」 - 千葉テレビ放送株式会社",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yN1FjbHhwQk5ja2FZV2VEcVYzQmRkOFVVZHZCcWhSdlB2MmZGNnlRM3FsUkhtb2xGY29VZEZLRkxqcjFOUWRlTGFmSDhtZmZtNGxib3dfSjR3dVlHNnFB?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "source": "千葉テレビ放送株式会社"
+      },
+      {
+        "title": "ビートたけし5億、島田洋七4億5000万…漫才ブーム時の衝撃ギャラ事情「ゼロが違うねん。桁が」 - ENCOUNT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RU2dQV0NURENqS01fWXd0QmwtbTZKc0ZZQlVNMS1mMmIycElvU3UtU0NiR2RkN1NEbEJkdHk5S3FyTGhId3BPX3I0WmpiMkxj?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 01:05:46 GMT",
+        "source": "ENCOUNT"
+      },
+      {
+        "title": "漫才ブームで一世を風靡「B＆B」島田洋八76歳 白くなった髪も懐かしい瞳の輝き 亡き国民的歌手の息子の姿も - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11aWRLTjU2dnJ3Rl9BX3o1eW1MZnJSeTJSQXpnVVZHMWVwWlNFODZKeVIwdnVVTnBnSVljcS15WE42NGlEdFRSdWxUQllkQ3FUWDlUY2tYMVMtSDQxT1dPU3JaWXpxWVRVZDdaY1VhSElhZ1BzOWtWeG5NdF9XMmM?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "高砂応援大使・そえんじ「阪神D1位・榊原も高砂出身！今、一番熱い」11月15日に「ワールドツアー2026」開催 - サンスポ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yQlh5WDVJT0FpeVNVN2JsQy1DVlZ5TVpqcnM3Qkh0SEhONzlUNlZVdndJYXhycXRtcTB2U2xfR2pVcU1oMFlva25JZWxCQmtrUWh3WlhKMmVObmdvOW5vYkRJcUdTaXlnY1JOcUlTUDlJanJ2OGc?oc=5",
+        "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
+        "source": "サンスポ"
+      }
+    ]
+  },
   "p:shochiku-m1-42508-2": {
     "fetched_at": "2026-12-22T04:16:59.988Z",
     "items": [
@@ -1946,7 +1981,10 @@
       }
     ]
   },
-  "p:y12587": { "fetched_at": "2026-12-22T03:23:51.166Z", "items": [] },
+  "p:y12587": {
+    "fetched_at": "2026-12-22T03:23:51.166Z",
+    "items": []
+  },
   "p:y14350": {
     "fetched_at": "2026-12-22T03:38:22.916Z",
     "items": [

@@ -88,6 +88,10 @@
       }
     ]
   },
+  "g:iryan": {
+    "fetched_at": "2026-12-27T12:12:13.118Z",
+    "items": []
+  },
   "g:risingup-m1-40084": {
     "fetched_at": "2026-12-22T08:27:38.380Z",
     "items": [
@@ -271,7 +275,10 @@
       }
     ]
   },
-  "g:tap-m1-40381": { "fetched_at": "2026-12-22T08:37:39.426Z", "items": [] },
+  "g:tap-m1-40381": {
+    "fetched_at": "2026-12-22T08:37:39.426Z",
+    "items": []
+  },
   "g:victor-m1-13747": {
     "fetched_at": "2026-12-22T08:40:52.966Z",
     "items": [
@@ -1328,6 +1335,10 @@
         "source": "週刊女性PRIME"
       }
     ]
+  },
+  "p:isezakiyasuhiro": {
+    "fetched_at": "2026-12-27T12:06:44.033Z",
+    "items": []
   },
   "p:jinrikisha-m1-43635-2": {
     "fetched_at": "2026-12-22T03:56:43.996Z",

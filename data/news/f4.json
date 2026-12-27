@@ -1,4 +1,39 @@
 {
+  "g:beriberi": {
+    "fetched_at": "2026-12-27T12:12:18.125Z",
+    "items": [
+      {
+        "title": "森香澄がベリーショートに大胆イメチェン「無限の力を隠し持つ獣」大物歌手も絶賛、“あざと女王”の次なるステージ - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91bEl4M1RfdjNoQXMxQVZXUGtLYU1QS0J0X2xPMWJKdVhoZnprTDJ0MC1BaHlxWVdNZ1ZocHRmdTROY2J4S29GUjhLc2pNdjVsbkdubFVxSGwtT2h4My1TOEJFaFZTVHNGeHRBeEowNXgxQjZia1RYSWdSalZqakk?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 07:00:36 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "宮城・仙台市に観光いちご農園「あまいちベリーパーク仙台泉」OPEN！公式サイト＆公式Instagramを開設、予約受付開始 - STRAIGHT PRESS",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHU0dSa0Z6V183ZzRiejZ3OW5LbXZaOS1FNmg5aXRFMjFEUVBKUnRtZ2hEemhQdXRnanAzcTRkTHlVS0hreW5IbjlUa3pTRXhIZkI4?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 06:03:25 GMT",
+        "source": "STRAIGHT PRESS"
+      },
+      {
+        "title": "森香澄がベリーショートに大胆イメチェン！「msm」名義でクリスマスに歌手デビュー、椎名林檎プロデュースで狙う「あざと女王」の次のステージ（2ページ目） - 週刊女性PRIME",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BbkRLM3lCUlRTd0RZS085SUJac1RER3VOYnB3dkttblJPVU5Fa09qa205Z05STFY0QjdaQU1kcWMyaHdrY1psNkdmUGhwOVZlLUxVakV5T3o?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 07:00:00 GMT",
+        "source": "週刊女性PRIME"
+      },
+      {
+        "title": "【画像・写真】森香澄がベリーショートに大胆イメチェン！「msm」名義でクリスマスに歌手デビュー、椎名林檎プロデュースで狙う「あざと女王」の次のステージ - 週刊女性PRIME",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ab056bGhTOXZ1Ty1nUnB1YkdEM1lCc2JzY3hRTi1WVVVFTTAzd2JvWEphTDhULWR1aHZBZURJejJiSkZRSFViOGVkdU96aDlWOC00bw?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 07:00:00 GMT",
+        "source": "週刊女性PRIME"
+      },
+      {
+        "title": "ストローくんとベリーちゃんが忘れられません。 - ほぼ日",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBULTg2cFFHcHdkOU02anJibkJ5cXljSjAtUklpa3dhR2JEbEZnQkxKNDNYcHRoOG1mRGhfNTVDV3Q5TXhSSW5UdzZVeURYcWk2Uld3UzRwUlVlX1NHZm9zN3VxaHhyQQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 02:04:10 GMT",
+        "source": "ほぼ日"
+      }
+    ]
+  },
   "g:pacchune-m1-35991": {
     "fetched_at": "2026-12-22T08:25:36.088Z",
     "items": []
@@ -423,8 +458,14 @@
       }
     ]
   },
-  "g:y12574": { "fetched_at": "2026-12-22T07:57:14.146Z", "items": [] },
-  "g:y13616": { "fetched_at": "2026-12-22T07:59:51.789Z", "items": [] },
+  "g:y12574": {
+    "fetched_at": "2026-12-22T07:57:14.146Z",
+    "items": []
+  },
+  "g:y13616": {
+    "fetched_at": "2026-12-22T07:59:51.789Z",
+    "items": []
+  },
   "g:y14235": {
     "fetched_at": "2026-12-22T08:04:53.786Z",
     "items": [
@@ -2209,7 +2250,10 @@
       }
     ]
   },
-  "p:sma-m1-25396-2": { "fetched_at": "2026-12-22T04:25:58.450Z", "items": [] },
+  "p:sma-m1-25396-2": {
+    "fetched_at": "2026-12-22T04:25:58.450Z",
+    "items": []
+  },
   "p:titan-m1-19347-2": {
     "fetched_at": "2026-12-22T05:24:26.146Z",
     "items": [

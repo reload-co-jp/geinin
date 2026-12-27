@@ -1274,6 +1274,41 @@
     "fetched_at": "2026-12-22T09:38:52.886Z",
     "items": []
   },
+  "p:akagihosomacho": {
+    "fetched_at": "2026-12-27T12:11:28.917Z",
+    "items": [
+      {
+        "title": "お笑いコンビ・かけおち、解散を発表 青木マッチョ「相方である赤木細マッチョは9月末で芸人を辞めてしまいます」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbF9fX20wdDkwTE42OF8zcFM4RzQ0dVAxYl9penQ3MHBHVGtWUFNDOXR1c09TbU43R0VzVjdxZzVGTFNLRjl4NXQyZWdZOVRDaWpYeUdtTFFfLWNRUVE?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 15:52:08 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "2日前に解散発表したばかりの芸人に「なにその逆転？」大久保佳代子もビックリ - 文化放送",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdzRXeWNJam10TmhTLVplaXdBTjNLdkdBcnN2Y0l3WXo5SjZmQ3Q1TjZaMmpKOTQ3S3U2enhRWnVvZjlPVmVKVENfbkh5ZGtla3Q3YnNR?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 01:37:42 GMT",
+        "source": "文化放送"
+      },
+      {
+        "title": "「相方は消防士に」青木マッチョ・紅しょうがらが消防団入団促進サポーター就任! 麒麟・川島「知識があれば誰かを助けられるかもしれない」 - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92X3NzYTkwZXpwWTR1OThES0pHTmRTVklGX1FZUFh6MUpsY0RDNjRMblctQmJYZVJ6NkxJTEpoTHNtbl9ZMzFhcg?oc=5",
+        "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "かけおちの画像 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mNWZSdEp0aEF5OTN5WUU0a25SR09PeVRjekFwLVpILVZLSXowZVBJTFVJeEpQR1RGSUxFLThWY3FPN0VEaUdpYTVMeC1KcFZZZVFj?oc=5",
+        "pubDate": "Fri, 04 Sep 2026 10:44:49 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "かけおちのプロフィール - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XUndJU0MwM3BGOUt6YUpQZTlFcUpSQkJ3UkQ2UC12N213YkNaVFo1amF5QjR5UUZJNEtaZEc4WlVoMkladkJldg?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 16:06:15 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "p:artemis-m1-25056-2": {
     "fetched_at": "2026-12-22T03:47:08.277Z",
     "items": [
@@ -1651,6 +1686,10 @@
         "source": "CAMPFIRE (キャンプファイヤー)"
       }
     ]
+  },
+  "p:nagatsukakeisuke": {
+    "fetched_at": "2026-12-27T12:05:45.930Z",
+    "items": []
   },
   "p:ohtapro-m1-44362-1": {
     "fetched_at": "2026-12-22T05:17:19.847Z",
@@ -2625,7 +2664,10 @@
       }
     ]
   },
-  "p:y13139": { "fetched_at": "2026-12-22T03:28:44.394Z", "items": [] },
+  "p:y13139": {
+    "fetched_at": "2026-12-22T03:28:44.394Z",
+    "items": []
+  },
   "p:y13221": {
     "fetched_at": "2026-12-22T03:29:31.557Z",
     "items": [
@@ -3231,6 +3273,41 @@
         "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVGZkeDl2Q3ZkaU5CRFZyOXVhZmNLYk5GZW5YXy1jUGNkUzlyWXM5cTk0NkpkYkdJU2I0NzVqVmc5NzRxaWc?oc=5",
         "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
         "source": "Koubo"
+      }
+    ]
+  },
+  "p:yoshidauronta": {
+    "fetched_at": "2026-12-27T12:05:33.855Z",
+    "items": [
+      {
+        "title": "『ポリティカルパン』第2話に吉田ウーロン太が出演「悲しき泡沫候補です」【コメントあり】 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83dkl3SGZ5akZSWlhibjVoOGxGVEhfMkEzVE5MZXNUUm9pQXFTSHh1RzJQeW4tb3FoLXZTR3JYRHotN0ZpSjd6QXNwR01UTGIwR3pCd1Q3RW1ucUJFRWc?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 16:55:27 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "石原さとみ&amp;河合優実ら、チーム雅の顔寄せ合う仲良し集合ショットに「最高なチーム」「笑顔が素敵」の声＜ポリティカルパン - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FQWFfZ2lhMVZhbTdiaTlVdkJVVHpJZUZZczFVODZ5dF9hOVBQLVl6cGV5cEJKdjBxNVdqaXBhWVI1YUhybDh0aGJRaXExdw?oc=5",
+        "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "石原さとみ&amp;河合優実ら、チーム雅の顔寄せ合う仲良し集合ショットに「最高なチーム」「笑顔が素敵」の声＜ポリティカルパン - Ameba News [アメーバニュース]",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WSEZLOGhFNFZVQ1o5UFFlS3JzVjBKdWRNdTZmOHVGaHVfdkFXbjQtcTRQT29IcWZQS3RsUWw2bi1JbkVKTGtKdTVoZWlfVzlvdE5lTVZqS2s?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "Ameba News [アメーバニュース]"
+      },
+      {
+        "title": "JO1・與那城奨、「ポリティカルパン」撮影中のメンバー・川西拓実らに差し入れ持参し、「愛の人」「拓実くん心強いね」と反響 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XekwzNzJIZHFTbXBYc2tWeU1oaEJoMVozREwzY2hyWURfOUFJY3g0dzdqZlBkYjl6bm9WZ1Mwb29RVGlZUDBsRWRndjQ5dw?oc=5",
+        "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "「ポリティカルパン」わずか1話で…超スピード展開にネット驚愕 (シネマトゥデイ) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVUZXaDZ2UGYzRXBoSFMwODVzaTNmZHdvYTFIMGItSXlUZnpVb3VzLUR1UWFuaTZQXzBWNnpIVk1NQkFVZDFaNEVKYnJFN3VZbW4wMUZCeWhEVU9hcVZtaGZQOXgxY0dQbzgxY0g0bDB5bHU5b2dyNmVkNVBOVi1UdmhIVVdEcGhodThLV1BR?oc=5",
+        "pubDate": "Wed, 14 Oct 2026 15:18:33 GMT",
+        "source": "Yahoo!ニュース"
       }
     ]
   },

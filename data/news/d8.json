@@ -1689,6 +1689,41 @@
       }
     ]
   },
+  "p:moriseiju": {
+    "fetched_at": "2026-12-27T12:05:03.738Z",
+    "items": [
+      {
+        "title": "晋平太 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CRkx1eklmMG5jWDlBdlBFZlJIUjYzOTQ5MExucVJtVkk2ZV8yS2lTNkRHcXhkbVUwZFVvN0NVeFI5WnMybEJlRQ?oc=5",
+        "pubDate": "Fri, 04 Sep 2026 13:08:01 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "DOTAMA主催ライブ「社交辞令」にアーバンギャルド、fishbowl、もりせいじゅ出演 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2U243UnA3dDVLa3VpMUhDMmhUdnZJRHc3RmxSbEJOMldaWlNKcTBmSmJxaHhBaVN4QUoyMjJLRjVHMVpsVGhXS3JIMnc?oc=5",
+        "pubDate": "Wed, 13 May 2026 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "ラッパー晋平太が死去、親族が公表 - JOYSOUND 音楽ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84aGxxb2UtdUtVWExrZzBXVTlsVUtEZW5saDJuX08wR1BBaHprVFJaLTd1RzNScHY4MDNNd241blF5NWdMSklpMUl1OFVuYkdvV3c?oc=5",
+        "pubDate": "Fri, 07 Nov 2025 08:00:00 GMT",
+        "source": "JOYSOUND 音楽ニュース"
+      },
+      {
+        "title": "日本人なら笑ってしまう「クセすご替え歌」が340万再生突破！　息もつかせぬ畳みかけに「日本語勉強中の彼氏がパニック起こしています」（1/2） | ライフスタイル ねとらぼ - ねとらぼ",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMXJQd0FzUEdZNlE1aTFhSmhsYXM0UXFiaUg5dlNIc1Rnd1BiWDZaV0xDNFlFVzVNamtJS2Nva1VoM0xRTkZxZFdWclNvYmRvd25DUnNUMnZiQmdQRGfSAWNBVV95cUxPX3BPZHRDVXFiNG94TXlMa3lJcDVmSVVESlFBVGNneTcxdERfOER1TFIzYzY2QXJwb0dHc1k0WmVhc3NWSDg2MUF5YzdSTTlOZGxmanhGaTVWOWhDNW4tNFNCRjA?oc=5",
+        "pubDate": "Fri, 12 Jul 2024 07:00:00 GMT",
+        "source": "ねとらぼ"
+      },
+      {
+        "title": "もりせいじゅに関するお知らせ - 浅井企画",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uODY0WkplTkJZNGdHb2FILUJzSUhFWVhOQ0dINU5QZi1nVlRMVHI2eXV1WVBpRUNBTzVlN2xkSVFfZnduMFRSanpZZ1JwWWhEMXNJZHlTY0FZZw?oc=5",
+        "pubDate": "Thu, 30 Nov 2023 08:00:00 GMT",
+        "source": "浅井企画"
+      }
+    ]
+  },
   "p:risingup-m1-27636-1": {
     "fetched_at": "2026-12-22T04:14:48.314Z",
     "items": [
@@ -3053,7 +3088,10 @@
       }
     ]
   },
-  "p:y7928": { "fetched_at": "2026-12-22T02:54:17.703Z", "items": [] },
+  "p:y7928": {
+    "fetched_at": "2026-12-22T02:54:17.703Z",
+    "items": []
+  },
   "p:y8554": {
     "fetched_at": "2026-12-22T02:58:55.688Z",
     "items": [

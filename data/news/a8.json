@@ -579,7 +579,10 @@
       }
     ]
   },
-  "g:y12952": { "fetched_at": "2026-12-22T07:58:08.349Z", "items": [] },
+  "g:y12952": {
+    "fetched_at": "2026-12-22T07:58:08.349Z",
+    "items": []
+  },
   "g:y13612": {
     "fetched_at": "2026-12-22T07:59:50.787Z",
     "items": [
@@ -1172,6 +1175,41 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JRGtlQWlDZkNPY3ZFZk9hUmtjVWxJVTJBUXNjdm5TS1R2ZHJ5TWlEZy1PRWZvNERJbXZ2QzlxcHdxUTZwVHhNaHkyb2k3VkhLOWVUVncwYXVOc2RZUEtMQThMVi1FS1owdWc?oc=5",
         "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
         "source": "PR TIMES"
+      }
+    ]
+  },
+  "p:ishinoatsushi": {
+    "fetched_at": "2026-12-27T12:05:42.928Z",
+    "items": [
+      {
+        "title": "きょうのできごと a day on the planetの上映スケジュール・映画情報 - 映画の時間",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82TTFxRV9WbTQxd2JoZTNCTEdEcHdrRUx1RjBHNWc0bXNmUnA2NFkxMmhsSER3M2sybGNoTjZ0UER2UDF1WGhqeTFtZUduMVhn?oc=5",
+        "pubDate": "Wed, 27 Jul 2022 04:42:06 GMT",
+        "source": "映画の時間"
+      },
+      {
+        "title": "オキャディーのプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YNFkxN2pFZFBKYURtMlo4NzdBN0N1QWt0bURCUjJ0TkVwelNnbHdHclE5amVtM1dDUFN5RzVpNTBpekFmS1JaNXNOQQ?oc=5",
+        "pubDate": "Sun, 31 Jan 2021 22:36:39 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "緒方雅史のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ySW93azRUdjk0UnhmcEtBWDI1M21mTTVsQXktRmxFVXc1Q0tGQ3NOUFdmWGxQSHFiRUdCejFrOEhyanFaYXVDVlRHbw?oc=5",
+        "pubDate": "Tue, 26 Jan 2021 22:20:11 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "2ちゃんねるの呪い VOL.3(映画) - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tYllOVXlGeHpGM3hJLTF4WHMtZk9RdExDN2ItalJJYm5UM0VBaGZfbFkxdGQ3YUpPVXdKYk9qME5mRkVMWjZ2XzQ0dFE?oc=5",
+        "pubDate": "Wed, 11 Nov 2020 05:01:14 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "きょうのできごと／a day on the planet | あらすじ・内容・スタッフ・キャスト・配信・作品情報 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LaFhjWGcxUHJhWHJkY1h1T25JVkRFWjVqU1l0WENhN2k3Ums2RUgzdmRxbVk4UjNQSzRHRjJfYmtOZWNOdFNWU2xfSQ?oc=5",
+        "pubDate": "Mon, 19 Feb 2018 11:01:18 GMT",
+        "source": "ナタリー"
       }
     ]
   },
@@ -2245,7 +2283,10 @@
       }
     ]
   },
-  "p:y12658": { "fetched_at": "2026-12-22T03:24:30.317Z", "items": [] },
+  "p:y12658": {
+    "fetched_at": "2026-12-22T03:24:30.317Z",
+    "items": []
+  },
   "p:y13639": {
     "fetched_at": "2026-12-22T03:33:05.419Z",
     "items": [
@@ -3122,8 +3163,14 @@
       }
     ]
   },
-  "p:y7623": { "fetched_at": "2026-12-22T02:52:05.194Z", "items": [] },
-  "p:y8547": { "fetched_at": "2026-12-22T02:58:51.684Z", "items": [] },
+  "p:y7623": {
+    "fetched_at": "2026-12-22T02:52:05.194Z",
+    "items": []
+  },
+  "p:y8547": {
+    "fetched_at": "2026-12-22T02:58:51.684Z",
+    "items": []
+  },
   "p:y8811": {
     "fetched_at": "2026-12-22T03:00:33.189Z",
     "items": [

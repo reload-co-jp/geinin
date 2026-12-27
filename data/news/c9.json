@@ -2398,7 +2398,10 @@
       }
     ]
   },
-  "p:y12424": { "fetched_at": "2026-12-22T03:22:22.834Z", "items": [] },
+  "p:y12424": {
+    "fetched_at": "2026-12-22T03:22:22.834Z",
+    "items": []
+  },
   "p:y12491": {
     "fetched_at": "2026-12-22T03:23:04.000Z",
     "items": [
@@ -3074,6 +3077,41 @@
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhc2syWkxnSDVuc0t0MEI3TTZWdlFBZHVZeV9ydUtHdjFPNkpwWm43UnBIaTZCWkFwZ0lEZ21MZHhjMkdvZExRX0ZMQVpJRFZGcGUtVlJxb2JCR29qTHhWaDdLMjgxcDlWTWR0SVdWbV9JZldyaUs5VA?oc=5",
         "pubDate": "Tue, 19 May 2026 07:00:00 GMT",
         "source": "テレビ東京"
+      }
+    ]
+  },
+  "p:yoshikosan": {
+    "fetched_at": "2026-12-27T12:07:54.222Z",
+    "items": [
+      {
+        "title": "料理研究家の辰巳芳子さん死去 １０１歳、食文化や暮らし提言 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSUVhcmczTUZPZ1Nsa0stMWZlRjNlZl83YTR5dHVMUGNZaHFGT3lnamlrMVJqc1JIeDNpN3BGYjluN19zVjA4ZEsxN2tqMHBtZ3E3c3BGUmNHRXJlZk8zcU5DOTQ4YWk4LUMzMmFHMkpBWWxkdjRCNjFNUQ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 00:01:43 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "［櫻井よしこさん］母介護 愛情へのお礼 - 読売新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGhjeFJqRjFLSzJkclhHOFc5VmpobWNXR1ZZMFEwaUQ1OUhQRzVXYUlPUU8tcUZkODdlQlppdVVuNjZIWThNbjZZNWJHS1ZoN0tPb2huUWVkMkt0dVc0UWZFaDBnNHEzWC1BWUJKVjZMRTFQaUpzLVlSeUQ3ay1fem1Dc2UwN1dL?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "source": "読売新聞"
+      },
+      {
+        "title": "【大山マウンテンリゾート構想発表会 開催レポート】ガンバレルーヤ・まひるさん「私のフィジカルの土台は大山の自然」 よしこさんも絶賛！ ふたりが語る大山町の魅力とは？ - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wREo4eXN2dms0THNjcmFJVDllM09UUXNKVlJEU0RTNEd4d01JYk1LVk9ld1JtdHRxbktPdkh1WUJQMmpvNzlaQmlKSWloSGwtSDVhNnBJam5FNXM?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "source": "朝日新聞"
+      },
+      {
+        "title": "【佐賀市】よしこたんのアップルパイ｜茨城生まれのアップルパイ専門店！ - EDITORS SAGA",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZ1ZJcHA2bm1XQ0NTYy1HM1VQV2tuT1d4QzE0ZV9JX20yS1MtSjZ2Yjh6QjUzZ3VwLXRVRy0zeGNiYkNSQXRLcm1XMDF4VU1ycnBxOEIxM1RJRzlrWEVkR3FXWkpfb2xSRnVzdg?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 03:56:17 GMT",
+        "source": "EDITORS SAGA"
+      },
+      {
+        "title": "【参政党栃木】宇都宮市政改革委員・たかみねよしこさんとの対談 - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10Q2Q3dnNtaEg0aXR0RG95eXBLSXNpdTlqUWk4ZnZnbUFtOXI5WjFidlg3Q3hoNjFfNkVqM3luY0lfQldiY3JES3pPZ0RZRVlvQjM4N09YaHFXaDI3Y2Mw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "選挙ドットコム"
       }
     ]
   },

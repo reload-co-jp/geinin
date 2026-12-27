@@ -401,7 +401,10 @@
       }
     ]
   },
-  "g:titan-m1-44695": { "fetched_at": "2026-12-22T08:38:53.646Z", "items": [] },
+  "g:titan-m1-44695": {
+    "fetched_at": "2026-12-22T08:38:53.646Z",
+    "items": []
+  },
   "g:y11601": {
     "fetched_at": "2026-12-22T07:54:34.520Z",
     "items": [
@@ -651,7 +654,10 @@
       }
     ]
   },
-  "g:y14974": { "fetched_at": "2026-12-22T08:08:59.700Z", "items": [] },
+  "g:y14974": {
+    "fetched_at": "2026-12-22T08:08:59.700Z",
+    "items": []
+  },
   "g:y15032": {
     "fetched_at": "2026-12-22T08:09:14.778Z",
     "items": [
@@ -1520,6 +1526,41 @@
       }
     ]
   },
+  "p:kawamurayuuta": {
+    "fetched_at": "2026-12-27T12:08:56.418Z",
+    "items": [
+      {
+        "title": "東北高校新人陸上 2016 【男子】 結果・速報（リザルト） - ほぼニートの資格取得日記（マラソン編）",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkJhcHN4ek4xZTJiWDNWRkh5blVUVENucE1pbGR4QWFObXo1Qy15Mmp1bXRHVFF5bTd1UXBEai1TeWpFdFR2czVoNjYxampfMVM1OThjT182eExxYzZ2QjN1WU5DemNHY2ZMTVBwWTY2bmZyZ3NEY0hqSFNBcjB0SDJkNDZpdw?oc=5",
+        "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "source": "ほぼニートの資格取得日記（マラソン編）"
+      },
+      {
+        "title": "全国高校選抜スキー大会ノルディック2025/2026結果速報・日程 - ずっとスポーツ！",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBRWU3Z0RQek1yWHQ5MHZwcldIOGZ3QnY4VERRUl9wNmVUdHY1VXhBVjNrUUJjZGdBbXR6dGpCVzU4akZ0SjF4bE1xa1NpeXFFNEVyV0pjZw?oc=5",
+        "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT",
+        "source": "ずっとスポーツ！"
+      },
+      {
+        "title": "ボディビルは70名近くの高校生たちが全国から集結！＝8.24 全国高校生ボディビル選手権&amp;メンズフィジークチャンピオンシップス - FITNESS LOVE",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tYjBORjFHNkt3Z3lTeTRKaFRTbzZ6UGpyblkzNFBqb1FTdTExcG13VHZrNC1vNGRvemlLT2RMQmQtZVA0MFgyazBSWDczQ0gxSVUyUXdyOXlWOThJN1M0aUVkWlIzVDI1a09v?oc=5",
+        "pubDate": "Sun, 24 Aug 2025 07:00:00 GMT",
+        "source": "FITNESS LOVE"
+      },
+      {
+        "title": "高校生ボディビル＆フィジーク2025王者は誰だ？ 茅ヶ崎決戦の結果は【JBBF】 - vitup.jp",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90NjZLU09GNUNPMmp5SFQ1VWNVQ1YxRWwtZGs1SWhpaHhwcUhwV3FyTUZfNGR2aTFTakQ5UXNZa0t5Q3hfNjV4N0NZai1Xdld3eDVJaW1jTnFfMi1O?oc=5",
+        "pubDate": "Sun, 24 Aug 2025 07:00:00 GMT",
+        "source": "vitup.jp"
+      },
+      {
+        "title": "新極真会東京江戸川支部昇級者(2024年1月28日) - 新極真会について",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZ0FqUnF6WlZYeUZxZkxhUjJITGN4OUhjOWZvTzVocDUxZFlTd2xTU0Y5YWc3b0FpQXVvQW1jOEpUb3ZGSFQ4XzIzVmJoeVNRQ2FBMXRESFlhYlVWVldOWTB4NF9tNHJzd2lIMkFB?oc=5",
+        "pubDate": "Tue, 26 Mar 2024 07:00:00 GMT",
+        "source": "新極真会について"
+      }
+    ]
+  },
   "p:kpro-m1-23836-2": {
     "fetched_at": "2026-12-22T04:02:29.575Z",
     "items": [
@@ -1570,6 +1611,41 @@
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcWJYdTFXQlZ1S25mc0M4cGdtbkJwdm93N1hWX0kyMXhKUU9CWFJRX1YyVUVqdWRRd1YtakpTXzZUTElvNTdOZmZjbHBZeXZNTjJ2ejN3WDZGTGx1T1lYR19RM3VGSjh3cklPd3dFZ2pwR1BX?oc=5",
         "pubDate": "Fri, 28 Apr 2006 07:00:00 GMT",
         "source": "ITmedia"
+      }
+    ]
+  },
+  "p:m1-2495-1": {
+    "fetched_at": "2026-12-27T12:09:52.684Z",
+    "items": [
+      {
+        "title": "【先週の活動報告】週の始まりは北茨城市での辻立ちから。 - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jY1cxZ0pSbzM0dVZmaWtCOVd4RDFXNkdkbzZMQVYyb1ZxQnE2UFdFcTlTdHZYQ0tSX3BkenU2RkVRcmdBendYVXJHcUI3cWFER3g5R0FFSUE2aG44UFUw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "source": "選挙ドットコム"
+      },
+      {
+        "title": "【先週の活動報告】国会では、国土交通委員会において、国土交通行政の基本施策について3時間にわた... - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhaEhKOXNHYm5BQmpEVExtbkhiZ29vbElaZXc0Q0w4amt4V19jMDl3dzBrN2ljTVVXdzZGVUZQejJfY1ZuRmlmb1JyRUNJYkdaLUx6R0YxRWVwWUVMZ193?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "選挙ドットコム"
+      },
+      {
+        "title": "【先週の活動報告】先週も国会での政策議論や各種議員連盟の活動、関係団体からの要望活動など、幅広... - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UMGszQjdkZ1RwLUxSQ1g3ajRvalc1c0ZvaFRDbGhicThSN3REM01qbk1xSUc1OUlQaHAzUUpLSkxHSjR5NzNxaHNoSG1YanNNMzZBYjBXNkFOVzMzQXBB?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "source": "選挙ドットコム"
+      },
+      {
+        "title": "【先週の活動報告】先週も国会での政策議論や各種団体との意見交換、地元での活動など、充実した一週... - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMUNCazlYQWQ4QjJJS0xRUVJjdmhqSDkyQ0pUcFRNOUNOb0I4NDNEOEtvdWhBcmtRRGNmZmpoUUdFckFSd3FIb1pocDFtcFJ0LURKWkJxZjFIbUVEd1Rz?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "source": "選挙ドットコム"
+      },
+      {
+        "title": "【先週の活動報告】週初めは辻立ちで地域の皆様にご挨拶をしてから上京。 - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWFlDbVF3QWVVLVU5dzV2RVl3QWFnaXFRaXFEV3c5VnZIa2p6UWFrSUhYOFZTUXpCMHp1RTZOZXo4bVhld0Q4MG42WFRKWkRGcmFLYzJtal95SFJ1Y093?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "source": "選挙ドットコム"
       }
     ]
   },
@@ -2235,7 +2311,10 @@
       }
     ]
   },
-  "p:y10478": { "fetched_at": "2026-12-22T03:10:31.982Z", "items": [] },
+  "p:y10478": {
+    "fetched_at": "2026-12-22T03:10:31.982Z",
+    "items": []
+  },
   "p:y10629": {
     "fetched_at": "2026-12-22T03:11:57.330Z",
     "items": [
@@ -2336,7 +2415,10 @@
       }
     ]
   },
-  "p:y11316": { "fetched_at": "2026-12-22T03:16:41.458Z", "items": [] },
+  "p:y11316": {
+    "fetched_at": "2026-12-22T03:16:41.458Z",
+    "items": []
+  },
   "p:y11363": {
     "fetched_at": "2026-12-22T03:17:08.543Z",
     "items": [

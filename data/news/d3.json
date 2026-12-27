@@ -1346,6 +1346,35 @@
       }
     ]
   },
+  "p:komatsuzakikazuya": {
+    "fetched_at": "2026-12-27T12:07:38.149Z",
+    "items": [
+      {
+        "title": "【川崎競輪・G3】決勝の東北勢は中野―小松崎―渡部―佐藤慎―成田で5車が並び結束 番手・小松崎大地に最大のチャンス到来 - 中日新聞Web",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mMllyc1ZSVzlMVWdjTDZmSFpvcGl5RDNWRmJnM2pNdk0wa0NqVDJYUW5GS0dTSF80aS1LTzBaWGdmOU8yV1IxLVpyVFdaRl9KTUt6eg?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 13:09:26 GMT",
+        "source": "中日新聞Web"
+      },
+      {
+        "title": "【競輪】節目の通算３００勝に王手の成田和也「小松崎（大地）に先を越されたので、今回できるように」～川崎Ｇ３ナイター - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WLUk5S2JkblRDbmtaeFBULWdBRTZNSEJPaG9ZZmYyRlhlQ1hKbEs0WlNGUFNaczd4LU4weW1nc05fSzlQaXJGeHMxNDEteXlMZ3hVVU8wOHZwempSX1J6djRB?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:51:00 GMT",
+        "source": "スポーツ報知"
+      },
+      {
+        "title": "【競輪】成田和也は初日特選２着発進「状態は悪くない」準決勝は１１Ｒ～小田原Ｆ１ - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwbXJyZTMtQ2wzdWhBQWdXaTQtTFBvQnV4YWdLUzB4WjY1bDRuZ1Rfakt3UUxVOGpVTG1KUUV5VHRvSXFPQ3pFcndCQTdPalJrbFRvWVZ2TkNkR1h4YkRwQ0NR?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "スポーツ報知"
+      },
+      {
+        "title": "【岸和田競輪G1予想】12R決勝メンバー決定！ 郡司浩平が諸橋愛と連係！ 古性優作は単騎！／高松宮記念杯競輪2022【並び予想】 | 競輪まとめ - netkeirin（ネットケイリン） - netkeirin",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRnN2dlJCUWpLLVJ1MXQ2RmZKOWZESmsybkpxeUlQTC1aOVRIWkZPaTZMTlY3YnV4RnV1R3FtZmFyYzJGanV4aHVMcnh5VVpNdVVPYzY0YVJSV09pQVJMN2x4ZjkyZEJ1b1J4TtIBckFVX3lxTE9ORUtXSS11ak0zQkFLSHNrdHMwcTNVRlNsOTdwME44V2RCTDJyMWVQbFNxbi1lV0tiX0Vtc1djTy1KMFozSmxDX1R0NFJiWFpnN1RLNnBBNTZVdWZQclZYU2dlVzZVa1JMTWhCTmthU2Z3UQ?oc=5",
+        "pubDate": "Sun, 19 Jun 2022 07:00:00 GMT",
+        "source": "netkeirin"
+      }
+    ]
+  },
   "p:ohtapro-instantjonson": {
     "fetched_at": "2026-12-22T04:10:42.117Z",
     "items": [
@@ -1713,7 +1742,10 @@
       }
     ]
   },
-  "p:sma-m1-44333-1": { "fetched_at": "2026-12-22T04:27:41.945Z", "items": [] },
+  "p:sma-m1-44333-1": {
+    "fetched_at": "2026-12-22T04:27:41.945Z",
+    "items": []
+  },
   "p:watanabe-3000003-1": {
     "fetched_at": "2026-12-22T05:35:49.141Z",
     "items": [
@@ -2022,8 +2054,14 @@
       }
     ]
   },
-  "p:y12686": { "fetched_at": "2026-12-22T03:24:46.417Z", "items": [] },
-  "p:y12800": { "fetched_at": "2026-12-22T03:25:46.658Z", "items": [] },
+  "p:y12686": {
+    "fetched_at": "2026-12-22T03:24:46.417Z",
+    "items": []
+  },
+  "p:y12800": {
+    "fetched_at": "2026-12-22T03:25:46.658Z",
+    "items": []
+  },
   "p:y13766": {
     "fetched_at": "2026-12-22T03:34:18.721Z",
     "items": [

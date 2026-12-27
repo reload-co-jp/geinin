@@ -510,7 +510,10 @@
       }
     ]
   },
-  "g:y14483": { "fetched_at": "2026-12-22T08:06:30.138Z", "items": [] },
+  "g:y14483": {
+    "fetched_at": "2026-12-22T08:06:30.138Z",
+    "items": []
+  },
   "g:yoshimoto-m1-21818": {
     "fetched_at": "2026-12-22T08:47:39.138Z",
     "items": [
@@ -736,6 +739,41 @@
     "fetched_at": "2026-12-22T09:33:35.615Z",
     "items": []
   },
+  "p:daisu": {
+    "fetched_at": "2026-12-27T12:04:30.601Z",
+    "items": [
+      {
+        "title": "冨士ダイス(株)【6167】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVmc2NHFNNmpIZFhZZkRmZTF6LUIwLWV6anYwYkp1dlJUSWd0MWx0OVBFVG5BT2RSS3NLQlNGcHpDRk1RVTR1R1lKQ3Z3ODRqdWc?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "冨士ダイス(株)【6167】：掲示板 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aSDBHZXlmS1l4aF8takNybk1fYXVRUGtWVG9pTk4yc00weE5XUHJ5WUxlSzJZRUJubkVkU0NsNk40eG5rdWRuQ2V3TjF3NU4xVXowLWQ2MDFxQQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+        "source": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "Da-iCE CUBE「工藤サンタ」生配信 (大輝) - SCHEDULE - Da-iCE",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKMktjckJjajdYamlyNFg2TExNa2NxS0JXWTJEN0RjUUVrSlVKWlFjNGxkdXNsVE5nMG5EU2otNUlYMVJZcUM2YXBjTXBWa0pCd0E4MmxDQVgzcG1P?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 10:12:45 GMT",
+        "source": "Da-iCE"
+      },
+      {
+        "title": "前場コメント No.9 フジクラ、ＪＤＳＣ、セック、冨士ダイス、ＬＴＳ、アサカ理研(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVh6NEhBcGdTR1JZVVY4bUlGaTA4UVcwYV9pQnppS28tNGhzZklFbkNWdjhCVzRvOWEzTTF6cFcyU01XWkk2Mkhpa2FKeXNzS3prN0cxQlU4ZDlBckU2S210d3VlMlBtT0lIWkNyLVBtQkh3Y1FKT05OaFZ1VGQwR2VwR2MtWVU?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 02:31:07 GMT",
+        "source": "Yahoo!ファイナンス"
+      },
+      {
+        "title": "1/11（月・祝）「松本山雅FCファン感謝デー 新春！山雅祭り」限定！グリーン会員入会キャンペーン「ラッキーダイス」開催！ - 松本山雅FC",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVV9pSHluaUN0Qnc0ZGNLVGJDbEtJNVlxa1RydTlDVDdXaUpGV1VqRHZma3dsYWFuWXpZOXVEWV9xTHpqNG51bnJsUHR3aXVqSjgw?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 02:04:26 GMT",
+        "source": "松本山雅FC"
+      }
+    ]
+  },
   "p:firstagent-m1-33503-2": {
     "fetched_at": "2026-12-22T03:49:56.050Z",
     "items": [
@@ -850,6 +888,35 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tTGtTblVwWFp5YXFLanZsdlpNaG9FQWVSdzJpbHJ0bXB2blJsTXVwZmZrRHFNaWtvVElXcS10aHIxRng0UkRsdkNxaVZ3NmRCNm10aU1saEQ2T3Zy?oc=5",
         "pubDate": "Thu, 23 Apr 2026 07:00:00 GMT",
         "source": "YouTube"
+      }
+    ]
+  },
+  "p:horisachiyo": {
+    "fetched_at": "2026-12-27T12:07:42.210Z",
+    "items": [
+      {
+        "title": "11/2（火）～11/30（火） 佐渡市展 無監査者版画展 - さど観光ナビ",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zQ2pkb2ZCUVpSRXRMUUlCaG5rRUdsaWZyWTBJZWZTTG1DdkZWLXMzQ3F6YmFqdzNfckJNNGplTDN6dHc5S1ZtN3BfZmp2ZUJBTWVKLURicw?oc=5",
+        "pubDate": "Sat, 16 Oct 2021 07:00:00 GMT",
+        "source": "さど観光ナビ"
+      },
+      {
+        "title": "新潟）版画展「太陽のとまと」始まる [新潟県] - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTmJCTXg0N05pQXFRMGJYR3VvQ1ktMms1b05JUk1kVUdOS3IzY0E0eG5CRDZJb2ppamxjM1lzSzVUNHlVSDI0RHJQaFE3cUlxaElLVVZiU0xkRktFNUlxamFuUE9WUQ?oc=5",
+        "pubDate": "Sun, 12 Jul 2020 07:00:00 GMT",
+        "source": "朝日新聞"
+      },
+      {
+        "title": "大久保 茂和さん | ALUMNI - TSUKUBA JOURNAL - 筑波大学",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kNWpPZV91aUJVYUt5LVFEMnhWMW14QjJoamlYREtRNlFoS3FDS0JPOVdrbEw3VVZYSDdFM2ZPb3VGcXA1N1lNZUdrMHc0OXdUOFBWWVRZN05Qdm0tQ2N3YzZlZGEyclBMVjBySA?oc=5",
+        "pubDate": "Thu, 15 Jan 2015 08:00:00 GMT",
+        "source": "筑波大学"
+      },
+      {
+        "title": "上堀 幸代さん | ALUMNI - TSUKUBA JOURNAL - 筑波大学",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUUDU0QXF2YXRiQWdfUDlFMXdsemtESmwtNHBWeW9STVlQMWlhV3Q1aDZXWHUwczVtWGlLUk45OEJ5X2RfSURBVm5IekQ2S3ZqVEdmTG41czVMTGRPelY5MUV1M0lRZk5EM055Ng?oc=5",
+        "pubDate": "Mon, 05 Jan 2015 08:00:00 GMT",
+        "source": "筑波大学"
       }
     ]
   },
@@ -1243,6 +1310,41 @@
       }
     ]
   },
+  "p:saijoumitsutoshi": {
+    "fetched_at": "2026-12-27T12:04:01.505Z",
+    "items": [
+      {
+        "title": "大鶴義丹、40代で舞台を主戦場にした真意 「BreakingDownみたいな感じ」と語る魅力とは - ENCOUNT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13MEZ6Z3NPUUdRdzQ1cWt0UGRIekdtSzhfaWxtRmduOHRfZlFORzN3NTJxSHl1QzRuUUU4QU85RzFOVU8zY2lxR2RabU5Mc2s?oc=5",
+        "pubDate": "Tue, 14 Apr 2026 07:00:00 GMT",
+        "source": "ENCOUNT"
+      },
+      {
+        "title": "【前編】廣瀬智紀・北原里英インタビュー！映画『HERO～2020～』「斎藤工さんのパワーを感じました」 - ランランエンタメ！",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JRXVSZjlZVHZ0eV9FR3FFSlcxRkVWanQ3ZHpQbGM5ajFldkJJd0VEaGtiazQ4WERacDFPblpVTEg3RVc5WmVwd0JFTWYtMi1iUVprU3BxU0ZQaG8wb0FLLXIxSQ?oc=5",
+        "pubDate": "Wed, 05 Nov 2025 13:09:09 GMT",
+        "source": "ランランエンタメ！"
+      },
+      {
+        "title": "晩酌の流儀4～秋冬編～ 第2話「ラムギョプサル」 - TVO テレビ大阪",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYeDF5VC1QS1p4RHZPWUt4Z3hXVGFmNXU3bjlBNi1oa0lUVUZFYlRJaDVneFlLS21GaXZtakNIMUpsLVkxQldkeGQ1bVVlY1FGZndxVmlEQUo4Y0RHcHdPd1pJMA?oc=5",
+        "pubDate": "Fri, 03 Oct 2025 15:41:30 GMT",
+        "source": "TVO テレビ大阪"
+      },
+      {
+        "title": "想像を超える、演劇の可能性を小劇場から。 - クラウドファンディング - READYFOR",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qZXZnb1g4R3BrZDJrRE9zOUNhVlBfaHVBSzJfTzNWV0RQUlJIcmJhT3QyMWl2NXhRb0ExcW0xWVNaYkJ1aUtMb1V3cTM?oc=5",
+        "pubDate": "Fri, 04 Jul 2025 07:00:00 GMT",
+        "source": "クラウドファンディング - READYFOR"
+      },
+      {
+        "title": "TAIYO MAGIC FILMが3年ぶり本公演、⻄条みつとしの新作「タイムマシン・ファミリー」 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wYl9CRFB4Zk1aUHdoY0luQ2l4Q0hzQ0RKR1B1OTFPMGg4bEZLWERZTU5ENGJZaGFkUDZ0UWtKMHMzMmliQkpNaVJxdWo?oc=5",
+        "pubDate": "Mon, 12 May 2025 07:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "p:sendai-t-rise-m1-40836-1": {
     "fetched_at": "2026-12-22T04:15:20.514Z",
     "items": [
@@ -1497,7 +1599,10 @@
       }
     ]
   },
-  "p:sma-m1-43696-2": { "fetched_at": "2026-12-22T04:27:34.863Z", "items": [] },
+  "p:sma-m1-43696-2": {
+    "fetched_at": "2026-12-22T04:27:34.863Z",
+    "items": []
+  },
   "p:sunmusic-m1-1183-1": {
     "fetched_at": "2026-12-22T05:18:30.122Z",
     "items": [

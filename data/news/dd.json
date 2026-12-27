@@ -1,4 +1,39 @@
 {
+  "g:gobanrokuban": {
+    "fetched_at": "2026-12-27T12:12:38.237Z",
+    "items": [
+      {
+        "title": "【競輪無料予想】「平塚競輪F1 ナイター 2日目」2026年12月27日 全レースの予想と注目ポイント※投票はみんなの競輪で！ - 輪pedia",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IWXA0dEtId01CSzREMEphSE9xaG1JU09kWGVhZTZYMTBqcUsyQ2xCRGJKQ3h3dDRLZ1hfRlJ4dDc2enJidXVIcGZidENMX3JPMzZaT0x3?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 00:10:18 GMT",
+        "source": "輪pedia"
+      },
+      {
+        "title": "【全日本フィギュア】しょまりん5番 りかしん6番 いくこう4番…アイスダンスRD滑走順（スポニチアネックス） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UYTZCM2YtLURYZUpaRDk1Z1hiZkgxX0VtendzOVpLa3NUT1VaYmZrQlM3TmpvMFJFVWhvSTlzbm5oM3hhdEQ2MUVBTUdNRTVNZklBQ19EckdXZmxuSVBEVnNSSlg5bmdhNGpXdllIYy1XWERhTkVHNlMtZ1Nta00?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 10:43:49 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "府中ステークス - 2026年5月3日東京9R｜プロ出馬表 - 競馬予想のウマニティ",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXRfQWtFTUhVeHZ6SjN1cXNvMW1lMjRUOGR6dnFWUHlSanBDOXoySXZIUi1EWHBzLTMxblBIb2ZMbHFCdWNoLW1KRUZLNGQ0MnBxSHpWZlFLN2NVT2xYVkhUdndscXhkY0lXeWROckJWQ3JhdVplUHBEVGs2Uk1jRHhFTQ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 07:18:10 GMT",
+        "source": "競馬予想のウマニティ"
+      },
+      {
+        "title": "【香港スプリント】快速女王ピューロマジックは５番ゲート 世界最強スプリンター・カーインライジングは６番ゲートから３連覇を狙う 枠順確定 - UMATOKU | 馬トク",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pa2VySThKSC0wakw5TzNrdVY4dVQ4Z1NpZnd1VnRmX3dQUlJjVkhhUWdzOWFYSk4xTlJVdnVNZDU0cHM3WnZxVnNhRDZocGpfLWtSNFB2R0VnZHhCTmcyMzI4ZXJlX1RZZTU2NGtn?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "source": "UMATOKU | 馬トク"
+      },
+      {
+        "title": "【香港スプリント】快速女王ピューロマジックは5番ゲート　世界最強スプリンター・カーインライジングは6番ゲートから3連覇を狙う　枠順確定 | 競馬ニュース - netkeiba - netkeiba",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyMTZSb2lHcGFFVGw5TjlPRFczVDZGSENqczZtUUlZM2lkNWZVMkU1UnZaZjVDUlVHMU5QYVNPamsycC1zU1ExZVhvMEJldlZDbjEwQ1lIM3REZzJBQklTb2NQWllTZWV4V1hkanNfcWHSAXZBVV95cUxOYVZVbjhUVWhhOU10R1Z5bzgwaEo2Y0QzZUV5b1UxYjVLRnlHVEd2MjgzbUtoWERrWTJ6SkNIUDZtZGZwMlhxSmtRQS1LUl90WTdyaHY0VXhRX2ljTjNraVRYaXgyZ1V5TmFTbkpwVTI5Q3JYYnBB?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "source": "netkeiba"
+      }
+    ]
+  },
   "g:konyamohoshigakirei": {
     "fetched_at": "2026-12-22T07:36:37.807Z",
     "items": [
@@ -1686,7 +1721,10 @@
       }
     ]
   },
-  "p:y14347": { "fetched_at": "2026-12-22T03:38:20.871Z", "items": [] },
+  "p:y14347": {
+    "fetched_at": "2026-12-22T03:38:20.871Z",
+    "items": []
+  },
   "p:y14556": {
     "fetched_at": "2026-12-22T03:40:30.408Z",
     "items": [
@@ -2272,7 +2310,10 @@
       }
     ]
   },
-  "p:y8900": { "fetched_at": "2026-12-22T03:01:10.280Z", "items": [] },
+  "p:y8900": {
+    "fetched_at": "2026-12-22T03:01:10.280Z",
+    "items": []
+  },
   "p:y9518": {
     "fetched_at": "2026-12-22T03:05:00.585Z",
     "items": [

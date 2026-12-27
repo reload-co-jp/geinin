@@ -3035,7 +3035,10 @@
       }
     ]
   },
-  "p:y14756": { "fetched_at": "2026-12-22T03:42:36.975Z", "items": [] },
+  "p:y14756": {
+    "fetched_at": "2026-12-22T03:42:36.975Z",
+    "items": []
+  },
   "p:y4375": {
     "fetched_at": "2026-12-22T02:40:19.190Z",
     "items": [
@@ -5019,6 +5022,41 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCcWRtUExfajkydnFrUXFfWG9ieUxRQmRGdkZzUE1IbnJBSUpBTWlUVklORkU0cHE0UWROUDhqcGZ1OWhNS2IydEZLbklFUUlzekFDbHVMelVsTTQwNVY2Nktn?oc=5",
         "pubDate": "Sat, 24 Oct 2026 07:00:00 GMT",
         "source": "スポーツ報知"
+      }
+    ]
+  },
+  "p:yuma": {
+    "fetched_at": "2026-12-27T12:04:28.596Z",
+    "items": [
+      {
+        "title": "「今まで夫の笑顔を見たことがない」優しくて家事もこなす真面目な夫→10年目に気づいた特性と息苦しすぎる結婚生活 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93c1V5OW5lTzRBQXJ5YXY1Z2dlLVgzY2FiWUZTTFVNWkdnNndacDE5d1RtV09KaVg3cnBLMkJnMmdxdGM1SUZhSm1rVVFlT0oyS3NZQw?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 23:09:11 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "オンラインフィットネス「チルスペースリモート」がサブスクリプションの提供を開始 7種類のエクササイズが受け放題に - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UcXRvQ3ZfRVAxb2xYck4zUzhvRVNsWEk0VUc3NmdLdHotT0EtRmhMR1NrYUJXczJJVkd2MVl0cFJNaGdfa1hXTUs2Tm9DdUZGTU9PTWllTW01RG5xekFVLXluRU1QRFhnTE5N?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 15:37:18 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "【実話】病院で娘の発達障がいが発覚!?子育ての意見が合わず心がすれ違っていく夫婦 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1Q0dIYldoVUxYM1o0dFR4eEhYVy1xX2xhVm9zaEd5S21wYUlDZXhHSzFPWWczcEI2QS02MGdtVi1nZTdmWWdVTnpINzIya211c3JMZA?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "source": "ニコニコニュース"
+      },
+      {
+        "title": "“未確認生物”なVクリエイターたちがユニットデビューを目指す！ TikTok Vクリエイタープロジェクト「UMAAA(ユーマ)」が始動 - PASH! PLUS",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93ZGxSWGpibHZHdml2aDBQaFA2N00yQkRqRVBGM2k2bkJBU2ZIU0dBY0V0TlFkTHJfWV9hWkJwVDZnTGJEV3hxWklQSWZPaDJOM01uSk9YT3c?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "source": "PASH! PLUS"
+      },
+      {
+        "title": "BEverse、Global GrowthとともにTikTok Vクリエイタープロジェクト「UMAAA（ユーマ）」を始動！第1期生を募集 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbXozQWk1czlxb0FyZm1fSVhoYm1fNWRuQnZ1SmRkZVN1ckNtTmwxVk1DNlJjT1JYeXN3aS1zU0pudGl4ZEM2SmdMN3h0MjRHQjFqUE0yZVdOSW5uckNXeTA3YUltcmdOb05n?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "PR TIMES"
       }
     ]
   }

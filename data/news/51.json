@@ -88,6 +88,41 @@
       }
     ]
   },
+  "g:guruvirabisshu": {
+    "fetched_at": "2026-12-27T12:13:24.439Z",
+    "items": [
+      {
+        "title": "Groovy Rubbish - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hUkE3TkxfbjVTZHMtVDBqVm5EM2FHNDJiTDQ1MEVPREdhRGRWQXFrQk9DMUdvOTZjYUFaRFE4bk9jT3RHTGl6SA?oc=5",
+        "pubDate": "Fri, 04 Sep 2026 07:01:41 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "オンラインやついフェス ＞第一弾で眉村ちあき、サニーデイ・サービス、いとうせいこうら - BARKS",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yX0pFZy1EczdLSm5SQ1hFYlZrT0kwRkRjc3NwcklDSUJUUDh6TGg3RS0tc2xwWS0yU1hleHA5Zmhtdw?oc=5",
+        "pubDate": "Mon, 09 Jun 2025 18:06:55 GMT",
+        "source": "BARKS"
+      },
+      {
+        "title": "Groovy Rubbishが解散「音楽性の違いにより」真野は音楽制作、類家は芸人に - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzeG9MRUI4bWZlRkJxQVpMUGJXRlBSdFotZzNwalMyTEpjT0tocU9aVGd5YkRzRHlpZzg5Qm5fZmhzVnNrUmREdE5KY3JEWHdpSTdvRkFUNGVRME9sTUtV?oc=5",
+        "pubDate": "Wed, 27 Apr 2022 07:00:00 GMT",
+        "source": "ぴあエンタメ情報"
+      },
+      {
+        "title": "Groovy Rubbishが解散「音楽性の違いにより」真野は音楽制作、類家は芸人に - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yWExKaWxZMzJsY0FVcjQ4R21QelNKRV8xV2JjMTlMX2pGd1M5YW9sd3FNZ3RUWmk3UDh6WGZza3JXQlBlbkFkUEJYcE1pQQ?oc=5",
+        "pubDate": "Wed, 27 Apr 2022 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "ママタルトから虹の黄昏まで36組のネタ一挙放送、互いを褒め合う楽屋トークも - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44VkRGM0xtc3pxSk1uY2RFQ0ItRDVCTU04U0Y3RWExdEVJWE9vNlZkTWlYVU5lTzE5bWZSZ0hsX3ZJa3dTYTZVVmlrUS1zQQ?oc=5",
+        "pubDate": "Tue, 29 Mar 2022 07:00:00 GMT",
+        "source": "ナタリー"
+      }
+    ]
+  },
   "g:sunmusic-m1-43807": {
     "fetched_at": "2026-12-22T08:36:30.220Z",
     "items": [
@@ -2052,6 +2087,17 @@
       }
     ]
   },
+  "p:m1-15281-1": {
+    "fetched_at": "2026-12-27T12:09:43.673Z",
+    "items": [
+      {
+        "title": "お笑いコンビ「アン縫い」が解散　結成１年で初出場した21年Ｍ１で準々決勝進出 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVVRIeEc5dmhrZmhuVFZqZzhGWWo0TmdJdzBPa0I4bTNZV2ZCQkRjUGdTS2J1cVItUVlwLVZ1LWZNQm1KQ2hMNXFHNV9jN3BFdkU3dTRZbUx2Z0l0UENxYTI5eWQzUkpsekxoUXZzM2ZYMURuRTNn0gF_QVVfeXFMUG9xNnVSMEhfYWtHYkhGWGpPaTV5ZmM2Wl9MdXZ3b3dxZ0wtd1ZaeEwyRzNIeHM4RXZrN3J2M3VCTS11ZHY1a3dQTjktbllSRUdDRU44ZFpCaFM2M2Y1eFB0QkY3VW5FTlgtWVotVGxQRUVQOXdRbWxoZjQ5aW0tVQ?oc=5",
+        "pubDate": "Mon, 31 Jan 2022 08:00:00 GMT",
+        "source": "日刊スポーツ"
+      }
+    ]
+  },
   "p:maseki-162-1": {
     "fetched_at": "2026-12-22T04:04:57.470Z",
     "items": [
@@ -2730,7 +2776,10 @@
       }
     ]
   },
-  "p:y12396": { "fetched_at": "2026-12-22T03:22:05.745Z", "items": [] },
+  "p:y12396": {
+    "fetched_at": "2026-12-22T03:22:05.745Z",
+    "items": []
+  },
   "p:y12460": {
     "fetched_at": "2026-12-22T03:22:46.919Z",
     "items": [
@@ -2891,7 +2940,10 @@
       }
     ]
   },
-  "p:y12846": { "fetched_at": "2026-12-22T03:26:07.737Z", "items": [] },
+  "p:y12846": {
+    "fetched_at": "2026-12-22T03:26:07.737Z",
+    "items": []
+  },
   "p:y13131": {
     "fetched_at": "2026-12-22T03:28:38.333Z",
     "items": [

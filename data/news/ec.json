@@ -608,7 +608,10 @@
       }
     ]
   },
-  "g:y14688": { "fetched_at": "2026-12-22T08:07:46.384Z", "items": [] },
+  "g:y14688": {
+    "fetched_at": "2026-12-22T08:07:46.384Z",
+    "items": []
+  },
   "g:y6285": {
     "fetched_at": "2026-12-22T07:43:44.242Z",
     "items": [
@@ -2143,6 +2146,41 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DbnhuMV9Yd2E3S21FM25DdVNQSjVHbUhtZWtHUlBCdDBzc19pZXdnSFN5RjlTdk96bkZQSE5HLWY0Wk9oMWVwdWUwZmE4VEZYcGVNSmtOcFpYaEJtU2ZWSWE4TVY?oc=5",
         "pubDate": "Thu, 12 Nov 2026 10:14:00 GMT",
         "source": "十勝毎日新聞"
+      }
+    ]
+  },
+  "p:shimomurakeita": {
+    "fetched_at": "2026-12-27T12:06:32.019Z",
+    "items": [
+      {
+        "title": "ジソンシンが解散、酒井はピン芸人として活動、下村は引退 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZbWJrbEpJaXlmQzl5UWRsVEhiR09NOFd2MkJHWTZoTmlySHZQWFE1ZGtaVnhWRHFSaDZqU3NzZXJhcjdhOVJra1RXUFFPdw?oc=5",
+        "pubDate": "Sun, 27 Mar 2022 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "ジソンシンが解散、酒井はピン芸人として活動、下村は引退 - ぴあエンタメ情報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaeUY5WHVMRDRhelVqMjRDOFpNbThNeFJJR3hRNm12SWR3SkZWaE1TWkY5eTduclhyRmdfdVBYR1NxZ2NQcmFBRVBMS192UVRuY1hMbTRwUHlqOEtUemhv?oc=5",
+        "pubDate": "Sun, 27 Mar 2022 07:00:00 GMT",
+        "source": "ぴあエンタメ情報"
+      },
+      {
+        "title": "“男も惚れる”エピソードに騒然!? 見取り図リリーを愛する芸人たちが集結 - Fany Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lbUFGbGhqOEN3clg0MGNLMjJvLXNMUXRsWlRSQUVYYmc2TTVUbENTMTZFM1FGQlE4SmRBekNxY0pLUWpTRGRF?oc=5",
+        "pubDate": "Fri, 23 Jul 2021 07:00:00 GMT",
+        "source": "Fany Magazine"
+      },
+      {
+        "title": "酒井孝太のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NbUk0czFQWk9JYzJsdUtnS1FqUGxpcm5MTTV5cENWY2F0VV9RM0F3YlAzVjJ3LVN2eGlMYm1xbV9lTzVRdENHV2pSNA?oc=5",
+        "pubDate": "Sun, 31 Jan 2021 07:49:41 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "Yahoo!検索大賞2018の流行語部門賞は「大迫半端ないって」、ネクストブレイクにジソンシン・KissBee・世武裕子 - GIGAZINE",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ENmVTTGpQUnRtMm55YmxDNDF0b0xJRkVvUnZpVlkwX1k2b0hCRXI0YXB5ZFZtajNwSy12RmpvdHVnTTNRRXcxQWMyNVlOTnpsTW9iR05TRmxpWGM4dHdCbVgwZU9mbjB0LVZF?oc=5",
+        "pubDate": "Thu, 29 Nov 2018 08:00:00 GMT",
+        "source": "GIGAZINE"
       }
     ]
   },

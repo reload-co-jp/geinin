@@ -1,4 +1,39 @@
 {
+  "g:enerugi": {
+    "fetched_at": "2026-12-27T12:12:05.102Z",
+    "items": [
+      {
+        "title": "人付き合いで消耗するエネルギー、“ソーシャルバッテリー”。そのメカニズムと充電方法を専門家が解説 - Vogue Japan",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uWlFTUUF1T1NOenN6Wlg0Nm40NFdmVDdyc3pfcm1NU1F6MGZTZUNJQmZ2YkU2NTBQMjkweUdOS3hPS2JEbkVITnUydEFwT3FSWENhd05XM1B0QXhKTG50aWRtX1RfLUwwcGpDeHE0TTNhTTFkbXc?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 01:00:00 GMT",
+        "source": "Vogue Japan"
+      },
+      {
+        "title": "国の蓄電池戦略はなぜ名称ごと変わったのか――「蓄電池・電源産業戦略」への改称を読み解くウェビナーを開催 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XWkRkOVJQcV9wVTNiRGRjVUZ0VGxNTlMyc3IteUVrLWlTWWtYZEc2R0xHNVQ1Tk9GUlF0RmZkZm9rbXhQVjlfYmdLdnpqYnVzemlRaDhUdTZOWGFtVHFILUhaNnIteFgxb3RB?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 09:00:02 GMT",
+        "source": "PR TIMES"
+      },
+      {
+        "title": "なみえミライエナジー 福島の「今」を知る視察事業を推進 - 月刊「事業構想」オンライン",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSlNFQ2czbmo0aTBqUTFlTFd1WVJhZ1pRYm9zWjF3YXlhWDYwZDliWWFLNjhaVTJlTHFPcU1McTFpYlc2anZ5bkU2OEdoSl9HZFhiai0xdGNpTzFTR0pvLWpzU2pLTmFaUjZIdm1hUXFKZHY2a0lFdThYTW1WMkk?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 11:09:08 GMT",
+        "source": "月刊「事業構想」オンライン"
+      },
+      {
+        "title": "伊藤蘭 きらめく茶系のロングドレスでバンドと集合ショット「何ですかこの美しさ！」「エネルギーをいただきました」（LIMO） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BVGRmbWc0dFUtWk5CZ2tTQjMxX3BPZ0FOS2w5aXhpRTdPQ0NiSmxwN2pheFhWSEpvVFpYdXdVajYtNUhHT18tanR0Qzk1aXJMM2J5RjBNclF6UzZnbzJPTTF0bHotRG5fcFQ2SFZwaGJaSmpmVklQZW1XMEd5anc?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 05:42:00 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "開星のＧＫ木原慧大 悔しさは未来へのエネルギーに 王者・立正大淞南と『七度目の正直』かけた決勝 - 山陰中央新報デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yYXh4U1FPangtMlFhX2xNMEpGSHk3NFNKbUhuNXNhM20xYm8zaTdDeVFwQ3Q1UkI0WUkwTmwzVjR0aFFGWGlYLTJtYjlETU53LU9QcWRpM0VSeHM?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 01:00:00 GMT",
+        "source": "山陰中央新報デジタル"
+      }
+    ]
+  },
   "g:horipro-com-m1-18968": {
     "fetched_at": "2026-12-22T08:14:53.835Z",
     "items": [
@@ -2135,7 +2170,10 @@
       }
     ]
   },
-  "p:y11265": { "fetched_at": "2026-12-22T05:15:32.544Z", "items": [] },
+  "p:y11265": {
+    "fetched_at": "2026-12-22T05:15:32.544Z",
+    "items": []
+  },
   "p:y11647": {
     "fetched_at": "2026-12-22T03:19:23.056Z",
     "items": [
@@ -2201,7 +2239,10 @@
       }
     ]
   },
-  "p:y12453": { "fetched_at": "2026-12-22T03:22:40.912Z", "items": [] },
+  "p:y12453": {
+    "fetched_at": "2026-12-22T03:22:40.912Z",
+    "items": []
+  },
   "p:y12611": {
     "fetched_at": "2026-12-22T03:24:04.235Z",
     "items": [
@@ -2605,7 +2646,10 @@
       }
     ]
   },
-  "p:y14662": { "fetched_at": "2026-12-22T03:41:40.701Z", "items": [] },
+  "p:y14662": {
+    "fetched_at": "2026-12-22T03:41:40.701Z",
+    "items": []
+  },
   "p:y14796": {
     "fetched_at": "2026-12-22T03:43:03.077Z",
     "items": [

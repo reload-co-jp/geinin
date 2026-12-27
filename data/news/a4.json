@@ -812,6 +812,41 @@
     "fetched_at": "2026-12-22T09:32:26.713Z",
     "items": []
   },
+  "g:zeminarukicchin": {
+    "fetched_at": "2026-12-27T12:12:01.036Z",
+    "items": [
+      {
+        "title": "千葉商科大生・付属高生が、第16回ちばコラボ大賞（千葉県知事賞）を受賞！ - 沖縄タイムス社",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbkFZS1ItQl9iR1MtVVlWNTVZcHltSHNaS2JWd3JEMHlDX3EzYVlSbXhhT1BWcm01aDhRR2JVdTVEMm9sMGZOR2lGa3ZnZVB4ckkwOVQ1R1RkWmlmNmc?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 02:20:05 GMT",
+        "source": "沖縄タイムス社"
+      },
+      {
+        "title": "観光庁、効率化支援の二次公募で10件公表 セントラルキッチンや社員寮整備 - 観光経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fV0VsSzBFcGI0MjE1ODMyY1V4SXg5aWxpc1ZVc3JNV1V3YVhXcG04U2RJcXl3TWdHOWt3U3JyV21yTUNfZjdkcXNtQ2xDUVRVdzdDRw?oc=5",
+        "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT",
+        "source": "観光経済新聞"
+      },
+      {
+        "title": "【名城大学】ナゴヤドーム前キャンパスでオープンキャンパスを開催 - Newscast.jp",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DYWNhQ0ZxNV9XTGY5UTBFcGFNQkRhMThWU0hEd2pxV3NMQkN1RjlRMEVnYUhZV3VJM3p5Q0V4ZjRZcFQtVUVF?oc=5",
+        "pubDate": "Sat, 25 Jul 2026 07:00:00 GMT",
+        "source": "Newscast.jp"
+      },
+      {
+        "title": "NEWS - 立命館大学",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZ2tLT1lQNG9ndVpGTXBnZm95R3pRX2kzMWsyd2Zzd1JBcHpWSXhJQkJOc1VpQ08xQ3lnOHZsd0ZRUF9zSEU1WndrS3hhVHcyNTZyaG96cFJSMHNnZEVyT0VSRlUyaXpJVGc?oc=5",
+        "pubDate": "Thu, 28 May 2026 07:00:00 GMT",
+        "source": "立命館大学"
+      },
+      {
+        "title": "阪大院生ゼミナールカフェvol.11 ビジネスを加速させる「学び」とは？その答えがここにある。〜 社会人大学院から〈研究→ビジネス、社会実装〉のリアル - 大阪大学",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3YzV2YU5EcVdMME5ZTHZvTkNZR1paVjlIa0E5dFQySGEweFBWeUVJNnpHeFVqWlR0VlhPeGZ2NWRWVElFRFZ0Q3g5b1Y2TWJleWpMNWs5SENBMUky?oc=5",
+        "pubDate": "Fri, 27 Mar 2026 07:00:00 GMT",
+        "source": "大阪大学"
+      }
+    ]
+  },
   "p:always-m1-28812-2": {
     "fetched_at": "2026-12-22T03:47:02.213Z",
     "items": [
@@ -1753,7 +1788,10 @@
       }
     ]
   },
-  "p:y10256": { "fetched_at": "2026-12-22T03:08:27.733Z", "items": [] },
+  "p:y10256": {
+    "fetched_at": "2026-12-22T03:08:27.733Z",
+    "items": []
+  },
   "p:y10919": {
     "fetched_at": "2026-12-22T03:13:57.780Z",
     "items": [
@@ -1860,7 +1898,10 @@
       }
     ]
   },
-  "p:y11141": { "fetched_at": "2026-12-22T03:14:55.940Z", "items": [] },
+  "p:y11141": {
+    "fetched_at": "2026-12-22T03:14:55.940Z",
+    "items": []
+  },
   "p:y11509": {
     "fetched_at": "2026-12-22T03:18:35.848Z",
     "items": [
@@ -2115,7 +2156,10 @@
       }
     ]
   },
-  "p:y13275": { "fetched_at": "2026-12-22T03:29:59.663Z", "items": [] },
+  "p:y13275": {
+    "fetched_at": "2026-12-22T03:29:59.663Z",
+    "items": []
+  },
   "p:y13569": {
     "fetched_at": "2026-12-22T03:32:20.189Z",
     "items": [

@@ -139,6 +139,41 @@
       }
     ]
   },
+  "g:sunmusic-mountains": {
+    "fetched_at": "2026-12-27T12:11:36.933Z",
+    "items": [
+      {
+        "title": "Yes!アキト、1週間で新ギャグ何個作れるか - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15QmxGZ0ZHZlVvTDNBQmtZb1NtWTB0QWlnU0ZEbXAwTE5SNVdlQmtrbUhjSFpKblg0OGVROWVkQ09sTFB0V0RuTEdQZ2VFZw?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "日本の縦走登山にフォーカスした新ブランド「Alpen Mountains」発表会に潜入！ - Alpen Online",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Lc0JweUc5NkxfQ3BXaTdMd1Uyak5fOFVtbklqYzJJOC1Wd2Fqb2RIWHJBMmFqNkM0b0otbFZDYk9mMnhteHVxSTljdk5RZmc3R2c2Rmc3MV9DM2RXcEJUYXhTNHRZQ3ViYUZQUkFPTXBrdw?oc=5",
+        "pubDate": "Fri, 03 Jul 2026 01:05:41 GMT",
+        "source": "Alpen Online"
+      },
+      {
+        "title": "K-POPスターが写真撮影した崖、観光客が殺到 豪州の隠れスポットが危機に(1/2) - CNN.co.jp",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zNzFNTld3VFowaUthdnp1dy15QTdhQlZLRkt0OEhLTm16eHo5enBtbjBYQ0xBVGs0eWNVV2hKRF9GUXMxYkpncVJoOEI1M1ZYYjFfTQ?oc=5",
+        "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT",
+        "source": "CNN.co.jp"
+      },
+      {
+        "title": "シエラデザインズ「マウンテンパーカー」が今年60周年。記念モデルの限定配色に注目 - GoodsPress Web",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYT01iNkFRdy0tSDdoYlJnWmwzYTFMZFhvVlo4SlU4cVVXSUdIV0M2LXpWOWszTXlfX0t1WTlvU2NYT3VEUDFUQ2g2cnhyOU0?oc=5",
+        "pubDate": "Thu, 04 Sep 2025 07:00:00 GMT",
+        "source": "GoodsPress Web"
+      },
+      {
+        "title": "「ダブルインパクト」予選1回戦 4/30（水）東京会場 グループ分け・集合時間発表！ - 日本テレビ",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIbjJ1Q25qclpDengzWjBlOXBoTzgyeGMzYy1lOU1UOTFWa0hrVW9nZVlEUzBWS09RV0VqWEZHYTI5bzc3N2hyQUJfNnQ1Yk92ek1pQ1BoclJ6MnJMYUtTYUg5dEFrVm5JNDRHLThjeTlreWlBdkVpbFR3?oc=5",
+        "pubDate": "Wed, 23 Apr 2025 11:09:08 GMT",
+        "source": "日本テレビ"
+      }
+    ]
+  },
   "g:watanabe-4000200": {
     "fetched_at": "2026-12-22T08:45:02.799Z",
     "items": [

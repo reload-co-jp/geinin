@@ -46,7 +46,10 @@
     "fetched_at": "2026-12-22T08:23:59.720Z",
     "items": []
   },
-  "g:y11786": { "fetched_at": "2026-12-22T07:55:55.789Z", "items": [] },
+  "g:y11786": {
+    "fetched_at": "2026-12-22T07:55:55.789Z",
+    "items": []
+  },
   "g:y14147": {
     "fetched_at": "2026-12-22T08:04:01.675Z",
     "items": [
@@ -147,7 +150,10 @@
       }
     ]
   },
-  "g:y14882": { "fetched_at": "2026-12-22T08:08:32.589Z", "items": [] },
+  "g:y14882": {
+    "fetched_at": "2026-12-22T08:08:32.589Z",
+    "items": []
+  },
   "g:y9428": {
     "fetched_at": "2026-12-22T07:49:13.416Z",
     "items": [
@@ -1029,6 +1035,76 @@
         "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1sVnhia1NWak5EaFdTZEVuY1JMNHV0eFQ3N3FwclhwUVE1VlBzeFlFelFZYUlDcWJXcnBn?oc=5",
         "pubDate": "Thu, 12 Nov 2026 01:00:00 GMT",
         "source": "Howl.Link"
+      }
+    ]
+  },
+  "p:enouekeiko": {
+    "fetched_at": "2026-12-27T12:09:33.600Z",
+    "items": [
+      {
+        "title": "画像1 / 3＞二児の母として奮闘…お笑いコンビ・ニッチェの江上敬子さんに聞く、家族でのおでかけにおすすめのスポットとは？学習まんが『ぶっ飛び☆理科でゴー！』の感想も - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CMm1QYVlNNVdfQm9SQ3dBQkRLbzhRbDJnUnduamg2R0RfVEsxWVFmY0V1MVJiTEozR3VHeXozeXZGM2pOZnBtN1VYRlNUb2c0LW53aDhrQWtRYUxtQ05ZOGhkVENSTEJGbDd1V1p3?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 07:59:49 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "2児の母・ニッチェ江上、遠足の日の手作り弁当を披露「リクエストを全部詰めました」 兄妹で作り分けした“愛情弁当”に反響 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94NnJQdUJ0QVo1a3BFbXRadHA4UkRTbDlyRnBWcHFrbHZUWFROY1FoOU8zZm9ldjZ1WjU4ZmFyR0NKYlNDYzMyS2pkR1l1S0txUGRHU2pHZnN2dTZMN2c?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 19:59:43 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "2児の母・ニッチェ江上、遠足の日の手作り弁当を披露「リクエストを全部詰めました」 兄妹で作り分けした“愛情弁当”に反響 - 福井新聞社",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFX2oyaHRHVGhiVGV6cmZwc1VvZUF1RlgxNGVGY2xKR0tWYlpMVFV5Q3lCTVBCVEFQMW4xMXlZcXY2VGZQY2x3ekRIRkJPZ2YwTHNUdlZRNkVjdFhxdm9FSTFnQTU5Zw?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 09:50:46 GMT",
+        "source": "福井新聞社"
+      },
+      {
+        "title": "ニッチェ近藤 ミシンで作った“高クオリティー作品”を大公開！夫へのポーチや使い勝手抜群のバッグ＆リサイズしたシャツに「上手すぎるっ！」 - めざましmedia",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBibndscnpKd284T2Y1OHZyM3NqdXdnWFdYZTJpLTBiWkdSQnFzTlhqWWowU3o1a0h0M1k5UENtSGprd2RRZy1neXpyVXI1aXkwaDkxNkpiVmJla1E?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 11:09:00 GMT",
+        "source": "めざましmedia"
+      },
+      {
+        "title": "ニッチェ・近藤、島根の魅力に開眼し再訪を報告「最高だなぁ～」 - Ameba News [アメーバニュース]",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlV1Z6LWFBX3M5QkR1RkY4bk9kY3ItLVUzc1gzbjJ2di0yQ3RCaHlnNDNLTGZwMU5rdEVzYVF6RVZ0S2I5S0d5bzVJcHoxUEFXaGc?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 04:30:06 GMT",
+        "source": "Ameba News [アメーバニュース]"
+      }
+    ]
+  },
+  "p:higuchidaisuke": {
+    "fetched_at": "2026-12-27T12:08:04.315Z",
+    "items": [
+      {
+        "title": "「ホイッスル！」全12種のぬいぐるみがプライズに、8月22日より全国のナムコに登場 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VX0otYTFweGozWGJrcTYwLV9TUXFxTmF0cWRsNjFYdEVRTFpIVDFadFZ5azhrbnhmbm1wZGx3STZlVDlsTjZKcVVwdHE?oc=5",
+        "pubDate": "Sun, 17 Aug 2025 07:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "現役Jリーガーが感激「サッカー続けて良かった」 人気漫画家から贈り物…作者も「夢のよう」 - FOOTBALL ZONE",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3ckVVNlh4aFV3U1RCMGlRX3ExT012cGtDQU5Lbl9rOGtwZ0FqM2ZiNDhINjlTeTJZQUdOSHdkLWI2UnVWYV9mclluNk15TVpWNjUzNVJHaGM?oc=5",
+        "pubDate": "Wed, 18 Jun 2025 07:00:00 GMT",
+        "source": "FOOTBALL ZONE"
+      },
+      {
+        "title": "「ホイッスル！」原画展 サイン会にファン140人【北九州市漫画ミュージアム】 - 西日本新聞me",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oMUI3VWN0dnpzb2F6OWFGWUVDMzFxYVdHRW1oaWdDZllwQXdCcVU1OVNGWV9OOU83VUR4TkhkOHJkMmdIc1o0czIyaF93WTF4T0FjQlZR?oc=5",
+        "pubDate": "Sun, 15 Jun 2025 07:00:00 GMT",
+        "source": "西日本新聞me"
+      },
+      {
+        "title": "サイン会でファンと交流する樋口大輔先生（画像の一部を加工しています） - 「ホイッスル！」原画展 サイン会にファン140人【北九州市漫画ミュージアム】 - 写真・画像(1/1) - 西日本新聞me",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94NWQ5TU1aX3VWVkVhR0RVWDVmcVpoNEVCUmR3N1M3QTFKYkROSWhzNVNEeVZaY0g2UlBlMmNTYmMxOTZOOHJTRGk5aFdWV0VqaUxHWDN3?oc=5",
+        "pubDate": "Sat, 14 Jun 2025 21:12:54 GMT",
+        "source": "西日本新聞me"
+      },
+      {
+        "title": "軽トラックが新潟西蒲区で川に落ちた！ 近くにいた３人が連携プレーで運転の男性と犬を救出・西蒲消防署が感謝状贈る - 新潟日報",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvOFF3bVk5cmQ2MnFXTnRtVVpkdmxUcTZIbDVUdG9heldwNVBHMjl1NEotVUtSUFMtVHdjWW9rbWRSOFYyUkY0OG9GNHBGT0tSWjdsejJWSUZTWFJlTlE?oc=5",
+        "pubDate": "Wed, 05 Jun 2024 07:00:00 GMT",
+        "source": "新潟日報"
       }
     ]
   },
@@ -2420,7 +2496,10 @@
       }
     ]
   },
-  "p:y13222": { "fetched_at": "2026-12-22T03:29:32.558Z", "items": [] },
+  "p:y13222": {
+    "fetched_at": "2026-12-22T03:29:32.558Z",
+    "items": []
+  },
   "p:y13297": {
     "fetched_at": "2026-12-22T03:30:09.719Z",
     "items": [
@@ -3127,7 +3206,10 @@
       }
     ]
   },
-  "p:y7353": { "fetched_at": "2026-12-22T02:49:39.862Z", "items": [] },
+  "p:y7353": {
+    "fetched_at": "2026-12-22T02:49:39.862Z",
+    "items": []
+  },
   "p:y824": {
     "fetched_at": "2026-12-22T02:35:02.030Z",
     "items": [
@@ -3347,7 +3429,10 @@
       }
     ]
   },
-  "p:y9434": { "fetched_at": "2026-12-22T03:04:21.416Z", "items": [] },
+  "p:y9434": {
+    "fetched_at": "2026-12-22T03:04:21.416Z",
+    "items": []
+  },
   "p:y9801": {
     "fetched_at": "2026-12-22T03:06:53.286Z",
     "items": [

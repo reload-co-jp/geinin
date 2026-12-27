@@ -352,7 +352,10 @@
       }
     ]
   },
-  "g:y7856": { "fetched_at": "2026-12-22T07:46:43.857Z", "items": [] },
+  "g:y7856": {
+    "fetched_at": "2026-12-22T07:46:43.857Z",
+    "items": []
+  },
   "g:y9920": {
     "fetched_at": "2026-12-22T07:49:51.601Z",
     "items": [
@@ -1289,6 +1292,35 @@
       }
     ]
   },
+  "p:shinodashun": {
+    "fetched_at": "2026-12-27T12:08:01.311Z",
+    "items": [
+      {
+        "title": "筑波大が9年ぶりインカレ制覇に王手!! 日体大を3-0撃破、決勝は関東王者vs2位の対決に - ゲキサカ",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51OThycTJOUXFfWTlsdGhYdFhDNHNMczJ2YXc3Z280WmJTUUhuZ2FIUjhfNTJXNVZJelJlbThQV2xLa0Q2Q2pVWW40YjU1MEJhVHU3OWJVWW1lUkNwMllwRUpScDFVRm8wOHRWamxB?oc=5",
+        "pubDate": "Wed, 24 Dec 2025 08:00:00 GMT",
+        "source": "ゲキサカ"
+      },
+      {
+        "title": "攻撃陣入れ替えた筑波大、大阪体育大に攻めあぐね0-0ドロー(21枚) - ゲキサカ",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGN2REpPVmtrRTZzVDQ5ZTlBdnJEZllVV18xQTlPbmtnMDlVRTVZX2pxMlBNSmpySEp2U3pHWTVtU2tBSlJpa2VTY0ZjT2JMaGphOHdSdERCOTRGZFRxSVVHVkdUWHJqcWFmRl9LX25SeVJ6VThCX19qVl9lSU92SEdYdnQ?oc=5",
+        "pubDate": "Thu, 16 Jan 2025 08:00:00 GMT",
+        "source": "ゲキサカ"
+      },
+      {
+        "title": "戦後の憲法解釈をダメにした｢東大教授｣の方便 荒唐無稽な法理を｢定説｣にした男 - PRESIDENT Online（プレジデントオンライン）",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mbkY5NFRjQm43cGsyMkZwSXNqNjRLZ08xYWNBeGNWS3h0ajVlWmFrTFo4VWxDYl9qTXk4ZklYUHA1Mk1WQ0lpUF9wbWpkZW9GZ0FjRW41bw?oc=5",
+        "pubDate": "Tue, 20 Aug 2019 07:00:00 GMT",
+        "source": "PRESIDENT Online（プレジデントオンライン）"
+      },
+      {
+        "title": "ドラマ「花にけだもの～Second Season～」新キャスト青柳翔・篠田麻里子・稲葉友の映像初公開主題歌 Da-iCE「一生のお願い」楽曲初解禁の予告編が到着！ - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wR3A2X1ZDWktQRTFoOFhxZDY4RXp2b1lWa2Q0aVdWLVc4Znp3aElDXzA4b1doQnpIUEh4dGFPTmdCMW9JM2NNcXdnMFItZGwzY2s5eEItcEhoME1Ea1FUU19SajZHYklOaC00?oc=5",
+        "pubDate": "Mon, 18 Mar 2019 07:00:00 GMT",
+        "source": "PR TIMES"
+      }
+    ]
+  },
   "p:shochiku-hideyoshitto": {
     "fetched_at": "2026-12-22T04:19:35.888Z",
     "items": [
@@ -2133,7 +2165,10 @@
       }
     ]
   },
-  "p:y14806": { "fetched_at": "2026-12-22T03:43:11.157Z", "items": [] },
+  "p:y14806": {
+    "fetched_at": "2026-12-22T03:43:11.157Z",
+    "items": []
+  },
   "p:y7730": {
     "fetched_at": "2026-12-22T02:52:50.419Z",
     "items": [

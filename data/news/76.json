@@ -1,4 +1,39 @@
 {
+  "g:m1-821": {
+    "fetched_at": "2026-12-27T12:14:50.762Z",
+    "items": [
+      {
+        "title": "ムニムニヤエバ (c)日本テレビ - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ydTVaWlIzNDNndFdCbEtQT0pycmJ1d2V4QTg2MEJTaTFhSlFOMFBLdkRLUHlCZ0thTmxlbGRjdnJqRV9rQnU5SkhES0ZZNFhjZmk0ZjhTdGhiLTBpakhsQ1Nn?oc=5",
+        "pubDate": "Tue, 12 Dec 2017 07:54:13 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "次郎のプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xTDFkaFlIa25tZGR4dEhjNGd4akpYSk1lelNZZGRPWWNHbUNnQmQ3TVZ6RFJKRHdfbjllTFFBU1E1eE5sT19xc3hfMA?oc=5",
+        "pubDate": "Thu, 19 Oct 2017 14:13:06 GMT",
+        "source": "WEBザテレビジョン"
+      },
+      {
+        "title": "トップ引いた見取り図盛山が絶叫「ytv漫才新人賞決定戦」出場順抽選会 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YUkV0X0xCQTNOM29GcTVnNGJzZjBhSnZMRlZRZEl2Y1JaR2QzNG1yaWJKSmpoclNkX2VaaG4zaWVGODlNRTV6RmxvMVlHUQ?oc=5",
+        "pubDate": "Mon, 06 Feb 2017 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "コント中心のムニムニヤエバ、漫才新人賞選考会をトップ通過「戸惑ってます」 - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DTnhzTmg2RFQ5RVRRNW5FR0s0LWpidjlDTEdGbHdVMnFDNUc4Y0NiX2htb2JUNzhleExpZDZ1SHFfR3lsdXBLd2pDUnRnQQ?oc=5",
+        "pubDate": "Sat, 21 Jan 2017 08:00:00 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "ムニムニヤエバのプロフィール・画像・写真 - WEBザテレビジョン",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UeFZKam9pUU9lUjRJa2tVbG1RLXFzc1FTMURCaHlvQ3JCZ3FaUktXNUZHc1NOeXVGVi1CbGdIbW9WeEZmakpBNlhkTQ?oc=5",
+        "pubDate": "Wed, 18 Jan 2017 13:10:03 GMT",
+        "source": "WEBザテレビジョン"
+      }
+    ]
+  },
   "g:yoshimoto-m1-28771": {
     "fetched_at": "2026-12-22T08:50:07.841Z",
     "items": []
@@ -1179,7 +1214,10 @@
       }
     ]
   },
-  "p:y11464": { "fetched_at": "2026-12-22T03:18:07.746Z", "items": [] },
+  "p:y11464": {
+    "fetched_at": "2026-12-22T03:18:07.746Z",
+    "items": []
+  },
   "p:y12528": {
     "fetched_at": "2026-12-22T03:23:19.077Z",
     "items": [

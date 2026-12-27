@@ -1,4 +1,39 @@
 {
+  "g:m1-2579": {
+    "fetched_at": "2026-12-27T12:13:52.602Z",
+    "items": [
+      {
+        "title": "東京ホテイソン - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlBGbWFjOEVzc09sTUxyR3R5Y3FVemREOUI5V3BHR3c2RzZWQU54TmxMMy0zYXpWanFvTmc0eHJYRTY2dURnbHZNUEtjenRKQ2ZxcjJjXzQzN2ZQUGpGeWZQS0kzdk94d052MmRqMElScmFuRnc1U2lwdEhBRjJNVA?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 11:48:15 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "「交際5000日婚」女性芸人、婚姻届の証人は「小さい頃からテレビで見てた」人気コンビ - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UazJGREYzeGhlRGhtcEN6UjlxSzhYZEp0OXBzQzN5ZTMzSXJDNHZ3c3ZHTDdPekNsZ0d5VWJjYUVYM2pSX21BLVhSa1BRWVpSak1DeWs0Tmt1ZzMwRXgxQVFWcGlXVzlxVFIwMlE3RWJ1YkJCeDFj0gF_QVVfeXFMTThqQ2VVS1VITmpzd29FUlNPR2JNSlpHbWRjSVl4R0tibXAwMUlSY0J4UHExMVZxTzNwandoTzNmWGp0bVduNXNET2o0VnVfVmRhbnZxM2NwN0o1Zzk3RURVWGFEZFB1MGcycHlvamVtbkxudVlBRkk5cTN3Um44cw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "女性お笑いタレントが結婚「交際5000日婚でした！！純愛きったんです」 - ライブドアニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6R2pLYW9NQkdhaF80NHg4MlZ4dHJ6bm1UUDZwRTJjNVQxd091WHVtWF9lSExOWmsxN2pBRWYxUnJfN3RWak9OZVlrYUZqRmNad1lWenFmaEUzcG1hRkNF?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "source": "ライブドアニュース"
+      },
+      {
+        "title": "女性お笑いタレントが結婚「交際5000日婚でした！！純愛きったんです」 - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTHJDckpRSTVWbnQ4TkVLdHNWVUE3Y3BfejRLeXU3OW1QbVJHQk00amszQ1djSEVldl84cU0zei1SdHpmT3BTYnNMXzdfb1dYbWsyWXhDNGVlaGpKQ0VQR3U5cGtWQ3dWYV8tV3p5TDN4V3l4d1gwR1YzQWdxWnhWc1ZTTnpnWjJka294YVdSYmllZWU0djhTWFVXTGt5aTjSAaQBQVVfeXFMTTc2RmxyTlB2TnE0c3FleG10ZENmZHpjZWFHNTV5WVhXWWN4ZWJLZmVFQlNSUVdYY0VvaS1vek1vd185ZktpZ3lWeGI3dm1RWEgxckVDejZwdDVpVzcwMXh2VDgtQTVRcGNZN24yaVdGMlBLWW1LWWJ6SkowOXo3OW5jNF91SXlYVk9JWGF0US1LZzlMb1hweWNRbVUzTDZhaXBnaWI?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "source": "ｄメニューニュース"
+      },
+      {
+        "title": "OKAZAKI PARK STAGE 2026 - tv-tokyo.co.jp",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5NHJFeEtLNmxBdXd5VFpPbG83NmhYV01hTGVaYkRrZGR6WTdPeUt2NWZqMGNuNVp3Sk5VZEt1MUk4b1VMb2M0OGhiNkF2bll3ckM4ejU5S0lVWmd5RzBUanFNVGtMV3pyeEJQbzVn?oc=5",
+        "pubDate": "Mon, 21 Sep 2026 22:24:41 GMT",
+        "source": "tv-tokyo.co.jp"
+      }
+    ]
+  },
   "g:maseki-m1-9180": {
     "fetched_at": "2026-12-22T08:22:08.232Z",
     "items": [
@@ -2314,7 +2349,10 @@
       }
     ]
   },
-  "p:y12351": { "fetched_at": "2026-12-22T03:21:54.670Z", "items": [] },
+  "p:y12351": {
+    "fetched_at": "2026-12-22T03:21:54.670Z",
+    "items": []
+  },
   "p:y12607": {
     "fetched_at": "2026-12-22T03:24:03.234Z",
     "items": [
@@ -2671,7 +2709,10 @@
       }
     ]
   },
-  "p:y14061": { "fetched_at": "2026-12-22T03:36:20.237Z", "items": [] },
+  "p:y14061": {
+    "fetched_at": "2026-12-22T03:36:20.237Z",
+    "items": []
+  },
   "p:y14731": {
     "fetched_at": "2026-12-22T03:42:20.889Z",
     "items": [

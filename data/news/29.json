@@ -1941,6 +1941,41 @@
       }
     ]
   },
+  "p:maseki-154-2": {
+    "fetched_at": "2026-12-27T12:03:45.426Z",
+    "items": [
+      {
+        "title": "サスペンダーズのプロフィール - ナタリー",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fb1FWX1VpU2V4TUFPVkpWNjVoNVY2cmlPNHdleVNTd0FkMWJqZXJRNjIycm5WNm4xb1d0eEoyZ1R2ejAzSnFzcA?oc=5",
+        "pubDate": "Thu, 03 Sep 2026 20:08:18 GMT",
+        "source": "ナタリー"
+      },
+      {
+        "title": "Vol.7 キャストのご紹介 vol.7 / 中編サスペンス映画 「あかい染みが」ポスト・プロダクション費用支援プロジェクト - motion-gallery.net",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LMlpfdHFTLVVqVlhtM0tYS0xvZmEtQjFlMmpnQk1uQXF6NURCV2tabnhuVzk5Zk5tMG5sNzRKSjNtZmRHZW4zTnVvUFh0c2lqYVR2ZVpZV0hzWE9lSkxFdGFTeFBfbzNFOEE?oc=5",
+        "pubDate": "Sun, 29 Jun 2025 07:00:00 GMT",
+        "source": "motion-gallery.net"
+      },
+      {
+        "title": "東京03飯塚悟志も「コントの面白い若手芸人」と太鼓判を押した学生芸人出身のサスペンダーズ、岩崎う大は「あるあるでも、突きどころがとてもシャープで深い」（2ページ目） - 週刊女性PRIME",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVUFUVm9Nc3FUUmlXSmZ1SHBxV0cxbUp5ekRKQ2NJWnFDY1dUcUJyS1oxaU1ZQUNpWkFHdkdYV3cwN29YNHdhT01mQTd5ZnRDeTNEbDZncmE?oc=5",
+        "pubDate": "Sat, 02 Sep 2023 07:02:54 GMT",
+        "source": "週刊女性PRIME"
+      },
+      {
+        "title": "東京03飯塚悟志も「コントの面白い若手芸人」と太鼓判を押した学生芸人出身のサスペンダーズ、岩崎う大は「あるあるでも、突きどころがとてもシャープで深い」 - 週刊女性PRIME",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wU1RsM0JNQlRvbjVaeVJkZ1I1WE9Ncm1ld1F3a2UwXzVTMGRTU2l4aUpZamd3VXR3dzEtVmdrVG9VNUc4SUpWc2xNQ3hWWFdvY1FtRXRQeGxjWVlV?oc=5",
+        "pubDate": "Sat, 02 Sep 2023 07:00:00 GMT",
+        "source": "週刊女性PRIME"
+      },
+      {
+        "title": "画像・写真 | サスペンダーズ依藤たかゆき、ラジオで結婚発表「炎上のない笑顔の絶えない家庭を…」 1枚目 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VGVfazVoYUppd0c5Q1hVMXo2elZvanpHMEltRHRBSXp5UlNtNkN5TEJMZnBBWFRjaDBTS29PRWd2MmhjVFVXZ3htSmVWWHp3Y3d1VzBnb3BlQQ?oc=5",
+        "pubDate": "Sat, 05 Aug 2023 07:00:00 GMT",
+        "source": "オリコンニュース"
+      }
+    ]
+  },
   "p:maseki-213-2": {
     "fetched_at": "2026-12-22T04:05:09.490Z",
     "items": [
@@ -2666,7 +2701,10 @@
     "fetched_at": "2026-12-22T05:34:49.891Z",
     "items": []
   },
-  "p:y11159": { "fetched_at": "2026-12-22T03:15:06.998Z", "items": [] },
+  "p:y11159": {
+    "fetched_at": "2026-12-22T03:15:06.998Z",
+    "items": []
+  },
   "p:y11511": {
     "fetched_at": "2026-12-22T03:18:36.849Z",
     "items": [
