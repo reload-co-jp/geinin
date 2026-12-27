@@ -73,7 +73,9 @@ const Item: FC<{ entry: Entry; photo?: boolean }> = ({ entry: e, photo }) => (
     <p className="pf-small">{e.body}</p>
     {e.href && (
       <p className="pf-small">
-        <Link href={e.href}>{e.name}の年表と作品を見る</Link>
+        <Link href={e.href}>
+          {e.more ? `${e.name}：${e.more}` : `${e.name}の年表と作品を見る`}
+        </Link>
       </p>
     )}
     <small>

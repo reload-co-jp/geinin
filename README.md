@@ -130,6 +130,7 @@ ISC
 - 解散せずに続いた組から離れたメンバーは `data/departures.json` に登録する（`lib/departures.ts`）。`/tokushu/dattai/`（`app/tokushu/dattai/`）の元データで、`person`（芸人 id）があれば元メンバーの在籍情報と脱退日にも反映する。芸人個人の決勝進出回数などは、在籍していた年の成績だけを数える
 - 調査記事（`/tokushu/race-units/` 賞レースのユニット、`/tokushu/units/` 芸人のユニット（売り出し・アイドル・番組発・公演）、`/tokushu/business/` 飲食店・ブランド・会社、`/tokushu/fushoji/` 不祥事）は、各ディレクトリの `data.ts` に1件ずつ出典付きで書き、`app/tokushu/feature-page.tsx` で表示する。一覧は `app/tokushu/features.ts`
   - ユニットの個別ページ `/tokushu/units/<slug>/` は `app/tokushu/units/list.ts` から作る。経緯・年表・作品まで書ける材料がそろったユニットだけを載せ、足りないものは `units/data.ts` の一覧に概要だけを書く
+  - 飲食店の個別ページ `/tokushu/business/<slug>/` は `app/tokushu/business/shops.ts` から作る。一覧の「飲食店」「閉店した店」も同じデータから出すので、店はここに足す。閉店したら `closed: true` を付ける。営業時間・住所などの基本情報は、出典で確認できた項目だけを書く
   - 店の営業状況や捜査・裁判の状況は変わるので、続報があれば `data.ts` を直す。不祥事の記事は、事務所の処分か公的な手続きを報道で確認できたものだけを載せ、手続きの段階（書類送検・不起訴・控訴中など）を必ず書く。個人・組の詳細ページからはリンクしない
 - おもしろ荘2027の出演者と優勝予想の記事は `/tokushu/omoshiroso-2027/`（`app/tokushu/omoshiroso-2027/`）。出演者・予想・歴代の上位は `data.ts` に手入力し、賞レースの成績と所属は登録データから出す。放送後に結果を `data/db.ts` へ登録したら、記事も結果に合わせて直す
 - 芸人の曲・映画・ドラマの記事は `/tokushu/songs/`・`/tokushu/movies/`・`/tokushu/dramas/`。作品は `app/tokushu/works/data.ts` に手入力し、題名・日付・役名・順位・受賞の事実だけを出典（Wikipedia の記事名、報道の URL）とともに載せる。登録のある芸人は id で書くと、その芸人・組の詳細ページにも記事へのリンクが出る

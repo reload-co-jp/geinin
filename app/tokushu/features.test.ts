@@ -3,6 +3,7 @@ import semifinals from "@/data/semifinals.json"
 import { db } from "@/lib/db"
 import { resolve } from "./feature"
 import { features } from "./features"
+import { shops } from "./business/shops"
 import { feature as raceUnits } from "./race-units/data"
 import { units } from "./units/list"
 
@@ -83,5 +84,19 @@ test("ユニットの個別ページは URL が重複せず、メンバー・経
     // 年表は古い順
     const years = u.timeline.map(([when]) => Number(when.slice(0, 4)))
     expect(years, u.name).toEqual([...years].sort((a, b) => a - b))
+  }
+})
+
+test("飲食店の個別ページは URL が重複せず、基本情報・経緯・年表・出典がそろう", () => {
+  expect(new Set(shops.map((s) => s.slug)).size).toBe(shops.length)
+  for (const s of shops) {
+    expect(s.slug).toMatch(/^[a-z0-9-]+$/)
+    for (const xs of [s.who, s.info, s.story, s.timeline, s.sources])
+      expect(xs.length, s.name).toBeGreaterThan(0)
+    // 表示の key に使う
+    expect(new Set(s.info.map(([x]) => x)).size, s.name).toBe(s.info.length)
+    // 年表は古い順
+    const years = s.timeline.map(([when]) => Number(when.slice(0, 4)))
+    expect(years, s.name).toEqual([...years].sort((a, b) => a - b))
   }
 })

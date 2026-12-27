@@ -6,6 +6,8 @@ export type Entry = {
   name: string
   // 個別ページがあれば、その URL
   href?: string
+  // 個別ページへのリンクの文言。省くと「（名前）の年表と作品を見る」
+  more?: string
   who: string[]
   // 時期や現在の状態など、名前の下に小さく出す
   meta: string
