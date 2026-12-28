@@ -20,12 +20,13 @@ type ApiPage = {
 }
 export type Page = { title: string; missing?: boolean; content: string }
 // 50件ずつまとめて取得し、リダイレクトをたどって「指定した記事名 → 記事」の対応を返す
-const fetchChunk = async (titles: string[]) => {
+const fetchChunk = async (titles: string[], leadOnly: boolean) => {
   const url = `${API}?${new URLSearchParams({
     action: "query",
     prop: "revisions",
     rvprop: "content",
     rvslots: "main",
+    ...(leadOnly && { rvsection: "0" }),
     format: "json",
     formatversion: "2",
     redirects: "1",
@@ -65,10 +66,11 @@ const fetchChunk = async (titles: string[]) => {
   return new Map(titles.map((t) => [t, pages.get(resolve(t))]))
 }
 
-export const fetchPages = async (titles: string[]) => {
+// leadOnly: 記事冒頭（基礎情報と定義文）だけを取る
+export const fetchPages = async (titles: string[], leadOnly = false) => {
   const all = new Map<string, Page | undefined>()
   for (let i = 0; i < titles.length; i += 50)
-    for (const [k, v] of await fetchChunk(titles.slice(i, i + 50)))
+    for (const [k, v] of await fetchChunk(titles.slice(i, i + 50), leadOnly))
       all.set(k, v)
   return all
 }

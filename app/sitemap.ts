@@ -8,6 +8,8 @@ import { ageStats, ageSummaryHref, years as ageYears } from "@/app/age/shared"
 import { bloodHref, HREF as BLOOD_HREF, types } from "@/app/blood/model"
 import { dayHref, days } from "@/app/birthday/shared"
 import { topicHref, topics } from "@/app/shumi/model"
+import { geiExtraPages, geiPages } from "@/app/gei/model"
+import { GEI_HREF, geiHref } from "@/lib/gei-tags"
 import { ageExtraPages } from "@/app/age/[year]/view"
 import { fromStats, fromSummaryHref, prefectures } from "@/app/from/shared"
 import { fromExtraPages } from "@/app/from/[pref]/view"
@@ -81,6 +83,9 @@ const sitemap = (): MetadataRoute.Sitemap =>
     ...days.map((d) => dayHref(d.day)),
     "/shumi/",
     ...topics.map((t) => topicHref(t.slug)),
+    GEI_HREF,
+    ...geiPages.map((t) => geiHref(t.slug)),
+    ...geiExtraPages().map(({ slug, n }) => pageHref(geiHref(slug), n)),
     BLOOD_HREF,
     ...types.map((t) => bloodHref(t.slug)),
     "/from/",

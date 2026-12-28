@@ -16,6 +16,8 @@ import updates from "@/data/updates.json"
 import departuresDump from "@/data/departures.json"
 import semifinals from "@/data/semifinals.json"
 import agencyBirths from "@/data/agency-births.json"
+import geiWiki from "@/data/gei-wiki.json"
+import { excludedGei, manualGei, smallRaceGei } from "@/data/gei"
 import {
   M1,
   dropStaleDissolutions,
@@ -73,6 +75,7 @@ import { applyUpdates, type UpdatesDump } from "@/lib/updates"
 import { youtubeIndex, type YoutubeDump } from "@/lib/youtube"
 import { xIndex, type XDump } from "@/lib/x"
 import { newsStore, relevantNews } from "@/lib/news"
+import { geiIndex, geiOfNode, type GeiWikiDump } from "@/lib/gei"
 
 export const m1Prelims = m1PrelimsDump as M1PrelimsDump
 const officialDb = applyUpdates(
@@ -423,6 +426,26 @@ export const hobbiesOf = (p: { source_ids: string[] }) => {
   const y = yoshimotoProfileOf(p.source_ids)
   return y ? { hobbies: y.hobbies ?? [], skills: y.skills ?? [] } : null
 }
+// 吉本公式プロフィールの区分（芸人・落語家・新喜劇など）
+const yoshimotoCategories = new Map(
+  (yoshimoto as YoshimotoDump).talents.map((t) => [
+    `yoshimoto:${t.id}`,
+    t.categories,
+  ])
+)
+// 芸の種類。geiIds は本人・その組に直接付いた分、geiOf は所属する組の分も含む
+const gei = geiIndex(db, {
+  wiki: geiWiki as GeiWikiDump,
+  manual: manualGei,
+  wins: smallRaceGei,
+  exclude: excludedGei,
+  official: (e) => ({
+    skills: hobbiesOf(e)?.skills ?? [],
+    categories: e.source_ids.flatMap((s) => yoshimotoCategories.get(s) ?? []),
+  }),
+})
+export const ownGeiOf = (nodeId: string) => gei.get(nodeId) ?? []
+export const geiOf = geiOfNode(db, gei)
 // 公式プロフィールの身長（cm）。載っていなければ null
 export const heightOf = (p: { source_ids: string[] }) =>
   yoshimotoProfileOf(p.source_ids)?.height ?? null
@@ -585,6 +608,7 @@ const buildNodeInfo = (nodeId: string): NodeInfo | null => {
         }
       : null,
     facts: facts.filter((f): f is [string, string] => !!f[1]),
+    gei: geiOf(nodeId).map((g) => g.slug),
     officialLinks: official?.links.length
       ? { fetched_at: official.fetched_at, items: official.links }
       : undefined,

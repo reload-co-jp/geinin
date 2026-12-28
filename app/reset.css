@@ -438,6 +438,13 @@ body > footer nav a {
   background: var(--surface-2);
   border-radius: var(--radius);
 }
+.pf-gei {
+  margin-top: 0.6rem;
+}
+.pf-gei .chip {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+}
 .pf-row {
   display: flex;
   align-items: center;

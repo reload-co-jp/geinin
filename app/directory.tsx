@@ -77,6 +77,7 @@ const guides: Record<NavHref, Guide> = {
         t.label,
         topicHref(t.slug),
       ]),
+      ["芸の種類別", "/gei/"],
       ["血液型別", "/blood/"],
     ],
   },
