@@ -3,6 +3,7 @@ import { db as manual } from "@/data/db"
 import agencies from "@/data/agencies.json"
 import debuts from "@/data/debuts.json"
 import wikiProfiles from "@/data/wiki-profiles.json"
+import commonsPhotosDump from "@/data/commons-photos.json"
 import yoshimoto from "@/data/yoshimoto.json"
 import programs from "@/data/programs.json"
 import youtube from "@/data/youtube.json"
@@ -48,6 +49,11 @@ import {
   type AgencyDump,
 } from "@/lib/agencies"
 import { mergeDebuts, type DebutDump } from "@/lib/debuts"
+import {
+  mergeCommonsPhotos,
+  photoCreditOf,
+  type CommonsPhotosDump,
+} from "@/lib/commons-photos"
 import { mergeWikiProfiles, type WikiProfileDump } from "@/lib/wiki-profiles"
 import {
   buildGraph,
@@ -109,7 +115,8 @@ const filledBirths = new Set(
     .map((p) => `p:${p.id}`)
 )
 export const departures = departuresDump as unknown as DeparturesDump
-export const db = mergeDepartures(
+const commonsPhotos = commonsPhotosDump as CommonsPhotosDump
+const mergedDb = mergeDepartures(
   mergeSemifinals(
     dropStaleDissolutions(
       mergeM1Prelims(
@@ -128,6 +135,7 @@ export const db = mergeDepartures(
   ),
   departures
 )
+export const db = mergeCommonsPhotos(mergedDb, commonsPhotos)
 // M-1 予選で同じ日・同じ会場に出た組
 export const prelimPeersOf = prelimPeers(db, m1Prelims)
 const m1Find = resolver(db)
@@ -585,6 +593,7 @@ const buildNodeInfo = (nodeId: string): NodeInfo | null => {
     reading: e.reading,
     aliases: e.aliases,
     photo_url: e.photo_url,
+    photo_credit: photoCreditOf(commonsPhotos, nodeId, e.photo_url),
     status: e.activity_status && STATUS_LABEL[e.activity_status],
     biography: person?.biography ?? summary,
     birth_date:
