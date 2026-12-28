@@ -39,6 +39,7 @@ const EXCLUDED = new Set<string>([
   "p:ohtapro-m1-43046-1", // ヨリー
   "p:shochiku-m1-33108-1", // ゆうたろう
   "p:a-un-m1-39707-1", // 平野翔太
+  "p:raffine-m1-12435-2", // 金魚
 ])
 
 const get = async (url: string) => {

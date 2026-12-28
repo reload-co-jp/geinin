@@ -2580,6 +2580,530 @@
     "g:m1-976": {
       "photo": "/images/photos/vip-g-m1-976.webp",
       "page": "https://www.vip-times.co.jp/?talent_id=G15-0136"
+    },
+    "p:wakabayashi": {
+      "photo": "/images/photos/vip-p-wakabayashi.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-2243"
+    },
+    "p:kasuga": {
+      "photo": "/images/photos/vip-p-kasuga.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-2244"
+    },
+    "p:tsuchiya": {
+      "photo": "/images/photos/vip-p-tsuchiya.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-0379"
+    },
+    "p:ume": {
+      "photo": "/images/photos/vip-p-ume.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W10-0006"
+    },
+    "p:imoaraizaka": {
+      "photo": "/images/photos/vip-p-imoaraizaka.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-0179"
+    },
+    "p:kitoshinya": {
+      "photo": "/images/photos/vip-p-kitoshinya.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M06-0624"
+    },
+    "p:tsuchiya2": {
+      "photo": "/images/photos/vip-p-tsuchiya2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M25-0341"
+    },
+    "p:tsurutakuya": {
+      "photo": "/images/photos/vip-p-tsurutakuya.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M24-0445"
+    },
+    "p:y459": {
+      "photo": "/images/photos/vip-p-y459.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M22-0702"
+    },
+    "p:y771": {
+      "photo": "/images/photos/vip-p-y771.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-1213"
+    },
+    "p:y2927": {
+      "photo": "/images/photos/vip-p-y2927.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0595"
+    },
+    "p:y2957": {
+      "photo": "/images/photos/vip-p-y2957.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0596"
+    },
+    "p:y3195": {
+      "photo": "/images/photos/vip-p-y3195.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0605"
+    },
+    "p:y3305": {
+      "photo": "/images/photos/vip-p-y3305.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0622"
+    },
+    "p:y3434": {
+      "photo": "/images/photos/vip-p-y3434.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W12-1671"
+    },
+    "p:y3483": {
+      "photo": "/images/photos/vip-p-y3483.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0634"
+    },
+    "p:y3544": {
+      "photo": "/images/photos/vip-p-y3544.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0650"
+    },
+    "p:y3691": {
+      "photo": "/images/photos/vip-p-y3691.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M10-2132"
+    },
+    "p:y3813": {
+      "photo": "/images/photos/vip-p-y3813.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0913"
+    },
+    "p:y5136": {
+      "photo": "/images/photos/vip-p-y5136.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0695"
+    },
+    "p:y6832": {
+      "photo": "/images/photos/vip-p-y6832.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1254"
+    },
+    "p:y7082": {
+      "photo": "/images/photos/vip-p-y7082.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1145"
+    },
+    "p:y7117": {
+      "photo": "/images/photos/vip-p-y7117.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M25-0195"
+    },
+    "p:y7142": {
+      "photo": "/images/photos/vip-p-y7142.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0947"
+    },
+    "p:y7262": {
+      "photo": "/images/photos/vip-p-y7262.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1029"
+    },
+    "p:y7288": {
+      "photo": "/images/photos/vip-p-y7288.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1166"
+    },
+    "p:y7332": {
+      "photo": "/images/photos/vip-p-y7332.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1170"
+    },
+    "p:y7370": {
+      "photo": "/images/photos/vip-p-y7370.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1240"
+    },
+    "p:y7415": {
+      "photo": "/images/photos/vip-p-y7415.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1284"
+    },
+    "p:y7428": {
+      "photo": "/images/photos/vip-p-y7428.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1288"
+    },
+    "p:y7501": {
+      "photo": "/images/photos/vip-p-y7501.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1115"
+    },
+    "p:y7512": {
+      "photo": "/images/photos/vip-p-y7512.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0176"
+    },
+    "p:y7513": {
+      "photo": "/images/photos/vip-p-y7513.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0177"
+    },
+    "p:y7529": {
+      "photo": "/images/photos/vip-p-y7529.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0183"
+    },
+    "p:y7530": {
+      "photo": "/images/photos/vip-p-y7530.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W27-0220"
+    },
+    "p:y7567": {
+      "photo": "/images/photos/vip-p-y7567.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0195"
+    },
+    "p:y7576": {
+      "photo": "/images/photos/vip-p-y7576.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W27-0223"
+    },
+    "p:y7599": {
+      "photo": "/images/photos/vip-p-y7599.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0205"
+    },
+    "p:y7662": {
+      "photo": "/images/photos/vip-p-y7662.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0235"
+    },
+    "p:y7684": {
+      "photo": "/images/photos/vip-p-y7684.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0242"
+    },
+    "p:y7764": {
+      "photo": "/images/photos/vip-p-y7764.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0279"
+    },
+    "p:y7828": {
+      "photo": "/images/photos/vip-p-y7828.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0428"
+    },
+    "p:y7857": {
+      "photo": "/images/photos/vip-p-y7857.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0435"
+    },
+    "p:y7981": {
+      "photo": "/images/photos/vip-p-y7981.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0496"
+    },
+    "p:y8054": {
+      "photo": "/images/photos/vip-p-y8054.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0509"
+    },
+    "p:y8114": {
+      "photo": "/images/photos/vip-p-y8114.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0146"
+    },
+    "p:y8133": {
+      "photo": "/images/photos/vip-p-y8133.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1360"
+    },
+    "p:y8263": {
+      "photo": "/images/photos/vip-p-y8263.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1227"
+    },
+    "p:y8346": {
+      "photo": "/images/photos/vip-p-y8346.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1089"
+    },
+    "p:y8465": {
+      "photo": "/images/photos/vip-p-y8465.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0804"
+    },
+    "p:y8711": {
+      "photo": "/images/photos/vip-p-y8711.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0837"
+    },
+    "p:y8786": {
+      "photo": "/images/photos/vip-p-y8786.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1144"
+    },
+    "p:y8864": {
+      "photo": "/images/photos/vip-p-y8864.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0314"
+    },
+    "p:y9093": {
+      "photo": "/images/photos/vip-p-y9093.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0746"
+    },
+    "p:y9164": {
+      "photo": "/images/photos/vip-p-y9164.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0223"
+    },
+    "p:y9233": {
+      "photo": "/images/photos/vip-p-y9233.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0317"
+    },
+    "p:y9329": {
+      "photo": "/images/photos/vip-p-y9329.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1197"
+    },
+    "p:y9639": {
+      "photo": "/images/photos/vip-p-y9639.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1198"
+    },
+    "p:y9899": {
+      "photo": "/images/photos/vip-p-y9899.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0928"
+    },
+    "p:y9900": {
+      "photo": "/images/photos/vip-p-y9900.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1253"
+    },
+    "p:y10644": {
+      "photo": "/images/photos/vip-p-y10644.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1228"
+    },
+    "p:y10810": {
+      "photo": "/images/photos/vip-p-y10810.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M17-0114"
+    },
+    "p:y10811": {
+      "photo": "/images/photos/vip-p-y10811.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M23-0064"
+    },
+    "p:y10881": {
+      "photo": "/images/photos/vip-p-y10881.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0342"
+    },
+    "p:y10885": {
+      "photo": "/images/photos/vip-p-y10885.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0761"
+    },
+    "p:y10892": {
+      "photo": "/images/photos/vip-p-y10892.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0357"
+    },
+    "p:y11126": {
+      "photo": "/images/photos/vip-p-y11126.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0365"
+    },
+    "p:y11668": {
+      "photo": "/images/photos/vip-p-y11668.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0390"
+    },
+    "p:y12156": {
+      "photo": "/images/photos/vip-p-y12156.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0468"
+    },
+    "p:y13301": {
+      "photo": "/images/photos/vip-p-y13301.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W10-0007"
+    },
+    "p:y13522": {
+      "photo": "/images/photos/vip-p-y13522.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0047"
+    },
+    "p:y13687": {
+      "photo": "/images/photos/vip-p-y13687.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0049"
+    },
+    "p:y13983": {
+      "photo": "/images/photos/vip-p-y13983.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1313"
+    },
+    "p:y13984": {
+      "photo": "/images/photos/vip-p-y13984.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1312"
+    },
+    "p:y14003": {
+      "photo": "/images/photos/vip-p-y14003.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1274"
+    },
+    "p:y14200": {
+      "photo": "/images/photos/vip-p-y14200.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1158"
+    },
+    "p:y14225": {
+      "photo": "/images/photos/vip-p-y14225.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1309"
+    },
+    "p:y15038": {
+      "photo": "/images/photos/vip-p-y15038.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M27-0750"
+    },
+    "p:y15051": {
+      "photo": "/images/photos/vip-p-y15051.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W27-0495"
+    },
+    "p:m4769": {
+      "photo": "/images/photos/vip-p-m4769.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M93-0843"
+    },
+    "p:avex-m1-9225-1": {
+      "photo": "/images/photos/vip-p-avex-m1-9225-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M06-0847"
+    },
+    "p:grape-kakaroni-2": {
+      "photo": "/images/photos/vip-p-grape-kakaroni-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M23-0387"
+    },
+    "p:grape-tc-klaxon-1": {
+      "photo": "/images/photos/vip-p-grape-tc-klaxon-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M18-0010"
+    },
+    "p:grape-m1-22428-2": {
+      "photo": "/images/photos/vip-p-grape-m1-22428-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0305"
+    },
+    "p:grape-m1-32821-2": {
+      "photo": "/images/photos/vip-p-grape-m1-32821-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M25-0337"
+    },
+    "p:grape-m1-38634-1": {
+      "photo": "/images/photos/vip-p-grape-m1-38634-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M25-0337"
+    },
+    "p:imilimi-m1-31525-2": {
+      "photo": "/images/photos/vip-p-imilimi-m1-31525-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M25-0582"
+    },
+    "p:is-field-m1-35757-2": {
+      "photo": "/images/photos/vip-p-is-field-m1-35757-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W25-0701"
+    },
+    "p:jinrikisha-drunkdragon-2": {
+      "photo": "/images/photos/vip-p-jinrikisha-drunkdragon-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-0207"
+    },
+    "p:jinrikisha-oasiz-2": {
+      "photo": "/images/photos/vip-p-jinrikisha-oasiz-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W00-0614"
+    },
+    "p:jinrikisha-sodeakihiro": {
+      "photo": "/images/photos/vip-p-jinrikisha-sodeakihiro.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-1784"
+    },
+    "p:jinrikisha-tohdohyouta": {
+      "photo": "/images/photos/vip-p-jinrikisha-tohdohyouta.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-1160"
+    },
+    "p:jinrikisha-un-jash-2": {
+      "photo": "/images/photos/vip-p-jinrikisha-un-jash-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-0363"
+    },
+    "p:kahunarock-m1-2874-1": {
+      "photo": "/images/photos/vip-p-kahunarock-m1-2874-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M19-0516"
+    },
+    "p:kpro-m1-34873-2": {
+      "photo": "/images/photos/vip-p-kpro-m1-34873-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W27-0470"
+    },
+    "p:maseki-213-2": {
+      "photo": "/images/photos/vip-p-maseki-213-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-1266"
+    },
+    "p:newstaff-m1-2823-2": {
+      "photo": "/images/photos/vip-p-newstaff-m1-2823-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M21-0461"
+    },
+    "p:newstaff-m1-43699-1": {
+      "photo": "/images/photos/vip-p-newstaff-m1-43699-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M21-0458"
+    },
+    "p:raffine-m1-30746-1": {
+      "photo": "/images/photos/vip-p-raffine-m1-30746-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M24-0191"
+    },
+    "p:raffine-m1-7460-2": {
+      "photo": "/images/photos/vip-p-raffine-m1-7460-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M24-0197"
+    },
+    "p:raffine-m1-8633-2": {
+      "photo": "/images/photos/vip-p-raffine-m1-8633-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M24-0191"
+    },
+    "p:sunmusic-m1-12158-1": {
+      "photo": "/images/photos/vip-p-sunmusic-m1-12158-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M20-0721"
+    },
+    "p:tap-m1-39493-2": {
+      "photo": "/images/photos/vip-p-tap-m1-39493-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M26-0104"
+    },
+    "p:wahaha-m1-29150-2": {
+      "photo": "/images/photos/vip-p-wahaha-m1-29150-2.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M13-0154"
+    },
+    "p:yoshimoto-m1-28524-1": {
+      "photo": "/images/photos/vip-p-yoshimoto-m1-28524-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W12-1670"
+    },
+    "p:yoshimoto-m1-35761-1": {
+      "photo": "/images/photos/vip-p-yoshimoto-m1-35761-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M17-0035"
+    },
+    "p:yoshimoto-m1-42594-1": {
+      "photo": "/images/photos/vip-p-yoshimoto-m1-42594-1.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M12-1175"
+    },
+    "p:hoshinotakuya": {
+      "photo": "/images/photos/vip-p-hoshinotakuya.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M09-2332"
+    },
+    "p:kunisakiemi": {
+      "photo": "/images/photos/vip-p-kunisakiemi.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W09-2002"
+    },
+    "p:mimatamatazou": {
+      "photo": "/images/photos/vip-p-mimatamatazou.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M06-0146"
+    },
+    "p:tamakitoshiyuki": {
+      "photo": "/images/photos/vip-p-tamakitoshiyuki.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M10-0159"
+    },
+    "p:setotakeo": {
+      "photo": "/images/photos/vip-p-setotakeo.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=M08-0900"
+    },
+    "p:enouekeiko": {
+      "photo": "/images/photos/vip-p-enouekeiko.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=W14-0002"
+    },
+    "g:onigashima": {
+      "photo": "/images/photos/vip-g-onigashima.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G09-0142"
+    },
+    "g:dau90000": {
+      "photo": "/images/photos/vip-g-dau90000.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G23-0149"
+    },
+    "g:y273": {
+      "photo": "/images/photos/vip-g-y273.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G96-0033"
+    },
+    "g:y4214": {
+      "photo": "/images/photos/vip-g-y4214.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G27-0129"
+    },
+    "g:y7341": {
+      "photo": "/images/photos/vip-g-y7341.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G26-0117"
+    },
+    "g:y8097": {
+      "photo": "/images/photos/vip-g-y8097.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G27-0119"
+    },
+    "g:y9652": {
+      "photo": "/images/photos/vip-g-y9652.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G27-0030"
+    },
+    "g:y11744": {
+      "photo": "/images/photos/vip-g-y11744.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G27-0157"
+    },
+    "g:y12154": {
+      "photo": "/images/photos/vip-g-y12154.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G27-0108"
+    },
+    "g:jinrikisha-linear": {
+      "photo": "/images/photos/vip-g-jinrikisha-linear.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G19-0171"
+    },
+    "g:kpro-m1-13901": {
+      "photo": "/images/photos/vip-g-kpro-m1-13901.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G23-0116"
+    },
+    "g:kpro-m1-15470": {
+      "photo": "/images/photos/vip-g-kpro-m1-15470.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G23-0111"
+    },
+    "g:kpro-m1-28316": {
+      "photo": "/images/photos/vip-g-kpro-m1-28316.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G26-0020"
+    },
+    "g:ohtapro-m1-20092": {
+      "photo": "/images/photos/vip-g-ohtapro-m1-20092.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G24-0012"
+    },
+    "g:twinkle-m1-12552": {
+      "photo": "/images/photos/vip-g-twinkle-m1-12552.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G25-0100"
+    },
+    "g:twinkle-m1-12779": {
+      "photo": "/images/photos/vip-g-twinkle-m1-12779.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G26-0034"
+    },
+    "g:twinkle-m1-21819": {
+      "photo": "/images/photos/vip-g-twinkle-m1-21819.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G26-0005"
+    },
+    "g:joujougundan": {
+      "photo": "/images/photos/vip-g-joujougundan.webp",
+      "page": "https://www.vip-times.co.jp/?talent_id=G06-0023"
     }
   }
 }
