@@ -33,7 +33,13 @@ const LIST = path("../tmp/vip-list.json")
 const TMP = path("../tmp/photos/")
 const PHOTOS = path("../public/images/photos/")
 // 使わない写真（別人など）。ノードID
-const EXCLUDED = new Set<string>([])
+const EXCLUDED = new Set<string>([
+  "g:yoshimoto-m1-41328", // ばいそん（同名の別コンビ）
+  // 同名で、本人と確かめられなかった人
+  "p:ohtapro-m1-43046-1", // ヨリー
+  "p:shochiku-m1-33108-1", // ゆうたろう
+  "p:a-un-m1-39707-1", // 平野翔太
+])
 
 const get = async (url: string) => {
   for (let n = 0; ; n++) {
