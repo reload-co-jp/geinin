@@ -49,8 +49,8 @@ const get = async (url: string) => {
     } catch (e) {
       reason = (e as Error).message
     }
-    if (n >= 3 || reason === "404") throw new Error(`${reason} ${url}`)
-    await sleep(15000 * (n + 1))
+    if (n >= 1 || reason === "404") throw new Error(`${reason} ${url}`)
+    await sleep(15000)
   }
 }
 
@@ -64,6 +64,8 @@ type List = {
   // 検索した文字 → 取り終えたページ数と全ページ数
   searched: Record<string, { done: number; last: number }>
   talents: Record<string, VipTalent>
+  // サーバーのエラーで取れず、飛ばしたページ（「文字 ページ」）
+  skipped?: string[]
 }
 const loadList = (): List =>
   existsSync(LIST)
@@ -74,6 +76,7 @@ const collectList = async (minutes: number) => {
   const until = Date.now() + minutes * 60000
   const list = loadList()
   mkdirSync(TMP, { recursive: true })
+  let failures = 0
   const finished = (c: string) => {
     const s = list.searched[c]
     return !!s && s.done >= s.last
@@ -95,14 +98,25 @@ const collectList = async (minutes: number) => {
     const s = (list.searched[c] ??= { done: 0, last: 1 })
     while (s.done < s.last && Date.now() < until) {
       const page = s.done + 1
-      const res = await get(
-        `https://www.vip-times.co.jp/?${new URLSearchParams({
-          s: "",
-          sc: "st",
-          w: c,
-          ...(page > 1 && { paged: String(page) }),
-        })}`
-      )
+      const url = `https://www.vip-times.co.jp/?${new URLSearchParams({
+        s: "",
+        sc: "st",
+        w: c,
+        ...(page > 1 && { paged: String(page) }),
+      })}`
+      let res: Response
+      try {
+        res = await get(url)
+        failures = 0
+      } catch (e) {
+        // 特定のページだけ 500 になることがあるので飛ばす。続けて失敗するなら
+        // サーバーの不調とみて、負荷をかけないよう止める
+        console.warn(`取得失敗: ${(e as Error).message}`)
+        if (++failures >= 3 || page === 1) throw e
+        ;(list.skipped ??= []).push(`${c} ${page}`)
+        s.done = page
+        continue
+      }
       const html = await res.text()
       const found = parseVipList(html)
       for (const t of found) list.talents[t.id] = t
