@@ -6,6 +6,7 @@ import { Photo } from "@/components/photo"
 import { EDGE_KINDS, nodeHref, programId } from "@/lib/graph"
 import { xUrl } from "@/lib/x"
 import { FANY } from "@/lib/lives"
+import { geiHref, geiTagBySlug } from "@/lib/gei-tags"
 import { prelimHref } from "@/lib/m1"
 import {
   EVIDENCE_LABEL,
@@ -155,6 +156,17 @@ export const Heading: FC<{ info: NodeInfo; level?: 1 | 2 }> = ({
         <H className="pf-name">{info.name}</H>
         {info.aliases.length > 0 && (
           <p className="pf-muted">別名: {info.aliases.join("、")}</p>
+        )}
+        {!!info.gei?.length && (
+          <ul className="nd-chips pf-gei" aria-label="芸の種類">
+            {info.gei.map((slug) => (
+              <li key={slug}>
+                <Link className="chip" href={geiHref(slug)} prefetch={false}>
+                  {geiTagBySlug.get(slug)?.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         )}
       </div>
     </div>

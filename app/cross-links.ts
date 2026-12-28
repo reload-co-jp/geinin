@@ -9,12 +9,14 @@ import { topicHref, topicsOf } from "@/app/shumi/model"
 import {
   agencyIndexable,
   agencyName,
+  geiOf,
   membersOfGroup,
   personById,
 } from "@/lib/db"
+import { geiHref, geiTagBySlug } from "@/lib/gei-tags"
 
 export type Axis =
-  "from" | "age" | "doki" | "nsc" | "agency" | "shumi" | "blood"
+  "from" | "age" | "doki" | "nsc" | "agency" | "gei" | "shumi" | "blood"
 export type CrossLink = { href: string; label: string; count: number }
 export type CrossSection = { axis: Axis; title: string; links: CrossLink[] }
 
@@ -100,6 +102,15 @@ const AXES: { axis: Axis; title: string; of: (id: string) => Target[] }[] = [
     ),
   },
   { axis: "agency", title: "事務所", of: one(agencyTarget) },
+  {
+    axis: "gei",
+    title: "芸の種類",
+    of: (id) =>
+      geiOf(id).map(({ slug }) => ({
+        href: geiHref(slug),
+        label: geiTagBySlug.get(slug)!.label,
+      })),
+  },
   {
     axis: "shumi",
     title: "趣味・特技",

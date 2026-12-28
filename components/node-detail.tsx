@@ -21,11 +21,13 @@ import { birthdayHref } from "@/app/birthday/shared"
 import { prefectures as fromPrefectures } from "@/app/from/shared"
 import { terms } from "@/app/nsc/shared"
 import { OTHER, ROWS, rowOf } from "@/app/list/shared"
+import { GeiReasons } from "@/app/gei/link"
 import { ShumiLinks } from "@/app/shumi/link"
 import { reasonsOf } from "@/app/shumi/reasons"
 import { prelimYears } from "@/app/m1/shared"
 import {
   agencyName,
+  geiOf,
   heldYearsOf,
   nodeInfo,
   raceIds,
@@ -268,6 +270,7 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
           name: p.name,
         }))
     : []
+  const gei = geiOf(nodeId)
   const shumi = nodeId.startsWith("p:") ? reasonsOf(nodeId) : []
   // 成績とメディア露出の推移（グラフ）
   const races = listed ? raceSeries(info.results, heldYearsOf) : []
@@ -405,6 +408,16 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         factHrefs={factHrefs}
         resultHref={resultHref}
         extra={[
+          ...(gei.length > 0
+            ? [
+                {
+                  title: "芸の種類",
+                  body: <GeiReasons entries={gei} />,
+                  position: "top" as const,
+                  id: "gei",
+                },
+              ]
+            : []),
           ...(shumi.length > 0
             ? [
                 {

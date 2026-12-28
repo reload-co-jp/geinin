@@ -1,0 +1,3330 @@
+{
+  "fetched_at": "2026-12-28",
+  "nodes": {
+    "g:aozora": {
+      "title": "青空 (お笑いコンビ)",
+      "roles": ["漫才コンビ"]
+    },
+    "g:asakusakid": {
+      "title": "浅草キッド (お笑いコンビ)",
+      "roles": ["漫才コンビ"]
+    },
+    "g:beriberi": {
+      "title": "ベリー・ベリー",
+      "roles": ["漫才コンビ"]
+    },
+    "g:dau90000": {
+      "title": "ダウ90000",
+      "roles": ["コントユニット"]
+    },
+    "g:furamingo": {
+      "title": "フラミンゴ (お笑いトリオ)",
+      "roles": ["コントユニット"]
+    },
+    "g:gobanrokuban": {
+      "title": "5番6番",
+      "roles": ["漫才コンビ"]
+    },
+    "g:gunjodanchi": {
+      "title": "群青団地",
+      "style": ["コント"]
+    },
+    "g:hadakadenkyuu": {
+      "title": "はだか電球 (お笑いコンビ)",
+      "roles": ["漫才コンビ"]
+    },
+    "g:nakagawake": {
+      "title": "中川家",
+      "writes": ["漫才", "コント"]
+    },
+    "g:oideyasukoga": {
+      "title": "おいでやすこが",
+      "roles": ["ピン芸人"]
+    },
+    "g:prime-15tdnoh": {
+      "title": "おせつときょうた",
+      "roles": ["漫才師"]
+    },
+    "g:shochiku-o-kei": {
+      "title": "オーケイ",
+      "roles": ["漫才コンビ"]
+    },
+    "g:shochiku-unabaraharuka-kanata": {
+      "title": "海原はるか・かなた",
+      "roles": ["漫才コンビ"]
+    },
+    "g:sunmusic-m1-11221": {
+      "title": "きつね日和",
+      "roles": ["漫才コンビ"]
+    },
+    "g:twobeat": {
+      "title": "ツービート",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y10": {
+      "title": "大木こだま・ひびき",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y101": {
+      "title": "まるむし商店",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y261": {
+      "title": "西川のりお・上方よしお",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y270": {
+      "title": "中田カウス・ボタン",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y2873": {
+      "title": "吉田たち",
+      "roles": ["漫才師"]
+    },
+    "g:y291": {
+      "title": "さゆみ・ひかり",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y467": {
+      "title": "サカイスト",
+      "roles": ["漫才コンビ"]
+    },
+    "g:y633": {
+      "title": "しましまんず",
+      "roles": ["漫才師"]
+    },
+    "g:y6547": {
+      "title": "EXIT (お笑いコンビ)",
+      "roles": ["漫才師"]
+    },
+    "g:yofukashi": {
+      "title": "夜ふかしの会",
+      "roles": ["コントユニット"]
+    },
+    "g:yojigennaifu": {
+      "title": "四次元ナイフ",
+      "roles": ["漫才コンビ"]
+    },
+    "g:yoshimoto-m1-20702": {
+      "title": "乙女ブレンド",
+      "roles": ["漫才コンビ"]
+    },
+    "g:young": {
+      "title": "ヤング (お笑いコンビ)",
+      "roles": ["漫才師"]
+    },
+    "p:100company-m1-9772-2": {
+      "title": "堀川ランプ",
+      "style": ["フリップ漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:abarerukun": {
+      "title": "あばれる君",
+      "style": ["コント"]
+    },
+    "p:akira100": {
+      "title": "アキラ100%",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:amemiya": {
+      "title": "AMEMIYA",
+      "style": ["歌ネタ"]
+    },
+    "p:amuse-m1-40380-2": {
+      "title": "どくさいスイッチ企画",
+      "style": ["コント", "落語家（アマチュア）"],
+      "roles": ["ピン芸人"]
+    },
+    "p:analogtaro": {
+      "title": "アナログタロウ",
+      "style": ["主に一人コント"]
+    },
+    "p:andohideaki": {
+      "title": "アンドーひであき",
+      "style": ["物真似（アンドロイド芸）"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:antokinoinoki": {
+      "title": "アントキの猪木",
+      "style": ["コント", "ものまね"],
+      "roles": ["ものまね芸人"]
+    },
+    "p:arita": {
+      "title": "有田哲平",
+      "style": ["漫才", "コント（ツッコミ→ボケ）"]
+    },
+    "p:ariyoshi": {
+      "title": "有吉弘行",
+      "style": ["ものまね"]
+    },
+    "p:asai-anko": {
+      "title": "あんこ (お笑い芸人)",
+      "roles": ["ピン芸人"]
+    },
+    "p:asai-cutieuekifeaturingkouno-2": {
+      "title": "キューティー上木",
+      "style": ["漫談"]
+    },
+    "p:asai-deienoboru": {
+      "title": "デイエノボル",
+      "style": ["歌ネタ"]
+    },
+    "p:asai-jungo": {
+      "title": "じゅんご",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:asai-kyaeen-1": {
+      "title": "ウド鈴木",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:asai-nagareboshi-1": {
+      "title": "ちゅうえい",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:atsugirijason": {
+      "title": "厚切りジェイソン",
+      "style": ["漫談"]
+    },
+    "p:avex-m1-9225-1": {
+      "title": "錦笑亭満堂",
+      "roles": ["落語家", "ピン芸人"]
+    },
+    "p:bakarhythm": {
+      "title": "バカリズム",
+      "style": ["コント", "フリップ芸"]
+    },
+    "p:batten-arakawa-m1-1365-1": {
+      "title": "イサオ",
+      "roles": ["漫才師"]
+    },
+    "p:burakkusamurai": {
+      "title": "ぶらっくさむらい",
+      "style": ["ギター漫談", "物真似", "一人コント"]
+    },
+    "p:captainbomber": {
+      "title": "なかやまきんに君",
+      "style": ["漫談", "コント", "一発ギャグ"]
+    },
+    "p:captainwatanabe": {
+      "title": "キャプテン渡辺",
+      "style": ["漫談"]
+    },
+    "p:cyclonez": {
+      "title": "サイクロンZ (お笑い芸人)",
+      "style": ["コント", "マジック"],
+      "roles": ["ピン芸人"]
+    },
+    "p:dairinkyoju": {
+      "title": "大輪教授",
+      "style": ["漫談"]
+    },
+    "p:daisu": {
+      "title": "ダイス (お笑い芸人)",
+      "roles": ["ピン芸人"]
+    },
+    "p:date": {
+      "title": "伊達みきお",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:dokusaiswitch": {
+      "title": "どくさいスイッチ企画",
+      "style": ["コント", "落語家（アマチュア）"],
+      "roles": ["ピン芸人"]
+    },
+    "p:eharamasahiro": {
+      "title": "エハラマサヒロ",
+      "style": ["漫談", "ものまね", "コント"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:fujimorishingo": {
+      "title": "藤森慎吾",
+      "style": ["リズム芸", "漫才", "コント（ツッコミ）"]
+    },
+    "p:fujiwarakazuhiro": {
+      "title": "藤原一裕",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:fujiwarashiori": {
+      "title": "藤原しおり",
+      "style": ["漫談", "コント"]
+    },
+    "p:fukawaryou": {
+      "title": "ふかわりょう",
+      "style": ["あるあるネタ"]
+    },
+    "p:gajinshota": {
+      "title": "我人祥太",
+      "style": ["コント", "漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:gansookamoto": {
+      "title": "元祖おかもと",
+      "roles": ["喜劇俳優"]
+    },
+    "p:gate-m1-20133-1": {
+      "title": "友田オレ",
+      "style": ["歌ネタ"]
+    },
+    "p:gifutoyano": {
+      "title": "ギフト☆矢野",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:gotouhideki": {
+      "title": "後藤秀樹",
+      "style": ["コント"]
+    },
+    "p:grape-aa-shiraki": {
+      "title": "あぁ〜しらき",
+      "roles": ["ピン芸人"]
+    },
+    "p:grape-hamabe-no-wolf": {
+      "title": "浜辺のウルフ",
+      "style": ["コント"]
+    },
+    "p:grape-hikimekagibana": {
+      "title": "惹女香花",
+      "style": ["ピン芸（フリップネタ、歌ネタ）"]
+    },
+    "p:grape-hondaswimmingschool": {
+      "title": "本多スイミングスクール",
+      "style": ["漫談", "一人コント"]
+    },
+    "p:grape-katakura-blizzard": {
+      "title": "片倉ブリザード",
+      "style": ["小道具リズムネタ"]
+    },
+    "p:grape-m1-17348-1": {
+      "title": "本多スイミングスクール",
+      "style": ["漫談", "一人コント"]
+    },
+    "p:grape-m1-17348-3": {
+      "title": "森本サイダー",
+      "style": ["物真似", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:grape-m1-26482-2": {
+      "title": "惹女香花",
+      "style": ["ピン芸（フリップネタ、歌ネタ）"]
+    },
+    "p:grape-m1-32821-2": {
+      "title": "惹女香花",
+      "style": ["ピン芸（フリップネタ、歌ネタ）"]
+    },
+    "p:grape-m1-38634-1": {
+      "title": "惹女香花",
+      "style": ["ピン芸（フリップネタ、歌ネタ）"]
+    },
+    "p:grape-magodash-2": {
+      "title": "土屋 (お笑い芸人)",
+      "style": ["漫才", "コント"]
+    },
+    "p:grape-nagano": {
+      "title": "永野 (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:grape-shiomariacchi": {
+      "title": "シオマリアッチ",
+      "style": ["フリップネタ"]
+    },
+    "p:grape-tanakaueno-1": {
+      "title": "お見送り芸人しんいち",
+      "style": ["歌ネタ", "一発ギャグ"]
+    },
+    "p:grape-tc-klaxon-1": {
+      "title": "古家曇天",
+      "style": ["主に漫才"]
+    },
+    "p:grape-tokyo-cool-1": {
+      "title": "カンカン (お笑い芸人)",
+      "style": ["一人コント", "漫才"]
+    },
+    "p:grape-tokyo-cool-2": {
+      "title": "前すすむ",
+      "style": ["漫才", "一発ギャグ"]
+    },
+    "p:grape-tomidokoro": {
+      "title": "トミドコロ",
+      "roles": ["ピン芸人"]
+    },
+    "p:grape-yahata-kaoru": {
+      "title": "八幡カオル",
+      "style": ["コント", "ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:grape-yuruemon": {
+      "title": "ゆるえもん",
+      "roles": ["ピン芸人"]
+    },
+    "p:gtakashi": {
+      "title": "Gたかし",
+      "style": ["ものまね", "フリップ芸"],
+      "roles": ["ものまね芸人"]
+    },
+    "p:gutaku": {
+      "title": "ぐたく",
+      "style": ["一人コント", "漫談など"]
+    },
+    "p:haginolizardman": {
+      "title": "ハギノリザードマン",
+      "style": ["ものまね", "あるあるネタ"]
+    },
+    "p:hakase": {
+      "title": "水道橋博士",
+      "roles": ["漫才師"]
+    },
+    "p:hamada": {
+      "title": "浜田雅功",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:hanawa": {
+      "title": "塙宣之",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:higa2000": {
+      "title": "ヒガ2000",
+      "style": ["漫談", "歌ネタ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:hiroshi": {
+      "title": "ヒロシ",
+      "style": ["漫談"]
+    },
+    "p:hiyamayutaka": {
+      "title": "檜山豊",
+      "style": ["コント", "漫才（共にツッコミ）（コンビ時代）"]
+    },
+    "p:horipro-com-hariurisa": {
+      "title": "ハリウリサ",
+      "style": ["物真似"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:horipro-com-hori": {
+      "title": "ホリ (タレント)",
+      "style": ["ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:horipro-com-idol_torigoe": {
+      "title": "アイドル鳥越",
+      "style": ["漫談", "歌ネタ", "音楽ネタ"]
+    },
+    "p:horipro-com-imaniyasuhisa": {
+      "title": "イマニヤスヒサ",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:horipro-com-m1-36824-1": {
+      "title": "ザクマシンガン山田",
+      "roles": ["ピン芸人"]
+    },
+    "p:ikezaki": {
+      "title": "サンシャイン池崎",
+      "style": ["「バーニングコント」"]
+    },
+    "p:imoaraizaka": {
+      "title": "小浦一優",
+      "style": ["替え歌"]
+    },
+    "p:intabyumanyamashita": {
+      "title": "インタビューマン山下",
+      "style": ["漫才（ツッコミ）（ジャリズム時代）など"]
+    },
+    "p:ishidenanako": {
+      "title": "石出奈々子",
+      "style": ["一人コント", "ものまね"]
+    },
+    "p:itoasako": {
+      "title": "いとうあさこ",
+      "style": ["漫談", "コント", "ものまね など"],
+      "roles": ["ピン芸人"]
+    },
+    "p:izumishuu": {
+      "title": "和泉修",
+      "style": ["漫才"]
+    },
+    "p:izumonookuni": {
+      "title": "出雲阿国 (お笑い芸人)",
+      "roles": ["ピン芸人"]
+    },
+    "p:jinrikisha-ikachan": {
+      "title": "いかちゃん (お笑い芸人)",
+      "style": ["漫談", "歌ネタ", "リズムネタ"]
+    },
+    "p:jinrikisha-kojimakanko": {
+      "title": "こじま観光",
+      "style": ["コント", "旅漫談"]
+    },
+    "p:jinrikisha-m1-17988-2": {
+      "title": "永田敬介",
+      "style": ["漫談"]
+    },
+    "p:jinrikisha-m1-42928-1": {
+      "title": "永田敬介",
+      "style": ["漫談"]
+    },
+    "p:jinrikisha-nagatakeisuke": {
+      "title": "永田敬介",
+      "style": ["漫談"]
+    },
+    "p:jinrikisha-nikutaisenshigiga": {
+      "title": "肉体戦士ギガ",
+      "style": ["一人コント", "漫才（コンビ時）"]
+    },
+    "p:jinrikisha-sakipon": {
+      "title": "さきぽん",
+      "style": ["一人コント"]
+    },
+    "p:jinrikisha-sensebakuhatsuonna": {
+      "title": "センス爆発女",
+      "style": ["漫談", "ものまね"]
+    },
+    "p:jinrikisha-sodeakihiro": {
+      "title": "早出明弘",
+      "style": ["コント"]
+    },
+    "p:jinrikisha-suzukigeronimo": {
+      "title": "鈴木ジェロニモ",
+      "roles": ["ピン芸人"]
+    },
+    "p:jinrikisha-takkano": {
+      "title": "タッカーノ",
+      "style": ["一人コント"]
+    },
+    "p:jinrikisha-tohdohyouta": {
+      "title": "ゆってぃ",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:junichidavidson": {
+      "title": "じゅんいちダビッドソン",
+      "style": ["漫談", "コント", "ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:kakuta": {
+      "title": "角田晃広",
+      "style": ["コント"]
+    },
+    "p:kanasashi": {
+      "title": "4000年に一度咲く金指",
+      "style": ["1人コント"]
+    },
+    "p:kanazawatkc": {
+      "title": "金澤TKCファクトリー",
+      "style": ["漫談", "コント"]
+    },
+    "p:kanisasareayako": {
+      "title": "カニササレアヤコ",
+      "style": ["ものまね"]
+    },
+    "p:kasuga": {
+      "title": "春日俊彰",
+      "style": ["漫才（ボケ）※ナイスミドル時代はツッコミ"]
+    },
+    "p:katayamayuusuke": {
+      "title": "笑福亭茶光",
+      "roles": ["落語家"]
+    },
+    "p:kawayanagitsukushi": {
+      "title": "川柳つくし",
+      "roles": ["落語家"]
+    },
+    "p:kdash-akimasa-haraguchi": {
+      "title": "原口あきまさ",
+      "style": ["物真似"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:kdash-deyama": {
+      "title": "出山",
+      "style": ["コント", "ギャグ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:kdash-donguri-takeshi": {
+      "title": "どんぐりたけし",
+      "style": ["一発ギャグ"]
+    },
+    "p:kdash-hanawa": {
+      "title": "はなわ",
+      "style": ["漫談", "物真似"],
+      "roles": ["ピン芸人"]
+    },
+    "p:kdash-sakurako-arimoto": {
+      "title": "有元さくら子",
+      "style": ["主に一人コント"]
+    },
+    "p:kibenobuhiko": {
+      "title": "木部信彦",
+      "style": ["漫才"]
+    },
+    "p:kikku": {
+      "title": "キック (タレント)",
+      "style": ["漫談"]
+    },
+    "p:kintaro": {
+      "title": "キンタロー。",
+      "style": ["一発ギャグ", "ものまね", "コント"]
+    },
+    "p:kipon": {
+      "title": "きーぽん",
+      "style": ["コント", "物真似"],
+      "roles": ["ピン芸人"]
+    },
+    "p:kiyoshi": {
+      "title": "ビートきよし",
+      "style": ["漫才"],
+      "roles": ["漫才師"]
+    },
+    "p:kobayashikenta": {
+      "title": "こばやしけん太",
+      "style": ["一人コント", "形態模写"],
+      "roles": ["ピン芸人"]
+    },
+    "p:kojimayoshio": {
+      "title": "小島よしお",
+      "style": ["漫談"]
+    },
+    "p:konnoburuma": {
+      "title": "紺野ぶるま",
+      "style": ["漫談", "一人コント"]
+    },
+    "p:kpro-m1-36179-1": {
+      "title": "吉田サブ",
+      "style": ["漫才", "コント"]
+    },
+    "p:kujira": {
+      "title": "くじら (タレント)",
+      "roles": ["ものまねタレント"]
+    },
+    "p:kuriomari": {
+      "title": "栗尾真理",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:kyojin": {
+      "title": "オール巨人",
+      "style": ["漫才"],
+      "roles": ["漫才師"]
+    },
+    "p:luciferyoshioka": {
+      "title": "ルシファー吉岡",
+      "style": ["コント"]
+    },
+    "p:m1-1049-1": {
+      "title": "千葉公平",
+      "style": ["漫才", "コントなど"]
+    },
+    "p:m1-1709-2": {
+      "title": "大前りょうすけ",
+      "roles": ["漫才師"]
+    },
+    "p:m1-260-1": {
+      "title": "ガッテン森枝",
+      "style": ["漫才", "コント など"]
+    },
+    "p:m1-260-2": {
+      "title": "加藤憲 (お笑い芸人)",
+      "style": ["漫才", "コント など"]
+    },
+    "p:m1-3880-1": {
+      "title": "バッドナイス常田",
+      "style": ["1人コント", "コント", "漫才（コンビ時代）"]
+    },
+    "p:m4739": {
+      "title": "タイヘイトリオ",
+      "roles": ["浪曲漫才"]
+    },
+    "p:m4741": {
+      "title": "上方柳次・柳太",
+      "roles": ["漫才コンビ"]
+    },
+    "p:m4747": {
+      "title": "島田洋之介・今喜多代",
+      "roles": ["漫才コンビ"]
+    },
+    "p:m4748": {
+      "title": "三遊亭柳枝",
+      "style": ["漫才師", "喜劇俳優", "漫談家"],
+      "roles": ["漫才師", "喜劇俳優", "漫談家"]
+    },
+    "p:m4753": {
+      "title": "上岡龍太郎",
+      "style": ["漫才"],
+      "roles": ["漫才師"]
+    },
+    "p:m4754": {
+      "title": "滝あきら",
+      "roles": ["漫談家"]
+    },
+    "p:m4757": {
+      "title": "若井はんじ・けんじ",
+      "roles": ["漫才コンビ"]
+    },
+    "p:m4759": {
+      "title": "島田紳助",
+      "style": ["ボケ（漫才師時代）"],
+      "roles": ["漫才師"]
+    },
+    "p:m4760": {
+      "title": "松旭斎天正",
+      "roles": ["奇術師"]
+    },
+    "p:m4761": {
+      "title": "川上のぼる",
+      "roles": ["腹話術師", "声帯模写"]
+    },
+    "p:m4762": {
+      "title": "Mr.ボールド",
+      "style": ["ジャグラー芸"]
+    },
+    "p:m4767": {
+      "title": "笑福亭笑瓶",
+      "roles": ["落語家"]
+    },
+    "p:m4771": {
+      "title": "桂三金",
+      "roles": ["落語家"]
+    },
+    "p:m4773": {
+      "title": "岡八朗",
+      "style": ["吉本新喜劇", "漫才"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:machiurapink": {
+      "title": "街裏ぴんく",
+      "style": ["漫談"]
+    },
+    "p:maedaken": {
+      "title": "前田健 (タレント)",
+      "style": ["ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:makitasupotsu": {
+      "title": "マキタスポーツ",
+      "style": ["物真似", "ギター漫談"]
+    },
+    "p:marinka": {
+      "title": "まりんか (お笑い芸人)",
+      "style": ["大道芸", "あるあるネタ"]
+    },
+    "p:maseki-11": {
+      "title": "カトゥー",
+      "style": ["漫談", "一発ギャグ", "物真似"]
+    },
+    "p:maseki-120-2": {
+      "title": "高野正成",
+      "roles": ["漫才師"]
+    },
+    "p:maseki-179": {
+      "title": "ゆーびーむ☆",
+      "style": ["漫談"]
+    },
+    "p:maseki-18": {
+      "title": "パッション屋良",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:maseki-19": {
+      "title": "狩野英孝",
+      "style": ["コント", "歌ネタ"]
+    },
+    "p:maseki-21": {
+      "title": "林家まる子",
+      "roles": ["漫才師"]
+    },
+    "p:maseki-364-1": {
+      "title": "ハギノリザードマン",
+      "style": ["ものまね", "あるあるネタ"]
+    },
+    "p:maseki-4-1": {
+      "title": "内村光良",
+      "style": ["コント"]
+    },
+    "p:maseki-4-2": {
+      "title": "南原清隆",
+      "style": ["コント"]
+    },
+    "p:maseki-42-1": {
+      "title": "相田周二",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:maseki-67": {
+      "title": "中津川弦",
+      "style": ["漫談"]
+    },
+    "p:maseki-m1-27959-2": {
+      "title": "高田ぽる子",
+      "style": ["フリップ芸"]
+    },
+    "p:maseki-m1-30253-2": {
+      "title": "大久保八億",
+      "style": ["漫談", "大喜利", "漫才"],
+      "roles": ["ピン芸人"]
+    },
+    "p:matsumoto": {
+      "title": "松本人志",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:matsumotoclub": {
+      "title": "マツモトクラブ",
+      "style": ["コント"]
+    },
+    "p:matsuokashingo": {
+      "title": "松丘慎吾",
+      "style": ["漫談"]
+    },
+    "p:meitounagatsuka": {
+      "title": "名刀長塚",
+      "style": ["コント", "漫談"]
+    },
+    "p:merhensunaga": {
+      "title": "メルヘン須長",
+      "style": ["漫談", "物真似"]
+    },
+    "p:mimatamatazou": {
+      "title": "三又又三",
+      "style": ["漫才", "コントボケ担当（コンビ時代）", "物真似"]
+    },
+    "p:minamikawa": {
+      "title": "みなみかわ",
+      "style": ["モノマネ漫談"]
+    },
+    "p:misawadaifuku": {
+      "title": "みさわ大福",
+      "style": ["歌ネタ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:miyashitagaku": {
+      "title": "ミヤシタガク",
+      "style": ["コント", "フリップ芸", "漫談", "落語", "漫才"],
+      "roles": ["ピン芸人"]
+    },
+    "p:momoko": {
+      "title": "モモコ (お笑い芸人)",
+      "style": ["漫才 ほか"]
+    },
+    "p:morimotocider": {
+      "title": "森本サイダー",
+      "style": ["物真似", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:moripurojekuto": {
+      "title": "森プロジェクト",
+      "roles": ["ピン芸人"]
+    },
+    "p:moriseiju": {
+      "title": "もりせいじゅ",
+      "style": ["漫談", "リズム芸"]
+    },
+    "p:murakoshishuuji": {
+      "title": "村越周司",
+      "roles": ["ピン芸人"]
+    },
+    "p:muratanagisa": {
+      "title": "村田渚",
+      "style": ["コント", "漫才"]
+    },
+    "p:nagaiyuuichirou": {
+      "title": "永井佑一郎",
+      "style": ["リズムネタ", "漫談"]
+    },
+    "p:nakamuraryouko": {
+      "title": "中村涼子",
+      "style": ["主にコント"]
+    },
+    "p:naoyuki": {
+      "title": "ナオユキ",
+      "style": ["漫談 ほか"]
+    },
+    "p:nekohiroshi": {
+      "title": "猫ひろし",
+      "style": ["一発ギャグ", "コント", "漫談"]
+    },
+    "p:nezucchi": {
+      "title": "ねづっち",
+      "roles": ["漫談家"]
+    },
+    "p:ohtapro-akaplu": {
+      "title": "赤プル",
+      "style": ["漫談"]
+    },
+    "p:ohtapro-chime-1": {
+      "title": "赤プル",
+      "style": ["漫談"]
+    },
+    "p:ohtapro-gekidanhitori": {
+      "title": "劇団ひとり",
+      "style": ["コント"]
+    },
+    "p:ohtapro-honjituwaseitennari": {
+      "title": "本日は晴天なり (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:ohtapro-hoshinoyuki": {
+      "title": "ホシノユキ",
+      "style": ["主に一人コント"]
+    },
+    "p:ohtapro-kannazuki": {
+      "title": "神奈月",
+      "style": ["ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:ohtapro-kataokatsurutaro": {
+      "title": "片岡鶴太郎",
+      "style": ["声帯模写", "漫談"]
+    },
+    "p:ohtapro-kogashu": {
+      "title": "古賀シュウ",
+      "style": ["物真似"],
+      "roles": ["ものまね芸人"]
+    },
+    "p:ohtapro-koidemaho": {
+      "title": "小出真保",
+      "style": ["ものまね", "コント", "漫談"]
+    },
+    "p:ohtapro-matobayou": {
+      "title": "まとばゆう",
+      "style": ["ピアノ弾き語り歌ネタ", "漫談"]
+    },
+    "p:ohtapro-matsumurakunihiro": {
+      "title": "松村邦洋",
+      "style": ["ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:ohtapro-monsieurpierr": {
+      "title": "ムッシュ・ピエール",
+      "roles": ["マジシャン"]
+    },
+    "p:ohtapro-murase": {
+      "title": "むらせ",
+      "style": ["物真似"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:ohtapro-permtaisa": {
+      "title": "パーマ大佐",
+      "style": ["ウクレレ漫談"]
+    },
+    "p:ohtapro-saburokusousuke": {
+      "title": "サブロクそうすけ",
+      "style": ["コント", "ものまね"]
+    },
+    "p:ohtapro-sanyuteirakumaro": {
+      "title": "三遊亭楽麻呂",
+      "roles": ["落語家"]
+    },
+    "p:ohtapro-smilykikuchi": {
+      "title": "スマイリーキクチ",
+      "style": ["漫談", "モノマネ"]
+    },
+    "p:ohtapro-takadachihiro": {
+      "title": "高田千尋",
+      "style": ["コント（ツッコミ） など"]
+    },
+    "p:ohtapro-tatekawatadashirou": {
+      "title": "立川只四楼",
+      "style": ["漫談", "落語"],
+      "roles": ["落語家"]
+    },
+    "p:ohtapro-tsuchidateruyuki": {
+      "title": "土田晃之",
+      "style": ["コント", "漫才（ボケ）（コンビ時代）"]
+    },
+    "p:ohtapro-yanagiharakanako": {
+      "title": "柳原可奈子",
+      "style": ["コント"]
+    },
+    "p:okanoyoichi": {
+      "title": "岡野陽一",
+      "style": ["コント"]
+    },
+    "p:okawa-m1-25891-2": {
+      "title": "ザクマシンガン山田",
+      "roles": ["ピン芸人"]
+    },
+    "p:omaccha": {
+      "title": "お抹茶",
+      "style": ["1人コント"]
+    },
+    "p:omiokurishinichi": {
+      "title": "お見送り芸人しんいち",
+      "style": ["歌ネタ", "一発ギャグ"]
+    },
+    "p:ooshigewataru": {
+      "title": "大重わたる",
+      "style": ["コント"]
+    },
+    "p:oowakitakuhei": {
+      "title": "大脇拓平",
+      "style": ["漫才（ツッコミ）", "ピン芸など"]
+    },
+    "p:orakio": {
+      "title": "オラキオ",
+      "style": ["漫才", "コント"]
+    },
+    "p:ota": {
+      "title": "太田光",
+      "style": ["漫才（ボケ）", "コント"]
+    },
+    "p:pacchune-m1-35991-1": {
+      "title": "谷口つばさ",
+      "style": ["一人コント"]
+    },
+    "p:prime-kikurin": {
+      "title": "きくりん",
+      "style": ["フリップ芸", "物真似"]
+    },
+    "p:raffine-m1-18742-1": {
+      "title": "MORIYAMA",
+      "style": ["フリップネタ", "1人コント"]
+    },
+    "p:raffine-m1-24606-1": {
+      "title": "マザー・テラサワ",
+      "style": ["コント", "漫才"],
+      "roles": ["ピン芸人"]
+    },
+    "p:reiji": {
+      "title": "礼二",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:ringo": {
+      "title": "リンゴ (お笑い芸人)",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:sakurai": {
+      "title": "SAKURAI",
+      "style": ["ギター漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sakuraichihiro": {
+      "title": "桜井ちひろ",
+      "roles": ["ものまねタレント"]
+    },
+    "p:sakurazukayakkun": {
+      "title": "桜塚やっくん",
+      "style": ["漫談"]
+    },
+    "p:sanyuteikomori": {
+      "title": "錦笑亭満堂",
+      "roles": ["落語家", "ピン芸人"]
+    },
+    "p:sanyuuteikoutarou": {
+      "title": "三遊亭好太郎",
+      "roles": ["落語家"]
+    },
+    "p:satomi": {
+      "title": "Satomi (お笑い芸人)",
+      "style": ["一人コント"]
+    },
+    "p:satsumakawa": {
+      "title": "サツマカワRPG",
+      "style": ["ショートコント", "一発ギャグ"]
+    },
+    "p:sawasawaguchi": {
+      "title": "サワー沢口",
+      "style": ["ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:seiya": {
+      "title": "せいや",
+      "style": ["漫才", "コント（ボケ）", "ピン芸", "ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:shimadayoushichi": {
+      "title": "島田洋七",
+      "style": ["漫才（ボケ）"],
+      "roles": ["漫才師"]
+    },
+    "p:shochiku-dainagonmitsuko": {
+      "title": "大納言光子",
+      "style": ["コント", "ものまね"]
+    },
+    "p:shochiku-daisoumitsukuni": {
+      "title": "代走みつくに",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-happichan": {
+      "title": "はっぴちゃん。",
+      "style": ["漫談"]
+    },
+    "p:shochiku-harutakazuyuki": {
+      "title": "春田和幸",
+      "style": ["漫談（長渕剛の物真似）", "一人コント"]
+    },
+    "p:shochiku-hideyoshitto": {
+      "title": "ひでよしっと",
+      "roles": ["ものまねタレント"]
+    },
+    "p:shochiku-hikorohi": {
+      "title": "ヒコロヒー",
+      "style": ["一人コント"]
+    },
+    "p:shochiku-ikeshirodongushi": {
+      "title": "池城どんぐし",
+      "style": ["漫談"]
+    },
+    "p:shochiku-kamijotakeshi": {
+      "title": "かみじょうたけし",
+      "style": ["漫談", "ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-kanai": {
+      "title": "カナイ (お笑い芸人)",
+      "style": ["漫才", "コント", "（ピン芸人時代は漫談、一人コント）"]
+    },
+    "p:shochiku-kishitaisei": {
+      "title": "岸大誠",
+      "style": ["漫才", "コント"]
+    },
+    "p:shochiku-kuwagatakokoro": {
+      "title": "くわがた心",
+      "style": ["漫談", "ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-m1-12343-1": {
+      "title": "岸大誠",
+      "style": ["漫才", "コント"]
+    },
+    "p:shochiku-m1-13297-1": {
+      "title": "森本サイダー",
+      "style": ["物真似", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-m1-42510-1": {
+      "title": "マリッジスターこうもと",
+      "style": ["モノマネ", "一人コント", "フリップ"]
+    },
+    "p:shochiku-m1-42510-2": {
+      "title": "印度の林檎",
+      "style": ["ギター漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-m1-43282-2": {
+      "title": "カナイ (お笑い芸人)",
+      "style": ["漫才", "コント", "（ピン芸人時代は漫談、一人コント）"]
+    },
+    "p:shochiku-marriagestarkoumoto": {
+      "title": "マリッジスターこうもと",
+      "style": ["モノマネ", "一人コント", "フリップ"]
+    },
+    "p:shochiku-masudaokada-2": {
+      "title": "増田英彦",
+      "style": ["漫才"]
+    },
+    "p:shochiku-miyazakigenki": {
+      "title": "宮崎げんき",
+      "style": ["ぼやき漫才"]
+    },
+    "p:shochiku-momiballoon": {
+      "title": "長江もみ",
+      "style": ["漫談", "コント"]
+    },
+    "p:shochiku-momosesatsuki": {
+      "title": "百瀬さつき",
+      "style": ["一人コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-moriwakikenji": {
+      "title": "森脇健児",
+      "style": ["漫談", "コント"]
+    },
+    "p:shochiku-numacchi": {
+      "title": "ぬまっち (お笑い芸人)",
+      "style": ["一人コント"]
+    },
+    "p:shochiku-okyadhi": {
+      "title": "緒方雅史 (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:shochiku-saikyousetsuko": {
+      "title": "最強せつこ",
+      "style": ["漫談", "一人コント", "物真似"]
+    },
+    "p:shochiku-sangomiyuru-2": {
+      "title": "浮世亭三吾・美ユル",
+      "roles": ["漫才コンビ"]
+    },
+    "p:shochiku-shinomiyaakira": {
+      "title": "篠宮暁",
+      "style": ["漫才（ボケ）", "コント（ツッコミ）"]
+    },
+    "p:shochiku-takeuchipanda": {
+      "title": "タケウチパンダ",
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-tomoikesan": {
+      "title": "友池さん",
+      "roles": ["ピン芸人"]
+    },
+    "p:shochiku-warekosohatanaka": {
+      "title": "我こそは田中",
+      "style": ["漫談", "ものまね"]
+    },
+    "p:shochiku-yasudadaicircus-1": {
+      "title": "HIRO (お笑い芸人)",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:shochiku-yasudadaicircus-2": {
+      "title": "団長安田",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:shochiku-yasudadaicircus-3": {
+      "title": "クロちゃん (お笑い芸人)",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:shunpuuteimomoe": {
+      "title": "春風亭百栄",
+      "roles": ["落語家"]
+    },
+    "p:sma-10058-2": {
+      "title": "野田ちゃん",
+      "style": ["漫談"]
+    },
+    "p:sma-h011": {
+      "title": "京山幸太",
+      "roles": ["浪曲師"]
+    },
+    "p:sma-h032": {
+      "title": "小仲くん",
+      "style": ["コント"]
+    },
+    "p:sma-m1-33289-1": {
+      "title": "一丁",
+      "style": ["物真似", "漫談", "コント"]
+    },
+    "p:sma-m1-39442-1": {
+      "title": "もじゃ (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:sma-m1-39442-2": {
+      "title": "マツモトクラブ",
+      "style": ["コント"]
+    },
+    "p:sma-m1-39442-3": {
+      "title": "しゃばぞう",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sma-n016": {
+      "title": "桐野安生",
+      "style": ["コント", "あるあるネタ"]
+    },
+    "p:sma-n023": {
+      "title": "コウメ太夫",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sma-n029": {
+      "title": "しゃばぞう",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sma-n031": {
+      "title": "Jaaたけや",
+      "style": ["漫談", "歌ネタ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sma-n059": {
+      "title": "もじゃ (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:sugichan": {
+      "title": "スギちゃん",
+      "style": ["ワイルド漫談", "コント"]
+    },
+    "p:sugiokamidori": {
+      "title": "杉岡みどり",
+      "roles": ["ピン芸人"]
+    },
+    "p:sugitahiroshi": {
+      "title": "スギタヒロシ",
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-chanson_nesan": {
+      "title": "シャンソン姉さん",
+      "style": ["シャンソンを歌いながら途中で漫談を挟む"]
+    },
+    "p:sunmusic-dandy_sakano": {
+      "title": "ダンディ坂野",
+      "style": ["漫談"],
+      "roles": ["漫談家"]
+    },
+    "p:sunmusic-gorgeous": {
+      "title": "ゴー☆ジャス",
+      "style": ["1人コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-kaji": {
+      "title": "カジ (お笑い芸人)",
+      "style": ["漫談", "コント"]
+    },
+    "p:sunmusic-kenki": {
+      "title": "ケンキ",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:sunmusic-kittan": {
+      "title": "きったん",
+      "style": ["漫才", "コント"]
+    },
+    "p:sunmusic-kobayashiana": {
+      "title": "小林アナ",
+      "style": ["主に漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-koniwa": {
+      "title": "こにわ",
+      "style": ["物真似 など"]
+    },
+    "p:sunmusic-love_morinaga": {
+      "title": "ラブ守永",
+      "style": ["コント"]
+    },
+    "p:sunmusic-m1-12158-1": {
+      "title": "ヒガ2000",
+      "style": ["漫談", "歌ネタ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-m1-12158-2": {
+      "title": "村民代表南川",
+      "style": ["一人コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-m1-33675-1": {
+      "title": "きったん",
+      "style": ["漫才", "コント"]
+    },
+    "p:sunmusic-m1-37081-1": {
+      "title": "鳥谷尾だいき",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-maple_chogoukin-1": {
+      "title": "安藤なつ",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:sunmusic-maple_chogoukin-2": {
+      "title": "カズレーザー",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:sunmusic-maria-1": {
+      "title": "イーちゃん",
+      "style": ["コント", "漫才"]
+    },
+    "p:sunmusic-maria-2": {
+      "title": "サラマンダーゆみみ",
+      "style": ["コント", "漫才", "（ピン時代は主に一人コント）"]
+    },
+    "p:sunmusic-matsumotokick": {
+      "title": "松本キック",
+      "roles": ["漫才師"]
+    },
+    "p:sunmusic-mitchy": {
+      "title": "みっちー",
+      "style": ["ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-orie": {
+      "title": "ORIE",
+      "style": ["一人コント"]
+    },
+    "p:sunmusic-osamurai_chan": {
+      "title": "お侍ちゃん",
+      "style": ["侍漫談", "侍の一人コント"]
+    },
+    "p:sunmusic-purima_rie": {
+      "title": "プリマ・リエ",
+      "style": ["漫談", "一人コント"]
+    },
+    "p:sunmusic-simple-1": {
+      "title": "大狸ぽんぽこ",
+      "style": ["コント", "漫才"]
+    },
+    "p:sunmusic-sonmindaihyo_minamikawa": {
+      "title": "村民代表南川",
+      "style": ["一人コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:sunmusic-teru": {
+      "title": "テル (お笑い芸人)",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:sunmusic-yohei": {
+      "title": "ようへい",
+      "style": ["落語"],
+      "roles": ["落語家"]
+    },
+    "p:taburettojun": {
+      "title": "タブレット純",
+      "style": ["歌ネタ", "歌まね"]
+    },
+    "p:tagamiyoshie": {
+      "title": "田上よしえ",
+      "style": ["コント"]
+    },
+    "p:taiga": {
+      "title": "TAIGA",
+      "style": ["漫談", "物真似", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:taigari": {
+      "title": "たいがー・りー",
+      "style": ["一人コント"]
+    },
+    "p:taiheishiro": {
+      "title": "大平シロー",
+      "style": ["漫才", "ものまね"]
+    },
+    "p:takadaporuko": {
+      "title": "高田ぽる子",
+      "style": ["フリップ芸"]
+    },
+    "p:takamatsunana": {
+      "title": "たかまつなな",
+      "style": ["漫談", "一人コント"]
+    },
+    "p:takamatsushinichi": {
+      "title": "高松新一",
+      "style": ["漫才（ツッコミ）", "コント（ボケ）"]
+    },
+    "p:takedamyoujin": {
+      "title": "武田明神",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:takeiteruhiko": {
+      "title": "竹井輝彦",
+      "roles": ["漫才コンビ"]
+    },
+    "p:takeshi": {
+      "title": "ビートたけし",
+      "style": ["漫才（ツッコミとボケ）"]
+    },
+    "p:takeuchiyasuaki": {
+      "title": "竹内康晃",
+      "style": ["漫談", "コント", "ものまね他"]
+    },
+    "p:tanaka": {
+      "title": "田中裕二 (お笑い芸人)",
+      "style": ["漫才", "コント（ツッコミ）など"]
+    },
+    "p:tanoshingo": {
+      "title": "楽しんご",
+      "style": ["漫談", "コント"]
+    },
+    "p:tatekawashoushi": {
+      "title": "立川生志",
+      "roles": ["落語家"]
+    },
+    "p:teganumajun": {
+      "title": "手賀沼ジュン",
+      "style": ["歌ネタ"]
+    },
+    "p:titan-matsuoatom": {
+      "title": "松尾アトム前派出所",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:titan-noumisoo": {
+      "title": "脳みそ夫",
+      "style": ["一人コント"]
+    },
+    "p:titan-westland-1": {
+      "title": "井口浩之",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:titan-westland-2": {
+      "title": "河本太",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:tokuhararyoko": {
+      "title": "徳原旅行",
+      "style": ["一人コント"]
+    },
+    "p:tomizawa": {
+      "title": "富澤たけし",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:tomizu-masa": {
+      "title": "トミーズ雅",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:tomodaore": {
+      "title": "友田オレ",
+      "style": ["歌ネタ"]
+    },
+    "p:toriimiyuki": {
+      "title": "鳥居みゆき",
+      "style": ["コント", "漫談"]
+    },
+    "p:toyomoto": {
+      "title": "豊本明長",
+      "style": ["コント"]
+    },
+    "p:tsuchiya": {
+      "title": "土屋伸之",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:tsuchiya2": {
+      "title": "土屋 (お笑い芸人)",
+      "style": ["漫才", "コント"]
+    },
+    "p:tsukiteitaiyuu": {
+      "title": "月亭太遊",
+      "roles": ["落語家"]
+    },
+    "p:tsurutakuya": {
+      "title": "都留拓也",
+      "style": ["コント", "ものまね"]
+    },
+    "p:tsuyoshi": {
+      "title": "剛 (お笑い芸人)",
+      "style": ["漫才", "コント（ボケ） など"]
+    },
+    "p:tsuyunomiyako": {
+      "title": "露の都",
+      "roles": ["落語家"]
+    },
+    "p:ueda": {
+      "title": "上田晋也",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:ukurereeiji": {
+      "title": "ウクレレえいじ",
+      "style": ["ウクレレ漫談", "物真似"]
+    },
+    "p:umatosakana": {
+      "title": "トニーフランク",
+      "style": ["漫談", "歌ネタ"]
+    },
+    "p:wakabayashi": {
+      "title": "若林正恭",
+      "style": ["漫才（ツッコミ）"],
+      "roles": ["漫才師"]
+    },
+    "p:warai-genshogaku-m1-3139-2": {
+      "title": "マザー・テラサワ",
+      "style": ["コント", "漫才"],
+      "roles": ["ピン芸人"]
+    },
+    "p:watanabe-30000007": {
+      "title": "ビビる大木",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000001-1": {
+      "title": "石塚英彦",
+      "style": ["コント（ボケ）"]
+    },
+    "p:watanabe-3000001-2": {
+      "title": "恵俊彰",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:watanabe-30000016": {
+      "title": "イモトアヤコ",
+      "style": ["漫談", "コント"]
+    },
+    "p:watanabe-30000019": {
+      "title": "やしろ優",
+      "style": ["漫談", "コント", "物真似"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:watanabe-3000002-1": {
+      "title": "原田泰造",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000002-2": {
+      "title": "名倉潤",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000002-3": {
+      "title": "堀内健",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000003-1": {
+      "title": "レッド吉田",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000003-2": {
+      "title": "ゴルゴ松本",
+      "style": ["コント (ボケ)", "一発ギャグ"]
+    },
+    "p:watanabe-3000004-1": {
+      "title": "山根良顕",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000004-2": {
+      "title": "田中卓志",
+      "style": ["コント"]
+    },
+    "p:watanabe-3000005-1": {
+      "title": "坪倉由幸",
+      "style": ["漫才", "コント（大ボケ）"]
+    },
+    "p:watanabe-3000005-2": {
+      "title": "杉山裕之",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:watanabe-3000005-3": {
+      "title": "谷田部俊",
+      "style": ["漫才", "コント（小ボケ）"]
+    },
+    "p:watanabe-3000006-1": {
+      "title": "コカドケンタロウ",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:watanabe-3000006-2": {
+      "title": "中岡創一",
+      "style": ["コント（ボケ・小道具）"]
+    },
+    "p:watanabe-3000007-1": {
+      "title": "岩井勇気",
+      "style": ["漫才"]
+    },
+    "p:watanabe-3000007-2": {
+      "title": "澤部佑",
+      "style": ["漫才"]
+    },
+    "p:watanabe-40000010": {
+      "title": "波田陽区",
+      "style": ["漫談"]
+    },
+    "p:watanabe-40000018": {
+      "title": "アイクぬわら",
+      "style": ["漫才", "コント", "漫談"]
+    },
+    "p:watanabe-40000021": {
+      "title": "にしおかすみこ",
+      "style": ["漫談", "江戸落語"]
+    },
+    "p:watanabe-40000029": {
+      "title": "THE石原",
+      "style": ["ギャグ漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:watanabe-4000003": {
+      "title": "シャカ大熊",
+      "style": ["コント", "漫才（ボケ）（コンビ時代）"]
+    },
+    "p:watanabe-40000047": {
+      "title": "大前りょうすけ",
+      "roles": ["漫才師"]
+    },
+    "p:watanabe-4000007-5": {
+      "title": "アイクぬわら",
+      "style": ["漫才", "コント", "漫談"]
+    },
+    "p:watanabe-40000085": {
+      "title": "加藤誉子",
+      "style": ["一人コント"]
+    },
+    "p:watanabe-40000090": {
+      "title": "あしべ",
+      "style": ["ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:watanabe-40000136": {
+      "title": "平野ノラ",
+      "style": ["漫談", "コント"]
+    },
+    "p:watanabe-40000190": {
+      "title": "丸山礼",
+      "style": ["一人コント", "物真似"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:watanabe-40000209": {
+      "title": "谷+1。",
+      "style": ["漫談"]
+    },
+    "p:watanabe-40000217": {
+      "title": "アユチャンネル",
+      "style": ["漫談"]
+    },
+    "p:watanabe-40000222": {
+      "title": "プチ鹿島",
+      "style": ["漫談"]
+    },
+    "p:watanabe-40000249": {
+      "title": "D兄さん",
+      "style": ["漫談", "コント", "フリップ芸"]
+    },
+    "p:watanabe-40000270": {
+      "title": "まいあんつ",
+      "style": ["一発ギャグ"]
+    },
+    "p:watanabe-4000073-2": {
+      "title": "加納愛子",
+      "style": ["漫才", "コント"]
+    },
+    "p:watanabe-4000093-2": {
+      "title": "居島一平",
+      "style": ["漫談", "落語"],
+      "roles": ["漫才コンビ"]
+    },
+    "p:watanabe-4000101-1": {
+      "title": "都留拓也",
+      "style": ["コント", "ものまね"]
+    },
+    "p:watanabe-4000101-2": {
+      "title": "尾身智志",
+      "style": ["コント", "ものまね"]
+    },
+    "p:watanabe-4000202-1": {
+      "title": "大前りょうすけ",
+      "roles": ["漫才師"]
+    },
+    "p:watanabe-80000001": {
+      "title": "ゴリけん",
+      "style": ["コント", "漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:watanabe-80000010": {
+      "title": "おほしんたろう",
+      "style": ["大喜利", "漫才"]
+    },
+    "p:watanabe-80000011": {
+      "title": "ノボせもんなべ",
+      "roles": ["ピン芸人"]
+    },
+    "p:watari119": {
+      "title": "ワタリ119",
+      "style": ["漫才（コンビ時代）", "フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y10842": {
+      "title": "あとむ (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:y109": {
+      "title": "竹若元博",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y111": {
+      "title": "恋さん",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y112": {
+      "title": "てつじ",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y114": {
+      "title": "中川貴志",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y115": {
+      "title": "高井俊彦",
+      "style": ["漫才", "コント"]
+    },
+    "p:y11582": {
+      "title": "アイリスガワ",
+      "roles": ["喜劇女優"]
+    },
+    "p:y11616": {
+      "title": "桂小文三",
+      "roles": ["落語家"]
+    },
+    "p:y117": {
+      "title": "菅広文",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y11765": {
+      "title": "いぜん",
+      "style": ["漫談"]
+    },
+    "p:y118": {
+      "title": "宇治原史規",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y11835": {
+      "title": "立花えこ",
+      "roles": ["喜劇女優"]
+    },
+    "p:y11872": {
+      "title": "沖ひなた",
+      "roles": ["喜劇女優"]
+    },
+    "p:y123": {
+      "title": "徳井義実",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y124": {
+      "title": "福田充徳",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y126": {
+      "title": "小杉竜一",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y127": {
+      "title": "吉田敬",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y12769": {
+      "title": "わたるれぼりゅーしょん",
+      "style": ["一人コント"]
+    },
+    "p:y13347": {
+      "title": "ぴっかり高木",
+      "style": ["漫談", "コント", "物真似"]
+    },
+    "p:y13348": {
+      "title": "かずみん",
+      "style": ["漫談", "コント", "ものまね"]
+    },
+    "p:y13350": {
+      "title": "ランス39号",
+      "style": ["コント", "フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y13421": {
+      "title": "三遊亭れん生",
+      "roles": ["落語家"]
+    },
+    "p:y13450": {
+      "title": "鈴木バイダン",
+      "style": ["コント", "漫才"]
+    },
+    "p:y135": {
+      "title": "山里亮太",
+      "style": ["漫才（ツッコミ担当。足軽エンペラー時代はボケ担当）"]
+    },
+    "p:y13564": {
+      "title": "ゴングマン",
+      "roles": ["ピン芸人"]
+    },
+    "p:y141": {
+      "title": "河本準一",
+      "style": ["コント（ボケ）"]
+    },
+    "p:y142": {
+      "title": "井上聡",
+      "style": ["コント（ボケ→ツッコミ）"]
+    },
+    "p:y14261": {
+      "title": "岡田萌枝",
+      "style": ["漫才", "コント"]
+    },
+    "p:y153": {
+      "title": "八木真澄",
+      "style": ["コント", "一発ギャグ"]
+    },
+    "p:y154": {
+      "title": "高橋茂雄",
+      "style": ["コント"]
+    },
+    "p:y157": {
+      "title": "ロッシー",
+      "style": ["コント", "漫才"]
+    },
+    "p:y163": {
+      "title": "高山トモヒロ",
+      "style": ["漫才"],
+      "roles": ["漫才師"]
+    },
+    "p:y168": {
+      "title": "木村卓寛",
+      "style": ["漫才 (ツッコミ)"]
+    },
+    "p:y169": {
+      "title": "天津飯大郎",
+      "style": ["漫才（ボケ）など"],
+      "roles": ["漫才師"]
+    },
+    "p:y174": {
+      "title": "ユースケ (お笑い芸人)",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y175": {
+      "title": "津田篤宏",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y180": {
+      "title": "後藤淳平",
+      "style": ["コント", "漫才"]
+    },
+    "p:y181": {
+      "title": "福徳秀介",
+      "style": ["コント", "漫才"]
+    },
+    "p:y183": {
+      "title": "ハラダ",
+      "style": ["コント", "漫才"]
+    },
+    "p:y184": {
+      "title": "しもばやし",
+      "style": ["コント", "漫才", "ギャグ"]
+    },
+    "p:y186": {
+      "title": "岩部彰",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y187": {
+      "title": "西代洋",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y193": {
+      "title": "善し",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y20": {
+      "title": "千原ジュニア",
+      "style": ["コント（ボケ）"]
+    },
+    "p:y201": {
+      "title": "タカ (お笑い芸人)",
+      "style": ["コント", "漫才（ボケ）"]
+    },
+    "p:y202": {
+      "title": "トシ",
+      "style": ["コント", "漫才（ツッコミ）"]
+    },
+    "p:y204": {
+      "title": "藤田憲右",
+      "style": ["漫才", "コント"]
+    },
+    "p:y205": {
+      "title": "大村朋宏",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y21": {
+      "title": "千原せいじ",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y214": {
+      "title": "博多華丸",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y215": {
+      "title": "博多大吉",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y218": {
+      "title": "佐田正樹",
+      "style": ["漫才", "コント"]
+    },
+    "p:y233": {
+      "title": "阿部智則",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y234": {
+      "title": "吉田大吾",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y236": {
+      "title": "アキ (お笑い芸人)",
+      "style": ["漫才", "コント（ツッコミ、ネタによりボケ）", "吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y262": {
+      "title": "上方よしお",
+      "style": ["漫才（ツッコミ）"],
+      "roles": ["漫才師"]
+    },
+    "p:y263": {
+      "title": "西川のりお",
+      "style": ["漫才（ボケ）"],
+      "roles": ["漫才師"]
+    },
+    "p:y2641": {
+      "title": "児玉智洋",
+      "style": ["コント", "漫才"]
+    },
+    "p:y2648": {
+      "title": "千葉公平",
+      "style": ["漫才", "コントなど"]
+    },
+    "p:y2656": {
+      "title": "しんじ",
+      "style": ["コント"]
+    },
+    "p:y2668": {
+      "title": "長田庄平",
+      "style": ["コント", "ものまね"]
+    },
+    "p:y2669": {
+      "title": "松尾駿",
+      "style": ["コント", "ものまね"]
+    },
+    "p:y268": {
+      "title": "矢部浩之",
+      "style": ["漫才", "コント"]
+    },
+    "p:y2710": {
+      "title": "渡辺直美",
+      "style": ["形態模写", "ものまね", "リズムネタ"]
+    },
+    "p:y2730": {
+      "title": "オコチャ (お笑い芸人)",
+      "roles": ["ピン芸人"]
+    },
+    "p:y2736": {
+      "title": "じろう",
+      "style": ["コント（ボケ）"]
+    },
+    "p:y2737": {
+      "title": "長谷川忍",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y2756": {
+      "title": "菅良太郎",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y2757": {
+      "title": "向井慧",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y2758": {
+      "title": "尾形貴弘",
+      "style": ["漫才", "コント"]
+    },
+    "p:y2804": {
+      "title": "松田大輔",
+      "style": ["漫才（ボケ） など"]
+    },
+    "p:y2805": {
+      "title": "ハチミツ二郎",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y2851": {
+      "title": "村本大輔 (お笑い芸人)",
+      "style": ["漫才", "スタンダップコメディ"]
+    },
+    "p:y2852": {
+      "title": "中川パラダイス",
+      "style": ["ギャグ"]
+    },
+    "p:y2872": {
+      "title": "奥田修二",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y2877": {
+      "title": "盛山晋太郎",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y2878": {
+      "title": "リリー (お笑い芸人)",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y2883": {
+      "title": "水田信二",
+      "roles": ["漫才師"]
+    },
+    "p:y2885": {
+      "title": "桜 稲垣早希",
+      "style": ["漫才", "ものまね", "コント", "漫談"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:y2886": {
+      "title": "稲田直樹",
+      "style": ["漫才"]
+    },
+    "p:y298": {
+      "title": "ムーディ勝山",
+      "style": ["漫談"]
+    },
+    "p:y3071": {
+      "title": "笑福亭笑助",
+      "roles": ["落語家"]
+    },
+    "p:y3158": {
+      "title": "桂まめだ",
+      "roles": ["落語家"]
+    },
+    "p:y3160": {
+      "title": "桂茶がま",
+      "roles": ["落語家"]
+    },
+    "p:y32": {
+      "title": "ぼんちおさむ",
+      "style": ["漫才（ボケ）"],
+      "roles": ["漫才師"]
+    },
+    "p:y3220": {
+      "title": "R藤本",
+      "style": ["漫才", "コント", "物真似 ほか"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y3245": {
+      "title": "清水けんじ",
+      "style": ["吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y3247": {
+      "title": "もりやすバンバンビガロ",
+      "roles": ["大道芸人"]
+    },
+    "p:y3258": {
+      "title": "西川忠志",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y3288": {
+      "title": "上原チョー",
+      "roles": ["ピン芸人"]
+    },
+    "p:y3303": {
+      "title": "いしいそうたろう",
+      "style": ["漫談", "コント", "物真似"]
+    },
+    "p:y3312": {
+      "title": "桂三段",
+      "roles": ["落語家"]
+    },
+    "p:y3350": {
+      "title": "井上安世",
+      "roles": ["喜劇女優"]
+    },
+    "p:y3352": {
+      "title": "岡田直子",
+      "roles": ["喜劇女優"]
+    },
+    "p:y3355": {
+      "title": "金原早苗",
+      "style": ["吉本新喜劇", "コント"],
+      "roles": ["喜劇女優"]
+    },
+    "p:y3356": {
+      "title": "酒井藍",
+      "style": ["吉本新喜劇", "漫談", "コント"]
+    },
+    "p:y3358": {
+      "title": "信濃岳夫",
+      "style": ["喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y3359": {
+      "title": "清水啓之",
+      "style": ["吉本新喜劇"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y3361": {
+      "title": "新名徹郎",
+      "style": ["喜劇"]
+    },
+    "p:y3362": {
+      "title": "服部ひで子",
+      "roles": ["喜劇女優"]
+    },
+    "p:y3363": {
+      "title": "前田まみ",
+      "style": ["吉本新喜劇", "コント"]
+    },
+    "p:y3368": {
+      "title": "帯谷孝史",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y3373": {
+      "title": "おいでやす小田",
+      "style": ["コント", "漫才", "フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y3374": {
+      "title": "ヒューマン中村",
+      "style": ["漫談", "フリップ芸", "コント"]
+    },
+    "p:y3390": {
+      "title": "桂三四郎",
+      "roles": ["落語家", "噺家"]
+    },
+    "p:y3391": {
+      "title": "桂三幸",
+      "roles": ["落語家"]
+    },
+    "p:y3433": {
+      "title": "光永",
+      "style": ["漫談", "コント", "ものまね"]
+    },
+    "p:y3480": {
+      "title": "中澤本鮪",
+      "style": ["コント", "漫才（ボケ）"]
+    },
+    "p:y3492": {
+      "title": "西村ヒロチョ",
+      "style": ["漫談", "コント"]
+    },
+    "p:y3494": {
+      "title": "三浦マイルド",
+      "style": ["漫談", "コント", "フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y3582": {
+      "title": "とくこ",
+      "style": ["物真似", "漫談", "一人コント"],
+      "roles": ["ピン芸人", "ものまねタレント"]
+    },
+    "p:y3587": {
+      "title": "リロイ太郎",
+      "style": ["ピン芸人"]
+    },
+    "p:y3619": {
+      "title": "吉岡友見",
+      "roles": ["喜劇女優"]
+    },
+    "p:y3623": {
+      "title": "鮫島幸恵",
+      "style": ["吉本新喜劇", "コント"],
+      "roles": ["喜劇女優"]
+    },
+    "p:y3625": {
+      "title": "バイク川崎バイク",
+      "style": ["BKB漫談", "一人コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y373": {
+      "title": "諸見里大介",
+      "style": ["漫才（ツッコミ担当）"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y38": {
+      "title": "岩尾望",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y3837": {
+      "title": "瀧見信行",
+      "roles": ["ピン芸人"]
+    },
+    "p:y3838": {
+      "title": "もじゃ吉田",
+      "roles": ["ピン芸人"]
+    },
+    "p:y3843": {
+      "title": "小寺真理",
+      "roles": ["喜劇女優"]
+    },
+    "p:y39": {
+      "title": "後藤輝基",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y3900": {
+      "title": "暗黒天使",
+      "style": ["漫談", "ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:y391": {
+      "title": "本坊元児",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y3939": {
+      "title": "たかくら引越センター",
+      "style": ["漫談", "コント"]
+    },
+    "p:y41": {
+      "title": "黒沢かずこ",
+      "style": ["コント", "漫才", "歌ネタ"]
+    },
+    "p:y4174": {
+      "title": "あいすけ",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y419": {
+      "title": "吉村崇",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y420": {
+      "title": "徳井健太",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y4203": {
+      "title": "守谷日和",
+      "style": ["コント", "ギャグ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y428": {
+      "title": "とにかく明るい安村",
+      "style": ["コント（コンビ時代はツッコミ(たまにボケ)）"]
+    },
+    "p:y4286": {
+      "title": "さんきゅう倉田",
+      "style": ["漫談"]
+    },
+    "p:y449": {
+      "title": "熊谷茶",
+      "style": ["コント", "物真似"]
+    },
+    "p:y45": {
+      "title": "堤下敦",
+      "style": ["漫才", "コント（ツッコミ）ほか"]
+    },
+    "p:y450": {
+      "title": "福島善成",
+      "style": ["コント", "物真似"]
+    },
+    "p:y46": {
+      "title": "板倉俊之",
+      "style": ["漫才", "コント（ボケ）ほか"]
+    },
+    "p:y471": {
+      "title": "池田一真",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y472": {
+      "title": "純 (お笑い芸人)",
+      "style": ["コント（ボケ）"]
+    },
+    "p:y486": {
+      "title": "白井鉄也",
+      "style": ["漫才（ボケ）"],
+      "roles": ["漫才師"]
+    },
+    "p:y487": {
+      "title": "菊地浩輔",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y4972": {
+      "title": "おばたのお兄さん",
+      "style": ["コント", "物真似"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:y5": {
+      "title": "遠藤章造",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y501": {
+      "title": "佐藤哲夫 (お笑い芸人)",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y502": {
+      "title": "黒瀬純",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y504": {
+      "title": "又吉直樹",
+      "style": ["コント", "漫才"]
+    },
+    "p:y505": {
+      "title": "綾部祐二",
+      "style": ["コント", "漫才"]
+    },
+    "p:y5094": {
+      "title": "ナダル (お笑い芸人)",
+      "style": ["コント", "漫才（ボケ及びツッコミ）", "一発ギャグ"]
+    },
+    "p:y5095": {
+      "title": "西野創人",
+      "style": ["コント", "漫才（ツッコミ及びボケ）"]
+    },
+    "p:y51": {
+      "title": "山本博 (お笑い芸人)",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y5100": {
+      "title": "ゆりやんレトリィバァ",
+      "style": ["漫談", "1人コント"]
+    },
+    "p:y5110": {
+      "title": "Kento fukaya",
+      "style": ["フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y52": {
+      "title": "秋山竜次",
+      "style": ["コント（ボケ）", "なりきり芸"]
+    },
+    "p:y5240": {
+      "title": "トニーフランク",
+      "style": ["漫談", "歌ネタ"]
+    },
+    "p:y53": {
+      "title": "馬場裕之",
+      "style": ["コント（ボケ）"]
+    },
+    "p:y548": {
+      "title": "池内祐介",
+      "style": ["漫談", "コント"]
+    },
+    "p:y55": {
+      "title": "品川祐",
+      "style": ["漫才", "コント（ボケ）"]
+    },
+    "p:y5754": {
+      "title": "シゲカズです",
+      "style": ["コント", "漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y5797": {
+      "title": "桂三語",
+      "roles": ["落語家", "噺家"]
+    },
+    "p:y5798": {
+      "title": "桂三河",
+      "roles": ["落語家"]
+    },
+    "p:y5848": {
+      "title": "岡本りん",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y5857": {
+      "title": "明石家のんき",
+      "roles": ["落語家"]
+    },
+    "p:y5882": {
+      "title": "ぶるぼん",
+      "roles": ["ピン芸人"]
+    },
+    "p:y5937": {
+      "title": "月亭方気",
+      "roles": ["落語家"]
+    },
+    "p:y5938": {
+      "title": "桂あおば",
+      "roles": ["落語家"]
+    },
+    "p:y5942": {
+      "title": "桂ちきん",
+      "roles": ["落語家"]
+    },
+    "p:y6": {
+      "title": "田中直樹 (お笑い芸人)",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y6041": {
+      "title": "西村真二",
+      "style": ["漫談", "コント"]
+    },
+    "p:y6042": {
+      "title": "きょん",
+      "style": ["漫談", "コント"]
+    },
+    "p:y6045": {
+      "title": "飯めしあがれこにお",
+      "roles": ["ピン芸人"]
+    },
+    "p:y6070": {
+      "title": "桂三実",
+      "roles": ["落語家", "噺家"]
+    },
+    "p:y6073": {
+      "title": "松浦景子",
+      "roles": ["喜劇女優"]
+    },
+    "p:y6079": {
+      "title": "笑福亭笑利",
+      "roles": ["落語家"]
+    },
+    "p:y6138": {
+      "title": "メグちゃん",
+      "roles": ["ピン芸人"]
+    },
+    "p:y616": {
+      "title": "川島章良",
+      "style": ["コント (ツッコミ)"]
+    },
+    "p:y6161": {
+      "title": "桂文五郎",
+      "roles": ["落語家"]
+    },
+    "p:y617": {
+      "title": "金田哲",
+      "style": ["コント（ボケ） など"]
+    },
+    "p:y620": {
+      "title": "村上健志",
+      "style": ["コント", "漫才（ボケ）"]
+    },
+    "p:y6221": {
+      "title": "大悟 (お笑い芸人)",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y6222": {
+      "title": "ノブ (お笑い芸人)",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y6224": {
+      "title": "宮川大輔 (タレント)",
+      "style": ["コント（元ツッコミ）"]
+    },
+    "p:y6251": {
+      "title": "さこリッチ",
+      "style": ["漫談", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y6280": {
+      "title": "真輝志",
+      "style": ["コント"]
+    },
+    "p:y6293": {
+      "title": "濱田祐太郎",
+      "style": ["漫談"],
+      "roles": ["漫談家"]
+    },
+    "p:y6300": {
+      "title": "重谷ほたる",
+      "roles": ["喜劇女優"]
+    },
+    "p:y6322": {
+      "title": "月亭八織",
+      "roles": ["落語家"]
+    },
+    "p:y6323": {
+      "title": "桂福枝",
+      "roles": ["落語家", "噺家"]
+    },
+    "p:y6325": {
+      "title": "笑福亭大智",
+      "roles": ["落語家"]
+    },
+    "p:y638": {
+      "title": "濱家隆一",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y6390": {
+      "title": "川筋ライラ",
+      "style": ["吉本新喜劇"]
+    },
+    "p:y6400": {
+      "title": "ピーチ (お笑い芸人)",
+      "style": ["漫才", "コント"]
+    },
+    "p:y6404": {
+      "title": "大塚澪",
+      "roles": ["喜劇女優"]
+    },
+    "p:y6422": {
+      "title": "しゅんしゅんクリニックP",
+      "roles": ["ピン芸人"]
+    },
+    "p:y643": {
+      "title": "Mr.オクレ",
+      "style": ["喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y646": {
+      "title": "陣内智則",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y648": {
+      "title": "英雄 (お笑い芸人)",
+      "style": ["ものまね"]
+    },
+    "p:y649": {
+      "title": "木村祐一",
+      "style": ["漫談"]
+    },
+    "p:y650": {
+      "title": "三瓶",
+      "style": ["漫談"]
+    },
+    "p:y6504": {
+      "title": "ZAZY",
+      "style": ["フリップ芸"]
+    },
+    "p:y651": {
+      "title": "ケンドーコバヤシ",
+      "style": ["コント", "漫談"]
+    },
+    "p:y6517": {
+      "title": "チャンス大城",
+      "style": ["漫談", "コント", "ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y6537": {
+      "title": "かじがや卓哉",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y654": {
+      "title": "鉄拳 (お笑い芸人)",
+      "style": ["漫談"]
+    },
+    "p:y6540": {
+      "title": "幹てつや",
+      "style": ["キーボード漫談", "漫才", "コント"]
+    },
+    "p:y6542": {
+      "title": "みのるチャチャチャ♪",
+      "style": ["コント", "漫才"]
+    },
+    "p:y6543": {
+      "title": "しあつ野郎",
+      "style": ["物真似", "漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y6548": {
+      "title": "りんたろー。",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y6549": {
+      "title": "兼近大樹",
+      "style": ["漫才（ボケ担当）"],
+      "roles": ["漫才師"]
+    },
+    "p:y6559": {
+      "title": "バケモン先生",
+      "style": ["ものまね"]
+    },
+    "p:y656": {
+      "title": "桂かい枝",
+      "roles": ["落語家"]
+    },
+    "p:y657": {
+      "title": "ネゴシックス",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y6574": {
+      "title": "ゲラゲラ星人",
+      "style": ["漫談"]
+    },
+    "p:y6575": {
+      "title": "三中元克",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y658": {
+      "title": "中山功太",
+      "style": ["コント", "漫談", "フリップ芸", "歌ネタ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y6587": {
+      "title": "ハロー植田",
+      "style": ["モノマネ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y659": {
+      "title": "桂楽珍",
+      "roles": ["落語家"]
+    },
+    "p:y661": {
+      "title": "あべこうじ",
+      "style": ["漫談"],
+      "roles": ["漫談家"]
+    },
+    "p:y663": {
+      "title": "小籔千豊",
+      "style": ["吉本新喜劇", "漫談", "コント"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y6639": {
+      "title": "ウエスP",
+      "style": ["大道芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y664": {
+      "title": "川畑泰史",
+      "style": ["吉本新喜劇", "漫談", "コント"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y665": {
+      "title": "烏川耕一",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y666": {
+      "title": "安尾信乃助",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y669": {
+      "title": "島田一の介",
+      "style": ["吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y670": {
+      "title": "やなぎ浩二",
+      "style": ["吉本新喜劇"]
+    },
+    "p:y671": {
+      "title": "青野敏行",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y6713": {
+      "title": "伊藤俊介 (お笑い芸人)",
+      "style": ["漫才"]
+    },
+    "p:y6717": {
+      "title": "月亭秀都",
+      "roles": ["落語家"]
+    },
+    "p:y672": {
+      "title": "中條健一",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y6733": {
+      "title": "三戸キャップ",
+      "style": ["ものまね", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y675": {
+      "title": "月亭八光",
+      "roles": ["落語家"]
+    },
+    "p:y6766": {
+      "title": "カイラ (お笑い芸人)",
+      "style": ["漫才", "漫談"]
+    },
+    "p:y6776": {
+      "title": "湯澤花梨",
+      "roles": ["喜劇女優"]
+    },
+    "p:y6781": {
+      "title": "多和田上人",
+      "style": ["漫才（ツッコミ担当）"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y6788": {
+      "title": "キャツミ",
+      "roles": ["ピン芸人"]
+    },
+    "p:y679": {
+      "title": "井上マー",
+      "style": ["漫談", "コント", "モノマネ"]
+    },
+    "p:y680": {
+      "title": "大西ライオン",
+      "style": ["一人コント"]
+    },
+    "p:y6815": {
+      "title": "ゆでたかの",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y683": {
+      "title": "佐久間一行",
+      "style": ["コント", "フリップ", "歌ネタ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y684": {
+      "title": "シベリア文太",
+      "style": ["漫談"]
+    },
+    "p:y6869": {
+      "title": "村田秀亮",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y687": {
+      "title": "ハローケイスケ",
+      "style": ["漫談"]
+    },
+    "p:y6870": {
+      "title": "久保田かずのぶ",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y688": {
+      "title": "平畠啓史",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:y6884": {
+      "title": "大谷健太",
+      "roles": ["ピン芸人"]
+    },
+    "p:y6895": {
+      "title": "田辺智加",
+      "style": ["漫才"]
+    },
+    "p:y690": {
+      "title": "山口智充",
+      "style": ["漫才", "コント（ボケ）", "モノマネ"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:y692": {
+      "title": "池乃めだか",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y6928": {
+      "title": "橋山メイデン",
+      "style": ["コント"]
+    },
+    "p:y693": {
+      "title": "今田耕司",
+      "style": ["漫談", "コント"]
+    },
+    "p:y6931": {
+      "title": "TEAM近藤",
+      "style": ["コント", "一発ギャグ"]
+    },
+    "p:y695": {
+      "title": "桂文珍",
+      "roles": ["落語家"]
+    },
+    "p:y6970": {
+      "title": "たつろう",
+      "style": ["ものまね", "あるあるネタ"]
+    },
+    "p:y70": {
+      "title": "藤原光博",
+      "style": ["コント"]
+    },
+    "p:y701": {
+      "title": "月亭八方",
+      "roles": ["落語家"]
+    },
+    "p:y702": {
+      "title": "西川きよし",
+      "style": ["漫才（ツッコミ）"],
+      "roles": ["漫才師"]
+    },
+    "p:y703": {
+      "title": "間寛平",
+      "style": ["一発ギャグ"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y705": {
+      "title": "東野幸治",
+      "style": ["コント"]
+    },
+    "p:y708": {
+      "title": "月亭方正",
+      "style": ["上方落語", "一発ギャグ"],
+      "roles": ["落語家"]
+    },
+    "p:y7082": {
+      "title": "黒ラブ教授",
+      "style": ["理系漫談"]
+    },
+    "p:y71": {
+      "title": "水野透",
+      "style": ["コント"]
+    },
+    "p:y710": {
+      "title": "石田靖",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y711": {
+      "title": "村上ショージ",
+      "style": ["漫談", "一発ギャグ", "コント"]
+    },
+    "p:y713": {
+      "title": "大平サブロー",
+      "style": ["漫才", "ものまね"]
+    },
+    "p:y714": {
+      "title": "辻本茂雄",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y7154": {
+      "title": "昴生",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y7155": {
+      "title": "亜生",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y716": {
+      "title": "吉田ヒロ",
+      "style": ["吉本新喜劇", "一発ギャグ"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y7162": {
+      "title": "爆ノ介",
+      "style": ["コント"]
+    },
+    "p:y718": {
+      "title": "友近",
+      "style": ["コント", "ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:y719": {
+      "title": "だいたひかる",
+      "style": ["漫談"]
+    },
+    "p:y721": {
+      "title": "未知やすえ",
+      "style": ["吉本新喜劇"]
+    },
+    "p:y7228": {
+      "title": "そのこ",
+      "style": ["音ネタ", "ものまね"]
+    },
+    "p:y723": {
+      "title": "まちゃまちゃ",
+      "style": ["コント（ピン芸）"],
+      "roles": ["ピン芸人", "漫談家"]
+    },
+    "p:y725": {
+      "title": "高橋靖子",
+      "roles": ["喜劇女優"]
+    },
+    "p:y7269": {
+      "title": "似関本賢太郎",
+      "style": ["ものまね"],
+      "roles": ["ものまねタレント"]
+    },
+    "p:y727": {
+      "title": "若井小づえ・みどり",
+      "roles": ["漫才コンビ"]
+    },
+    "p:y728": {
+      "title": "めぐまりこ",
+      "style": ["物真似"],
+      "roles": ["ものまね芸人"]
+    },
+    "p:y7282": {
+      "title": "ゴスケ",
+      "style": ["リズムネタ"]
+    },
+    "p:y7293": {
+      "title": "思わず触れたくなるよぴぴ",
+      "style": ["漫談", "漫才", "コント"]
+    },
+    "p:y731": {
+      "title": "椿鬼奴",
+      "style": ["漫談", "ものまね"]
+    },
+    "p:y7312": {
+      "title": "渡辺銀次",
+      "style": ["漫談（ピン芸人）"]
+    },
+    "p:y736": {
+      "title": "島田珠代",
+      "style": ["吉本新喜劇", "漫談", "コント"]
+    },
+    "p:y737": {
+      "title": "山田花子 (タレント)",
+      "style": ["吉本新喜劇"]
+    },
+    "p:y740": {
+      "title": "笑福亭仁智",
+      "roles": ["落語家"]
+    },
+    "p:y744": {
+      "title": "いがわゆり蚊",
+      "style": ["喜劇"]
+    },
+    "p:y7444": {
+      "title": "カイちゃん",
+      "style": ["コント", "一発ギャグ"]
+    },
+    "p:y745": {
+      "title": "宇都宮まき",
+      "roles": ["喜劇女優"]
+    },
+    "p:y747": {
+      "title": "すっちー",
+      "style": ["漫才（コンビ時代）", "漫談", "吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y748": {
+      "title": "エド・はるみ",
+      "style": ["漫談", "コント"]
+    },
+    "p:y749": {
+      "title": "ジミー大西",
+      "style": ["漫談", "一発ギャグ"]
+    },
+    "p:y756": {
+      "title": "林家竹丸",
+      "roles": ["落語家"]
+    },
+    "p:y757": {
+      "title": "林家笑丸",
+      "roles": ["落語家", "漫談家"]
+    },
+    "p:y760": {
+      "title": "月亭遊方",
+      "roles": ["落語家"]
+    },
+    "p:y7602": {
+      "title": "さとゆり",
+      "roles": ["ピン芸人"]
+    },
+    "p:y7616": {
+      "title": "ソマオ・ミートボール",
+      "style": ["ギャグ"]
+    },
+    "p:y762": {
+      "title": "松旭斎小天正",
+      "roles": ["奇術師"]
+    },
+    "p:y764": {
+      "title": "小泉エリ",
+      "roles": ["マジシャン"]
+    },
+    "p:y7642": {
+      "title": "ちっぴぃちゃんズ",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y766": {
+      "title": "川上じゅん",
+      "roles": ["腹話術師"]
+    },
+    "p:y769": {
+      "title": "桂文太",
+      "roles": ["落語家"]
+    },
+    "p:y77": {
+      "title": "マンボウやしろ",
+      "style": ["漫談"]
+    },
+    "p:y773": {
+      "title": "桂坊枝",
+      "roles": ["落語家"]
+    },
+    "p:y778": {
+      "title": "桂三歩",
+      "roles": ["落語家"]
+    },
+    "p:y779": {
+      "title": "伊賀健二",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y783": {
+      "title": "大島和久",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y7847": {
+      "title": "ベン山形",
+      "style": ["大道芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y786": {
+      "title": "太田芳伸",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y787": {
+      "title": "佐藤太一郎",
+      "style": ["吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y788": {
+      "title": "松浦真也",
+      "style": ["吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y79": {
+      "title": "ヒデ (お笑い芸人)",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y790": {
+      "title": "吉田裕 (お笑い芸人)",
+      "style": ["吉本新喜劇", "漫才（ツッコミ）", "コント"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y796": {
+      "title": "前田真希",
+      "style": ["吉本新喜劇", "コント"],
+      "roles": ["喜劇女優"]
+    },
+    "p:y80": {
+      "title": "ワッキー",
+      "style": ["コント（ボケ）", "一発ギャグ"]
+    },
+    "p:y803": {
+      "title": "桂珍念",
+      "roles": ["落語家", "噺家"]
+    },
+    "p:y804": {
+      "title": "桂小つぶ",
+      "roles": ["落語家"]
+    },
+    "p:y805": {
+      "title": "桂こけ枝",
+      "roles": ["落語家"]
+    },
+    "p:y8065": {
+      "title": "苺ちゃん",
+      "style": ["1人コント"]
+    },
+    "p:y807": {
+      "title": "桂三象",
+      "roles": ["落語家"]
+    },
+    "p:y811": {
+      "title": "笑福亭仁福",
+      "roles": ["落語家"]
+    },
+    "p:y812": {
+      "title": "笑福亭仁扇",
+      "roles": ["落語家"]
+    },
+    "p:y814": {
+      "title": "笑福亭仁嬌",
+      "roles": ["落語家"]
+    },
+    "p:y8153": {
+      "title": "山田きっく",
+      "roles": ["ピン芸人"]
+    },
+    "p:y816": {
+      "title": "笑福亭仁昇",
+      "roles": ["落語家"]
+    },
+    "p:y818": {
+      "title": "笑福亭智之介",
+      "roles": ["落語家", "マジシャン"]
+    },
+    "p:y8258": {
+      "title": "らぶおじさん",
+      "roles": ["ピン芸人"]
+    },
+    "p:y826": {
+      "title": "今別府直之",
+      "style": ["吉本新喜劇"],
+      "roles": ["喜劇俳優"]
+    },
+    "p:y829": {
+      "title": "秋田久美子",
+      "roles": ["喜劇女優"]
+    },
+    "p:y83": {
+      "title": "桂三度",
+      "style": ["漫才（ボケ）", "コント", "漫談", "上方落語"],
+      "roles": ["落語家"]
+    },
+    "p:y830": {
+      "title": "五十嵐サキ",
+      "roles": ["喜劇女優"]
+    },
+    "p:y8322": {
+      "title": "浜ユウキ",
+      "roles": ["ピン芸人"]
+    },
+    "p:y833": {
+      "title": "カートヤング",
+      "style": ["モノマネ", "コント ほか"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y835": {
+      "title": "ですよ。",
+      "style": ["漫談"]
+    },
+    "p:y836": {
+      "title": "もう中学生",
+      "style": ["コント", "漫談"]
+    },
+    "p:y8388": {
+      "title": "今井らいぱち",
+      "style": ["1人コント", "ものまね"]
+    },
+    "p:y85": {
+      "title": "なだぎ武",
+      "style": ["コント", "漫才", "ものまね"],
+      "roles": ["漫談家"]
+    },
+    "p:y856": {
+      "title": "ひのひかり智",
+      "style": ["コント", "漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y86": {
+      "title": "浅越ゴエ",
+      "style": ["コント", "漫談"]
+    },
+    "p:y8609": {
+      "title": "やました",
+      "style": ["1人コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y867": {
+      "title": "はいじぃ",
+      "style": ["漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y8670": {
+      "title": "清川雄司",
+      "roles": ["ピン芸人"]
+    },
+    "p:y868": {
+      "title": "シューレスジョー (お笑い芸人)",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y870": {
+      "title": "キートン (お笑い芸人)",
+      "style": ["漫談", "物真似"]
+    },
+    "p:y8714": {
+      "title": "大屋あゆみ",
+      "roles": ["ピン芸人"]
+    },
+    "p:y872": {
+      "title": "桂三扇",
+      "roles": ["落語家"]
+    },
+    "p:y874": {
+      "title": "内場勝則",
+      "roles": ["喜劇俳優"]
+    },
+    "p:y8753": {
+      "title": "しんや",
+      "roles": ["ピン芸人"]
+    },
+    "p:y88": {
+      "title": "ヤナギブソン",
+      "style": ["コント", "漫談", "フリップ芸"],
+      "roles": ["漫談家"]
+    },
+    "p:y8873": {
+      "title": "ペレ草田",
+      "style": ["コント", "ものまね"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y8912": {
+      "title": "アンチエイジ徳泉",
+      "style": ["ものまね", "ギター歌ネタ芸", "フリップ芸"],
+      "roles": ["ピン芸人", "ものまね芸人"]
+    },
+    "p:y8961": {
+      "title": "赤嶺総理",
+      "style": ["大喜利", "フリップ芸"]
+    },
+    "p:y90": {
+      "title": "松本康太",
+      "style": ["漫才"]
+    },
+    "p:y91": {
+      "title": "西川晃啓",
+      "style": ["漫才"]
+    },
+    "p:y9100": {
+      "title": "ウッチィ",
+      "style": ["漫談", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:y9101": {
+      "title": "蛍原徹",
+      "style": ["コント（ツッコミ）"]
+    },
+    "p:y9145": {
+      "title": "茶々 (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:y9269": {
+      "title": "桂笑金",
+      "roles": ["落語家"]
+    },
+    "p:y93": {
+      "title": "田村裕",
+      "style": ["漫才（ツッコミ）"]
+    },
+    "p:y94": {
+      "title": "川島明",
+      "style": ["漫才（ボケ）"]
+    },
+    "p:y9432": {
+      "title": "カンカン (お笑い芸人)",
+      "style": ["一人コント", "漫才"]
+    },
+    "p:y96": {
+      "title": "西田幸治",
+      "style": ["漫才"]
+    },
+    "p:y97": {
+      "title": "哲夫",
+      "style": ["漫才"]
+    },
+    "p:y9703": {
+      "title": "CRAZY COCO",
+      "style": ["漫談", "あるあるネタ"]
+    },
+    "p:y9995": {
+      "title": "咲方響",
+      "roles": ["喜劇女優"]
+    },
+    "p:yamadahiroaki": {
+      "title": "やまだひろあき",
+      "style": ["一発ギャグ ほか"]
+    },
+    "p:yamadayoshi": {
+      "title": "善し",
+      "style": ["漫才", "コント（ツッコミ）"]
+    },
+    "p:yamamotomasami": {
+      "title": "やまもとまさみ",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:yamashitashinji": {
+      "title": "山下真治",
+      "style": ["漫談"]
+    },
+    "p:yanogou": {
+      "title": "矢野号",
+      "style": ["コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:yesakito": {
+      "title": "Yes!アキト",
+      "style": ["一発ギャグ"]
+    },
+    "p:yoshidauronta": {
+      "title": "吉田ウーロン太",
+      "style": ["コント"]
+    },
+    "p:yoshimoto-m1-10475-2": {
+      "title": "思わず触れたくなるよぴぴ",
+      "style": ["漫談", "漫才", "コント"]
+    },
+    "p:yoshimoto-m1-15460-1": {
+      "title": "思わず触れたくなるよぴぴ",
+      "style": ["漫談", "漫才", "コント"]
+    },
+    "p:yoshimoto-m1-15460-2": {
+      "title": "シゲカズです",
+      "style": ["コント", "漫談"],
+      "roles": ["ピン芸人"]
+    },
+    "p:yoshimoto-m1-17260-1": {
+      "title": "今井らいぱち",
+      "style": ["1人コント", "ものまね"]
+    },
+    "p:yoshimoto-m1-17260-2": {
+      "title": "Kento fukaya",
+      "style": ["フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:yoshimoto-m1-25086-1": {
+      "title": "今井らいぱち",
+      "style": ["1人コント", "ものまね"]
+    },
+    "p:yoshimoto-m1-25086-2": {
+      "title": "Kento fukaya",
+      "style": ["フリップ芸"],
+      "roles": ["ピン芸人"]
+    },
+    "p:yoshimoto-m1-25086-3": {
+      "title": "らぶおじさん",
+      "roles": ["ピン芸人"]
+    },
+    "p:yoshimoto-m1-28524-2": {
+      "title": "三戸キャップ",
+      "style": ["ものまね", "コント"],
+      "roles": ["ピン芸人"]
+    },
+    "p:yoshimoto-m1-40524-2": {
+      "title": "苺ちゃん",
+      "style": ["1人コント"]
+    },
+    "p:yoshimoto-m1-45203-1": {
+      "title": "苺ちゃん",
+      "style": ["1人コント"]
+    },
+    "p:yoshimoto-m1-7492-2": {
+      "title": "浜ユウキ",
+      "roles": ["ピン芸人"]
+    },
+    "p:yoshimoto-m1-8472-2": {
+      "title": "思わず触れたくなるよぴぴ",
+      "style": ["漫談", "漫才", "コント"]
+    },
+    "p:yoshimoto-m1-935-2": {
+      "title": "リロイ太郎",
+      "style": ["ピン芸人"]
+    },
+    "p:yoshizumi": {
+      "title": "吉住 (お笑い芸人)",
+      "style": ["コント"]
+    },
+    "p:yuma": {
+      "title": "ユーマ (お笑い芸人)",
+      "style": ["漫談"]
+    },
+    "p:yumeyamasaru": {
+      "title": "夢屋まさる",
+      "style": ["コント"]
+    },
+    "p:yuriokachoutokkyuu": {
+      "title": "ユリオカ超特Q",
+      "roles": ["漫談家"]
+    },
+    "p:yuukirokku": {
+      "title": "ユウキロック",
+      "style": ["コント（ツッコミ）", "漫才（ボケ）"]
+    },
+    "p:zakoshisho": {
+      "title": "ハリウッドザコシショウ",
+      "style": ["漫談", "1人コント", "モノマネ"],
+      "roles": ["ピン芸人"]
+    },
+    "p:zudon": {
+      "title": "ズドン",
+      "style": ["漫談など"],
+      "roles": ["ピン芸人"]
+    }
+  }
+}

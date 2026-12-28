@@ -32,7 +32,7 @@ pnpm dev
 
 - `/graph/` 関係グラフ / `/search/` 検索
 - `/people/<id>/`・`/groups/<id>/` 芸人・コンビ詳細
-- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/geireki/`（芸歴）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/birthday/`（誕生日）・`/shumi/`（趣味・特技）・`/blood/`（血液型）・`/trio/`（トリオ）・`/from/`（出身地）
+- `/list/`（五十音）・`/agencies/`（事務所）・`/doki/`（デビュー年）・`/geireki/`（芸歴）・`/nsc/`（NSCの期）・`/age/`（年齢）・`/birthday/`（誕生日）・`/shumi/`（趣味・特技）・`/gei/`（芸の種類）・`/blood/`（血液型）・`/trio/`（トリオ）・`/from/`（出身地）
 - `/from/<県>/summary/`・`/age/<年>/summary/` 出身地・生まれ年ごとの賞レース成績の統計、最高成績、ニュースのまとめ
 - `/races/`・`/finals/`・`/m1/<年>/`・`/ranking/` 賞レース
 - `/shitei/` 師弟関係 / `/programs/` 番組・`/programs/latest/` 最新の番組の出演芸人 / `/schedule/`・`/venues/` 劇場・ライブの出演予定 / `/tokushu/` 特集
@@ -78,6 +78,9 @@ ISC
 - Wikipedia 日本語版の基礎情報（Infobox）: `npx tsx scripts/collect-wiki-profiles.ts [--limit 件数]` で未調査の芸人・グループを調べる（50件ずつ、2秒1リクエスト）。結果は `data/wiki-profiles.json`
   - 取り込むのは生年月日・没年月日・養成所と期・師匠（リンク先の記事名）・結成年・解散年のみ。本文は転載しない
   - 公式プロフィール等で埋まっていない項目だけを補い、師匠欄から師弟関係（確度 medium）を足す（`lib/wiki-profiles.ts`）
+- 芸の種類（漫才・コント・モノマネ・歌ネタなど）: `npx tsx scripts/collect-gei.ts` で、`data/wiki-profiles.json` に記事のある芸人・グループの Wikipedia を取り直す（50件ずつ。レート制限があると20分以上かかる）。結果は `data/gei-wiki.json`
+  - 取り込むのは基礎情報の芸風・ネタ作成者の欄と、記事冒頭の肩書き（「漫才師」など）の語のみ。本文は転載しない
+  - 根拠を自動で拾えない芸人は `data/gei.ts` の `manualGei` に出典付きで足し、誤って付いた種類は `excludedGei` で外す
 - 「アメトーーク！」の放送回: `npx tsx scripts/collect-ametalk.ts` で WEBザテレビジョンの放送内容一覧から新しい回を足す（`--all` で全件、1秒1リクエスト、約1分）。結果は `data/ametalk.json`
   - 取り込むのは題名・放送日・出演者名・URL のみ。番組内容の文章は保存しない
   - 趣味・特技のページで載せている理由に使う。どの回をどの種類に当てるかは `app/shumi/reasons.ts` の `THEMES` で指定する
@@ -136,6 +139,9 @@ ISC
 - 芸人の曲・映画・ドラマの記事は `/tokushu/songs/`・`/tokushu/movies/`・`/tokushu/dramas/`。作品は `app/tokushu/works/data.ts` に手入力し、題名・日付・役名・順位・受賞の事実だけを出典（Wikipedia の記事名、報道の URL）とともに載せる。登録のある芸人は id で書くと、その芸人・組の詳細ページにも記事へのリンクが出る
 - 誕生日別の一覧は `/birthday/` と `/birthday/<月>-<日>/`（`app/birthday/`）。対象は `/age/` と同じ生年月日の分かる芸人で、「今日」はビルド日（毎日のデプロイで更新）
 - 趣味・特技別の一覧は `/shumi/` と `/shumi/<種類>/`（`app/shumi/`）。`data/yoshimoto.json` の公式プロフィールの趣味・特技を `model.ts` の `DEFS` の語で分類するので、対象は吉本興業のみ。スポーツは「観戦」「応援」を別の節に分ける。別の意味の語を拾ったら `except` に足す
+- 芸の種類別の一覧は `/gei/` と `/gei/<種類>/`（`app/gei/`）。種類と拾う語は `lib/gei-tags.ts` の `GEI_TAGS`、付け方は `lib/gei.ts`。1組にいくつでも付き、根拠を詳細ページに出す
+  - 根拠は Wikipedia の記載のほか、演じる芸が決まっている賞レースの記録（M-1 の3回戦以上と THE SECOND → 漫才、キングオブコント → コント、ダブルインパクト → 両方、R-1 → ピンネタ、歌ネタ王決定戦などの小さな賞レースの優勝）と、吉本興業の公式プロフィールの特技・区分
+  - 芸人の詳細ページには、いま所属している組の種類も合わせて出す。一覧には、組として付いた種類は組だけを載せる
 - M-1 のラストイヤーの記事は `/tokushu/m1-last-year/`（`app/tokushu/m1-last-year/`）。結成年は `data/m1-formation.json`（M-1 公式の登録）を優先し、結成年＋15年をラストイヤーとする。翌年の出場資格は発表まで「見込み」と書き、発表されたら `page.tsx` の表記を直す。次の大会が終わったら `model.ts` の `NEXT` を進める
 - 芸人の身長ランキングは `/tokushu/height/`（`app/tokushu/height/`）。`data/yoshimoto.json` の公式プロフィールの身長だけを使うので、対象は吉本興業のみ。コンビの身長差は、現メンバー2人とも身長が載っている組で計算する。身長の載る芸人の詳細ページには、順位を添えた記事へのリンクが出る
 - 芸人の YouTube 登録者数ランキングは `/ranking/youtube/`（`app/ranking/youtube/`）。元データは `data/youtube.json` で、`npx tsx scripts/collect-youtube.ts --channels` で登録者数だけを取り直せる（約20分。1件も読み取れないときは、YouTube のページの作りが変わったとみて上書きせずに止まる）

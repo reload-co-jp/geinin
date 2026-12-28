@@ -9,6 +9,7 @@ import type { YoutubeChannel } from "@/lib/youtube"
 import type { XAccount } from "@/lib/x"
 import type { Live } from "@/lib/lives"
 import type { NewsArticle } from "@/lib/news"
+import type { GeiSlug } from "@/lib/gei-tags"
 import { linksOf, type EdgeIndex, type EdgeKind, type Graph } from "@/lib/graph"
 
 // 詳細パネル・詳細ページの表示内容。サーバーで組み立て、パネルには静的JSONとして配信する
@@ -51,6 +52,8 @@ export type NodeInfo = {
   } | null
   finals?: { count: number; best: number | null } | null
   facts: [string, string][]
+  // 芸の種類（漫才・コントなど）。芸人・グループのみ
+  gei?: GeiSlug[]
   // 吉本公式プロフィールの関連リンク（SNS・公式サイトなど）
   officialLinks?: { fetched_at: string; items: { type: string; url: string }[] }
   // 「所属事務所」を事務所ページへリンクするため
