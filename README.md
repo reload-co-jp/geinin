@@ -82,8 +82,11 @@ ISC
   - 取り込むのは基礎情報の芸風・ネタ作成者の欄と、記事冒頭の肩書き（「漫才師」など）の語のみ。本文は転載しない
   - 根拠を自動で拾えない芸人は `data/gei.ts` の `manualGei` に出典付きで足し、誤って付いた種類は `excludedGei` で外す
 - 写真がない・リンク切れの芸人とグループの写真: `npx tsx scripts/collect-commons-photos.ts` で、Wikipedia の記事がある人の代表画像を Wikimedia Commons から補う（1秒1リクエスト、約2分）。要 cwebp。結果は `data/commons-photos.json`
-  - 自由に使えるライセンスの写真だけを取り込み、詳細ページに作者・ライセンスを出す。事務所の公式の写真があればそちらを優先する（`lib/commons-photos.ts`）
+  - 自由に使えるライセンスの写真だけを取り込み、詳細ページに作者・ライセンスを出す。事務所の公式の写真があればそちらを優先する（`lib/fallback-photos.ts`）
   - 新しく取れた写真は本人が写っているかを目で確かめる。別人・集合写真などはスクリプトの `EXCLUDED` に足し、`data/commons-photos.json` と画像を消す
+  - それでも写真がない人は、日本タレント名鑑（VIPタイムズ社）から補う: `npx tsx scripts/collect-vip-photos.ts list` で名鑑の一覧を `tmp/vip-list.json` に集め（途中で止めても続きから再開）、`npx tsx scripts/collect-vip-photos.ts photos` で写真を保存する。結果は `data/vip-photos.json`
+    - 名鑑の写真は無断転載が禁じられている。VIPタイムズ社の許諾の範囲で使う
+    - 名前と生年月日が一致した人か、ジャンルがお笑い・演芸で同名がいない人・組だけに付ける（`lib/vip-photos.ts`）
   - 補えないリンク切れ（吉本の旧プロフィールサイトの画像）は、写真なしとして表示する
 - 「アメトーーク！」の放送回: `npx tsx scripts/collect-ametalk.ts` で WEBザテレビジョンの放送内容一覧から新しい回を足す（`--all` で全件、1秒1リクエスト、約1分）。結果は `data/ametalk.json`
   - 取り込むのは題名・放送日・出演者名・URL のみ。番組内容の文章は保存しない

@@ -10,7 +10,7 @@ import type { XAccount } from "@/lib/x"
 import type { Live } from "@/lib/lives"
 import type { NewsArticle } from "@/lib/news"
 import type { GeiSlug } from "@/lib/gei-tags"
-import type { PhotoCredit } from "@/lib/commons-photos"
+import type { PhotoCredit } from "@/lib/fallback-photos"
 import { linksOf, type EdgeIndex, type EdgeKind, type Graph } from "@/lib/graph"
 
 // 詳細パネル・詳細ページの表示内容。サーバーで組み立て、パネルには静的JSONとして配信する
@@ -41,7 +41,7 @@ export type NodeInfo = {
   reading: string
   aliases: string[]
   photo_url?: string | null
-  // Wikimedia Commons の写真の作者・ライセンス
+  // 公式以外から補った写真の出典
   photo_credit?: PhotoCredit
   status?: string | null
   biography?: string | null

@@ -13,7 +13,7 @@ import {
   writeFileSync,
 } from "node:fs"
 import { fileURLToPath } from "node:url"
-import type { CommonsPhotosDump } from "@/lib/commons-photos"
+import type { FallbackPhotosDump } from "@/lib/fallback-photos"
 import { graph } from "@/lib/db"
 import type { WikiProfileDump } from "@/lib/wiki-profiles"
 import { sleep } from "./wikipedia"
@@ -134,7 +134,7 @@ const imageInfos = async (files: string[]) => {
 const { nodes: wiki } = JSON.parse(
   readFileSync(path("../data/wiki-profiles.json"), "utf8")
 ) as WikiProfileDump
-const dump: CommonsPhotosDump = existsSync(OUT)
+const dump: FallbackPhotosDump = existsSync(OUT)
   ? JSON.parse(readFileSync(OUT, "utf8"))
   : { fetched_at: "", nodes: {} }
 

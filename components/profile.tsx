@@ -7,7 +7,7 @@ import { EDGE_KINDS, nodeHref, programId } from "@/lib/graph"
 import { xUrl } from "@/lib/x"
 import { FANY } from "@/lib/lives"
 import { geiHref, geiTagBySlug } from "@/lib/gei-tags"
-import type { PhotoCredit } from "@/lib/commons-photos"
+import type { PhotoCredit } from "@/lib/fallback-photos"
 import { prelimHref } from "@/lib/m1"
 import {
   EVIDENCE_LABEL,
@@ -135,9 +135,9 @@ const Credit: FC<{ credit: PhotoCredit }> = ({ credit: c }) => (
   <p className="pf-muted pf-small">
     写真: {c.author && `${c.author} / `}
     <a href={c.page} rel="noopener noreferrer">
-      Wikimedia Commons
+      {c.license ? "Wikimedia Commons" : "日本タレント名鑑"}
     </a>
-    {" / "}
+    {c.license && " / "}
     {c.license_url ? (
       <a href={c.license_url} rel="license noopener noreferrer">
         {c.license}

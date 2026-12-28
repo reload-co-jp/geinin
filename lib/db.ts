@@ -3,7 +3,8 @@ import { db as manual } from "@/data/db"
 import agencies from "@/data/agencies.json"
 import debuts from "@/data/debuts.json"
 import wikiProfiles from "@/data/wiki-profiles.json"
-import commonsPhotosDump from "@/data/commons-photos.json"
+import commonsPhotos from "@/data/commons-photos.json"
+import vipPhotos from "@/data/vip-photos.json"
 import yoshimoto from "@/data/yoshimoto.json"
 import programs from "@/data/programs.json"
 import youtube from "@/data/youtube.json"
@@ -50,10 +51,10 @@ import {
 } from "@/lib/agencies"
 import { mergeDebuts, type DebutDump } from "@/lib/debuts"
 import {
-  mergeCommonsPhotos,
+  mergeFallbackPhotos,
   photoCreditOf,
-  type CommonsPhotosDump,
-} from "@/lib/commons-photos"
+  type FallbackPhotosDump,
+} from "@/lib/fallback-photos"
 import { mergeWikiProfiles, type WikiProfileDump } from "@/lib/wiki-profiles"
 import {
   buildGraph,
@@ -115,7 +116,7 @@ const filledBirths = new Set(
     .map((p) => `p:${p.id}`)
 )
 export const departures = departuresDump as unknown as DeparturesDump
-const commonsPhotos = commonsPhotosDump as CommonsPhotosDump
+const fallbackPhotos: FallbackPhotosDump[] = [commonsPhotos, vipPhotos]
 const mergedDb = mergeDepartures(
   mergeSemifinals(
     dropStaleDissolutions(
@@ -135,7 +136,7 @@ const mergedDb = mergeDepartures(
   ),
   departures
 )
-export const db = mergeCommonsPhotos(mergedDb, commonsPhotos)
+export const db = mergeFallbackPhotos(mergedDb, fallbackPhotos)
 // M-1 予選で同じ日・同じ会場に出た組
 export const prelimPeersOf = prelimPeers(db, m1Prelims)
 const m1Find = resolver(db)
@@ -593,7 +594,7 @@ const buildNodeInfo = (nodeId: string): NodeInfo | null => {
     reading: e.reading,
     aliases: e.aliases,
     photo_url: e.photo_url,
-    photo_credit: photoCreditOf(commonsPhotos, nodeId, e.photo_url),
+    photo_credit: photoCreditOf(fallbackPhotos, nodeId, e.photo_url),
     status: e.activity_status && STATUS_LABEL[e.activity_status],
     biography: person?.biography ?? summary,
     birth_date:
