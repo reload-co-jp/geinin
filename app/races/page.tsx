@@ -64,7 +64,10 @@ const Page: FC = () => (
     <h3 style={{ fontSize: "1rem" }}>小さな賞レース</h3>
     <p className="lead">
       30-1グランプリや山-1グランプリなど、番組の企画・芸人発・単発の大会は
-      <Link href="/races/small/">小さな賞レースの結果まとめ</Link>にあります。
+      <Link href="/races/small/">小さな賞レースの結果まとめ</Link>
+      にあります。年末の「オールザッツ漫才」は
+      <Link href="/tokushu/allzatsu/">歴代優勝者と2026年の結果</Link>
+      をまとめています。
     </p>
     <SmallRacesLink />
     <h3 style={{ fontSize: "1rem" }}>歴代決勝</h3>

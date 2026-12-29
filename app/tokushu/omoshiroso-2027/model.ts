@@ -13,7 +13,7 @@ const SHORT: Record<string, string> = {
 const STAGES = ["1回戦", "2回戦", "3回戦", "準々決勝", "準決勝", "決勝"]
 
 // 大会ごとの最高成績と、そこまで進んだ年
-const best = (results: CompetitionResult[]) =>
+export const best = (results: CompetitionResult[]) =>
   [...Map.groupBy(results, (r) => r.competition_name)]
     .map(([c, rs]) => {
       const top = Math.max(...rs.map((r) => STAGES.indexOf(r.stage)))

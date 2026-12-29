@@ -119,6 +119,7 @@ export const WINNER_IDS: Record<string, string> = {
   笑い飯: "g:y95",
   笑撃戦隊: "g:shougekisentai",
   街裏ぴんく: "p:machiurapink",
+  華山: "g:y5979",
   "宮下兼史鷹（宮下草薙）": "g:miyashitakusanagi",
   "宮田陽・昇": "p:maseki-36",
   金の国: "g:watanabe-4000104",
@@ -371,6 +372,7 @@ export const smallRaces: SmallRace[] = [
       ...yearly([
         [2024, "からし蓮根"],
         [2025, "たくろう"],
+        [2026, "華山"],
       ]),
     ],
     sources: [wiki("オールザッツ漫才")],
