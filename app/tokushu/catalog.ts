@@ -2,6 +2,7 @@
 // 記事を足したらここにも載せる（載せ忘れは catalog.test.ts で検出する）
 import { articles, articleTitle } from "@/app/tokushu/[slug]/model"
 import { feature as business } from "@/app/tokushu/business/data"
+import * as allzatsu from "@/app/tokushu/allzatsu/model"
 import * as dattai from "@/app/tokushu/dattai/model"
 import * as ageGap from "@/app/tokushu/age-gap/model"
 import type { Feature } from "@/app/tokushu/feature"
@@ -96,6 +97,13 @@ export const catalog: CatalogItem[] = [
     photos: faces(
       [...omoshiroso.picks, ...omoshiroso.cast].map((c) => c.nodeId)
     ),
+  },
+  {
+    href: allzatsu.HREF,
+    category: "賞レース",
+    title: heading(allzatsu.TITLE),
+    summary: `${allzatsu.champion.year}年のネタバトルは${allzatsu.champion.winner}が優勝。1996年からの歴代優勝者・準優勝と、歴代の司会、ルールの変遷。`,
+    photos: faces(allzatsu.finalists.map((a) => a.id)),
   },
   {
     href: r1.HREF,
