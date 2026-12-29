@@ -7,6 +7,7 @@ import { EDGE_KINDS, nodeHref, programId } from "@/lib/graph"
 import { xUrl } from "@/lib/x"
 import { FANY } from "@/lib/lives"
 import { geiHref, geiTagBySlug } from "@/lib/gei-tags"
+import type { PhotoCredit } from "@/lib/fallback-photos"
 import { prelimHref } from "@/lib/m1"
 import {
   EVIDENCE_LABEL,
@@ -130,6 +131,24 @@ export const Stats: FC<{ info: NodeInfo }> = ({ info }) => {
   return stats.length > 0 && <div className="pf-stats">{stats}</div>
 }
 
+const Credit: FC<{ credit: PhotoCredit }> = ({ credit: c }) => (
+  <p className="pf-muted pf-small">
+    写真: {c.author && `${c.author} / `}
+    <a href={c.page} rel="noopener noreferrer">
+      {c.license ? "Wikimedia Commons" : "日本タレント名鑑"}
+    </a>
+    {c.license && " / "}
+    {c.license_url ? (
+      <a href={c.license_url} rel="license noopener noreferrer">
+        {c.license}
+      </a>
+    ) : (
+      c.license
+    )}
+    （縮小して掲載）
+  </p>
+)
+
 export const Heading: FC<{ info: NodeInfo; level?: 1 | 2 }> = ({
   info,
   level = 2,
@@ -168,6 +187,7 @@ export const Heading: FC<{ info: NodeInfo; level?: 1 | 2 }> = ({
             ))}
           </ul>
         )}
+        {info.photo_credit && <Credit credit={info.photo_credit} />}
       </div>
     </div>
   )

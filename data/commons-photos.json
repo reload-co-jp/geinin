@@ -1,0 +1,495 @@
+{
+  "fetched_at": "2026-12-28",
+  "nodes": {
+    "p:takeshi": {
+      "photo": "/images/photos/commons-p-takeshi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Takeshi_Kitano_2017.jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "p:higashi": {
+      "photo": "/images/photos/commons-p-higashi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Hideo_Higashikokubaru_2007_1216.jpg",
+      "author": "Original uploader was Sanjo at ja.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "p:tamabukuro": {
+      "photo": "/images/photos/commons-p-tamabukuro.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:BS-TBS--MachiChukaFes--2023-11-05_015.jpg",
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:ota": {
+      "photo": "/images/photos/commons-p-ota.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:COOL_CHOICE_LEADERS_AWARD%E8%A1%A8%E5%BD%B0%E5%BC%8F17%E5%A4%AA%E7%94%B0.png",
+      "author": "環境省COOL CHOICE",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:tanaka": {
+      "photo": "/images/photos/commons-p-tanaka.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:COOL_CHOICE_LEADERS_AWARD%E8%A1%A8%E5%BD%B0%E5%BC%8F17%E7%94%B0%E4%B8%AD.png",
+      "author": "環境省COOL CHOICE",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:date": {
+      "photo": "/images/photos/commons-p-date.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Mikio_Date.jpg",
+      "author": "内閣府（写真撮影 相澤 正）",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:tomizawa": {
+      "photo": "/images/photos/commons-p-tomizawa.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Takeshi_Tomizawa.jpg",
+      "author": "内閣府（写真撮影 相澤 正）",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:hanawa": {
+      "photo": "/images/photos/commons-p-hanawa.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nobuyuki_HANAWA_20190708.jpg",
+      "author": "高木 豊 Takagi Yutaka",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "p:iizuka": {
+      "photo": "/images/photos/commons-p-iizuka.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Satoshi_Iizuka_20230309.jpg",
+      "author": "文部科学省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:toyomoto": {
+      "photo": "/images/photos/commons-p-toyomoto.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Akinaga_Toyomoto_20230309.jpg",
+      "author": "文部科学省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:kakuta": {
+      "photo": "/images/photos/commons-p-kakuta.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Akihiro_Kakuta_20230309.jpg",
+      "author": "文部科学省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:hoshida": {
+      "photo": "/images/photos/commons-p-hoshida.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Hidetoshi_Hoshida_20230324_1.jpg",
+      "author": "外務省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:chorikiko": {
+      "photo": "/images/photos/commons-p-chorikiko.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nishiguchi_Wrestling_Shinjuku_Tournament_IMG_7396.jpg",
+      "author": "Bject",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:captainbomber": {
+      "photo": "/images/photos/commons-p-captainbomber.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%8D%92%E5%B7%9D%E6%B0%B4%E7%B3%BB%E3%81%AE%E6%B5%81%E5%9F%9F%E6%B2%BB%E6%B0%B4%E5%A4%A7%E4%BD%BF%E4%BB%BB%E5%91%BD%E5%BC%8F(cropped).png",
+      "author": "国土交通省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:andohideaki": {
+      "photo": "/images/photos/commons-p-andohideaki.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BC%E3%81%B2%E3%81%A7%E3%81%82%E3%81%8D.JPG",
+      "author": "HYEMV",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "p:kintaro": {
+      "photo": "/images/photos/commons-p-kintaro.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Kintalo_(2025).jpg",
+      "author": "経済産業省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:junichidavidson": {
+      "photo": "/images/photos/commons-p-junichidavidson.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Jun-ichi_Davidson_2014-03-02.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:takadaporuko": {
+      "photo": "/images/photos/commons-p-takadaporuko.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Poruko_Takada_2021-04-07.jpg",
+      "author": "ガタステノ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:yoshizumi": {
+      "photo": "/images/photos/commons-p-yoshizumi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Yoshizumi_(Comedian)_2018-09-06.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:yamadayoshi": {
+      "photo": "/images/photos/commons-p-yamadayoshi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:COWCOW,_Savanna_Yagi_%26_Tutorial_Fukuda_at_MAFF_Yoshimoto_Nippon_Food_Shift_Kickoff_event_(COWCOW_yoshi_cropped).jpg",
+      "author": "農林水産省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "p:y706": {
+      "photo": "/images/photos/commons-p-y706.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Kawachiya_Kikusuimaru_IMG_7245_20130820.JPG",
+      "author": "Ogiyoshisan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "p:y12448": {
+      "photo": "/images/photos/commons-p-y12448.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Fujisawa_hiro_wiki_picture.jpg",
+      "author": "みかんひろさん",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:y13564": {
+      "photo": "/images/photos/commons-p-y13564.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Gongman-2025-07-13-KROSSxOVER31-champion.jpg",
+      "author": "NY1234567",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "p:m4768": {
+      "photo": "/images/photos/commons-p-m4768.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BB%A3%E7%9B%AE%E6%A1%82%E6%96%87%E7%A6%8F_in_%E6%88%90%E7%94%B0%E5%B1%B1_(9455802227).jpg",
+      "author": "Ogiyoshisan from Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "p:m4771": {
+      "photo": "/images/photos/commons-p-m4771.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Sankin_Katsura_IMG_5522r_R_20150905.JPG",
+      "author": "Ogiyoshisan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:asai-m1-5412-2": {
+      "photo": "/images/photos/commons-p-asai-m1-5412-2.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Makino_Suteteko_2016-02-27.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:jinrikisha-ikachan": {
+      "photo": "/images/photos/commons-p-jinrikisha-ikachan.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Ikachan_(Comedian)_2018-11-17.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:maseki-m1-27959-2": {
+      "photo": "/images/photos/commons-p-maseki-m1-27959-2.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Poruko_Takada_2021-04-07.jpg",
+      "author": "ガタステノ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:maseki-m1-30253-2": {
+      "photo": "/images/photos/commons-p-maseki-m1-30253-2.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Hachioku_%C5%8Ckubo_2026.jpg",
+      "author": "8joKeaton",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:shochiku-m1-13297-2": {
+      "photo": "/images/photos/commons-p-shochiku-m1-13297-2.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Miku_Kawamura_2018-11-24.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:sma-m1-39442-2": {
+      "photo": "/images/photos/commons-p-sma-m1-39442-2.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Yokohama_International_Film_Festival_2024_(53868912436).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "p:sunmusic-m1-12618-2": {
+      "photo": "/images/photos/commons-p-sunmusic-m1-12618-2.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%82%8D%E3%82%8A%E3%81%93_(2).jpg",
+      "author": "YOKOTINDEKA",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:sunmusic-m1-33675-1": {
+      "photo": "/images/photos/commons-p-sunmusic-m1-33675-1.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Kittan_2017R1.jpg",
+      "author": "YOKOTINDEKA",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:nakamuraryouko": {
+      "photo": "/images/photos/commons-p-nakamuraryouko.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Ryoko_2016-02-12.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:nekohiroshi": {
+      "photo": "/images/photos/commons-p-nekohiroshi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Neko_Hiroshi,_Japanese_comedian.jpg",
+      "author": "yoppy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "p:nezucchi": {
+      "photo": "/images/photos/commons-p-nezucchi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nezutchi_2016-07-10.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:sakurazukayakkun": {
+      "photo": "/images/photos/commons-p-sakurazukayakkun.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Sakurazuka_Yakkun,_Japanese_comedian.jpg",
+      "author": "switchstyle",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "p:ukurereeiji": {
+      "photo": "/images/photos/commons-p-ukurereeiji.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Ukulele_Eiji_from_%22I_am_a_pervert%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_(32800548364).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "p:sugitahiroshi": {
+      "photo": "/images/photos/commons-p-sugitahiroshi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nishiguchi_Wrestling_Shinjuku_Tournament_IMG_7367.jpg",
+      "author": "Bject",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:burakkusamurai": {
+      "photo": "/images/photos/commons-p-burakkusamurai.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Black_Samurai_2024-11-17.png",
+      "author": "GOLDNRUSH PODCAST",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "p:gifutoyano": {
+      "photo": "/images/photos/commons-p-gifutoyano.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Gift_Yano_2017-02-04.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:nakataatsuhiko": {
+      "photo": "/images/photos/commons-p-nakataatsuhiko.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nakata_Atsuhiko_official_portrait_2023.png",
+      "author": "中田敦彦",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "p:fujimorishingo": {
+      "photo": "/images/photos/commons-p-fujimorishingo.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E6%B2%96%E7%B8%84%E3%83%84%E3%82%A2%E3%83%BC_(6888008946).jpg",
+      "author": "norio nakayama from saitama, japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "p:m1-3880-1": {
+      "photo": "/images/photos/commons-p-m1-3880-1.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Bad-Nice_Tsuneda_2016-10-06.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:asakusakid": {
+      "photo": "/images/photos/commons-g-asakusakid.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%85%E8%8D%89%E3%82%AD%E3%83%83%E3%83%89_(32256187).jpg",
+      "author": "veroyama from Meguro, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "g:bakumon": {
+      "photo": "/images/photos/commons-g-bakumon.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:COOL_CHOICE_LEADERS_AWARD%E8%A1%A8%E5%BD%B0%E5%BC%8F17.png",
+      "author": "環境省COOL CHOICE",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "g:wagyu": {
+      "photo": "/images/photos/commons-g-wagyu.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Wagyu_manzai_IMG_1474-1_20180401.jpg",
+      "author": "Ogiyoshisan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:tetsutomo": {
+      "photo": "/images/photos/commons-g-tetsutomo.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Tetsuandtomo-shimbashi-sept2018a.JPG",
+      "author": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:zabungle": {
+      "photo": "/images/photos/commons-g-zabungle.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Zabunguru-akihabara-march17-2018.jpg",
+      "author": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:ujikoji": {
+      "photo": "/images/photos/commons-g-ujikoji.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%92%B0%E5%A2%83%E7%9C%81%E3%82%A8%E3%82%B3%E3%83%87%E3%83%AA%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3_U%E5%AD%97%E5%B7%A5%E4%BA%8B_20240410(cropped).jpg",
+      "author": "環境省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "g:bakayoanatawa": {
+      "photo": "/images/photos/commons-g-bakayoanatawa.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Bakayoanatawa_2017-01.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:amakointer": {
+      "photo": "/images/photos/commons-g-amakointer.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%B0%BC%E7%A5%9E%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC.png",
+      "author": "amorutieアモルティー",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "g:tontsukatan": {
+      "photo": "/images/photos/commons-g-tontsukatan.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%88%E3%83%B3%E3%83%84%E3%82%AB%E3%82%BF%E3%83%B3_20220115.jpg",
+      "author": "トンツカタンOfficial YouTube Channel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "g:kazokuchahan": {
+      "photo": "/images/photos/commons-g-kazokuchahan.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazoku_Chahan.jpg",
+      "author": "Beryllium Transistor",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "g:gunjodanchi": {
+      "photo": "/images/photos/commons-g-gunjodanchi.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Gunjoudanchi_20220716.jpg",
+      "author": "Qianjing Hao",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:niche": {
+      "photo": "/images/photos/commons-g-niche.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicche.png",
+      "author": "環境省",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "g:y3482": {
+      "photo": "/images/photos/commons-g-y3482.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Hatsukoi_Cro-Magnon_at_Kunigami_Village_Festival_202608_02.jpg",
+      "author": "Kugel~commonswiki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:y9534": {
+      "photo": "/images/photos/commons-g-y9534.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%9B%E5%85%88%E3%83%97%E3%83%AC%E3%83%BC%E3%83%B3.jpg",
+      "author": "Mont Blank rich",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "g:grape-tc-klaxon": {
+      "photo": "/images/photos/commons-g-grape-tc-klaxon.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:TC%E3%82%AF%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3.jpg",
+      "author": "Tatsutaage8080",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:hit-m1-379": {
+      "photo": "/images/photos/commons-g-hit-m1-379.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Comedy_duo_%22Suitan_Suikou%22_at_the_Oarai_Spring_Festival,_Kairaku_Festa_2023.jpg",
+      "author": "小石川人晃",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "g:maseki-m1-20700": {
+      "photo": "/images/photos/commons-g-maseki-m1-20700.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Moment20261208.jpg",
+      "author": "Momemoment",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "g:raffine-m1-344": {
+      "photo": "/images/photos/commons-g-raffine-m1-344.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Chochinanko_2018-02-27.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:victor-m1-4448": {
+      "photo": "/images/photos/commons-g-victor-m1-4448.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%97%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88.jpg",
+      "author": "Hibipedia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:orientarurajio": {
+      "photo": "/images/photos/commons-g-orientarurajio.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E6%B2%96%E7%B8%84%E3%83%84%E3%82%A2%E3%83%BC_(6888007188).jpg",
+      "author": "norio nakayama from saitama, japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "g:supanyuunyuu": {
+      "photo": "/images/photos/commons-g-supanyuunyuu.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%8B%E3%83%A5%E3%82%A6%E3%83%8B%E3%83%A5%E3%82%A6.jpg",
+      "author": "YOKOTINDEKA",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:hibiki": {
+      "photo": "/images/photos/commons-g-hibiki.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Hibiki-together-akihabara-july17-2016.jpg",
+      "author": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:komandante": {
+      "photo": "/images/photos/commons-g-komandante.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Comandante_2021.jpg",
+      "author": "盆栽Q",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "g:wachuwanadu": {
+      "photo": "/images/photos/commons-g-wachuwanadu.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:What_You_Wanna_Do_(Japanese_Comedian)_2018-09-14.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:m1-3880": {
+      "photo": "/images/photos/commons-g-m1-3880.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Bad-Nice_2016-10-06.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "g:m1-892": {
+      "photo": "/images/photos/commons-g-m1-892.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Tanukigohan_2016-01.jpg",
+      "author": "Baynosuke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  }
+}
