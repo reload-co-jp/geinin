@@ -11,6 +11,7 @@ import { AllzatsuLink } from "@/app/tokushu/allzatsu/link"
 import { DaigakuLink } from "@/app/tokushu/daigaku-owarai/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { KaimeiLink } from "@/app/tokushu/kaimei/link"
+import { YoutubeFeatureLink } from "@/app/tokushu/youtube/link"
 import { TalentLinks } from "@/app/tokushu/talents/link"
 import { WorksLinks } from "@/app/tokushu/works/link"
 import { xUrl } from "@/lib/x"
@@ -95,6 +96,7 @@ const Page = async ({ params }: Props) => {
       <WorksLinks nodeId={`g:${id}`} />
       <TalentLinks nodeId={`g:${id}`} />
       <KaimeiLink nodeId={`g:${id}`} />
+      <YoutubeFeatureLink nodeId={`g:${id}`} />
       <AgeGapLink nodeId={`g:${id}`} />
       {g.dissolution_date && (
         <div className="page">

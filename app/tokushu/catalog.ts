@@ -23,6 +23,7 @@ import * as smallRaces from "@/app/tokushu/small-races/model"
 import { talents } from "@/app/tokushu/talents/data"
 import { feature as units } from "@/app/tokushu/units/data"
 import { hrefOf, worksOf, type Kind } from "@/app/tokushu/works/model"
+import { feature as youtube } from "@/app/tokushu/youtube/data"
 import { smallRaces as smallRaceList, WINNER_IDS } from "@/data/small-races"
 import { graph } from "@/lib/db"
 
@@ -181,6 +182,7 @@ export const catalog: CatalogItem[] = [
     "お笑い芸人が出した曲まとめ",
     "オリコン1位のヒット曲から、紅白歌合戦に歌手として出場した芸人まで。"
   ),
+  fromFeature(youtube, "作品・仕事"),
   fromFeature(business, "作品・仕事"),
   ...semifinals("m1"),
   ...semifinals("kok"),
