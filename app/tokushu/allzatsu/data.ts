@@ -89,14 +89,7 @@ export const ENTRANTS = [
 ]
 
 // 当サイトに登録がない名前。ここにない名前がリンクにならなければテストで検出する
-export const UNREGISTERED = [
-  "ヤンシー＆マリコンヌ",
-  "ビリジアン",
-  "ドレス",
-  "スミス夫人",
-  "雨上がり決死隊",
-  "若槻千夏",
-]
+export const UNREGISTERED = ["ヤンシー＆マリコンヌ", "若槻千夏"]
 
 export const RULES: [years: string, body: string][] = [
   [

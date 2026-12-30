@@ -69,11 +69,7 @@ export const feature: Feature = {
       entries: [
         {
           name: "トゥリオ／ドゥリオ",
-          who: [
-            "p:satsumakawa",
-            "p:maseki-249-2",
-            "高木貫太（ストレッチーズ）",
-          ],
+          who: ["p:satsumakawa", "p:maseki-249-2", "p:ohtapro-stretchees-2"],
           meta: "キングオブコント2024・2025・2026 準決勝",
           body: "サツマカワRPG、ひつじねいりの松村祥維、ストレッチーズの高木貫太によるトリオ。「トゥリオ」として2年続けて準決勝に進み、2025年11月に解散ライブを開催。2026年2月に同じ3人で「ドゥリオ」を名乗り、3年連続の準決勝進出を果たした。",
           sources: [
@@ -107,7 +103,7 @@ export const feature: Feature = {
         },
         {
           name: "連合稽古",
-          who: ["あかつ", "g:y4409", "めっちゃ", "p:kashunattsu"],
+          who: ["p:akatsu", "g:y4409", "p:y8830", "p:kashunattsu"],
           meta: "キングオブコント2023 準決勝",
           body: "相撲芸人のあかつが率いる大人数のユニット。キンボシ、めっちゃ、ゆんぼだんぷのカシューナッツが参加し、準決勝では体格を生かしたカラオケのコントを演じた。",
           sources: [
@@ -205,7 +201,7 @@ export const feature: Feature = {
         },
         {
           name: "母と母",
-          who: ["片桐仁", "青木さやか"],
+          who: ["p:katagirijin", "p:aokisayaka"],
           meta: "キングオブコント2021 出場",
           body: "片桐仁のラジオ番組の企画から生まれた2人組。相方候補10組とコントをして、投票で1位になった青木さやかと組んだ。",
           sources: [

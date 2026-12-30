@@ -40,7 +40,7 @@ export const feature: Feature = {
       entries: [
         {
           name: "Moturé（モチュレ）",
-          who: ["餅田コシヒカリ"],
+          who: ["p:mochidakoshihikari"],
           meta: "アパレル / 2026年5月始動",
           body: "「もっと自分らしく」がコンセプトのブランド。Mから5Lまでのサイズをそろえる。",
           sources: [
@@ -129,7 +129,7 @@ export const feature: Feature = {
       entries: [
         {
           name: "株式会社ピカピカ",
-          who: ["入江慎也"],
+          who: ["p:irieshinya"],
           meta: "清掃業 / 2020年設立",
           body: "元カラテカの入江慎也が代表を務める清掃会社。清掃のアルバイトを経て起業し、ハウスクリーニングやオフィスの清掃を手がける。大阪に進出し、フランチャイズでも支店を広げた。",
           sources: [
@@ -139,7 +139,7 @@ export const feature: Feature = {
         },
         {
           name: "株式会社CHIMNEY TOWN",
-          who: ["西野亮廣"],
+          who: ["p:nishinoakihiro"],
           meta: "エンターテインメント / 2020年設立",
           body: "キングコングの西野亮廣が「株式会社NISHINO」として設立し、2021年2月に今の社名に改めた。",
           sources: [

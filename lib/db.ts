@@ -14,6 +14,7 @@ import m1Formation from "@/data/m1-formation.json"
 import m1PrelimsDump from "@/data/m1-prelims.json"
 import m1Members from "@/data/m1-members.json"
 import entrants from "@/data/semifinal-entrants.json"
+import mentioned from "@/data/mentioned.json"
 import updates from "@/data/updates.json"
 import departuresDump from "@/data/departures.json"
 import semifinals from "@/data/semifinals.json"
@@ -87,11 +88,15 @@ import { geiIndex, geiOfNode, type GeiWikiDump } from "@/lib/gei"
 export const m1Prelims = m1PrelimsDump as M1PrelimsDump
 const officialDb = applyUpdates(
   mergeEntrants(
-    mergeAgencies(
-      mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
-      agencies as AgencyDump
+    mergeEntrants(
+      mergeAgencies(
+        mergeYoshimoto(manual, yoshimoto as YoshimotoDump),
+        agencies as AgencyDump
+      ),
+      entrants as unknown as EntrantsDump
     ),
-    entrants as unknown as EntrantsDump
+    // 特集記事・番組・組のページに名前が出ていたが、ほかの出典になかった芸人・組
+    mentioned as unknown as EntrantsDump
   ),
   updates as unknown as UpdatesDump
 )

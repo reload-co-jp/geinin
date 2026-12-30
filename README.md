@@ -98,6 +98,9 @@ ISC
 - 賞レースの準決勝進出者（M-1 の2001〜2010年、キングオブコント、R-1）: `npx tsx scripts/collect-semifinals.ts <ディレクトリ>` で、ブラウザで保存したお笑いナタリーの大会ページ（`king-of-conte-2027.html` など）から名前だけを読み取る。結果は `data/semifinals.json`
   - ナタリーは自動取得に人間確認を求めるため、スクリプトからは取得しない
   - 公式サイトの名簿と照合して見つかった掲載漏れはスクリプトの `FIXES`、名前で引けない改名・表記ゆれは `lib/semifinals.ts` の `SEMIFINAL_ALIASES` で補う
+- 特集記事・番組・組のページに名前が出ていたのに登録がなかった芸人・組は `data/mentioned.json` に登録する（形は `data/semifinal-entrants.json` と同じ。統合は `lib/semifinals.ts` の `mergeEntrants`）
+  - Wikipedia で名前とよみ・所属を確かめられた人だけを載せる。足す前に、改名後の芸名や「天野」のような短い名前で登録済みでないかを生年月日でも照合し、登録済みなら `data/updates.json` の `aliases` に名前を足す
+  - 登録済みの組にメンバーを足すときは、Wikipedia からの補完だけで付いているメンバーも `members` に書く（公式プロフィールなどで所属が付いている人は、二重になるので書かない）。Wikipedia のメンバー欄からの補完は、メンバーが1人もいない組だけが対象のため
 - 解散・脱退・訃報・契約終了など、報道や事務所の発表で確かめた変更は `data/updates.json` に登録する（`lib/updates.ts`）。芸人・組の id ごとに、取り込み結果へ項目単位で上書きする。`history` は詳細ページの更新履歴に出る
   - 旧コンビ名は `aliases` に足すと、その名前での M-1 予選の記録も今の組につながる
   - Wikipedia から補った解散年より後に M-1 へ出ている組は、一時解散や同名の別の組とみて解散年を採らない（`lib/m1.ts` の `dropStaleDissolutions`）
