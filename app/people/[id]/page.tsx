@@ -5,6 +5,7 @@ import { BloodLink } from "@/app/blood/link"
 import { HeightLink } from "@/app/tokushu/height/link"
 import { M1JudgesLink } from "@/app/tokushu/m1-judges/link"
 import { AllzatsuLink } from "@/app/tokushu/allzatsu/link"
+import { DaigakuLink } from "@/app/tokushu/daigaku-owarai/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { KaimeiLink } from "@/app/tokushu/kaimei/link"
 import { TalentLinks } from "@/app/tokushu/talents/link"
@@ -85,6 +86,7 @@ const Page = async ({ params }: Props) => {
       <M1JudgesLink nodeId={`p:${id}`} />
       <OmoshirosoLink nodeId={`p:${id}`} />
       <AllzatsuLink nodeId={`p:${id}`} />
+      <DaigakuLink nodeId={`p:${id}`} />
       <WorksLinks nodeId={`p:${id}`} />
       <TalentLinks nodeId={`p:${id}`} />
       <KaimeiLink nodeId={`p:${id}`} />

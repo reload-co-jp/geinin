@@ -8,6 +8,7 @@ import { DattaiLink } from "@/app/tokushu/dattai/link"
 import { KaisanLink } from "@/app/tokushu/kaisan/link"
 import { LastYearLink } from "@/app/tokushu/m1-last-year/link"
 import { AllzatsuLink } from "@/app/tokushu/allzatsu/link"
+import { DaigakuLink } from "@/app/tokushu/daigaku-owarai/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { KaimeiLink } from "@/app/tokushu/kaimei/link"
 import { TalentLinks } from "@/app/tokushu/talents/link"
@@ -90,6 +91,7 @@ const Page = async ({ params }: Props) => {
       <LastYearLink nodeId={`g:${id}`} />
       <OmoshirosoLink nodeId={`g:${id}`} />
       <AllzatsuLink nodeId={`g:${id}`} />
+      <DaigakuLink nodeId={`g:${id}`} />
       <WorksLinks nodeId={`g:${id}`} />
       <TalentLinks nodeId={`g:${id}`} />
       <KaimeiLink nodeId={`g:${id}`} />

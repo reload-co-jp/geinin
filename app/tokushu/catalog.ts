@@ -3,6 +3,7 @@
 import { articles, articleTitle } from "@/app/tokushu/[slug]/model"
 import { feature as business } from "@/app/tokushu/business/data"
 import * as allzatsu from "@/app/tokushu/allzatsu/model"
+import * as daigaku from "@/app/tokushu/daigaku-owarai/model"
 import * as dattai from "@/app/tokushu/dattai/model"
 import * as ageGap from "@/app/tokushu/age-gap/model"
 import type { Feature } from "@/app/tokushu/feature"
@@ -105,6 +106,13 @@ export const catalog: CatalogItem[] = [
     title: heading(allzatsu.TITLE),
     summary: `${allzatsu.champion.year}年のネタバトルは${allzatsu.champion.winner}が優勝。1996年からの歴代優勝者・準優勝と、歴代の司会、ルールの変遷。`,
     photos: faces(allzatsu.finalists.map((a) => a.id)),
+  },
+  {
+    href: daigaku.HREF,
+    category: "プロフィール",
+    title: heading(daigaku.TITLE),
+    summary: `大学のお笑いサークルや落研からプロになった${daigaku.people.length}人を、大学別と学年別に整理。最多は${daigaku.byUniv[0].univ}の${daigaku.byUniv[0].people.length}人。`,
+    photos: faces(daigaku.topPhotos),
   },
   {
     href: r1.HREF,
