@@ -299,8 +299,14 @@
       }
     ]
   },
-  "g:y10865": { "fetched_at": "2026-12-22T07:52:18.039Z", "items": [] },
-  "g:y11325": { "fetched_at": "2026-12-22T07:53:31.380Z", "items": [] },
+  "g:y10865": {
+    "fetched_at": "2026-12-22T07:52:18.039Z",
+    "items": []
+  },
+  "g:y11325": {
+    "fetched_at": "2026-12-22T07:53:31.380Z",
+    "items": []
+  },
   "g:y12382": {
     "fetched_at": "2026-12-22T07:56:43.986Z",
     "items": [
@@ -397,8 +403,38 @@
     ]
   },
   "g:y13994": {
-    "fetched_at": "2026-12-22T08:03:01.546Z",
+    "fetched_at": "2026-12-30T10:43:21.948Z",
     "items": [
+      {
+        "title": "【いっこく堂】#ショートネタ#お笑い#アイラブ地球 - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWUVl5LWVoRE9iTzc3ME1KTlpvb0lnTVBDSS12czg2NFotcjljMVA5VHl6WFJFaW90S3JZ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 13:16:38 GMT",
+        "source": "Howl.Link"
+      },
+      {
+        "title": "【ボートレース】守屋美穂は西橋奈未に差され２着「チャンスを生かせなかったのは…」／住之江QC - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MU9RanhTUmZvSmhicXotZlRPeHdyLXlidTZpRjVxTDR3MlhlbmdzUUpzd3NySVJlWVg5TGNQVkxjc3VVOWdLWHE4OFVHajlXSV9yRG5SNndtTlBYVXdKY3U5QmFxZE5TcHNhdktuTWdTZ0pF0gF8QVVfeXFMT2p5ZVlZMm1iUzhYUXA2cnlzMl82ajdsbWdVRTRUZFY3clFjZkdFd0F5ZkJMYzg4Uy1fSFpsOUxDN0ZGWm9OVzJHbXBRRFNHZzBfVV9fcGNhVC1qUENHc2t3TjZpMmY2NnU5THpmM29jbnNFWkdsS1gtR1RwWQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 10:59:22 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "IMP.・佐藤新のコメント到着！「笑いすぎて、ほっぺたがめちゃくちゃ痛い（笑）」『爆笑レッドカーペット 笑う門には満点大笑い！最新ショートネタ大連発SP』 - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUU5wQWwxczE1SV9jNVJpTl9DcjhKaFdvYjhnR1dmU1lINjJ5WmJERVFoNVJtbllheE1rQlBob2t6aWQ5RjVKcmlIQkVTcXotb2tFYXZzdWY1bG5jbnk4ZUNCengyMzNaSUpTSEJ3?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 22:14:08 GMT",
+        "source": "au Webポータル"
+      },
+      {
+        "title": "【競輪】福田海響は特昇後も自分のスタイルを貫く「やることは変わらずです」／平塚ミッド - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN09KNTZYRnJDZ3J5cXhJU3o3eVlpYmJQOTc4ek5OWmZ4bDRESkNwMGRtLWM3ZHVLTGFtRjhKRVJMQ2FBNkRaY3RCcUdnX09kNGlDOGJwSXRvUEdva0tzc0FMdnZRNTNXRFdNSW41ZHFadDRuaExLZnVmb3JvNGg0Zjl1WlgwQ1Zy0gGQAUFVX3lxTFBEVnl6OWFhMDJLWGlXYlFHWHVIVU84Q2Y0NVNaX1FhaDNuX3RtSEdNOFJrcTZNLTVjcnNaYlJGSWI3blJhRUxvd2dWMnRMZjdPWEJ4RUFDRW5BZ21ITm9wWW9Ybm04UFhNSFNRUER5bDk2ZEl0WnhEZlZ6TTh6SEVSbVFnZUxFY0hyNlRpRlJ0Sg?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 12:21:50 GMT",
+        "source": "日刊スポーツ"
+      },
+      {
+        "title": "【ボートレース】梶山涼斗はバースデーＶ挑戦権に意欲　自慢の機力で準優突破狙う／福岡 - 日刊スポーツ",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTZmRJd0t3eGltd1FETnRiZ0VJZzV6R2ZNSlRZa200X0NXVnBOSi1KT3FqZHJyOWkxa3BRYkc1Q0I3V0laYkFoWEg2XzFROTM3b0hQWWtjb3dzeFBBeC0taHNYek5aNUhmRE5Vd1JJenNWOXN30gF8QVVfeXFMT1loZ2NTNnNlLXNmUkVUUUprVXBfSGR4d0MzeEVOTnZJUVNjR0k0ZVZYWUFBWnlyMG15OUQybDVIMWVLZVB6czdLOU5OdWl6Nnd2Tjg4enRObkJBZEFwOGs1QUs4TGZnUnMwYk5URmZuVXZ2S01EMVVBMUswVQ?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 10:38:23 GMT",
+        "source": "日刊スポーツ"
+      },
       {
         "title": "#80｢オールザッツ漫才 敗者復活勝ち上がり！きむきむ家の犬の名前は歴代同じ名前？｣【アイラブ地球】 - Howl.link",
         "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9haTlnaDA5ZzBXMnF2NjF0WVA4OXhHVkVtSF82dTZxU2VtOFgyWGNUSGFaalN5a0lLMmlN?oc=5",
@@ -1007,8 +1043,38 @@
     ]
   },
   "g:yoshimoto-m1-40510": {
-    "fetched_at": "2026-12-22T09:08:26.274Z",
+    "fetched_at": "2026-12-30T10:52:57.368Z",
     "items": [
+      {
+        "title": "ダイキン空気予報 12/30 - ABEMA",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NTlBORTlwbzV4dFhOSno0Z1plZG1pMDRIaENKY1Vfak0yb3JocHhTVUVjZUNPWERrZ2hFdFliNlZvbWJ6TUlZb0xCb2loMjFFOHNDcnlJbzJxOVQ4NXJCOXNGUkRJa01TSFhmcVpB?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 02:17:55 GMT",
+        "source": "ABEMA"
+      },
+      {
+        "title": "＜画像1 / 3＞川島海荷、はんにゃ好きでも金田は｢恋愛対象じゃない｣ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZcjVhZjVMeE9iZHZabkNFTVJlOWdYMXFtMGJPNlQwMndIQ05ITjFtZmotbS1ob3lTSUJBak1SVjNGYnJtMkhhaXhuWWFCSERfbl9nVngtR2JsNGhYbzd1UllUWDVteFE?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 15:54:58 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "王林、恋人の存在を明かす「恋愛してます」 年下のお相手についても言及「自分でも想定外です」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yVTNyNE1jZkZKZ1Vtd0NDY1UzaUg3dm03M191LVkzSjZaOHZwR3dIRWp1WDJJajNfcmJ6Skt5ajBJdHJhOU16M3l6NE9naC1sTWI0d2hqSmxPZ0hVZnc?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 16:41:15 GMT",
+        "source": "山陽新聞"
+      },
+      {
+        "title": "【スターサンドアイランド】結婚のやり方と恋愛対象キャラ - AppMedia",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53MGdVc3lVSTlfMnI2U2JMQWVsRFFJV3FXRUtYMm53ZDlzNi15elVCQUpjemRadk1way0xQXZtUkVqdmpNUnEtM0RNZTJvbnF6VVNibkN3?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 11:57:54 GMT",
+        "source": "AppMedia"
+      },
+      {
+        "title": "【スターサンドアイランド】キャラの居場所の確認方法 - AppMedia",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRM0FUbEJTVGJ3UHh1aG5NYkVYUy1CQkR0em5SbERqUHV2T1VwOWpvbzVTU3BXcVlmTEdOVFJQelFzNWtwTF9yallmVEsxVnRPX200MWVn?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 17:55:58 GMT",
+        "source": "AppMedia"
+      },
       {
         "title": "恋愛対象外の男性でもOKをもらいやすいデートの誘い文句８パターン (2026年12月22日掲載) - ライブドアニュース",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mUXc3YUljZkprNDliZUhnalVWdENTaVhsczhVV3hBQTI4V3lJU2dWMDZpSE53S1gwZDFVTHpOazNBN2I3eUphSndqY2pPMEdRY0dleEtnZ2xjMGVlbkE?oc=5",
@@ -2857,8 +2923,38 @@
     ]
   },
   "p:y201": {
-    "fetched_at": "2026-12-22T02:30:07.875Z",
+    "fetched_at": "2026-12-30T09:56:50.556Z",
     "items": [
+      {
+        "title": "ドル、24年以来の大幅高で年末迎える-タカ派FRBと米成長期待で先高観（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GbDBDTDlTZ1h2a2JCVGZ0Z2hpSFVLX0dlZjBNWWRMQlVReHpWbGtqWUgwNElqdmVuXzh2TVRyRVp2bTFKMWtRbE5nZFVoaW5IRDRfZ1M0ZENmYnJSZlEzb2F5Uk9TMzVUS0VPRDRvMWJXMjNZTjAxUHdWYXNSREE?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:02:14 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "ドル、24年以来の大幅高で年末迎える-タカ派FRBと米成長期待で先高観 - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOM0JqaXo2WGZvTGlKdXVkWVdldTkyY29EdkdJSUlfakk5bWxWZDlTWC16X0drT0UycWtQTnBLaldkQ3VNaHdtNzZ5N2hVeTFtazNPd3dTNTFuNGw1T0pUdlkyb2pCaVc5SnYtUFg5b0I3RF85dWUxSFphS00xQlJjVXE0WEdNM1VrVFlWblR0VUR1NFo3VDlXdzB3SzNybFJ0OU9DZzUzWHVJNlVseVd2VmFQa0N0QmYzRzhsU05kbHM1UzFaRGNLalFSQllzNXJKbFhTaVgwbkhMNjlKMU15dGY2bldweVNxWW4yVDNsaU81N2t4dmctMXlyVUJ2eTU2MEYxZnNfdU8?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:01:00 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
+        "title": "周東佑京の連覇か柳田悠岐の奪還か 2強に食い込む“タカぬい”…明かされた制作秘話「売り上げがすさまじかった」 - 鷹フル",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rdWtVS1dGRkhOeVNwZXJidUZTaXZXcW00NkRmY08zaDNVai0wQWt6czNlS0t4T1c5LXduVl9uYVJQekJGMWRoZGdDYlNJOUFicC01RDlTYU1tcVJGaFVN?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 02:00:40 GMT",
+        "source": "鷹フル"
+      },
+      {
+        "title": "＜画像10 / 10＞旭山動物園にやってきたハヤブサ、実はタカよりスズメに近い？ - ウォーカープラス",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVN0RfUlZrbTR2RksxRS1wcTdDUU5uOWhIV2RoZWtVb3ZFenpzNTRyUkZYdnZ6Q2RaSmRTZm1yN051bF92cGozRmhEUWNIc1AzYm12cjVDRnduNEJYelBQZHhCOGFDX2Jac3c?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 00:36:12 GMT",
+        "source": "ウォーカープラス"
+      },
+      {
+        "title": "舘ひろし＆柴田恭兵「二人が会う時は、いつもタカとユージ」　『あぶない刑事』40年の舞台裏に迫るドキュメンタリー元日公開 - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGc2QzdvN2s5UzJqeGNVaDllZEF0UkRVNmxlcW01bGFFU0w3NGF4NW5ON3p2TUxqWDI0UmFfMVp2QUI1RWNVdUVybUt2ZU1wWWlQQkxVVlhSemZzLVhmVlJJckEzVnZlOWQ1azkxcHQ0d08wVmdIZHhtUWpRNm1pdNIBhgFBVV95cUxOd05YcW5YMlV2WkJiTF9uaEE3aDEzeHpicEozcVA0clNmZEVlN2s2WjhoR3NqeTJBVmhrdnNXbVVXcmNURXdVRkZmbnVheXZUNnh4MkluSVVmNUZlblBULWw1eHRBcE5ESWw1T0g2TXQ5bkpNNUlNc0Z1dVJ2SXFmMFNEXzliUQ?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 01:36:00 GMT",
+        "source": "ｄメニューニュース"
+      },
       {
         "title": "CICC：FRBのタカ派ガイダンスが信頼できるほど、実際の利上げ回数はむしろ少なくなる - BigGo ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4YzhkYTVyb2V1WlFSREZGNzNFdW5YZ0ZhVlNVand2cmpjRGNOdGIwSUp0X29xUktHeF9jdTJRMjRsQml1d3RTNzhZM25zVWpUWFVfdWNENVVVT3h6c1pWS1hIVmlMeDJoUEFyX1hJUFpTRFRv?oc=5",
