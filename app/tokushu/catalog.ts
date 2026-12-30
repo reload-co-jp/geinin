@@ -17,6 +17,8 @@ import * as noFinals from "@/app/tokushu/no-finals/model"
 import * as omoshiroso from "@/app/tokushu/omoshiroso-2027/model"
 import * as lastYear from "@/app/tokushu/m1-last-year/model"
 import * as r1 from "@/app/tokushu/r1-2027/model"
+import * as radio from "@/app/tokushu/radio/model"
+import { PROGRAMS as radioPrograms } from "@/app/tokushu/radio/data"
 import { feature as raceUnits } from "@/app/tokushu/race-units/data"
 import { leaders } from "@/app/tokushu/shared"
 import * as smallRaces from "@/app/tokushu/small-races/model"
@@ -114,6 +116,13 @@ export const catalog: CatalogItem[] = [
     title: heading(daigaku.TITLE),
     summary: `大学のお笑いサークルや落研からプロになった${daigaku.people.length}人を、大学別と学年別に整理。最多は${daigaku.byUniv[0].univ}の${daigaku.byUniv[0].people.length}人。`,
     photos: faces(daigaku.topPhotos),
+  },
+  {
+    href: radio.HREF,
+    category: "作品・仕事",
+    title: heading(radio.TITLE),
+    summary: `芸人がパーソナリティを務めるレギュラー番組${radioPrograms.length}本を、放送局別と曜日別に整理。オールナイトニッポンやJUNKから大阪・名古屋の番組まで。`,
+    photos: faces(radio.topPhotos),
   },
   {
     href: r1.HREF,

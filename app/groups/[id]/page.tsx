@@ -12,6 +12,7 @@ import { DaigakuLink } from "@/app/tokushu/daigaku-owarai/link"
 import { OmoshirosoLink } from "@/app/tokushu/omoshiroso-2027/link"
 import { KaimeiLink } from "@/app/tokushu/kaimei/link"
 import { YoutubeFeatureLink } from "@/app/tokushu/youtube/link"
+import { RadioLink } from "@/app/tokushu/radio/link"
 import { TalentLinks } from "@/app/tokushu/talents/link"
 import { WorksLinks } from "@/app/tokushu/works/link"
 import { xUrl } from "@/lib/x"
@@ -93,6 +94,7 @@ const Page = async ({ params }: Props) => {
       <OmoshirosoLink nodeId={`g:${id}`} />
       <AllzatsuLink nodeId={`g:${id}`} />
       <DaigakuLink nodeId={`g:${id}`} />
+      <RadioLink nodeId={`g:${id}`} />
       <WorksLinks nodeId={`g:${id}`} />
       <TalentLinks nodeId={`g:${id}`} />
       <KaimeiLink nodeId={`g:${id}`} />
