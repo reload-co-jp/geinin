@@ -4,6 +4,7 @@ import { db } from "@/lib/db"
 import { resolve } from "./feature"
 import { features } from "./features"
 import { shops } from "./business/shops"
+import { feature as kaimei } from "./kaimei/data"
 import { feature as raceUnits } from "./race-units/data"
 import { units } from "./units/list"
 
@@ -98,5 +99,26 @@ test("飲食店の個別ページは URL が重複せず、基本情報・経緯
     // 年表は古い順
     const years = s.timeline.map(([when]) => Number(when.slice(0, 4)))
     expect(years, s.name).toEqual([...years].sort((a, b) => a - b))
+  }
+})
+
+test("改名の記事に書いた賞レースの成績は、登録データと一致し、改名より後のもの", () => {
+  const { entries } = kaimei.sections.find((s) => s.id === "winners")!
+  for (const e of entries) {
+    const [when, record] = e.meta.split(" / ")
+    const [, race, years, result] = record.match(
+      /^(\D+|M-1グランプリ)([\d・]+) (.+)$/
+    )!
+    for (const year of years.split("・").map(Number)) {
+      expect(year, e.name).toBeGreaterThan(Number(when.slice(0, 4)))
+      const rank = db.competitionResults.find(
+        (r) =>
+          r.entrant_id === e.who[0] &&
+          r.competition_name === race &&
+          r.year === year &&
+          r.stage === "決勝"
+      )?.rank
+      expect(rank === 1 ? "優勝" : `${rank}位`, e.name).toBe(result)
+    }
   }
 })
