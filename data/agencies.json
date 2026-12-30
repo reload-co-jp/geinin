@@ -1103,7 +1103,17 @@
       "url": "https://asaikikaku.co.jp/talent/profile/zun",
       "name": "ずん",
       "kana": null,
-      "members": [],
+      "members": [
+        {
+          "name": "飯尾和樹",
+          "kana": "いいお かずき",
+          "aliases": ["ずん飯尾和樹"]
+        },
+        {
+          "name": "やす",
+          "kana": "やす"
+        }
+      ],
       "photo": "/images/photos/asai-tn9xtuJy.webp"
     },
     {

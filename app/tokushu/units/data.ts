@@ -39,7 +39,7 @@ export const feature: Feature = {
       entries: [
         {
           name: "ザ・パンダ",
-          who: ["p:y701", "p:y695", "p:y712", "林家小染（4代目）"],
+          who: ["p:y701", "p:y695", "p:y712", "p:hayashiyakosome4"],
           meta: "1972年結成",
           body: "毎日放送「ヤングおー!おー!」から生まれた、若手落語家4人のユニット。当時のディレクターは「お笑い版フォーリーブス」の発想だったと振り返っている。1975年にシングルを発売。のちに明石家さんまが加わり「SOS」になった。",
           sources: [
@@ -62,8 +62,8 @@ export const feature: Feature = {
           name: "GEININ TUNE",
           who: [
             "p:y637",
-            "たける（東京ホテイソン）",
-            "ガク（真空ジェシカ）",
+            "p:grape-tokyo-hoteison-1",
+            "p:gaku",
             "p:omiokurishinichi",
             "p:sma-n042-2",
           ],
@@ -90,7 +90,7 @@ export const feature: Feature = {
         },
         {
           name: "矢島美容室",
-          who: ["とんねるず", "DJ OZMA"],
+          who: ["g:tunnels", "DJ OZMA"],
           meta: "2008年10月CDデビュー / 代表曲「ニホンノミカタ -ネバダカラキマシタ-」",
           body: "フジテレビ系「とんねるずのみなさんのおかげでした」から生まれた、ネバダ州出身の母娘という設定の3人組。デビュー曲はオリコンチャートで初登場3位を記録し、2010年には映画も公開された。",
           sources: [

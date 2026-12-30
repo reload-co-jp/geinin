@@ -1600,6 +1600,950 @@
       "reading": "あかぎ ほそまっちょ",
       "activity_status": "retired",
       "source_ids": ["news:kakeochi"]
+    },
+    {
+      "id": "minaminoboru",
+      "name": "三浪昇",
+      "reading": "みなみ のぼる",
+      "activity_status": "retired",
+      "source_ids": ["netadana:babaria"]
+    },
+    {
+      "id": "hatanokouhei",
+      "name": "波多野幸平",
+      "reading": "はたの こうへい",
+      "aliases": ["波多野公平"],
+      "birth_date": "1975-09-03",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:ママ・レンジ"]
+    },
+    {
+      "id": "hatanokenta",
+      "name": "波多野健太",
+      "reading": "はたの けんた",
+      "birth_date": "1977-03-11",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:ママ・レンジ"]
+    },
+    {
+      "id": "mizukamiyuuichi",
+      "name": "水上雄一",
+      "reading": "みずかみ ゆういち",
+      "birth_date": "1977-08-22",
+      "birthplace": "愛媛県",
+      "source_ids": ["catalog:少年ギャング"]
+    },
+    {
+      "id": "tsutsumihiroaki",
+      "name": "堤寛晃",
+      "reading": "つつみ ひろあき",
+      "aliases": ["堤ひろあき"],
+      "birth_date": "1980-10-20",
+      "birthplace": "兵庫県",
+      "source_ids": ["catalog:少年ギャング"]
+    },
+    {
+      "id": "haratakehiro",
+      "name": "原偉大",
+      "reading": "はら たけひろ",
+      "birth_date": "1980-10-04",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:線香花火"]
+    },
+    {
+      "id": "kurodayousuke",
+      "name": "黒田洋介",
+      "reading": "くろだ ようすけ",
+      "birth_date": "1979-12-21",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:花鳥風月_(大阪23期)"]
+    },
+    {
+      "id": "tajiminorihito",
+      "name": "多治見規人",
+      "reading": "たじみ のりひと",
+      "birth_date": "1981-04-23",
+      "birthplace": "京都府",
+      "source_ids": ["catalog:花鳥風月_(大阪23期)"]
+    },
+    {
+      "id": "ootsukitakeshi",
+      "name": "大槻武",
+      "reading": "",
+      "birth_date": "1979-12-08",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:花鳥風月_(大阪23期)"]
+    },
+    {
+      "id": "gomennekiyoshi",
+      "name": "ごめんねキヨシ",
+      "reading": "ごめんね きよし",
+      "aliases": ["海東清"],
+      "birth_date": "1975-10-14",
+      "birthplace": "茨城県",
+      "source_ids": ["catalog:うがじん"]
+    },
+    {
+      "id": "ookiyuusaku",
+      "name": "大木ゆう作",
+      "reading": "おおき ゆうさく",
+      "birth_date": "1974-03-02",
+      "birthplace": "滋賀県",
+      "source_ids": ["catalog:うがじん"]
+    },
+    {
+      "id": "oshidorimako",
+      "name": "おしどりマコ",
+      "reading": "おしどり まこ",
+      "aliases": ["衣笠雅子"],
+      "birth_date": "1975-04-08",
+      "birthplace": "兵庫県",
+      "activity_status": "active",
+      "source_ids": ["catalog:おしどり"]
+    },
+    {
+      "id": "oshidoriken",
+      "name": "おしどりケン",
+      "reading": "おしどり けん",
+      "aliases": ["吉岡賢治"],
+      "birth_date": "1969-07-07",
+      "birthplace": "大阪府",
+      "activity_status": "active",
+      "source_ids": ["catalog:おしどり"]
+    },
+    {
+      "id": "usuikazuki",
+      "name": "臼井一樹",
+      "reading": "うすい かずき",
+      "source_ids": ["netadana:shinpasii"]
+    },
+    {
+      "id": "suekuninaotaka",
+      "name": "陶国直孝",
+      "reading": "すえくに なおたか",
+      "source_ids": ["netadana:shinpasii"]
+    },
+    {
+      "id": "ryuuzounaito",
+      "name": "りゅうぞうナイト",
+      "reading": "りゅうぞう ないと",
+      "aliases": ["金森隆造"],
+      "activity_status": "retired",
+      "source_ids": ["netadana:dekameron"]
+    },
+    {
+      "id": "sonnahiroshi",
+      "name": "ソンナひろし",
+      "reading": "そんな ひろし",
+      "activity_status": "retired",
+      "source_ids": ["netadana:dekameron"]
+    },
+    {
+      "id": "oobuchigenpachi",
+      "name": "大渕源八",
+      "reading": "",
+      "birth_date": "1982-03-30",
+      "source_ids": ["catalog:ユキコミキ"]
+    },
+    {
+      "id": "kishihiroshi",
+      "name": "岸広",
+      "reading": "きし ひろし",
+      "birth_date": "1981-08-28",
+      "source_ids": ["catalog:ユキコミキ"]
+    },
+    {
+      "id": "funaokaakihiro",
+      "name": "舟岡昭浩",
+      "reading": "ふなおか あきひろ",
+      "birth_date": "1975-10-14",
+      "birthplace": "滋賀県",
+      "activity_status": "retired"
+    },
+    {
+      "id": "moriyoshitaka",
+      "name": "森美剛",
+      "reading": "",
+      "aliases": ["森よしたか"],
+      "birth_date": "1974-07-07",
+      "activity_status": "retired",
+      "source_ids": ["netadana:reikaazu"]
+    },
+    {
+      "id": "hondakazuma",
+      "name": "本田一馬",
+      "reading": "ほんだ かずま",
+      "source_ids": ["netadana:muramotohonda"]
+    },
+    {
+      "id": "hoshinosatoshi",
+      "name": "星野敏志",
+      "reading": "ほしの さとし",
+      "aliases": ["ほしのさとし"],
+      "birth_date": "1972-07-01",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:スーパーZ"]
+    },
+    {
+      "id": "noguchitomohiro",
+      "name": "野口智博",
+      "reading": "のぐち ともひろ",
+      "birth_date": "1977-05-07",
+      "birthplace": "熊本県",
+      "source_ids": ["catalog:スーパーZ"]
+    },
+    {
+      "id": "kajimototakafumi",
+      "name": "梶本貴史",
+      "reading": "かじもと たかふみ",
+      "birth_date": "1977-07-01",
+      "birthplace": "徳島県",
+      "source_ids": ["wikipedia-entrant:シェーン (お笑い)"]
+    },
+    {
+      "id": "yoshiitakashi",
+      "name": "吉井崇",
+      "reading": "よしい たかし",
+      "birth_date": "1975-11-12",
+      "source_ids": ["wikipedia-entrant:シェーン (お笑い)"]
+    },
+    {
+      "id": "yamadakazushi",
+      "name": "山田和史",
+      "reading": "やまだ かずし",
+      "birth_date": "1978",
+      "birthplace": "北海道",
+      "source_ids": ["wikipedia-entrant:さんだあず"]
+    },
+    {
+      "id": "yamadatakafumi",
+      "name": "山田敬文",
+      "reading": "やまだ たかふみ",
+      "birth_date": "1978",
+      "source_ids": ["wikipedia-entrant:さんだあず"]
+    },
+    {
+      "id": "obatayouji",
+      "name": "小畑陽治",
+      "reading": "おばた ようじ",
+      "birth_date": "1985-02-05",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:バルチック艦隊"]
+    },
+    {
+      "id": "eitetsu",
+      "name": "エイテツ",
+      "reading": "えいてつ",
+      "aliases": ["英哲", "畑福英哲"],
+      "birth_date": "1980-06-13",
+      "birthplace": "東京都",
+      "source_ids": ["catalog:庵。"]
+    },
+    {
+      "id": "tanakaryouji",
+      "name": "田中亮二",
+      "reading": "たなか りょうじ",
+      "birth_date": "1986-03-27",
+      "birthplace": "兵庫県",
+      "source_ids": ["m1:11104"]
+    },
+    {
+      "id": "inomatayousuke",
+      "name": "猪俣陽介",
+      "reading": "いのまた ようすけ",
+      "birth_date": "1986-09-22",
+      "activity_status": "retired",
+      "source_ids": ["m1:11104"]
+    },
+    {
+      "id": "tsutsumiharashuudai",
+      "name": "堤原修大",
+      "reading": "",
+      "source_ids": ["netadana:sutoreetotaimu"]
+    },
+    {
+      "id": "nakamurashufu",
+      "name": "中村シュフ",
+      "reading": "なかむら しゅふ",
+      "aliases": ["中村力"],
+      "birth_date": "1979-07-19",
+      "birthplace": "埼玉県",
+      "source_ids": ["wikipedia-entrant:デニッシュ (お笑いコンビ)"]
+    },
+    {
+      "id": "sekinemasashi",
+      "name": "関根雅史",
+      "reading": "せきね まさし",
+      "aliases": ["スター関根"],
+      "birth_date": "1982-01-06",
+      "birthplace": "東京都",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia-entrant:ブレーメン (お笑い)"]
+    },
+    {
+      "id": "satakeichirou",
+      "name": "佐竹一郎",
+      "reading": "さたけ いちろう",
+      "aliases": ["ストライク佐竹"],
+      "birth_date": "1979-11-27",
+      "birthplace": "高知県",
+      "source_ids": ["catalog:高校デビュー"]
+    },
+    {
+      "id": "yamamototakahisa",
+      "name": "山本高久",
+      "reading": "",
+      "birth_date": "1980-01-24",
+      "birthplace": "高知県",
+      "source_ids": ["catalog:高校デビュー"]
+    },
+    {
+      "id": "yanohidehiko",
+      "name": "矢野秀比古",
+      "reading": "やの ひでひこ",
+      "birth_date": "1983-06-13",
+      "birthplace": "香川県",
+      "source_ids": ["catalog:エクセレンツ"]
+    },
+    {
+      "id": "yamashirohiroki",
+      "name": "山城大毅",
+      "reading": "やましろ ひろき",
+      "birth_date": "1985-11-27",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:パプア。"]
+    },
+    {
+      "id": "makidoken",
+      "name": "牧戸健",
+      "reading": "まきど けん",
+      "birth_date": "1980-11-25",
+      "birthplace": "三重県",
+      "source_ids": ["catalog:キンデルダイク"]
+    },
+    {
+      "id": "watanabedaishi",
+      "name": "渡部ダイシ",
+      "reading": "わたなべ だいし",
+      "aliases": ["渡部大嗣"],
+      "birth_date": "1985-06-07",
+      "birthplace": "愛媛県",
+      "source_ids": ["catalog:キンデルダイク"]
+    },
+    {
+      "id": "uchiyamayoshinori",
+      "name": "内山慶記",
+      "reading": "うちやま よしのり",
+      "birth_date": "1980-08-16",
+      "birthplace": "栃木県",
+      "source_ids": ["catalog:スペースラジオ"]
+    },
+    {
+      "id": "tabeiyuuichirou",
+      "name": "田部井有一郎",
+      "reading": "たべい ゆういちろう",
+      "birth_date": "1981-01-13",
+      "birthplace": "栃木県",
+      "source_ids": ["catalog:スペースラジオ"]
+    },
+    {
+      "id": "yamamotohirohisa",
+      "name": "山本博永",
+      "reading": "やまもと ひろひさ",
+      "birth_date": "1980-06-02",
+      "birthplace": "栃木県",
+      "activity_status": "retired",
+      "source_ids": ["catalog:スペースラジオ"]
+    },
+    {
+      "id": "hoshikawa",
+      "name": "ホシカワ",
+      "reading": "ほしかわ",
+      "aliases": ["星川達朗"],
+      "birth_date": "1979-03-25",
+      "birthplace": "北海道",
+      "source_ids": ["catalog:カレー"]
+    },
+    {
+      "id": "nishimitsukai",
+      "name": "西光海",
+      "reading": "にしみつ かい",
+      "birth_date": "1980-08-19",
+      "birthplace": "広島県",
+      "activity_status": "retired",
+      "source_ids": ["catalog:カレー"]
+    },
+    {
+      "id": "yamamotoakiko",
+      "name": "山本あきこ",
+      "reading": "やまもと あきこ",
+      "aliases": ["山本晶子", "ウーマンリブ山本"],
+      "birth_date": "1982-09-10",
+      "birthplace": "大阪府",
+      "activity_status": "retired",
+      "source_ids": ["catalog:シャングリラ"]
+    },
+    {
+      "id": "miyazakitakaaki",
+      "name": "宮崎高章",
+      "reading": "",
+      "source_ids": ["netadana:the-mammoth"]
+    },
+    {
+      "id": "nashiokatakezumi",
+      "name": "梨岡丈純",
+      "reading": "なしおか たけずみ",
+      "birth_date": "1985-12-17",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:三日月トリオ"]
+    },
+    {
+      "id": "tanakasukenari",
+      "name": "田中スケナリ",
+      "reading": "たなか すけなり",
+      "aliases": ["田中祐成"],
+      "birth_date": "1985-10-10",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:三日月トリオ"]
+    },
+    {
+      "id": "miyabekeisuke",
+      "name": "宮部啓輔",
+      "reading": "みやべ けいすけ",
+      "birth_date": "1986-01-17",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:三日月トリオ"]
+    },
+    {
+      "id": "nagafuchikou",
+      "name": "永渕耕",
+      "reading": "ながふち こう",
+      "birth_date": "1983-06-12",
+      "birthplace": "長崎県",
+      "source_ids": ["catalog:83幕府"]
+    },
+    {
+      "id": "yamasakiyoshiya",
+      "name": "山崎英弥",
+      "reading": "やまさき よしや",
+      "birth_date": "1983-06-27",
+      "birthplace": "長崎県",
+      "source_ids": ["catalog:83幕府"]
+    },
+    {
+      "id": "bearsshimadacamp",
+      "name": "ベアーズ島田キャンプ",
+      "reading": "べあーず しまだ きゃんぷ",
+      "aliases": ["島田浩史"],
+      "birth_date": "1977-07-06",
+      "birthplace": "愛知県",
+      "source_ids": ["catalog:ムートン"]
+    },
+    {
+      "id": "miyamotoyuushi",
+      "name": "宮本悠史",
+      "reading": "",
+      "aliases": ["ミヤモト作戦"],
+      "birth_date": "1987-02-15",
+      "birthplace": "鳥取県",
+      "source_ids": ["catalog:アストロNエース"]
+    },
+    {
+      "id": "imuratoshiya",
+      "name": "井村俊哉",
+      "reading": "いむら としや",
+      "birth_date": "1984-09-10",
+      "birthplace": "茨城県",
+      "activity_status": "retired"
+    },
+    {
+      "id": "amechan",
+      "name": "雨ちゃん",
+      "reading": "あめちゃん",
+      "aliases": ["雨宮龍也"],
+      "activity_status": "retired",
+      "source_ids": ["netadana:the-fly"]
+    },
+    {
+      "id": "konnokazuto",
+      "name": "今野和人",
+      "reading": "",
+      "activity_status": "retired",
+      "source_ids": ["netadana:the-fly"]
+    },
+    {
+      "id": "ootashouhei",
+      "name": "しょうへい",
+      "reading": "しょうへい",
+      "aliases": ["太田昇平"],
+      "birth_date": "1987-07-22",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:大黒天_(大阪33期)"]
+    },
+    {
+      "id": "ookouchiatsuki",
+      "name": "大河内敦揮",
+      "reading": "おおこうち あつき",
+      "birth_date": "1990-08-03",
+      "birthplace": "大阪府",
+      "activity_status": "retired",
+      "source_ids": ["catalog:大黒天_(大阪33期)"]
+    },
+    {
+      "id": "oowadatakumi",
+      "name": "大和田匠",
+      "reading": "おおわだ たくみ",
+      "birth_date": "1982-03-10",
+      "birthplace": "茨城県",
+      "activity_status": "retired",
+      "source_ids": ["catalog:ピテカントロプス"]
+    },
+    {
+      "id": "potensharusatoshi",
+      "name": "ポテンシャル聡",
+      "reading": "ぽてんしゃる さとし",
+      "aliases": ["中村聡"],
+      "birth_date": "1981-12-22",
+      "birthplace": "茨城県",
+      "source_ids": ["catalog:ピテカントロプス"]
+    },
+    {
+      "id": "yuukitakeshi-yuuki",
+      "name": "ゆうき",
+      "reading": "ゆうき",
+      "aliases": ["佐藤由樹"],
+      "birth_date": "1985-02-02",
+      "birthplace": "岐阜県",
+      "activity_status": "retired",
+      "source_ids": ["catalog:ゆうきたけし"]
+    },
+    {
+      "id": "mamushinoryuuji",
+      "name": "まむしの隆二",
+      "reading": "まむしの りゅうじ",
+      "aliases": ["隆二", "尾内隆二"],
+      "agency_id": "ashd",
+      "birth_date": "1980-08-26",
+      "birthplace": "群馬県",
+      "activity_status": "active",
+      "source_ids": ["catalog:シンボルタワー"]
+    },
+    {
+      "id": "ishijimatakehisa",
+      "name": "石島毅久",
+      "reading": "いしじま たけひさ",
+      "agency_id": "ashd",
+      "birth_date": "1980-05-23",
+      "birthplace": "群馬県",
+      "activity_status": "active",
+      "source_ids": ["catalog:シンボルタワー"]
+    },
+    {
+      "id": "yamashirohisataka",
+      "name": "山城久昂",
+      "reading": "やましろ ひさたか",
+      "birth_date": "1986-09-30",
+      "birthplace": "奈良県",
+      "source_ids": ["catalog:ヤングウッズ"]
+    },
+    {
+      "id": "togashihiroo",
+      "name": "富樫啓郎",
+      "reading": "とがし ひろお",
+      "birth_date": "1987-02-10",
+      "birthplace": "山形県",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia-entrant:キサラギ (お笑いコンビ)"]
+    },
+    {
+      "id": "uenoyuusuke",
+      "name": "上野悠介",
+      "reading": "うえの ゆうすけ",
+      "birth_date": "1987-02-27",
+      "birthplace": "埼玉県",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia-entrant:キサラギ (お笑いコンビ)"]
+    },
+    {
+      "id": "yoshiokakei",
+      "name": "吉岡慶",
+      "reading": "よしおか けい",
+      "birth_date": "1987-08-12",
+      "birthplace": "鹿児島県",
+      "source_ids": ["m1:254", "catalog:ピレニーズ"]
+    },
+    {
+      "id": "tabuchikenichirou",
+      "name": "田淵健一郎",
+      "reading": "たぶち けんいちろう",
+      "birth_date": "1984-09-08",
+      "birthplace": "大阪府",
+      "source_ids": ["m1:1162"]
+    },
+    {
+      "id": "arashiyamatomohiro",
+      "name": "嵐山智博",
+      "reading": "あらしやま ともひろ",
+      "birth_date": "1982-05-25",
+      "birthplace": "福島県",
+      "source_ids": ["m1:396", "catalog:かっぽんかっぽん"]
+    },
+    {
+      "id": "yukawaseinto",
+      "name": "湯川セイント",
+      "reading": "ゆかわ せいんと",
+      "aliases": ["湯川要介"],
+      "birth_date": "1980-04-19",
+      "birthplace": "神奈川県",
+      "source_ids": ["m1:396", "catalog:かっぽんかっぽん"]
+    },
+    {
+      "id": "yuzuki",
+      "name": "ゆずき",
+      "reading": "ゆずき",
+      "aliases": ["山本譲城"],
+      "birth_date": "1982-04-06",
+      "birthplace": "埼玉県",
+      "source_ids": ["catalog:ハッピーエンド"]
+    },
+    {
+      "id": "kamatotatsunori",
+      "name": "釜戸達考",
+      "reading": "かまと たつのり",
+      "birth_date": "1986-03-14",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia-entrant:ハッピーエンド (お笑い)"]
+    },
+    {
+      "id": "hideyoshi-yuuki",
+      "name": "ゆうき",
+      "reading": "ゆうき",
+      "aliases": ["井上雄貴"],
+      "birth_date": "1978-03-24",
+      "birthplace": "千葉県",
+      "source_ids": ["catalog:ヒデヨシ"]
+    },
+    {
+      "id": "arakawahiroto",
+      "name": "荒川陽路人",
+      "reading": "あらかわ ひろと",
+      "aliases": ["陽路人"],
+      "birth_date": "1981-02-09",
+      "birthplace": "宮城県",
+      "source_ids": ["m1:1109", "catalog:キュンキュンパフェ"]
+    },
+    {
+      "id": "nakagakijukuchou",
+      "name": "中垣塾長",
+      "reading": "なかがき じゅくちょう",
+      "birth_date": "1977-01-22",
+      "birthplace": "神奈川県",
+      "source_ids": ["m1:1109", "catalog:キュンキュンパフェ"]
+    },
+    {
+      "id": "kuwaharakazuya",
+      "name": "桑原和也",
+      "reading": "くわはら かずや",
+      "source_ids": ["netadana:angeraa"]
+    },
+    {
+      "id": "sakaitakahiro",
+      "name": "サカイタカヒロ",
+      "reading": "さかい たかひろ",
+      "aliases": ["酒井貴裕"],
+      "source_ids": ["netadana:angeraa"]
+    },
+    {
+      "id": "kobajihen",
+      "name": "木場事変",
+      "reading": "こば じへん",
+      "aliases": ["木場知徳"],
+      "birth_date": "1993-12-07",
+      "birthplace": "長崎県",
+      "source_ids": ["catalog:卯月"]
+    },
+    {
+      "id": "tent",
+      "name": "テント",
+      "reading": "てんと",
+      "aliases": ["三浦得生"],
+      "birth_date": "1951-05-16",
+      "activity_status": "deceased"
+    },
+    {
+      "id": "kamaguchi",
+      "name": "カマグチ",
+      "reading": "かまぐち",
+      "aliases": ["安心のカマグチ", "安心のかまぐち", "釜口育"],
+      "birth_date": "1984-01-29",
+      "birthplace": "熊本県",
+      "source_ids": ["catalog:ダ・ヴィンチ"]
+    },
+    {
+      "id": "ishinosakurako",
+      "name": "石野桜子",
+      "reading": "いしの さくらこ",
+      "aliases": ["田村良子", "二葉桜子"],
+      "birth_date": "1971-07-27",
+      "birthplace": "奈良県"
+    },
+    {
+      "id": "horokko-komari",
+      "name": "こまり",
+      "reading": "こまり",
+      "aliases": ["ホロッコこまり", "本城こまり"],
+      "birth_date": "1974-10-15",
+      "birthplace": "埼玉県",
+      "activity_status": "active",
+      "source_ids": ["catalog:ホロッコ"]
+    },
+    {
+      "id": "kurokodairumiyu",
+      "name": "クロコダイル ミユ",
+      "reading": "くろこだいる みゆ",
+      "birth_date": "1995-07-29",
+      "source_ids": ["wikipedia-entrant:ペコリーノ (お笑いコンビ)"]
+    },
+    {
+      "id": "aiueo",
+      "name": "愛植男",
+      "reading": "あい うえお",
+      "aliases": ["丸尾辰哉"],
+      "birth_date": "1983-03-05",
+      "birthplace": "大阪府",
+      "activity_status": "active",
+      "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
+    },
+    {
+      "id": "hoshihyuuma",
+      "name": "星飛雄馬",
+      "reading": "ほし ひゅうま",
+      "birth_date": "1978-03-13",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia-entrant:モンキーチャック"]
+    },
+    {
+      "id": "fujiwaraefuonio",
+      "name": "藤原F鬼夫",
+      "reading": "ふじわら えふ おにお",
+      "aliases": ["藤原・F・オニオ"],
+      "source_ids": [
+        "wikipedia-entrant:月亭太遊",
+        "semifinal:https://natalie.mu/owarai/award/r-1gp/2005"
+      ]
+    },
+    {
+      "id": "chaimasunenyagi",
+      "name": "ちゃいますねん八木",
+      "reading": "ちゃいますねん やぎ",
+      "birth_date": "1978-09-10",
+      "birthplace": "大阪府",
+      "source_ids": ["catalog:ちゃいますねん八木"]
+    },
+    {
+      "id": "yamaguchiryou",
+      "name": "山口了",
+      "reading": "やまぐち りょう",
+      "birth_date": "1983-01-02",
+      "birthplace": "長崎県",
+      "source_ids": ["catalog:山口了", "netadana:yamaguchi-ryo"]
+    },
+    {
+      "id": "tachinoborutora",
+      "name": "立ちのぼる虎の如し",
+      "reading": "たちのぼる とらの ごとし",
+      "aliases": ["レオちゃん", "オレ田口", "ギャバホイ"],
+      "birth_date": "1976-08-18",
+      "source_ids": ["catalog:立ちのぼる虎の如し"]
+    },
+    {
+      "id": "ideshoukichi",
+      "name": "井手小吉",
+      "reading": "いで しょうきち",
+      "birth_date": "1985-10-22",
+      "birthplace": "福岡県",
+      "source_ids": ["catalog:井手小吉"]
+    },
+    {
+      "id": "raitomoteru",
+      "name": "頼知輝",
+      "reading": "らい ともてる",
+      "aliases": ["幸せ管理人"],
+      "birth_date": "1980-08-04",
+      "birthplace": "広島県",
+      "activity_status": "active",
+      "source_ids": ["ameba:nidaimerai", "netadana:rai-tomoteru"]
+    },
+    {
+      "id": "gonzo",
+      "name": "ゴンゾー",
+      "reading": "ごんぞー",
+      "aliases": ["GONZO", "言蔵"],
+      "agency_id": "100company",
+      "birth_date": "1985-12-26",
+      "birthplace": "静岡県",
+      "activity_status": "active",
+      "source_ids": ["catalog:ゴンゾー"]
+    },
+    {
+      "id": "kashi",
+      "name": "カシ",
+      "reading": "かし",
+      "agency_id": "ohtapro",
+      "activity_status": "active",
+      "source_ids": ["netadana:kashi"]
+    },
+    {
+      "id": "tattsui",
+      "name": "タッツィー",
+      "reading": "たっつぃー",
+      "activity_status": "active",
+      "source_ids": ["netadana:tattsui"]
+    },
+    {
+      "id": "nakaya",
+      "name": "ナカヤ",
+      "reading": "なかや",
+      "activity_status": "active",
+      "source_ids": ["netadana:nakaya"]
+    },
+    {
+      "id": "fumomo",
+      "name": "フモモ",
+      "reading": "ふもも",
+      "source_ids": ["netadana:fumomo"]
+    },
+    {
+      "id": "ryoukaishimashima",
+      "name": "了解しましま",
+      "reading": "りょうかい しましま",
+      "source_ids": ["netadana:ryokai-shimashima"]
+    },
+    {
+      "id": "happiitoshichan",
+      "name": "ハッピーとしちゃん☆",
+      "reading": "はっぴーとしちゃん",
+      "source_ids": ["netadana:happy-toshichan"]
+    },
+    {
+      "id": "sanbuichi",
+      "name": "三歩一",
+      "reading": "",
+      "source_ids": ["netadana:sanpoichi"]
+    },
+    {
+      "id": "yamabayashihisato",
+      "name": "山林久人",
+      "reading": "やまばやし ひさと",
+      "source_ids": ["netadana:yamabayashi-hisato"]
+    },
+    {
+      "id": "yuukiakushonkurabu",
+      "name": "結城アクションクラブ",
+      "reading": "ゆき あくしょんくらぶ",
+      "source_ids": ["netadana:yuki-action-club"]
+    },
+    {
+      "id": "okada-r1",
+      "name": "おかだ",
+      "reading": "おかだ",
+      "source_ids": ["netadana:okada-r1"]
+    },
+    {
+      "id": "yamamototoshiharu",
+      "name": "山本俊治",
+      "reading": "やまもと としはる",
+      "source_ids": ["netadana:yamamoto-toshiharu"]
+    },
+    {
+      "id": "keirinoyaamossan",
+      "name": "経理のやーもっさん",
+      "reading": "けいりの やーもっさん",
+      "source_ids": ["netadana:keiri-no-yamossan"]
+    },
+    {
+      "id": "ashurakiryuu",
+      "name": "あしゅらウ・キリュウ",
+      "reading": "あしゅらう・きりゅう",
+      "source_ids": ["netadana:ashura-u-kiryu"]
+    },
+    {
+      "id": "shiroutohamada",
+      "name": "素人はまだ",
+      "reading": "しろうと はまだ",
+      "source_ids": ["netadana:shirouto-wa-mada"]
+    },
+    {
+      "id": "dacchan",
+      "name": "だっちゃん",
+      "reading": "だっちゃん",
+      "source_ids": ["netadana:dacchan"]
+    },
+    {
+      "id": "fukuyamasachiko",
+      "name": "福山幸子",
+      "reading": "",
+      "source_ids": ["netadana:fukuyama-sachiko"]
+    },
+    {
+      "id": "raramatsumura",
+      "name": "ららら松村",
+      "reading": "ららら まつむら",
+      "source_ids": ["netadana:rarara-matsumura"]
+    },
+    {
+      "id": "o-d-a",
+      "name": "O・D・A",
+      "reading": "おーでぃーえー",
+      "source_ids": ["netadana:o-d-a"]
+    },
+    {
+      "id": "taatoruhiga",
+      "name": "タートル比嘉",
+      "reading": "たーとる ひが",
+      "source_ids": ["netadana:turtle-higa"]
+    },
+    {
+      "id": "sousoumoutoku",
+      "name": "曹操孟徳",
+      "reading": "そうそう もうとく",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2002"]
+    },
+    {
+      "id": "kinoppi",
+      "name": "キノッP",
+      "reading": "きのっぴー",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2003"]
+    },
+    {
+      "id": "soganoimoko",
+      "name": "SOGANO妹子",
+      "reading": "そがの いもこ",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2005"]
+    },
+    {
+      "id": "d-bou",
+      "name": "D坊",
+      "reading": "でぃーぼう",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2006"]
+    },
+    {
+      "id": "kimurakeburaada",
+      "name": "キムラ・ケブラーダ",
+      "reading": "きむら・けぶらーだ",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2008"]
+    },
+    {
+      "id": "koutaroukun",
+      "name": "こうたろうくん",
+      "reading": "こうたろうくん",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2010"]
+    },
+    {
+      "id": "osadashorudaa",
+      "name": "オサダショルダー",
+      "reading": "おさだ しょるだー",
+      "source_ids": ["semifinal:https://natalie.mu/owarai/award/r-1gp/2011"]
     }
   ],
   "groups": [
@@ -2731,6 +3675,566 @@
           "note": "8月30日での解散を発表。"
         }
       ]
+    },
+    {
+      "id": "ishidahanako",
+      "name": "石田・花子",
+      "reading": "いしだ はなこ",
+      "group_type": "unit",
+      "source_ids": ["netadana:ishidahanako"]
+    },
+    {
+      "id": "babaria",
+      "name": "ババリア",
+      "reading": "ばばりあ",
+      "group_type": "combi",
+      "formation_date": "1998",
+      "dissolution_date": "2003",
+      "activity_status": "disbanded",
+      "source_ids": ["netadana:babaria"]
+    },
+    {
+      "id": "mamarenji",
+      "name": "ママ・レンジ",
+      "reading": "まま・れんじ",
+      "group_type": "combi",
+      "aliases": ["ママレンジ"],
+      "formation_date": "1999-05",
+      "dissolution_date": "2007-02",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:ママ・レンジ"]
+    },
+    {
+      "id": "shounengyangu",
+      "name": "少年ギャング",
+      "reading": "しょうねんぎゃんぐ",
+      "group_type": "combi",
+      "formation_date": "2000-07",
+      "dissolution_date": "2007-11",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:少年ギャング"]
+    },
+    {
+      "id": "senkouhanabi",
+      "name": "線香花火",
+      "reading": "せんこうはなび",
+      "group_type": "combi",
+      "formation_date": "2000",
+      "dissolution_date": "2003",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:線香花火", "netadana:senkouhanabi"]
+    },
+    {
+      "id": "kachoufuugetsu2002",
+      "name": "花鳥風月",
+      "reading": "かちょうふうげつ",
+      "group_type": "trio",
+      "formation_date": "2000-09",
+      "dissolution_date": "2003-01",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:花鳥風月_(大阪23期)"]
+    },
+    {
+      "id": "ugajin",
+      "name": "うがじん",
+      "reading": "うがじん",
+      "group_type": "trio",
+      "formation_date": "2001-12",
+      "dissolution_date": "2005-12",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:うがじん"]
+    },
+    {
+      "id": "oshidori",
+      "name": "おしどり",
+      "reading": "おしどり",
+      "group_type": "combi",
+      "formation_date": "2003",
+      "source_ids": ["catalog:おしどり", "netadana:oshidori"]
+    },
+    {
+      "id": "shinpashii",
+      "name": "シンパシー",
+      "reading": "しんぱしー",
+      "group_type": "combi",
+      "source_ids": ["netadana:shinpasii"]
+    },
+    {
+      "id": "dekameron",
+      "name": "デカメロン",
+      "reading": "でかめろん",
+      "group_type": "combi",
+      "activity_status": "disbanded",
+      "source_ids": ["netadana:dekameron"]
+    },
+    {
+      "id": "yukikomiki",
+      "name": "ユキコミキ",
+      "reading": "ゆきこみき",
+      "group_type": "combi",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:ユキコミキ"]
+    },
+    {
+      "id": "reikaazu",
+      "name": "レイカーズ",
+      "reading": "れいかーず",
+      "group_type": "combi",
+      "activity_status": "disbanded",
+      "source_ids": ["netadana:reikaazu"]
+    },
+    {
+      "id": "muramotohonda",
+      "name": "村本本田",
+      "reading": "むらもとほんだ",
+      "group_type": "combi",
+      "formation_date": "2003",
+      "source_ids": ["netadana:muramotohonda"]
+    },
+    {
+      "id": "eejento",
+      "name": "エージェント",
+      "reading": "えーじぇんと",
+      "group_type": "combi",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia-entrant:藤崎マーケット", "netadana:eejento"]
+    },
+    {
+      "id": "suupaazetto",
+      "name": "スーパーZ",
+      "reading": "すーぱーぜっと",
+      "group_type": "combi",
+      "formation_date": "2004-06",
+      "dissolution_date": "2018-02",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:スーパーZ", "m1:5294"]
+    },
+    {
+      "id": "sheen",
+      "name": "シェーン!",
+      "reading": "しぇーん",
+      "group_type": "combi",
+      "aliases": ["コア"],
+      "formation_date": "2000-06",
+      "dissolution_date": "2013-10-31",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "sandaazu",
+      "name": "さんだあず",
+      "reading": "さんだあず",
+      "group_type": "combi"
+    },
+    {
+      "id": "baruchikkukantai",
+      "name": "バルチック艦隊",
+      "reading": "ばるちっくかんたい",
+      "group_type": "combi",
+      "formation_date": "2005-07",
+      "dissolution_date": "2007-11",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "iori",
+      "name": "庵。",
+      "reading": "いおり",
+      "group_type": "combi",
+      "aliases": ["庵"],
+      "formation_date": "2003",
+      "dissolution_date": "2009-06",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:庵。"]
+    },
+    {
+      "id": "body",
+      "name": "BODY",
+      "reading": "ぼでぃ",
+      "group_type": "unit",
+      "formation_date": "2005"
+    },
+    {
+      "id": "karupachiino",
+      "name": "カルパチーノ",
+      "reading": "かるぱちーの",
+      "group_type": "combi",
+      "formation_date": "2004-04",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:11104", "wikipedia-entrant:カルパチーノ"]
+    },
+    {
+      "id": "sutoreetotaimu",
+      "name": "ストレートタイム",
+      "reading": "すとれーとたいむ",
+      "group_type": "combi",
+      "activity_status": "disbanded",
+      "source_ids": ["netadana:sutoreetotaimu"]
+    },
+    {
+      "id": "denisshu",
+      "name": "デニッシュ",
+      "reading": "でにっしゅ",
+      "group_type": "combi",
+      "formation_date": "2006-06",
+      "dissolution_date": "2010-05",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "bremen",
+      "name": "ブレーメン",
+      "reading": "ぶれーめん",
+      "group_type": "combi",
+      "formation_date": "2004",
+      "dissolution_date": "2011-04-20",
+      "activity_status": "disbanded",
+      "source_ids": ["wiki", "netadana:bremen"]
+    },
+    {
+      "id": "zachouzachou",
+      "name": "座長座長",
+      "reading": "ざちょうざちょう",
+      "group_type": "unit",
+      "formation_date": "2007",
+      "source_ids": [
+        "wikipedia-entrant:座長座長",
+        "semifinal:https://natalie.mu/owarai/award/m-1gp/2007"
+      ]
+    },
+    {
+      "id": "koukoudebyuu",
+      "name": "高校デビュー",
+      "reading": "こうこうでびゅー",
+      "group_type": "combi",
+      "formation_date": "2004",
+      "dissolution_date": "2008-05-21",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:高校デビュー"]
+    },
+    {
+      "id": "supeesugorira",
+      "name": "スペースゴリラ",
+      "reading": "すぺーすごりら",
+      "group_type": "combi",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:エクセレンツ", "netadana:supeesugorira"]
+    },
+    {
+      "id": "papua",
+      "name": "パプア。",
+      "reading": "ぱぷあ",
+      "group_type": "combi",
+      "formation_date": "2008-04",
+      "dissolution_date": "2010-03",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:パプア。"]
+    },
+    {
+      "id": "ikebanakyoushitsu",
+      "name": "いけばな教室",
+      "reading": "いけばなきょうしつ",
+      "group_type": "combi",
+      "source_ids": ["netadana:ikebanakyoushitsu"]
+    },
+    {
+      "id": "narikinshooji",
+      "name": "なりきんショージ",
+      "reading": "なりきんしょーじ",
+      "group_type": "unit",
+      "formation_date": "2009-08",
+      "source_ids": ["netadana:narikinshooji"]
+    },
+    {
+      "id": "kinderudaiku",
+      "name": "キンデルダイク",
+      "reading": "きんでるだいく",
+      "group_type": "combi",
+      "formation_date": "2007-08",
+      "dissolution_date": "2009-08-23",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "supeesurajio",
+      "name": "スペースラジオ",
+      "reading": "すぺーすらじお",
+      "group_type": "unit",
+      "formation_date": "2003",
+      "dissolution_date": "2010-09-02",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:スペースラジオ"]
+    },
+    {
+      "id": "karee",
+      "name": "カレー",
+      "reading": "かれー",
+      "group_type": "combi",
+      "formation_date": "2006",
+      "dissolution_date": "2010-12-31",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "shangurira",
+      "name": "シャングリラ",
+      "reading": "しゃんぐりら",
+      "group_type": "trio",
+      "formation_date": "2009-03-03",
+      "dissolution_date": "2011-09-19",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "doreddonooto",
+      "name": "ドレッドノート",
+      "reading": "どれっどのーと",
+      "group_type": "combi",
+      "formation_date": "2008-06",
+      "dissolution_date": "2012-06",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:ドレッドノート"]
+    },
+    {
+      "id": "zamanmosu",
+      "name": "ザ・マンモス",
+      "reading": "ざ・まんもす",
+      "group_type": "unit",
+      "source_ids": ["netadana:the-mammoth"]
+    },
+    {
+      "id": "mikazukitorio",
+      "name": "三日月トリオ",
+      "reading": "みかづきとりお",
+      "group_type": "trio",
+      "aliases": ["三軒茶屋"],
+      "formation_date": "2004",
+      "dissolution_date": "2013-08-19",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:三日月トリオ"]
+    },
+    {
+      "id": "83bakufu",
+      "name": "83幕府",
+      "reading": "はちさんばくふ",
+      "group_type": "combi",
+      "formation_date": "2006-01",
+      "dissolution_date": "2011-08",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:83幕府"]
+    },
+    {
+      "id": "muuton",
+      "name": "ムートン",
+      "reading": "むーとん",
+      "group_type": "combi",
+      "formation_date": "2003-04-01",
+      "dissolution_date": "2013-09-20",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "asutoroneesu",
+      "name": "アストロNエース",
+      "reading": "あすとろえぬえーす",
+      "group_type": "combi",
+      "aliases": ["チョコラチオ"],
+      "formation_date": "2010",
+      "dissolution_date": "2011-09-10",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:アストロNエース"]
+    },
+    {
+      "id": "zafurai",
+      "name": "ザ・フライ",
+      "reading": "ざ・ふらい",
+      "group_type": "trio",
+      "aliases": ["シンブン"],
+      "formation_date": "2009",
+      "dissolution_date": "2017-06",
+      "activity_status": "disbanded",
+      "source_ids": ["netadana:the-fly", "wikipedia-entrant:井村俊哉"]
+    },
+    {
+      "id": "daikokuten",
+      "name": "大黒天",
+      "reading": "だいこくてん",
+      "group_type": "combi",
+      "formation_date": "2011",
+      "dissolution_date": "2016-05-16",
+      "activity_status": "disbanded",
+      "source_ids": ["catalog:大黒天_(大阪33期)"]
+    },
+    {
+      "id": "pitekantoropusu",
+      "name": "ピテカントロプス",
+      "reading": "ぴてかんとろぷす",
+      "group_type": "combi",
+      "formation_date": "2009",
+      "dissolution_date": "2014-05-23",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "yuukitakeshi",
+      "name": "ゆうきたけし",
+      "reading": "ゆうきたけし",
+      "group_type": "combi",
+      "formation_date": "2009-04-01",
+      "dissolution_date": "2021-05-31",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:1887", "catalog:ゆうきたけし"]
+    },
+    {
+      "id": "shinborutawaa",
+      "name": "シンボルタワー",
+      "reading": "しんぼるたわー",
+      "group_type": "combi",
+      "agency_id": "ashd",
+      "formation_date": "2006-04",
+      "source_ids": ["catalog:シンボルタワー"]
+    },
+    {
+      "id": "yanguuzzu",
+      "name": "ヤングウッズ",
+      "reading": "やんぐうっず",
+      "group_type": "combi",
+      "aliases": ["ロシアン生まれ"],
+      "formation_date": "2011-06-01",
+      "dissolution_date": "2018-10-01",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:324", "catalog:ヤングウッズ"]
+    },
+    {
+      "id": "kisaragi",
+      "name": "キサラギ",
+      "reading": "きさらぎ",
+      "group_type": "combi",
+      "formation_date": "2010-04",
+      "dissolution_date": "2022-09-30",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "pireniizu",
+      "name": "ピレニーズ",
+      "reading": "ぴれにーず",
+      "group_type": "combi",
+      "formation_date": "2012-03",
+      "dissolution_date": "2015-09-30",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:254", "catalog:ピレニーズ"]
+    },
+    {
+      "id": "kurasumeito",
+      "name": "クラスメイト",
+      "reading": "くらすめいと",
+      "group_type": "combi",
+      "formation_date": "2013-11-01",
+      "dissolution_date": "2017-09",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:1162", "netadana:classmate"]
+    },
+    {
+      "id": "kapponkappon",
+      "name": "かっぽんかっぽん",
+      "reading": "かっぽんかっぽん",
+      "group_type": "combi",
+      "aliases": ["フォーチュンクッキー"],
+      "formation_date": "2011-03-20",
+      "dissolution_date": "2016-12-26",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:396", "catalog:かっぽんかっぽん"]
+    },
+    {
+      "id": "happiiendo",
+      "name": "ハッピーエンド",
+      "reading": "はっぴーえんど",
+      "group_type": "combi",
+      "formation_date": "2004-04",
+      "dissolution_date": "2022-05-31",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "hideyoshi",
+      "name": "ヒデヨシ",
+      "reading": "ひでよし",
+      "group_type": "combi",
+      "formation_date": "2004-02",
+      "dissolution_date": "2017-12-31",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "marasonzu",
+      "name": "マラソンズ",
+      "reading": "まらそんず",
+      "group_type": "unit",
+      "source_ids": ["wikipedia-entrant:フランスピアノ", "netadana:marasonzu"]
+    },
+    {
+      "id": "kyunkyunpafe",
+      "name": "キュンキュンパフェ",
+      "reading": "きゅんきゅんぱふぇ",
+      "group_type": "trio",
+      "aliases": ["ゲキシム!"],
+      "formation_date": "2006-01",
+      "dissolution_date": "2020-02",
+      "activity_status": "disbanded",
+      "source_ids": ["m1:1109", "catalog:キュンキュンパフェ"]
+    },
+    {
+      "id": "angeraa",
+      "name": "アンゲラー",
+      "reading": "あんげらー",
+      "group_type": "combi",
+      "formation_date": "2011",
+      "dissolution_date": "2018-06-01",
+      "activity_status": "disbanded",
+      "source_ids": ["netadana:angeraa"]
+    },
+    {
+      "id": "uzuki",
+      "name": "卯月",
+      "reading": "うづき",
+      "group_type": "trio",
+      "formation_date": "2016-01-01",
+      "dissolution_date": "2018-08-20",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "katatsumuri",
+      "name": "かたつむり",
+      "reading": "かたつむり",
+      "group_type": "trio",
+      "formation_date": "2017-01-01",
+      "dissolution_date": "2025-11-27",
+      "activity_status": "disbanded"
+    },
+    {
+      "id": "chokonnu",
+      "name": "チョコンヌ",
+      "reading": "ちょこんぬ",
+      "group_type": "unit",
+      "formation_date": "2010",
+      "source_ids": [
+        "semifinal:https://natalie.mu/owarai/award/king-of-conte/2021"
+      ]
+    },
+    {
+      "id": "yagitohitsuji",
+      "name": "ヤギとひつじ",
+      "reading": "やぎとひつじ",
+      "group_type": "unit",
+      "formation_date": "2021",
+      "source_ids": ["netadana:yagi-to-hitsuji"]
+    },
+    {
+      "id": "rengoukeiko",
+      "name": "連合稽古",
+      "reading": "れんごうげいこ",
+      "group_type": "unit",
+      "formation_date": "2023",
+      "source_ids": ["netadana:rengougeiko"]
+    },
+    {
+      "id": "duurio",
+      "name": "ドゥリオ",
+      "reading": "どぅりお",
+      "group_type": "trio",
+      "aliases": ["トゥリオ"],
+      "formation_date": "2024",
+      "source_ids": ["netadana:duurio"]
     }
   ],
   "members": [
@@ -3100,7 +4604,143 @@
     ["y5918", "m1-979", "former"],
     ["y5919", "m1-979", "former"],
     ["y9963", "kakeochi", "former"],
-    ["akagihosomacho", "kakeochi", "former"]
+    ["akagihosomacho", "kakeochi", "former"],
+    ["y710", "ishidahanako", "former"],
+    ["y737", "ishidahanako", "former"],
+    ["y307", "babaria", "former"],
+    ["minaminoboru", "babaria", "former"],
+    ["hatanokouhei", "mamarenji", "former"],
+    ["hatanokenta", "mamarenji", "former"],
+    ["mizukamiyuuichi", "shounengyangu", "former"],
+    ["tsutsumihiroaki", "shounengyangu", "former"],
+    ["y504", "senkouhanabi", "former"],
+    ["haratakehiro", "senkouhanabi", "former"],
+    ["kurodayousuke", "kachoufuugetsu2002", "former"],
+    ["tajiminorihito", "kachoufuugetsu2002", "former"],
+    ["ootsukitakeshi", "kachoufuugetsu2002", "former"],
+    ["y833", "ugajin", "former"],
+    ["gomennekiyoshi", "ugajin", "former"],
+    ["ookiyuusaku", "ugajin", "former"],
+    ["oshidorimako", "oshidori", "current"],
+    ["oshidoriken", "oshidori", "current"],
+    ["usuikazuki", "shinpashii", "former"],
+    ["suekuninaotaka", "shinpashii", "former"],
+    ["ryuuzounaito", "dekameron", "former"],
+    ["sonnahiroshi", "dekameron", "former"],
+    ["oobuchigenpachi", "yukikomiki", "former"],
+    ["kishihiroshi", "yukikomiki", "former"],
+    ["funaokaakihiro", "reikaazu", "former"],
+    ["moriyoshitaka", "reikaazu", "former"],
+    ["y2851", "muramotohonda", "former"],
+    ["hondakazuma", "muramotohonda", "former"],
+    ["y295", "eejento", "former"],
+    ["hoshinosatoshi", "suupaazetto", "former"],
+    ["noguchitomohiro", "suupaazetto", "former"],
+    ["kajimototakafumi", "sheen", "former"],
+    ["yoshiitakashi", "sheen", "former"],
+    ["yamadakazushi", "sandaazu", "current"],
+    ["yamadatakafumi", "sandaazu", "current"],
+    ["y3713", "baruchikkukantai", "former"],
+    ["obatayouji", "baruchikkukantai", "former"],
+    ["jokutougou", "iori", "former"],
+    ["eitetsu", "iori", "former"],
+    ["y870", "body", "former"],
+    ["y731", "body", "former"],
+    ["tanakaryouji", "karupachiino", "former"],
+    ["inomatayousuke", "karupachiino", "former"],
+    ["y13339", "sutoreetotaimu", "former"],
+    ["tsutsumiharashuudai", "sutoreetotaimu", "former"],
+    ["nakamurashufu", "denisshu", "former"],
+    ["miyashitagaku", "denisshu", "former"],
+    ["sekinemasashi", "bremen", "former"],
+    ["y6400", "bremen", "former"],
+    ["y663", "zachouzachou", "former"],
+    ["y664", "zachouzachou", "former"],
+    ["satakeichirou", "koukoudebyuu", "former"],
+    ["yamamototakahisa", "koukoudebyuu", "former"],
+    ["yanohidehiko", "supeesugorira", "former"],
+    ["yamashirohiroki", "papua", "former"],
+    ["shochiku-m1-44163-2", "papua", "former"],
+    ["y711", "narikinshooji", "former"],
+    ["m1-1049-1", "narikinshooji", "former"],
+    ["makidoken", "kinderudaiku", "former"],
+    ["watanabedaishi", "kinderudaiku", "former"],
+    ["uchiyamayoshinori", "supeesurajio", "former"],
+    ["twinkle-m1-45660-1", "supeesurajio", "former"],
+    ["tabeiyuuichirou", "supeesurajio", "former"],
+    ["yamamotohirohisa", "supeesurajio", "former"],
+    ["hoshikawa", "karee", "former"],
+    ["nishimitsukai", "karee", "former"],
+    ["sma-n036-2", "shangurira", "former"],
+    ["sma-n036-1", "shangurira", "former"],
+    ["yamamotoakiko", "shangurira", "former"],
+    ["y13339", "doreddonooto", "former"],
+    ["y3343", "doreddonooto", "former"],
+    ["y826", "zamanmosu", "former"],
+    ["miyazakitakaaki", "zamanmosu", "former"],
+    ["nashiokatakezumi", "mikazukitorio", "former"],
+    ["tanakasukenari", "mikazukitorio", "former"],
+    ["miyabekeisuke", "mikazukitorio", "former"],
+    ["nagafuchikou", "83bakufu", "former"],
+    ["yamasakiyoshiya", "83bakufu", "former"],
+    ["shochiku-mutonitou", "muuton", "former"],
+    ["bearsshimadacamp", "muuton", "former"],
+    ["shibayamadaisuke", "asutoroneesu", "former"],
+    ["miyamotoyuushi", "asutoroneesu", "former"],
+    ["imuratoshiya", "zafurai", "former"],
+    ["amechan", "zafurai", "former"],
+    ["konnokazuto", "zafurai", "former"],
+    ["ootashouhei", "daikokuten", "former"],
+    ["ookouchiatsuki", "daikokuten", "former"],
+    ["oowadatakumi", "pitekantoropusu", "former"],
+    ["potensharusatoshi", "pitekantoropusu", "former"],
+    ["yuukitakeshi-yuuki", "yuukitakeshi", "former"],
+    ["sma-10021-1", "yuukitakeshi", "former"],
+    ["mamushinoryuuji", "shinborutawaa", "current"],
+    ["ishijimatakehisa", "shinborutawaa", "current"],
+    ["yamashirohisataka", "yanguuzzu", "former"],
+    ["y9232", "yanguuzzu", "former"],
+    ["togashihiroo", "kisaragi", "former"],
+    ["uenoyuusuke", "kisaragi", "former"],
+    ["jinrikisha-kojimakanko", "pireniizu", "former"],
+    ["yoshiokakei", "pireniizu", "former"],
+    ["y5199", "kurasumeito", "former"],
+    ["tabuchikenichirou", "kurasumeito", "former"],
+    ["arashiyamatomohiro", "kapponkappon", "former"],
+    ["yukawaseinto", "kapponkappon", "former"],
+    ["asai-otenki-3", "happiiendo", "former"],
+    ["yuzuki", "happiiendo", "former"],
+    ["kamatotatsunori", "happiiendo", "former"],
+    ["yuzuki", "mountainbook", "current"],
+    ["hideyoshi-yuuki", "hideyoshi", "former"],
+    ["y8869", "hideyoshi", "former"],
+    ["grape-francepiano-1", "marasonzu", "former"],
+    ["grape-francepiano-2", "marasonzu", "former"],
+    ["arakawahiroto", "kyunkyunpafe", "former"],
+    ["nakagakijukuchou", "kyunkyunpafe", "former"],
+    ["sma-10010-1", "kyunkyunpafe", "former"],
+    ["kuwaharakazuya", "angeraa", "former"],
+    ["sakaitakahiro", "angeraa", "former"],
+    ["jinrikisha-themommy-1", "uzuki", "former"],
+    ["jinrikisha-themommy-2", "uzuki", "former"],
+    ["kobajihen", "uzuki", "former"],
+    ["y3480", "katatsumuri", "former"],
+    ["y2638", "katatsumuri", "former"],
+    ["y6400", "katatsumuri", "former"],
+    ["y2668", "chokonnu", "current"],
+    ["y2669", "chokonnu", "current"],
+    ["y2736", "chokonnu", "current"],
+    ["y2737", "chokonnu", "current"],
+    ["y703", "yagitohitsuji", "former"],
+    ["y711", "yagitohitsuji", "former"],
+    ["akatsu", "rengoukeiko", "former"],
+    ["y4410", "rengoukeiko", "former"],
+    ["y4411", "rengoukeiko", "former"],
+    ["y8830", "rengoukeiko", "former"],
+    ["kashunattsu", "rengoukeiko", "former"],
+    ["satsumakawa", "duurio", "current"],
+    ["maseki-249-2", "duurio", "current"],
+    ["ohtapro-stretchees-2", "duurio", "current"]
   ],
   "sources": [
     {
@@ -3622,6 +5262,870 @@
       "source_type": "media",
       "published_at": "2026-08-26",
       "checked_at": "2026-12-23"
+    },
+    {
+      "id": "netadana:ishidahanako",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/ishidahanako/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:babaria",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/babaria/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ママ・レンジ",
+      "source_name": "お笑い芸人総カタログ 増補版「ママ・レンジ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%DE%A5%DE%A1%A6%A5%EC%A5%F3%A5%B8",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:少年ギャング",
+      "source_name": "お笑い芸人総カタログ 増補版「少年ギャング」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%BE%AF%C7%AF%A5%AE%A5%E3%A5%F3%A5%B0",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:線香花火",
+      "source_name": "お笑い芸人総カタログ 増補版「線香花火」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%C0%FE%B9%E1%B2%D6%B2%D0",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:senkouhanabi",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/senkouhanabi/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:花鳥風月_(大阪23期)",
+      "source_name": "お笑い芸人総カタログ 増補版「花鳥風月_(大阪23期)」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%B2%D6%C4%BB%C9%F7%B7%EE_%28%C2%E7%BA%E523%B4%FC%29",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:うがじん",
+      "source_name": "お笑い芸人総カタログ 増補版「うがじん」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A4%A6%A4%AC%A4%B8%A4%F3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:おしどり",
+      "source_name": "お笑い芸人総カタログ 増補版「おしどり」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A4%AA%A4%B7%A4%C9%A4%EA",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:oshidori",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/oshidori/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:shinpasii",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/shinpasii/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:dekameron",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/dekameron/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ユキコミキ",
+      "source_name": "お笑い芸人総カタログ 増補版「ユキコミキ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%E6%A5%AD%A5%B3%A5%DF%A5%AD",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:reikaazu",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/reikaazu/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:muramotohonda",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/muramotohonda/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:藤崎マーケット",
+      "source_name": "Wikipedia日本語版「藤崎マーケット」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%B4%8E%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:eejento",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/eejento/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:スーパーZ",
+      "source_name": "お笑い芸人総カタログ 増補版「スーパーZ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%B9%A1%BC%A5%D1%A1%BCZ",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:5294",
+      "source_name": "M-1グランプリ公式 コンビ情報（5294）",
+      "source_url": "https://www.m-1gp.com/combi/5294.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:シェーン (お笑い)",
+      "source_name": "Wikipedia日本語版「シェーン (お笑い)」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%B3_%28%E3%81%8A%E7%AC%91%E3%81%84%29",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:さんだあず",
+      "source_name": "Wikipedia日本語版「さんだあず」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%82%93%E3%81%A0%E3%81%82%E3%81%9A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:バルチック艦隊",
+      "source_name": "お笑い芸人総カタログ 増補版「バルチック艦隊」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%D0%A5%EB%A5%C1%A5%C3%A5%AF%B4%CF%C2%E2",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:庵。",
+      "source_name": "お笑い芸人総カタログ 増補版「庵。」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%B0%C3%A1%A3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:11104",
+      "source_name": "M-1グランプリ公式 コンビ情報（11104）",
+      "source_url": "https://www.m-1gp.com/combi/11104.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:カルパチーノ",
+      "source_name": "Wikipedia日本語版「カルパチーノ」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%91%E3%83%81%E3%83%BC%E3%83%8E",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:sutoreetotaimu",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/sutoreetotaimu/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:デニッシュ (お笑いコンビ)",
+      "source_name": "Wikipedia日本語版「デニッシュ (お笑いコンビ)」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5_%28%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93%29",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:ブレーメン (お笑い)",
+      "source_name": "Wikipedia日本語版「ブレーメン (お笑い)」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3_%28%E3%81%8A%E7%AC%91%E3%81%84%29",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:bremen",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/bremen/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:座長座長",
+      "source_name": "Wikipedia日本語版「座長座長」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E9%95%B7%E5%BA%A7%E9%95%B7",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:高校デビュー",
+      "source_name": "お笑い芸人総カタログ 増補版「高校デビュー」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%B9%E2%B9%BB%A5%C7%A5%D3%A5%E5%A1%BC",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:エクセレンツ",
+      "source_name": "お笑い芸人総カタログ 増補版「エクセレンツ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%A8%A5%AF%A5%BB%A5%EC%A5%F3%A5%C4",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:supeesugorira",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/supeesugorira/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:パプア。",
+      "source_name": "お笑い芸人総カタログ 増補版「パプア。」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%D1%A5%D7%A5%A2%A1%A3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:ikebanakyoushitsu",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/ikebanakyoushitsu/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:narikinshooji",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/narikinshooji/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:キンデルダイク",
+      "source_name": "お笑い芸人総カタログ 増補版「キンデルダイク」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%AD%A5%F3%A5%C7%A5%EB%A5%C0%A5%A4%A5%AF",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:スペースラジオ",
+      "source_name": "お笑い芸人総カタログ 増補版「スペースラジオ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%B9%A5%DA%A1%BC%A5%B9%A5%E9%A5%B8%A5%AA",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:カレー",
+      "source_name": "お笑い芸人総カタログ 増補版「カレー」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%AB%A5%EC%A1%BC",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:シャングリラ",
+      "source_name": "お笑い芸人総カタログ 増補版「シャングリラ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%B7%A5%E3%A5%F3%A5%B0%A5%EA%A5%E9",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ドレッドノート",
+      "source_name": "お笑い芸人総カタログ 増補版「ドレッドノート」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%C9%A5%EC%A5%C3%A5%C9%A5%CE%A1%BC%A5%C8",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:the-mammoth",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/the-mammoth/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:三日月トリオ",
+      "source_name": "お笑い芸人総カタログ 増補版「三日月トリオ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%BB%B0%C6%FC%B7%EE%A5%C8%A5%EA%A5%AA",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:83幕府",
+      "source_name": "お笑い芸人総カタログ 増補版「83幕府」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/83%CB%EB%C9%DC",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ムートン",
+      "source_name": "お笑い芸人総カタログ 増補版「ムートン」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%E0%A1%BC%A5%C8%A5%F3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:アストロNエース",
+      "source_name": "お笑い芸人総カタログ 増補版「アストロNエース」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%A2%A5%B9%A5%C8%A5%EDN%A5%A8%A1%BC%A5%B9",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:the-fly",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/the-fly/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:井村俊哉",
+      "source_name": "Wikipedia日本語版「井村俊哉」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%9D%91%E4%BF%8A%E5%93%89",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:大黒天_(大阪33期)",
+      "source_name": "お笑い芸人総カタログ 増補版「大黒天_(大阪33期)」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%C2%E7%B9%F5%C5%B7_%28%C2%E7%BA%E533%B4%FC%29",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ピテカントロプス",
+      "source_name": "お笑い芸人総カタログ 増補版「ピテカントロプス」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%D4%A5%C6%A5%AB%A5%F3%A5%C8%A5%ED%A5%D7%A5%B9",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ゆうきたけし",
+      "source_name": "お笑い芸人総カタログ 増補版「ゆうきたけし」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A4%E6%A4%A6%A4%AD%A4%BF%A4%B1%A4%B7",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:1887",
+      "source_name": "M-1グランプリ公式 コンビ情報（1887）",
+      "source_url": "https://www.m-1gp.com/combi/1887.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:シンボルタワー",
+      "source_name": "お笑い芸人総カタログ 増補版「シンボルタワー」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%B7%A5%F3%A5%DC%A5%EB%A5%BF%A5%EF%A1%BC",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ヤングウッズ",
+      "source_name": "お笑い芸人総カタログ 増補版「ヤングウッズ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%E4%A5%F3%A5%B0%A5%A6%A5%C3%A5%BA",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:324",
+      "source_name": "M-1グランプリ公式 コンビ情報（324）",
+      "source_url": "https://www.m-1gp.com/combi/324.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:キサラギ (お笑いコンビ)",
+      "source_name": "Wikipedia日本語版「キサラギ (お笑いコンビ)」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%B5%E3%83%A9%E3%82%AE_%28%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93%29",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:254",
+      "source_name": "M-1グランプリ公式 コンビ情報（254）",
+      "source_url": "https://www.m-1gp.com/combi/254.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ピレニーズ",
+      "source_name": "お笑い芸人総カタログ 増補版「ピレニーズ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%D4%A5%EC%A5%CB%A1%BC%A5%BA",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:1162",
+      "source_name": "M-1グランプリ公式 コンビ情報（1162）",
+      "source_url": "https://www.m-1gp.com/combi/1162.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:classmate",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/classmate/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:396",
+      "source_name": "M-1グランプリ公式 コンビ情報（396）",
+      "source_url": "https://www.m-1gp.com/combi/396.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:かっぽんかっぽん",
+      "source_name": "お笑い芸人総カタログ 増補版「かっぽんかっぽん」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A4%AB%A4%C3%A4%DD%A4%F3%A4%AB%A4%C3%A4%DD%A4%F3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ハッピーエンド",
+      "source_name": "お笑い芸人総カタログ 増補版「ハッピーエンド」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%CF%A5%C3%A5%D4%A1%BC%A5%A8%A5%F3%A5%C9",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:ハッピーエンド (お笑い)",
+      "source_name": "Wikipedia日本語版「ハッピーエンド (お笑い)」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89_%28%E3%81%8A%E7%AC%91%E3%81%84%29",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ヒデヨシ",
+      "source_name": "お笑い芸人総カタログ 増補版「ヒデヨシ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%D2%A5%C7%A5%E8%A5%B7",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:フランスピアノ",
+      "source_name": "Wikipedia日本語版「フランスピアノ」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%94%E3%82%A2%E3%83%8E",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:marasonzu",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/marasonzu/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "m1:1109",
+      "source_name": "M-1グランプリ公式 コンビ情報（1109）",
+      "source_url": "https://www.m-1gp.com/combi/1109.html",
+      "source_type": "competition_official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:キュンキュンパフェ",
+      "source_name": "お笑い芸人総カタログ 増補版「キュンキュンパフェ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%AD%A5%E5%A5%F3%A5%AD%A5%E5%A5%F3%A5%D1%A5%D5%A5%A7",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:angeraa",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/angeraa/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:卯月",
+      "source_name": "お笑い芸人総カタログ 増補版「卯月」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%B1%AC%B7%EE",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:yagi-to-hitsuji",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/yagi-to-hitsuji/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:rengougeiko",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/rengougeiko/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:duurio",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/duurio/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ダ・ヴィンチ",
+      "source_name": "お笑い芸人総カタログ 増補版「ダ・ヴィンチ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%C0%A1%A6%A5%F4%A5%A3%A5%F3%A5%C1",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ホロッコ",
+      "source_name": "お笑い芸人総カタログ 増補版「ホロッコ」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%DB%A5%ED%A5%C3%A5%B3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:ペコリーノ (お笑いコンビ)",
+      "source_name": "Wikipedia日本語版「ペコリーノ (お笑いコンビ)」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%82%B3%E3%83%AA%E3%83%BC%E3%83%8E_%28%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93%29",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:センサールマン",
+      "source_name": "お笑い芸人総カタログ 増補版「センサールマン」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%BB%A5%F3%A5%B5%A1%BC%A5%EB%A5%DE%A5%F3",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:ai-ueo",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/ai-ueo/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:モンキーチャック",
+      "source_name": "Wikipedia日本語版「モンキーチャック」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%81%E3%83%A3%E3%83%83%E3%82%AF",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia-entrant:月亭太遊",
+      "source_name": "Wikipedia日本語版「月亭太遊」（二次情報）",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E4%BA%AD%E5%A4%AA%E9%81%8A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ちゃいますねん八木",
+      "source_name": "お笑い芸人総カタログ 増補版「ちゃいますねん八木」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A4%C1%A4%E3%A4%A4%A4%DE%A4%B9%A4%CD%A4%F3%C8%AC%CC%DA",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:山口了",
+      "source_name": "お笑い芸人総カタログ 増補版「山口了」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%BB%B3%B8%FD%CE%BB",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:yamaguchi-ryo",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/yamaguchi-ryo/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:立ちのぼる虎の如し",
+      "source_name": "お笑い芸人総カタログ 増補版「立ちのぼる虎の如し」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%CE%A9%A4%C1%A4%CE%A4%DC%A4%EB%B8%D7%A4%CE%C7%A1%A4%B7",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:井手小吉",
+      "source_name": "お笑い芸人総カタログ 増補版「井手小吉」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%B0%E6%BC%EA%BE%AE%B5%C8",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "ameba:nidaimerai",
+      "source_name": "頼知輝 Amebaプロフィール",
+      "source_url": "https://profile.ameba.jp/ameba/nidaimerai",
+      "source_type": "official",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:rai-tomoteru",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/rai-tomoteru/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "catalog:ゴンゾー",
+      "source_name": "お笑い芸人総カタログ 増補版「ゴンゾー」（二次情報）",
+      "source_url": "https://seesaawiki.jp/owarai_prof/d/%A5%B4%A5%F3%A5%BE%A1%BC",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:kashi",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/kashi/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:tattsui",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/tattsui/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:nakaya",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/nakaya/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:fumomo",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/fumomo/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:ryokai-shimashima",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/ryokai-shimashima/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:happy-toshichan",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/happy-toshichan/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:sanpoichi",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/sanpoichi/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:yamabayashi-hisato",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/yamabayashi-hisato/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:yuki-action-club",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/yuki-action-club/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:okada-r1",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/okada-r1/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:yamamoto-toshiharu",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/yamamoto-toshiharu/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:keiri-no-yamossan",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/keiri-no-yamossan/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:ashura-u-kiryu",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/ashura-u-kiryu/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:shirouto-wa-mada",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/shirouto-wa-mada/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:dacchan",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/dacchan/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:fukuyama-sachiko",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/fukuyama-sachiko/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:rarara-matsumura",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/rarara-matsumura/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:o-d-a",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/o-d-a/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "netadana:turtle-higa",
+      "source_name": "ネタダナ（芸人データベース、二次情報）",
+      "source_url": "https://netadana.com/turtle-higa/",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-30"
     }
   ]
 }

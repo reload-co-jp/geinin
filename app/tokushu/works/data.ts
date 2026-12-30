@@ -33,7 +33,7 @@ export const kohaku: Kohaku[] = [
   {
     year: 1991,
     count: 42,
-    by: ["とんねるず"],
+    by: ["g:tunnels"],
     name: "とんねるず",
     song: "情けねえ",
   },
@@ -47,7 +47,7 @@ export const kohaku: Kohaku[] = [
   {
     year: 1998,
     count: 49,
-    by: ["p:maseki-4-1", "p:maseki-4-2", "天野ひろゆき"],
+    by: ["p:maseki-4-1", "p:maseki-4-2", "p:asai-kyaeen-2"],
     name: "ポケットビスケッツ&ブラックビスケッツ",
     song: "POWER & Timing 大晦日MIX",
   },
@@ -127,7 +127,7 @@ export const songBlocks: Block[] = [
       {
         title: "情けねえ",
         date: "1991-05-29",
-        by: ["とんねるず"],
+        by: ["g:tunnels"],
         credit: "とんねるず",
         note: "17枚目のシングル。この曲でNHK紅白歌合戦に初出場した。",
         award: "オリコン最高3位",
@@ -136,7 +136,7 @@ export const songBlocks: Block[] = [
       {
         title: "ガラガラヘビがやってくる",
         date: "1992-01-24",
-        by: ["とんねるず"],
+        by: ["g:tunnels"],
         credit: "とんねるず",
         note: "とんねるずにとって初のオリコン1位。140.9万枚のミリオンセラーになった。",
         award: "オリコン最高1位",
@@ -171,7 +171,7 @@ export const songBlocks: Block[] = [
       {
         title: "Timing",
         date: "1998-04-22",
-        by: ["p:maseki-4-2", "天野ひろゆき"],
+        by: ["p:maseki-4-2", "p:asai-kyaeen-2"],
         credit: "ブラックビスケッツ",
         note: "南原清隆が「南々見狂也」の名でビビアン・スー、天野ひろゆきと組んだユニット。約148万枚を売り上げ、『ウリナリ!!』発のCDで最大のヒットになった。",
         award: "オリコン最高2位",
@@ -198,7 +198,7 @@ export const songBlocks: Block[] = [
       {
         title: "全てが僕の力になる!",
         date: "2004-03-17",
-        by: ["p:y690", "宮迫博之"],
+        by: ["p:y690", "p:miyasakohiroyuki"],
         credit: "くず",
         note: "『ワンナイR&R』から生まれた山口智充と宮迫博之のデュオの3枚目。くずの曲で唯一のオリコン1位。",
         award: "オリコン最高1位",
@@ -336,7 +336,7 @@ export const songBlocks: Block[] = [
       {
         title: "ペンパイナッポーアッポーペン（PPAP）",
         date: "2016-08-25",
-        by: ["古坂大魔王"],
+        by: ["p:kosakadaimaou"],
         credit: "ピコ太郎",
         note: "古坂大魔王が扮するピコ太郎がYouTubeに公開した動画と曲。世界中に広まり、米ビルボードのHot 100にも77位で入った。",
         award: "Billboard Japan Hot 100 最高1位",
@@ -380,7 +380,7 @@ export const songBlocks: Block[] = [
       {
         title: "淡路島",
         date: "2008-06-11",
-        by: ["増田英彦"],
+        by: ["p:shochiku-masudaokada-2"],
         credit: "増田政夫",
         note: "ますだおかだの増田英彦が、淡路島出身の亡き父の名前で出した演歌。作詞・作曲も自ら手がけた。",
         award: "オリコン演歌・歌謡部門 最高12位",
@@ -520,7 +520,7 @@ export const movieBlocks: Block[] = [
       {
         title: "間宮兄弟",
         date: "2006-05-13",
-        by: ["塚地武雅"],
+        by: ["p:jinrikisha-drunkdragon-2"],
         credit: "監督: 森田芳光",
         role: "主演",
         note: "江國香織の小説の映画化。ドランクドラゴンの塚地武雅が、佐々木蔵之介とのW主演で仲のよい兄弟を演じた。",
@@ -877,7 +877,7 @@ export const dramaBlocks: Block[] = [
       {
         title: "裸の大将",
         date: "2007-09-01",
-        by: ["塚地武雅"],
+        by: ["p:jinrikisha-drunkdragon-2"],
         credit: "フジテレビ系",
         role: "主演・山下清",
         note: "放浪の画家・山下清を描く人情ドラマの新シリーズ。ドランクドラゴンの塚地武雅が主役を引き継いだ。",

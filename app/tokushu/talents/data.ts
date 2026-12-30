@@ -240,7 +240,7 @@ export const uta: Feature = {
         },
         {
           name: "杵渕はな",
-          who: ["杵渕はな（はなしょー）"],
+          who: ["p:ohtapro-m1-19341-2"],
           meta: "2020年末ごろから歌うま芸人として注目",
           body: "歌の仕事が増え、5000円だった月収が20万円になったと2021年にテレビ番組で明かした。「THEカラオケ★バトル」にも出場している。",
           sources: [
@@ -323,7 +323,7 @@ export const engi: Feature = {
         },
         {
           name: "いかりや長介",
-          who: ["いかりや長介（ザ・ドリフターズ）"],
+          who: ["p:ikariyachosuke", "g:drifters"],
           meta: "第22回日本アカデミー賞 最優秀助演男優賞『踊る大捜査線 THE MOVIE』",
           body: "1987年の大河ドラマ『独眼竜政宗』から本格的に俳優業を始めた。『踊る大捜査線』ではベテラン刑事の和久平八郎を演じ、若い世代にも支持された。",
           sources: [wiki("いかりや長介")],
@@ -344,7 +344,7 @@ export const engi: Feature = {
         },
         {
           name: "飯尾和樹",
-          who: ["飯尾和樹（ずん）"],
+          who: ["p:asai-zun-1", "g:asai-zun"],
           meta: "第65回ブルーリボン賞 助演男優賞『沈黙のパレード』",
           body: "2022年公開の「ガリレオ」シリーズの映画で受賞した。",
           sources: [BLUE_RIBBON, wiki("飯尾和樹")],
@@ -386,7 +386,7 @@ export const engi: Feature = {
         },
         {
           name: "伊東四朗",
-          who: ["伊東四朗"],
+          who: ["p:itoshiro"],
           meta: "2007年 報知映画賞 助演男優賞『しゃべれどもしゃべれども』『舞妓Haaaan!!!』",
           body: "てんぷくトリオのメンバーとして人気を得た喜劇役者。舞台でも1990年に『雪之丞変化』で菊田一夫演劇賞を受けた。",
           sources: [wiki("伊東四朗")],
@@ -467,7 +467,7 @@ export const ikemen: Feature = {
       entries: [
         ranked(
           "田村亮",
-          ["田村亮"],
+          ["p:tamuraryo"],
           "2000〜2002年度 1位",
           "ランキングが始まった年から3年続けて1位になり、最初に殿堂入りした。"
         ),
@@ -539,13 +539,13 @@ export const ikemen: Feature = {
         ),
         ranked(
           "加藤浩次",
-          ["加藤浩次（極楽とんぼ）"],
+          ["p:katokoji", "g:gokurakutombo"],
           "2001年度 2位",
           "2000年度は3位で、2年続けて上位に入った。"
         ),
         ranked(
           "西野亮廣",
-          ["西野亮廣", "g:kingkong"],
+          ["p:nishinoakihiro", "g:kingkong"],
           "2002〜2005年度 2位",
           "4年続けて2位。2019年度にも4位に入った。"
         ),
@@ -797,7 +797,7 @@ export const eUma: Feature = {
         },
         {
           name: "西野亮廣",
-          who: ["西野亮廣", "g:kingkong"],
+          who: ["p:nishinoakihiro", "g:kingkong"],
           meta: "2009年 『Dr.インクの星空キネマ』で絵本作家デビュー",
           body: "タモリの助言をきっかけに独学で絵を学び、約5年かけて最初の絵本を描いた。2016年の『えんとつ町のプペル』は2020年に映画になった。",
           sources: [wiki("西野亮廣")],
@@ -824,7 +824,7 @@ export const eUma: Feature = {
         },
         {
           name: "木梨憲武",
-          who: ["木梨憲武（とんねるず）"],
+          who: ["p:kinashinoritake", "g:tunnels"],
           meta: "2014〜2016年、2018〜2022年に全国を回る個展を開催",
           body: "ニューヨークとロンドンでも個展を開いた。2018年からの『木梨憲武展 Timing -瞬間の光り-』は、全国の美術館を回って上野の森美術館で締めくくった。",
           sources: [wiki("木梨憲武")],

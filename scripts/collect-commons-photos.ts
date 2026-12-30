@@ -27,6 +27,9 @@ const EXCLUDED = new Set([
   "p:machiurapink", // 2人の写真
   "p:adachi", // ワチュワナドゥの2人の写真
   "p:yoshikosan", // ワチュワナドゥの2人の写真
+  "p:miyasakohiroyuki", // 串カツ店の店頭の写真
+  "p:takahirakuruma", // 令和ロマンの2人の写真
+  "p:ikariyachosuke", // ザ・ドリフターズの集合写真
 ])
 // 記事の代表画像が本人の写真ではないもの（花・飲み物・劇場・家紋・ロゴ）
 const NOT_PORTRAIT =

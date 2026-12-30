@@ -1,0 +1,2522 @@
+{
+  "people": [
+    {
+      "id": "miyasakohiroyuki",
+      "name": "宮迫博之",
+      "reading": "みやさこ ひろゆき",
+      "source_ids": ["wikipedia:宮迫博之"]
+    },
+    {
+      "id": "tamuraatsushi",
+      "name": "田村淳",
+      "reading": "たむら あつし",
+      "agency_id": "yoshimoto",
+      "source_ids": ["wikipedia:田村淳"]
+    },
+    {
+      "id": "tamuraryo",
+      "name": "田村亮",
+      "reading": "たむら りょう",
+      "source_ids": ["wikipedia:田村亮 (お笑い芸人)"]
+    },
+    {
+      "id": "ishibashitakaaki",
+      "name": "石橋貴明",
+      "reading": "いしばし たかあき",
+      "source_ids": ["wikipedia:石橋貴明"]
+    },
+    {
+      "id": "kinashinoritake",
+      "name": "木梨憲武",
+      "reading": "きなし のりたけ",
+      "source_ids": ["wikipedia:木梨憲武"]
+    },
+    {
+      "id": "mimuramasakazu",
+      "name": "三村マサカズ",
+      "reading": "みむら まさかず",
+      "aliases": ["三村勝和"],
+      "source_ids": ["wikipedia:三村マサカズ"]
+    },
+    {
+      "id": "otakekazuki",
+      "name": "大竹一樹",
+      "reading": "おおたけ かずき",
+      "source_ids": ["wikipedia:大竹一樹"]
+    },
+    {
+      "id": "katokoji",
+      "name": "加藤浩次",
+      "reading": "かとう こうじ",
+      "source_ids": ["wikipedia:加藤浩次"]
+    },
+    {
+      "id": "katagirijin",
+      "name": "片桐仁",
+      "reading": "かたぎり じん",
+      "agency_id": "twinkle",
+      "source_ids": ["wikipedia:片桐仁"]
+    },
+    {
+      "id": "kobayashikentaro",
+      "name": "小林賢太郎",
+      "reading": "こばやし けんたろう",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia:小林賢太郎"]
+    },
+    {
+      "id": "kosakadaimaou",
+      "name": "古坂大魔王",
+      "reading": "こさかだいまおう",
+      "source_ids": ["wikipedia:古坂大魔王"]
+    },
+    {
+      "id": "kojimashinobu",
+      "name": "小島忍",
+      "reading": "こじま しのぶ",
+      "birth_date": "1973-05-29",
+      "source_ids": ["wikipedia:底ぬけAIR-LINE"]
+    },
+    {
+      "id": "murashimaryo",
+      "name": "村島亮",
+      "reading": "むらしま りょう",
+      "birth_date": "1973-08-09",
+      "source_ids": ["wikipedia:底ぬけAIR-LINE"]
+    },
+    {
+      "id": "irieshinya",
+      "name": "入江慎也",
+      "reading": "いりえ しんや",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia:入江慎也"]
+    },
+    {
+      "id": "nishinoakihiro",
+      "name": "西野亮廣",
+      "reading": "にしの あきひろ",
+      "source_ids": ["wikipedia:西野亮廣"]
+    },
+    {
+      "id": "komiyahironobu",
+      "name": "小宮浩信",
+      "reading": "こみや ひろのぶ",
+      "agency_id": "maseki",
+      "source_ids": ["wikipedia:小宮浩信"]
+    },
+    {
+      "id": "takahirakuruma",
+      "name": "髙比良くるま",
+      "reading": "たかひら くるま",
+      "source_ids": ["wikipedia:髙比良くるま"]
+    },
+    {
+      "id": "gaku",
+      "name": "ガク",
+      "reading": "がく",
+      "agency_id": "jinrikisha",
+      "birth_date": "1990-12-03",
+      "source_ids": ["wikipedia:真空ジェシカ"]
+    },
+    {
+      "id": "hanakikyo",
+      "name": "花紀京",
+      "reading": "はなき きょう",
+      "agency_id": "yoshimoto",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:花紀京"]
+    },
+    {
+      "id": "akatsu",
+      "name": "あかつ",
+      "reading": "あかつ",
+      "source_ids": ["wikipedia:あかつ"]
+    },
+    {
+      "id": "aokisayaka",
+      "name": "青木さやか",
+      "reading": "あおき さやか",
+      "agency_id": "watanabe",
+      "source_ids": ["wikipedia:青木さやか"]
+    },
+    {
+      "id": "mochidakoshihikari",
+      "name": "餅田コシヒカリ",
+      "reading": "もちだ こしひかり",
+      "agency_id": "shochiku",
+      "source_ids": ["wikipedia:餅田コシヒカリ"]
+    },
+    {
+      "id": "debittoito",
+      "name": "デビット伊東",
+      "reading": "でびっと いとう",
+      "birth_date": "1966-08-12",
+      "birthplace": "埼玉県",
+      "source_ids": ["wikipedia:デビット伊東"]
+    },
+    {
+      "id": "hiromi",
+      "name": "ヒロミ",
+      "reading": "ひろみ",
+      "source_ids": ["wikipedia:ヒロミ"]
+    },
+    {
+      "id": "misutachin",
+      "name": "ミスターちん",
+      "reading": "みすたーちん",
+      "birth_date": "1963-10-17",
+      "birthplace": "大阪府",
+      "source_ids": ["wikipedia:ミスターちん"]
+    },
+    {
+      "id": "ikariyachosuke",
+      "name": "いかりや長介",
+      "reading": "いかりや ちょうすけ",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:いかりや長介"]
+    },
+    {
+      "id": "katocha",
+      "name": "加藤茶",
+      "reading": "かとう ちゃ",
+      "source_ids": ["wikipedia:加藤茶"]
+    },
+    {
+      "id": "shimuraken",
+      "name": "志村けん",
+      "reading": "しむら けん",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:志村けん"]
+    },
+    {
+      "id": "takagibu",
+      "name": "高木ブー",
+      "reading": "たかぎ ぶー",
+      "source_ids": ["wikipedia:高木ブー"]
+    },
+    {
+      "id": "nakamotokoji",
+      "name": "仲本工事",
+      "reading": "なかもと こうじ",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:仲本工事"]
+    },
+    {
+      "id": "araichu",
+      "name": "荒井注",
+      "reading": "あらい ちゅう",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:荒井注"]
+    },
+    {
+      "id": "itoshiro",
+      "name": "伊東四朗",
+      "reading": "いとう しろう",
+      "source_ids": ["wikipedia:伊東四朗"]
+    },
+    {
+      "id": "minamishinsuke",
+      "name": "三波伸介",
+      "reading": "みなみ しんすけ",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:三波伸介 (初代)"]
+    },
+    {
+      "id": "totsukamutsuo",
+      "name": "戸塚睦夫",
+      "reading": "とつか むつお",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:戸塚睦夫"]
+    },
+    {
+      "id": "hayashiyakosome4",
+      "name": "林家小染（4代目）",
+      "reading": "はやしや こそめ",
+      "agency_id": "yoshimoto",
+      "birth_date": "1947-06-11",
+      "birthplace": "大阪府",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:林家小染 (4代目)"]
+    },
+    {
+      "id": "yamadatomokazu",
+      "name": "山田知一",
+      "reading": "やまだ ともかず",
+      "aliases": ["やまだともカズ"],
+      "birth_date": "1973-09-25",
+      "source_ids": ["wikipedia:ビリジアン (お笑いコンビ)"]
+    },
+    {
+      "id": "kaneshigetakashi",
+      "name": "カネシゲタカシ",
+      "reading": "かねしげ たかし",
+      "birth_date": "1975-10-22",
+      "birthplace": "大阪府",
+      "activity_status": "retired",
+      "source_ids": ["wikipedia:カネシゲタカシ"]
+    },
+    {
+      "id": "matsumurahiroshi",
+      "name": "松村博司",
+      "reading": "まつむら ひろし",
+      "birth_date": "1970-08-09",
+      "source_ids": ["wikipedia:スミス夫人"]
+    },
+    {
+      "id": "sugiyamayuka",
+      "name": "杉山優華",
+      "reading": "すぎやま ゆうか",
+      "source_ids": ["wikipedia:杉山優華"]
+    },
+    {
+      "id": "matsushitachihiro",
+      "name": "松下千紘",
+      "reading": "まつした ちひろ",
+      "source_ids": ["wikipedia:松下千紘"]
+    },
+    {
+      "id": "shiyori",
+      "name": "しより",
+      "reading": "しより",
+      "source_ids": ["wikipedia:しより"]
+    },
+    {
+      "id": "yoshiokakumiko",
+      "name": "吉岡久美子",
+      "reading": "よしおか くみこ",
+      "source_ids": ["wikipedia:吉岡久美子"]
+    },
+    {
+      "id": "mizumoriion",
+      "name": "水森依音",
+      "reading": "みずもり いおん",
+      "source_ids": ["wikipedia:水森依音"]
+    },
+    {
+      "id": "itoharasayaka",
+      "name": "糸原沙也加",
+      "reading": "いとはら さやか",
+      "source_ids": ["wikipedia:糸原沙也加"]
+    },
+    {
+      "id": "miyazon",
+      "name": "みやぞん",
+      "reading": "みやぞん",
+      "source_ids": ["wikipedia:みやぞん"]
+    },
+    {
+      "id": "nonomurayukiko",
+      "name": "野々村友紀子",
+      "reading": "ののむら ゆきこ",
+      "source_ids": ["wikipedia:野々村友紀子"]
+    },
+    {
+      "id": "takasomiki",
+      "name": "高僧美喜",
+      "reading": "たかそう みき",
+      "birth_date": "1974-11-05",
+      "source_ids": ["wikipedia:高僧・野々村"]
+    },
+    {
+      "id": "ijuinhikaru",
+      "name": "伊集院光",
+      "reading": "いじゅういん ひかる",
+      "source_ids": ["wikipedia:伊集院光"]
+    },
+    {
+      "id": "nakayamahideyuki",
+      "name": "中山秀征",
+      "reading": "なかやま ひでゆき",
+      "agency_id": "watanabe",
+      "source_ids": ["wikipedia:中山秀征"]
+    },
+    {
+      "id": "matsunodaisuke",
+      "name": "松野大介",
+      "reading": "まつの だいすけ",
+      "birth_date": "1964-02-05",
+      "birthplace": "神奈川県",
+      "source_ids": ["wikipedia:松野大介"]
+    },
+    {
+      "id": "obon",
+      "name": "おぼん",
+      "reading": "おぼん",
+      "birth_date": "1949-02-02",
+      "source_ids": ["wikipedia:おぼん・こぼん"]
+    },
+    {
+      "id": "kobon",
+      "name": "こぼん",
+      "reading": "こぼん",
+      "birth_date": "1948-12-24",
+      "source_ids": ["wikipedia:おぼん・こぼん"]
+    },
+    {
+      "id": "cherryyoshitake",
+      "name": "チェリー吉武",
+      "reading": "ちぇりー よしたけ",
+      "source_ids": ["wikipedia:チェリー吉武"]
+    },
+    {
+      "id": "yubijjapopopo",
+      "name": "ユビッジャ・ポポポー",
+      "reading": "ゆびっじゃ・ぽぽぽー",
+      "source_ids": ["wikipedia:ユビッジャ・ポポポー"]
+    },
+    {
+      "id": "nennen",
+      "name": "ねんねん",
+      "reading": "ねんねん",
+      "agency_id": "newstaff",
+      "birth_date": "1983-09-01",
+      "source_ids": ["wikipedia:ひよしなかよし"]
+    },
+    {
+      "id": "ishizukatoshihiko",
+      "name": "石塚利彦",
+      "reading": "いしづか としひこ",
+      "agency_id": "newstaff",
+      "birth_date": "1983-06-16",
+      "source_ids": ["wikipedia:ひよしなかよし"]
+    },
+    {
+      "id": "shofukuteitsurube",
+      "name": "笑福亭鶴瓶",
+      "reading": "しょうふくてい つるべ",
+      "agency_id": "shochiku",
+      "birth_date": "1951-12-23",
+      "birthplace": "大阪府",
+      "source_ids": ["wikipedia:笑福亭鶴瓶"]
+    },
+    {
+      "id": "tatekawashiraku",
+      "name": "立川志らく",
+      "reading": "たてかわ しらく",
+      "agency_id": "watanabe",
+      "birth_date": "1963-08-16",
+      "birthplace": "東京都",
+      "source_ids": ["wikipedia:立川志らく"]
+    },
+    {
+      "id": "shunputeiichinosuke",
+      "name": "春風亭一之輔",
+      "reading": "しゅんぷうてい いちのすけ",
+      "agency_id": "watanabe",
+      "birth_date": "1978-01-28",
+      "birthplace": "千葉県",
+      "source_ids": ["wikipedia:春風亭一之輔"]
+    },
+    {
+      "id": "ouekunihiro",
+      "name": "大上邦博",
+      "reading": "おおうえ くにひろ",
+      "birth_date": "1973-08-07",
+      "source_ids": ["wikipedia:ハリガネロック"]
+    },
+    {
+      "id": "tetsu",
+      "name": "テツ",
+      "reading": "てつ",
+      "birth_date": "1970-05-09",
+      "birthplace": "滋賀県",
+      "source_ids": ["wikipedia:テツandトモ"]
+    },
+    {
+      "id": "tomo",
+      "name": "トモ",
+      "reading": "とも",
+      "birth_date": "1970-05-10",
+      "birthplace": "山形県",
+      "source_ids": ["wikipedia:テツandトモ"]
+    },
+    {
+      "id": "sumidamiho",
+      "name": "隅田美保",
+      "reading": "すみだ みほ",
+      "birth_date": "1975-11-29",
+      "source_ids": ["wikipedia:アジアン"]
+    },
+    {
+      "id": "kanatasatomi",
+      "name": "彼方さとみ",
+      "reading": "かなた さとみ",
+      "birth_date": "1970-04-01",
+      "source_ids": ["wikipedia:変ホ長調 (お笑いコンビ)"]
+    },
+    {
+      "id": "odahitomi",
+      "name": "小田ひとみ",
+      "reading": "おだ ひとみ",
+      "birth_date": "1965-02-24",
+      "source_ids": ["wikipedia:変ホ長調 (お笑いコンビ)"]
+    },
+    {
+      "id": "kondoharuna",
+      "name": "近藤春菜",
+      "reading": "こんどう はるな",
+      "source_ids": ["wikipedia:近藤春菜"]
+    },
+    {
+      "id": "minowaharuka",
+      "name": "箕輪はるか",
+      "reading": "みのわ はるか",
+      "source_ids": ["wikipedia:箕輪はるか"]
+    },
+    {
+      "id": "matsuoyosuke",
+      "name": "松尾陽介",
+      "reading": "まつお ようすけ",
+      "birth_date": "1977-01-28",
+      "source_ids": ["wikipedia:ザブングル (お笑いコンビ)"]
+    },
+    {
+      "id": "fukudakaoru",
+      "name": "福田薫",
+      "reading": "ふくだ かおる",
+      "birth_date": "1978-05-12",
+      "source_ids": ["wikipedia:U字工事"]
+    },
+    {
+      "id": "mashikotakuro",
+      "name": "益子卓郎",
+      "reading": "ましこ たくろう",
+      "birth_date": "1978-06-16",
+      "source_ids": ["wikipedia:U字工事"]
+    },
+    {
+      "id": "hiraifaraohikaru",
+      "name": "平井“ファラオ”光",
+      "reading": "ひらい ふぁらお ひかる",
+      "birth_date": "1984-03-21",
+      "source_ids": ["wikipedia:馬鹿よ貴方は"]
+    },
+    {
+      "id": "moritatetsuya",
+      "name": "森田哲矢",
+      "reading": "もりた てつや",
+      "source_ids": ["wikipedia:森田哲矢"]
+    },
+    {
+      "id": "higashibukuro",
+      "name": "東ブクロ",
+      "reading": "ひがし ぶくろ",
+      "source_ids": ["wikipedia:東ブクロ"]
+    },
+    {
+      "id": "shimizumakoto",
+      "name": "清水誠",
+      "reading": "しみず まこと",
+      "agency_id": "titan",
+      "birth_date": "1984-02-23",
+      "source_ids": ["wikipedia:キュウ"]
+    },
+    {
+      "id": "piro",
+      "name": "ぴろ",
+      "reading": "ぴろ",
+      "agency_id": "titan",
+      "birth_date": "1986-05-04",
+      "source_ids": ["wikipedia:キュウ"]
+    },
+    {
+      "id": "takasakuniyasu",
+      "name": "高佐一慈",
+      "reading": "たかさ くにやす",
+      "birth_date": "1980-09-02",
+      "source_ids": ["wikipedia:ザ・ギース"]
+    },
+    {
+      "id": "ozekitakafumi",
+      "name": "尾関高文",
+      "reading": "おぜき たかふみ",
+      "birth_date": "1977-08-06",
+      "source_ids": ["wikipedia:ザ・ギース"]
+    },
+    {
+      "id": "kimototakehiro",
+      "name": "木本武宏",
+      "reading": "きもと たけひろ",
+      "source_ids": ["wikipedia:木本武宏"]
+    },
+    {
+      "id": "kinoshitatakayuki",
+      "name": "木下隆行",
+      "reading": "きのした たかゆき",
+      "source_ids": ["wikipedia:木下隆行"]
+    },
+    {
+      "id": "takahashikenichi",
+      "name": "高橋健一",
+      "reading": "たかはし けんいち",
+      "source_ids": ["wikipedia:高橋健一 (お笑い芸人)"]
+    },
+    {
+      "id": "yatsuiichiro",
+      "name": "やついいちろう",
+      "reading": "やつい いちろう",
+      "source_ids": ["wikipedia:やついいちろう"]
+    },
+    {
+      "id": "imadachisusumu",
+      "name": "今立進",
+      "reading": "いまだち すすむ",
+      "source_ids": ["wikipedia:今立進"]
+    },
+    {
+      "id": "aiamunoda",
+      "name": "アイアム野田",
+      "reading": "あいあむ のだ",
+      "agency_id": "jinrikisha",
+      "source_ids": ["wikipedia:アイアム野田"]
+    },
+    {
+      "id": "ookawara",
+      "name": "おおかわら",
+      "reading": "おおかわら",
+      "agency_id": "jinrikisha",
+      "source_ids": ["wikipedia:おおかわら"]
+    },
+    {
+      "id": "aiamuwada",
+      "name": "アイアム和田",
+      "reading": "あいあむ わだ",
+      "agency_id": "jinrikisha",
+      "source_ids": ["wikipedia:アイアム和田"]
+    },
+    {
+      "id": "tsukamotonaoki",
+      "name": "塚本直毅",
+      "reading": "つかもと なおき",
+      "birth_date": "1984-12-28",
+      "source_ids": ["wikipedia:ラブレターズ"]
+    },
+    {
+      "id": "tameguchiyutaro",
+      "name": "溜口佑太朗",
+      "reading": "ためぐち ゆうたろう",
+      "birth_date": "1985-01-19",
+      "source_ids": ["wikipedia:ラブレターズ"]
+    },
+    {
+      "id": "asuwataigi",
+      "name": "阿諏訪泰義",
+      "reading": "あすわ たいぎ",
+      "birth_date": "1983-01-08",
+      "source_ids": ["wikipedia:うしろシティ"]
+    },
+    {
+      "id": "harashinichi",
+      "name": "原慎一",
+      "reading": "はら しんいち",
+      "source_ids": ["wikipedia:原慎一"]
+    },
+    {
+      "id": "sunagawateiichiro",
+      "name": "砂川禎一郎",
+      "reading": "すながわ ていいちろう",
+      "source_ids": ["wikipedia:砂川禎一郎"]
+    },
+    {
+      "id": "okadayukio",
+      "name": "岡田幸生",
+      "reading": "おかだ ゆきお",
+      "birth_date": "1979-01-29",
+      "source_ids": ["wikipedia:夜ふかしの会"]
+    },
+    {
+      "id": "uchidatakafumi",
+      "name": "内田崇文",
+      "reading": "うちだ たかふみ",
+      "source_ids": ["wikipedia:夜ふかしの会"]
+    },
+    {
+      "id": "hondakazuyuki",
+      "name": "本田和之",
+      "reading": "ほんだ かずゆき",
+      "birth_date": "1987-12-08",
+      "source_ids": ["wikipedia:巨匠 (お笑いコンビ)"]
+    },
+    {
+      "id": "fujiwarawarafuji",
+      "name": "ふぢわら",
+      "reading": "ふじわら",
+      "birth_date": "1984-05-21",
+      "source_ids": ["wikipedia:わらふぢなるお"]
+    },
+    {
+      "id": "saitonaoki",
+      "name": "サイトウナオキ",
+      "reading": "さいとう なおき",
+      "birth_date": "1980-03-26",
+      "source_ids": ["wikipedia:ゾフィー (お笑いコンビ)"]
+    },
+    {
+      "id": "yazaki",
+      "name": "ヤザキ",
+      "reading": "やざき",
+      "birth_date": "1996-09-24",
+      "source_ids": ["wikipedia:ゼンモンキー"]
+    },
+    {
+      "id": "muramatsu",
+      "name": "むらまつ",
+      "reading": "むらまつ",
+      "birth_date": "1997-02-10",
+      "source_ids": ["wikipedia:ゼンモンキー"]
+    },
+    {
+      "id": "nagai",
+      "name": "永井",
+      "reading": "ながい",
+      "agency_id": "grape",
+      "birth_date": "2000-08-08",
+      "source_ids": ["wikipedia:ヤッホイ"]
+    },
+    {
+      "id": "izumi",
+      "name": "泉",
+      "reading": "いずみ",
+      "agency_id": "grape",
+      "birth_date": "2000-04-05",
+      "source_ids": ["wikipedia:ヤッホイ"]
+    },
+    {
+      "id": "iiharaaryoya",
+      "name": "飯原僚也",
+      "reading": "いはら りょうや",
+      "birth_date": "1998-06-02",
+      "source_ids": ["wikipedia:ダウ90000"]
+    },
+    {
+      "id": "ueharayuta",
+      "name": "上原佑太",
+      "reading": "うえはら ゆうた",
+      "birth_date": "1998-10-06",
+      "source_ids": ["wikipedia:ダウ90000"]
+    },
+    {
+      "id": "michigamitamaki",
+      "name": "道上珠妃",
+      "reading": "みちがみ たまき",
+      "birth_date": "1998-10-02",
+      "source_ids": ["wikipedia:ダウ90000"]
+    },
+    {
+      "id": "kutsunaayaka",
+      "name": "忽那文香",
+      "reading": "くつな あやか",
+      "birth_date": "1999-04-10",
+      "source_ids": ["wikipedia:ダウ90000"]
+    },
+    {
+      "id": "shimanakatakumi",
+      "name": "嶋仲拓巳",
+      "reading": "しまなか たくみ",
+      "birth_date": "1988-01-07",
+      "source_ids": ["wikipedia:ヤング (お笑いコンビ)"]
+    },
+    {
+      "id": "teradaakihiro",
+      "name": "寺田晃弘",
+      "reading": "てらだ あきひろ",
+      "birth_date": "1988-01-20",
+      "source_ids": ["wikipedia:ヤング (お笑いコンビ)"]
+    },
+    {
+      "id": "misutomohiro",
+      "name": "三須友博",
+      "reading": "みす ともひろ",
+      "birth_date": "1981-08-31",
+      "source_ids": ["wikipedia:ガリバートンネル (お笑いコンビ)"]
+    },
+    {
+      "id": "seiko",
+      "name": "誠子",
+      "reading": "せいこ",
+      "birth_date": "1988-12-04",
+      "source_ids": ["wikipedia:尼神インター"]
+    },
+    {
+      "id": "kasha",
+      "name": "かーしゃ",
+      "reading": "かーしゃ",
+      "birth_date": "1988-04-27",
+      "source_ids": ["wikipedia:ジャイアントジャイアン"]
+    },
+    {
+      "id": "sakatabakery",
+      "name": "阪田ベーカリー",
+      "reading": "さかた べーかりー",
+      "birth_date": "1995-12-26",
+      "source_ids": ["wikipedia:赤もみじ"]
+    },
+    {
+      "id": "iguchibatsumaru",
+      "name": "井口バツ丸",
+      "reading": "いぐち ばつまる",
+      "birth_date": "1993-03-18",
+      "source_ids": ["wikipedia:ハノーバー (お笑いコンビ)"]
+    },
+    {
+      "id": "shimizukaname",
+      "name": "清水香奈芽",
+      "reading": "しみず かなめ",
+      "birth_date": "1997-08-02",
+      "source_ids": ["wikipedia:ハイツ友の会"]
+    },
+    {
+      "id": "hamanomasahiro",
+      "name": "濵野将大",
+      "reading": "はまの まさひろ",
+      "birth_date": "1994-09-27",
+      "source_ids": ["wikipedia:ハマノとヘンミ"]
+    },
+    {
+      "id": "henmiryosuke",
+      "name": "へんみ亮介",
+      "reading": "へんみ りょうすけ",
+      "birth_date": "1996-01-25",
+      "source_ids": ["wikipedia:ハマノとヘンミ"]
+    },
+    {
+      "id": "tomisatto",
+      "name": "トミサット",
+      "reading": "とみさっと",
+      "birth_date": "1993-04-13",
+      "source_ids": ["wikipedia:センチネル (お笑いコンビ)"]
+    },
+    {
+      "id": "taisei",
+      "name": "大誠",
+      "reading": "たいせい",
+      "birth_date": "1993-11-25",
+      "source_ids": ["wikipedia:センチネル (お笑いコンビ)"]
+    },
+    {
+      "id": "muneta",
+      "name": "ムネタ",
+      "reading": "むねた",
+      "birth_date": "1986-07-05",
+      "source_ids": ["wikipedia:ムネタ"]
+    },
+    {
+      "id": "mochizukitakahiro",
+      "name": "望月隆寛",
+      "reading": "もちづき たかひろ",
+      "birth_date": "1987-12-07",
+      "source_ids": ["wikipedia:ダニエルズ"]
+    },
+    {
+      "id": "sakamaki",
+      "name": "さかまき",
+      "reading": "さかまき",
+      "birth_date": "1982-06-30",
+      "source_ids": ["wikipedia:マッハスピード豪速球"]
+    },
+    {
+      "id": "gantasan",
+      "name": "ガン太さん",
+      "reading": "がんたさん",
+      "birth_date": "1984-06-08",
+      "source_ids": ["wikipedia:マッハスピード豪速球"]
+    },
+    {
+      "id": "ami",
+      "name": "粗大アミ",
+      "reading": "そだい あみ",
+      "aliases": ["アミ"],
+      "birth_date": "1992-11-20",
+      "source_ids": ["wikipedia:ポンループ"]
+    },
+    {
+      "id": "komattemasusuzuki",
+      "name": "こまってます鈴木",
+      "reading": "こまってます すずき",
+      "birth_date": "1989-06-24",
+      "source_ids": ["wikipedia:ポンループ"]
+    },
+    {
+      "id": "sakaishun",
+      "name": "酒井駿",
+      "reading": "さかい しゅん",
+      "birth_date": "1992-01-20",
+      "source_ids": ["wikipedia:ネギゴリラ"]
+    },
+    {
+      "id": "fukudamirusen",
+      "name": "福田ミルセン",
+      "reading": "ふくだ みるせん",
+      "birth_date": "1996-10-17",
+      "source_ids": ["wikipedia:群青団地"]
+    },
+    {
+      "id": "nishidaryo",
+      "name": "西田涼",
+      "reading": "にしだ りょう",
+      "birth_date": "1993-06-09",
+      "source_ids": ["wikipedia:キャプテンバイソン"]
+    },
+    {
+      "id": "komodadragon",
+      "name": "コモダドラゴン",
+      "reading": "こもだどらごん",
+      "birth_date": "1991-03-15",
+      "source_ids": ["wikipedia:ポテトカレッジ"]
+    },
+    {
+      "id": "kiyo",
+      "name": "きよ",
+      "reading": "きよ",
+      "birth_date": "1989-10-10",
+      "source_ids": ["wikipedia:ポテトカレッジ"]
+    },
+    {
+      "id": "matsuyamahiroki",
+      "name": "松山弘樹",
+      "reading": "まつやま ひろき",
+      "birth_date": "1992-01-29",
+      "source_ids": ["wikipedia:サルベース"]
+    },
+    {
+      "id": "oritatomohisa",
+      "name": "折田智久",
+      "reading": "おりた ともひさ",
+      "birth_date": "1991-06-19",
+      "source_ids": ["wikipedia:サルベース"]
+    },
+    {
+      "id": "tomoyappu",
+      "name": "ともやっぷ",
+      "reading": "ともやっぷ",
+      "birth_date": "1992-11-30",
+      "source_ids": ["wikipedia:サルベース"]
+    },
+    {
+      "id": "tokishintaro",
+      "name": "土岐真太郎",
+      "reading": "とき しんたろう",
+      "birth_date": "1994-09-21",
+      "source_ids": ["wikipedia:フランツ (お笑いコンビ)"]
+    },
+    {
+      "id": "babakengo",
+      "name": "馬場健吾",
+      "reading": "ばば けんご",
+      "birth_date": "1994-07-19",
+      "source_ids": ["wikipedia:フランツ (お笑いコンビ)"]
+    },
+    {
+      "id": "hiroshinewcrepe",
+      "name": "ひろし",
+      "reading": "ひろし",
+      "birth_date": "1985-10-25",
+      "source_ids": ["wikipedia:にゅ〜くれ〜ぷ"]
+    },
+    {
+      "id": "bepputomohiko",
+      "name": "別府ともひこ",
+      "reading": "べっぷ ともひこ",
+      "birth_date": "1990-07-09",
+      "source_ids": ["wikipedia:エイトブリッジ"]
+    },
+    {
+      "id": "sasaguritakashi",
+      "name": "篠栗たかし",
+      "reading": "ささぐり たかし",
+      "birth_date": "1986-03-03",
+      "source_ids": ["wikipedia:エイトブリッジ"]
+    },
+    {
+      "id": "koikeojisan",
+      "name": "小池おじさん",
+      "reading": "こいけおじさん",
+      "birth_date": "1988-03-14",
+      "source_ids": ["wikipedia:きついとこいけ"]
+    },
+    {
+      "id": "saya",
+      "name": "サーヤ",
+      "reading": "さーや",
+      "source_ids": ["wikipedia:サーヤ (お笑い芸人)"]
+    },
+    {
+      "id": "nishida",
+      "name": "ニシダ",
+      "reading": "にしだ",
+      "source_ids": ["wikipedia:ニシダ"]
+    },
+    {
+      "id": "ryan",
+      "name": "リャン",
+      "reading": "りゃん",
+      "birth_date": "1977-08-02",
+      "source_ids": ["wikipedia:イー☆リャン"]
+    },
+    {
+      "id": "kaoru",
+      "name": "カオル",
+      "reading": "かおる",
+      "aliases": ["千葉カオル"],
+      "birth_date": "1978-09-05",
+      "source_ids": ["wikipedia:ダブルネーム"]
+    },
+    {
+      "id": "jodaburunemu",
+      "name": "ジョー",
+      "reading": "じょー",
+      "birth_date": "1979-11-19",
+      "source_ids": ["wikipedia:ダブルネーム"]
+    },
+    {
+      "id": "nabebkosu",
+      "name": "ナベ",
+      "reading": "なべ",
+      "source_ids": ["wikipedia:Bコース"]
+    },
+    {
+      "id": "yoshiorusanchiman",
+      "name": "よしお",
+      "reading": "よしお",
+      "birth_date": "1980-12-11",
+      "activity_status": "deceased",
+      "source_ids": ["wikipedia:ルサンチマン (お笑いコンビ)"]
+    },
+    {
+      "id": "iinumahiroki",
+      "name": "飯沼博貴",
+      "reading": "いいぬま ひろき",
+      "birth_date": "1984-08-28",
+      "source_ids": ["wikipedia:パニーニ (お笑いコンビ)"]
+    },
+    {
+      "id": "kobashifutotta",
+      "name": "小橋太っ太",
+      "reading": "こばし ふとった",
+      "birth_date": "1979-04-08",
+      "source_ids": ["wikipedia:3フランシスコ"]
+    },
+    {
+      "id": "kotakayamayoshihiro",
+      "name": "小高山善廣",
+      "reading": "こたかやま よしひろ",
+      "birth_date": "1979-04-02",
+      "source_ids": ["wikipedia:3フランシスコ"]
+    },
+    {
+      "id": "hobi",
+      "name": "ホビー",
+      "reading": "ほびー",
+      "birth_date": "1992-01-11",
+      "source_ids": ["wikipedia:アナクロニスティック"]
+    },
+    {
+      "id": "horokko-horita",
+      "name": "ほり太",
+      "reading": "ほりた",
+      "aliases": ["堀田訓幸"],
+      "birth_date": "1970-08-24",
+      "birthplace": "福岡県",
+      "activity_status": "active",
+      "source_ids": ["catalog:ホロッコ"]
+    },
+    {
+      "id": "yamasakishigotonin",
+      "name": "山﨑仕事人",
+      "reading": "やまさき しごとにん",
+      "aliases": ["山崎仕事人"],
+      "birth_date": "1982-08-02",
+      "birthplace": "鳥取県",
+      "activity_status": "active",
+      "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
+    }
+  ],
+  "groups": [
+    {
+      "id": "ameagari",
+      "name": "雨上がり決死隊",
+      "reading": "あめあがりけっしたい",
+      "group_type": "combi",
+      "formation_date": "1989",
+      "dissolution_date": "2021-08-17",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:雨上がり決死隊"]
+    },
+    {
+      "id": "londonboots",
+      "name": "ロンドンブーツ1号2号",
+      "reading": "ろんどんぶーついちごうにごう",
+      "group_type": "combi",
+      "formation_date": "1993",
+      "dissolution_date": "2025-06-24",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:ロンドンブーツ1号2号"]
+    },
+    {
+      "id": "tunnels",
+      "name": "とんねるず",
+      "reading": "とんねるず",
+      "group_type": "combi",
+      "formation_date": "1980",
+      "source_ids": ["wikipedia:とんねるず"]
+    },
+    {
+      "id": "summers",
+      "name": "さまぁ〜ず",
+      "reading": "さまぁーず",
+      "group_type": "combi",
+      "formation_date": "1988",
+      "source_ids": ["wikipedia:さまぁ〜ず"]
+    },
+    {
+      "id": "gokurakutombo",
+      "name": "極楽とんぼ",
+      "reading": "ごくらくとんぼ",
+      "group_type": "combi",
+      "formation_date": "1989-08",
+      "source_ids": ["wikipedia:極楽とんぼ"]
+    },
+    {
+      "id": "rahmens",
+      "name": "ラーメンズ",
+      "reading": "らーめんず",
+      "group_type": "combi",
+      "formation_date": "1996",
+      "source_ids": ["wikipedia:ラーメンズ"]
+    },
+    {
+      "id": "sokonukeairline",
+      "name": "底ぬけAIR-LINE",
+      "reading": "そこぬけえあらいん",
+      "group_type": "trio",
+      "formation_date": "1992",
+      "dissolution_date": "2003",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:底ぬけAIR-LINE"]
+    },
+    {
+      "id": "karateka",
+      "name": "カラテカ",
+      "reading": "からてか",
+      "group_type": "combi",
+      "formation_date": "1997",
+      "source_ids": ["wikipedia:カラテカ (お笑いコンビ)"]
+    },
+    {
+      "id": "hanasho",
+      "name": "はなしょー",
+      "reading": "はなしょー",
+      "group_type": "combi",
+      "formation_date": "2012",
+      "dissolution_date": "2022-04-06",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:はなしょー"]
+    },
+    {
+      "id": "b21special",
+      "name": "B21スペシャル",
+      "reading": "びーにじゅういちすぺしゃる",
+      "group_type": "trio",
+      "formation_date": "1986",
+      "source_ids": ["wikipedia:B21スペシャル"]
+    },
+    {
+      "id": "drifters",
+      "name": "ザ・ドリフターズ",
+      "reading": "ざ・どりふたーず",
+      "group_type": "unit",
+      "formation_date": "1956",
+      "source_ids": ["wikipedia:ザ・ドリフターズ"]
+    },
+    {
+      "id": "tenpukutrio",
+      "name": "てんぷくトリオ",
+      "reading": "てんぷくとりお",
+      "group_type": "trio",
+      "formation_date": "1961",
+      "dissolution_date": "1973",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:てんぷくトリオ"]
+    },
+    {
+      "id": "viridian",
+      "name": "ビリジアン",
+      "reading": "びりじあん",
+      "group_type": "combi",
+      "formation_date": "1993",
+      "dissolution_date": "2001",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:ビリジアン (お笑いコンビ)"]
+    },
+    {
+      "id": "dress",
+      "name": "ドレス",
+      "reading": "どれす",
+      "group_type": "combi",
+      "formation_date": "1995-01",
+      "dissolution_date": "1999-03",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:ドレス (お笑いコンビ)"]
+    },
+    {
+      "id": "smithfujin",
+      "name": "スミス夫人",
+      "reading": "すみすふじん",
+      "group_type": "combi",
+      "formation_date": "1989-08",
+      "dissolution_date": "2001",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:スミス夫人"]
+    },
+    {
+      "id": "tsubomidaikakumei",
+      "name": "つぼみ大革命",
+      "reading": "つぼみだいかくめい",
+      "group_type": "unit",
+      "formation_date": "2010-04-29",
+      "dissolution_date": "2025-07-05",
+      "activity_status": "disbanded",
+      "agency_id": "yoshimoto",
+      "source_ids": ["wikipedia:つぼみ大革命"]
+    },
+    {
+      "id": "anzenmanzai",
+      "name": "ANZEN漫才",
+      "reading": "あんぜんまんざい",
+      "group_type": "combi",
+      "formation_date": "2009",
+      "dissolution_date": "2024",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:ANZEN漫才"]
+    },
+    {
+      "id": "takasononomura",
+      "name": "高僧・野々村",
+      "reading": "たかそう・ののむら",
+      "group_type": "combi",
+      "formation_date": "1992",
+      "dissolution_date": "1999",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:高僧・野々村"]
+    },
+    {
+      "id": "abbrothers",
+      "name": "ABブラザーズ",
+      "reading": "えーびーぶらざーず",
+      "group_type": "combi",
+      "formation_date": "1985",
+      "dissolution_date": "1992",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:ABブラザーズ"]
+    },
+    {
+      "id": "obonkobon",
+      "name": "おぼん・こぼん",
+      "reading": "おぼん・こぼん",
+      "group_type": "combi",
+      "formation_date": "1965",
+      "source_ids": ["wikipedia:おぼん・こぼん"]
+    },
+    {
+      "id": "hiyoshinakayoshi",
+      "name": "ひよしなかよし",
+      "reading": "ひよしなかよし",
+      "group_type": "combi",
+      "formation_date": "2007",
+      "source_ids": ["wikipedia:ひよしなかよし"]
+    },
+    {
+      "id": "horokko",
+      "name": "ホロッコ",
+      "reading": "ほろっこ",
+      "group_type": "combi",
+      "formation_date": "1999-03",
+      "source_ids": ["catalog:ホロッコ"]
+    },
+    {
+      "id": "sensaaruman",
+      "name": "センサールマン",
+      "reading": "せんさーるまん",
+      "group_type": "combi",
+      "aliases": ["オレ・ラ・センサール"],
+      "formation_date": "2012-09-05",
+      "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
+    }
+  ],
+  "members": [
+    ["y9101", "ameagari", "former"],
+    ["miyasakohiroyuki", "ameagari", "former"],
+    ["tamuraatsushi", "londonboots", "former"],
+    ["tamuraryo", "londonboots", "former"],
+    ["ishibashitakaaki", "tunnels", "current"],
+    ["kinashinoritake", "tunnels", "current"],
+    ["mimuramasakazu", "summers", "current"],
+    ["otakekazuki", "summers", "current"],
+    ["y6195", "gokurakutombo", "current"],
+    ["katokoji", "gokurakutombo", "current"],
+    ["kobayashikentaro", "rahmens", "current"],
+    ["katagirijin", "rahmens", "current"],
+    ["kosakadaimaou", "sokonukeairline", "former"],
+    ["kojimashinobu", "sokonukeairline", "former"],
+    ["murashimaryo", "sokonukeairline", "former"],
+    ["y49", "karateka", "current"],
+    ["irieshinya", "karateka", "current"],
+    ["ohtapro-m1-19341-2", "hanasho", "former"],
+    ["shochiku-m1-40950-2", "hanasho", "former"],
+    ["hiromi", "b21special", "current"],
+    ["debittoito", "b21special", "current"],
+    ["misutachin", "b21special", "current"],
+    ["katocha", "drifters", "current"],
+    ["takagibu", "drifters", "current"],
+    ["ikariyachosuke", "drifters", "former"],
+    ["shimuraken", "drifters", "former"],
+    ["nakamotokoji", "drifters", "former"],
+    ["araichu", "drifters", "former"],
+    ["minamishinsuke", "tenpukutrio", "former"],
+    ["totsukamutsuo", "tenpukutrio", "former"],
+    ["itoshiro", "tenpukutrio", "former"],
+    ["yamadatomokazu", "viridian", "former"],
+    ["y663", "viridian", "former"],
+    ["kaneshigetakashi", "dress", "former"],
+    ["y38", "dress", "former"],
+    ["matsumurahiroshi", "smithfujin", "former"],
+    ["y85", "smithfujin", "former"],
+    ["sugiyamayuka", "tsubomidaikakumei", "former"],
+    ["matsushitachihiro", "tsubomidaikakumei", "former"],
+    ["shiyori", "tsubomidaikakumei", "former"],
+    ["yoshiokakumiko", "tsubomidaikakumei", "former"],
+    ["mizumoriion", "tsubomidaikakumei", "former"],
+    ["itoharasayaka", "tsubomidaikakumei", "former"],
+    ["y6581", "tsubomidaikakumei", "former"],
+    ["y5848", "tsubomidaikakumei", "former"],
+    ["miyazon", "anzenmanzai", "former"],
+    ["asai-arapon", "anzenmanzai", "former"],
+    ["takasomiki", "takasononomura", "former"],
+    ["nonomurayukiko", "takasononomura", "former"],
+    ["nakayamahideyuki", "abbrothers", "former"],
+    ["matsunodaisuke", "abbrothers", "former"],
+    ["obon", "obonkobon", "current"],
+    ["kobon", "obonkobon", "current"],
+    ["nennen", "hiyoshinakayoshi", "current"],
+    ["ishizukatoshihiko", "hiyoshinakayoshi", "current"],
+    ["nishinoakihiro", "kingkong", "current"],
+    ["komiyahironobu", "maseki-42", "current"],
+    ["y6648", "reiwaroman", "current"],
+    ["takahirakuruma", "reiwaroman", "current"],
+    ["gaku", "shinkujessica", "current"],
+    ["shochiku-onojimatooru", "kakenuketekeitora", "former"],
+    ["mochidakoshihikari", "kakenuketekeitora", "former"],
+    ["ouekunihiro", "harigane", "former"],
+    ["tetsu", "tetsutomo", "current"],
+    ["tomo", "tetsutomo", "current"],
+    ["sumidamiho", "asian", "former"],
+    ["y74", "license", "current"],
+    ["kanatasatomi", "henhochocho", "current"],
+    ["odahitomi", "henhochocho", "current"],
+    ["kondoharuna", "harisenbon", "current"],
+    ["minowaharuka", "harisenbon", "current"],
+    ["matsuoyosuke", "zabungle", "former"],
+    ["watanabe-40000008", "zabungle", "former"],
+    ["fukudakaoru", "ujikoji", "current"],
+    ["mashikotakuro", "ujikoji", "current"],
+    ["sunmusic-m1-43807-2", "bakayoanatawa", "current"],
+    ["hiraifaraohikaru", "bakayoanatawa", "current"],
+    ["moritatetsuya", "saraba", "current"],
+    ["higashibukuro", "saraba", "current"],
+    ["shimizumakoto", "kyu", "current"],
+    ["piro", "kyu", "current"],
+    ["takasakuniyasu", "thegeese", "current"],
+    ["ozekitakafumi", "thegeese", "current"],
+    ["kimototakehiro", "tko", "current"],
+    ["kinoshitatakayuki", "tko", "current"],
+    ["takahashikenichi", "kingofcomedy", "former"],
+    ["yatsuiichiro", "elecomic", "current"],
+    ["imadachisusumu", "elecomic", "current"],
+    ["aiamunoda", "onigashima", "current"],
+    ["ookawara", "onigashima", "current"],
+    ["aiamuwada", "onigashima", "current"],
+    ["tsukamotonaoki", "loveletters", "current"],
+    ["tameguchiyutaro", "loveletters", "current"],
+    ["asuwataigi", "ushirocity", "former"],
+    ["shochiku-kaneko", "ushirocity", "former"],
+    ["harashinichi", "yofukashi", "current"],
+    ["sunagawateiichiro", "yofukashi", "current"],
+    ["okadayukio", "yofukashi", "current"],
+    ["uchidatakafumi", "yofukashi", "current"],
+    ["hondakazuyuki", "kyosho", "former"],
+    ["fujiwarawarafuji", "warafujinaruo", "former"],
+    ["saitonaoki", "zoffy", "former"],
+    ["maseki-m1-29653-1", "zenmonkey", "former"],
+    ["yazaki", "zenmonkey", "former"],
+    ["muramatsu", "zenmonkey", "former"],
+    ["nagai", "yahhoi", "current"],
+    ["izumi", "yahhoi", "current"],
+    ["kanibubble-m1-24075-2", "dau90000", "current"],
+    ["iiharaaryoya", "dau90000", "current"],
+    ["ueharayuta", "dau90000", "current"],
+    ["michigamitamaki", "dau90000", "current"],
+    ["m1-35883-2", "dau90000", "current"],
+    ["kutsunaayaka", "dau90000", "current"],
+    ["kanibubble-m1-35885-2", "dau90000", "current"],
+    ["shimanakatakumi", "young", "current"],
+    ["teradaakihiro", "young", "current"],
+    ["y2842", "reiwakitaminami", "former"],
+    ["y6645", "synclock", "former"],
+    ["y6546", "synclock", "former"],
+    ["y6588", "gullivertunnel", "former"],
+    ["misutomohiro", "gullivertunnel", "former"],
+    ["seiko", "amakointer", "former"],
+    ["y3275", "amakointer", "former"],
+    ["kasha", "giantgian", "former"],
+    ["y9858", "tabatafujimoto", "former"],
+    ["y11089", "akamomiji", "former"],
+    ["sakatabakery", "akamomiji", "former"],
+    ["iguchibatsumaru", "hannover", "former"],
+    ["shochiku-sasuganifiba-2", "hannover", "former"],
+    ["shimizukaname", "heightstomonokai", "former"],
+    ["y7146", "heightstomonokai", "former"],
+    ["y10837", "kazokuchahan", "former"],
+    ["y10838", "kazokuchahan", "former"],
+    ["hamanomasahiro", "hamanotohenmi", "current"],
+    ["henmiryosuke", "hamanotohenmi", "current"],
+    ["tomisatto", "sentinel", "current"],
+    ["taisei", "sentinel", "current"],
+    ["muneta", "satsuki", "current"],
+    ["mochizukitakahiro", "daniels", "former"],
+    ["titan-asahi", "daniels", "former"],
+    ["sakamaki", "machspeed", "current"],
+    ["gantasan", "machspeed", "current"],
+    ["ami", "ponloop", "former"],
+    ["komattemasusuzuki", "ponloop", "former"],
+    ["sakaishun", "negigorilla", "former"],
+    ["jinrikisha-m1-37948-2", "negigorilla", "former"],
+    ["jinrikisha-m1-31648-1", "takeuchizu", "former"],
+    ["victor-m1-44201-1", "takeuchizu", "former"],
+    ["y11799", "juokuen", "former"],
+    ["grape-m1-38634-2", "gunjodanchi", "current"],
+    ["fukudamirusen", "gunjodanchi", "current"],
+    ["nishidaryo", "captainbison", "former"],
+    ["yoshimoto-m1-28771-2", "captainbison", "former"],
+    ["komodadragon", "potatocollege", "current"],
+    ["kiyo", "potatocollege", "current"],
+    ["matsuyamahiroki", "salbase", "current"],
+    ["oritatomohisa", "salbase", "current"],
+    ["tomoyappu", "salbase", "current"],
+    ["tokishintaro", "franz", "current"],
+    ["babakengo", "franz", "current"],
+    ["hiroshinewcrepe", "newcrepe", "former"],
+    ["asai-devi", "newcrepe", "former"],
+    ["bepputomohiko", "eightbridge", "current"],
+    ["sasaguritakashi", "eightbridge", "current"],
+    ["ohtapro-m1-41794-2", "kitsuitokoike", "former"],
+    ["koikeojisan", "kitsuitokoike", "former"],
+    ["saya", "lalande", "current"],
+    ["nishida", "lalande", "current"],
+    ["y5773", "y5772", "former"],
+    ["ryan", "iryan", "former"],
+    ["kaoru", "daburunemu", "current"],
+    ["jodaburunemu", "daburunemu", "current"],
+    ["nabebkosu", "bikosu", "former"],
+    ["yoshiorusanchiman", "rusanchiman", "former"],
+    ["y299", "katsuyamakaji", "former"],
+    ["ohtapro-paninikisaka", "panini", "former"],
+    ["iinumahiroki", "panini", "former"],
+    ["kobashifutotta", "sanfuranshisuko", "former"],
+    ["kotakayamayoshihiro", "sanfuranshisuko", "former"],
+    ["hobi", "anakuronisutikku", "former"],
+    ["y9923", "kingkong", "current"],
+    ["y144", "asian", "former"],
+    ["jinrikisha-konnohiroki", "kingofcomedy", "former"],
+    ["ooshigewataru", "yofukashi", "current"],
+    ["okanoyoichi", "kyosho", "former"],
+    ["grape-kuchibuenaruo", "warafujinaruo", "former"],
+    ["grape-ueda", "zoffy", "former"],
+    ["kanibubble-m1-24075-1", "dau90000", "current"],
+    ["kanibubble-m1-35885-1", "dau90000", "current"],
+    ["y2841", "reiwakitaminami", "former"],
+    ["asai-komatatsu", "giantgian", "former"],
+    ["y2986", "tabatafujimoto", "former"],
+    ["sunmusic-m1-4412-1", "satsuki", "current"],
+    ["y8050", "juokuen", "former"],
+    ["y5774", "y5772", "former"],
+    ["muneta", "sunmusic-m1-4412", "current"],
+    ["horokko-horita", "horokko", "current"],
+    ["horokko-komari", "horokko", "current"],
+    ["aiueo", "sensaaruman", "current"],
+    ["yamasakishigotonin", "sensaaruman", "current"]
+  ],
+  "sources": [
+    {
+      "id": "wikipedia:宮迫博之",
+      "source_name": "Wikipedia「宮迫博之」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E8%BF%AB%E5%8D%9A%E4%B9%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:田村淳",
+      "source_name": "Wikipedia「田村淳」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E6%B7%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:田村亮 (お笑い芸人)",
+      "source_name": "Wikipedia「田村亮 (お笑い芸人)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E4%BA%AE%20(%E3%81%8A%E7%AC%91%E3%81%84%E8%8A%B8%E4%BA%BA)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:石橋貴明",
+      "source_name": "Wikipedia「石橋貴明」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%A9%8B%E8%B2%B4%E6%98%8E",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:木梨憲武",
+      "source_name": "Wikipedia「木梨憲武」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%A2%A8%E6%86%B2%E6%AD%A6",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:三村マサカズ",
+      "source_name": "Wikipedia「三村マサカズ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%91%E3%83%9E%E3%82%B5%E3%82%AB%E3%82%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:大竹一樹",
+      "source_name": "Wikipedia「大竹一樹」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%AB%B9%E4%B8%80%E6%A8%B9",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:加藤浩次",
+      "source_name": "Wikipedia「加藤浩次」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E6%B5%A9%E6%AC%A1",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:片桐仁",
+      "source_name": "Wikipedia「片桐仁」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%89%87%E6%A1%90%E4%BB%81",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:小林賢太郎",
+      "source_name": "Wikipedia「小林賢太郎」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E8%B3%A2%E5%A4%AA%E9%83%8E",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:古坂大魔王",
+      "source_name": "Wikipedia「古坂大魔王」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%9D%82%E5%A4%A7%E9%AD%94%E7%8E%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:底ぬけAIR-LINE",
+      "source_name": "Wikipedia「底ぬけAIR-LINE」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%95%E3%81%AC%E3%81%91AIR-LINE",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:入江慎也",
+      "source_name": "Wikipedia「入江慎也」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E6%B1%9F%E6%85%8E%E4%B9%9F",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:西野亮廣",
+      "source_name": "Wikipedia「西野亮廣」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%87%8E%E4%BA%AE%E5%BB%A3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:小宮浩信",
+      "source_name": "Wikipedia「小宮浩信」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%AE%AE%E6%B5%A9%E4%BF%A1",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:髙比良くるま",
+      "source_name": "Wikipedia「髙比良くるま」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%AF%94%E8%89%AF%E3%81%8F%E3%82%8B%E3%81%BE",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:真空ジェシカ",
+      "source_name": "Wikipedia「真空ジェシカ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%A9%BA%E3%82%B8%E3%82%A7%E3%82%B7%E3%82%AB",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:花紀京",
+      "source_name": "Wikipedia「花紀京」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E7%B4%80%E4%BA%AC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:あかつ",
+      "source_name": "Wikipedia「あかつ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%8B%E3%81%A4",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:青木さやか",
+      "source_name": "Wikipedia「青木さやか」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E3%81%95%E3%82%84%E3%81%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:餅田コシヒカリ",
+      "source_name": "Wikipedia「餅田コシヒカリ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%85%E7%94%B0%E3%82%B3%E3%82%B7%E3%83%92%E3%82%AB%E3%83%AA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:デビット伊東",
+      "source_name": "Wikipedia「デビット伊東」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%93%E3%83%83%E3%83%88%E4%BC%8A%E6%9D%B1",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ヒロミ",
+      "source_name": "Wikipedia「ヒロミ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%AD%E3%83%9F",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ミスターちん",
+      "source_name": "Wikipedia「ミスターちん」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%A1%E3%82%93",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:いかりや長介",
+      "source_name": "Wikipedia「いかりや長介」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%8B%E3%82%8A%E3%82%84%E9%95%B7%E4%BB%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:加藤茶",
+      "source_name": "Wikipedia「加藤茶」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%8C%B6",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:志村けん",
+      "source_name": "Wikipedia「志村けん」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%9D%91%E3%81%91%E3%82%93",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:高木ブー",
+      "source_name": "Wikipedia「高木ブー」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9C%A8%E3%83%96%E3%83%BC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:仲本工事",
+      "source_name": "Wikipedia「仲本工事」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E6%9C%AC%E5%B7%A5%E4%BA%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:荒井注",
+      "source_name": "Wikipedia「荒井注」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E4%BA%95%E6%B3%A8",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:伊東四朗",
+      "source_name": "Wikipedia「伊東四朗」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%9B%9B%E6%9C%97",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:三波伸介 (初代)",
+      "source_name": "Wikipedia「三波伸介 (初代)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B3%A2%E4%BC%B8%E4%BB%8B%20(%E5%88%9D%E4%BB%A3)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:戸塚睦夫",
+      "source_name": "Wikipedia「戸塚睦夫」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E5%A1%9A%E7%9D%A6%E5%A4%AB",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:林家小染 (4代目)",
+      "source_name": "Wikipedia「林家小染 (4代目)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9E%97%E5%AE%B6%E5%B0%8F%E6%9F%93%20(4%E4%BB%A3%E7%9B%AE)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ビリジアン (お笑いコンビ)",
+      "source_name": "Wikipedia「ビリジアン (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%AA%E3%82%B8%E3%82%A2%E3%83%B3%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:カネシゲタカシ",
+      "source_name": "Wikipedia「カネシゲタカシ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8D%E3%82%B7%E3%82%B2%E3%82%BF%E3%82%AB%E3%82%B7",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:スミス夫人",
+      "source_name": "Wikipedia「スミス夫人」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9F%E3%82%B9%E5%A4%AB%E4%BA%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:杉山優華",
+      "source_name": "Wikipedia「杉山優華」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E5%84%AA%E8%8F%AF",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:松下千紘",
+      "source_name": "Wikipedia「松下千紘」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B8%8B%E5%8D%83%E7%B4%98",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:しより",
+      "source_name": "Wikipedia「しより」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%88%E3%82%8A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:吉岡久美子",
+      "source_name": "Wikipedia「吉岡久美子」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B2%A1%E4%B9%85%E7%BE%8E%E5%AD%90",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:水森依音",
+      "source_name": "Wikipedia「水森依音」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%A3%AE%E4%BE%9D%E9%9F%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:糸原沙也加",
+      "source_name": "Wikipedia「糸原沙也加」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%8E%9F%E6%B2%99%E4%B9%9F%E5%8A%A0",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:みやぞん",
+      "source_name": "Wikipedia「みやぞん」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%84%E3%81%9E%E3%82%93",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:野々村友紀子",
+      "source_name": "Wikipedia「野々村友紀子」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E3%80%85%E6%9D%91%E5%8F%8B%E7%B4%80%E5%AD%90",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:高僧・野々村",
+      "source_name": "Wikipedia「高僧・野々村」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%83%A7%E3%83%BB%E9%87%8E%E3%80%85%E6%9D%91",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:伊集院光",
+      "source_name": "Wikipedia「伊集院光」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%9B%86%E9%99%A2%E5%85%89",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:中山秀征",
+      "source_name": "Wikipedia「中山秀征」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%A7%80%E5%BE%81",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:松野大介",
+      "source_name": "Wikipedia「松野大介」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%87%8E%E5%A4%A7%E4%BB%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:おぼん・こぼん",
+      "source_name": "Wikipedia「おぼん・こぼん」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%BC%E3%82%93%E3%83%BB%E3%81%93%E3%81%BC%E3%82%93",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:チェリー吉武",
+      "source_name": "Wikipedia「チェリー吉武」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC%E5%90%89%E6%AD%A6",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ユビッジャ・ポポポー",
+      "source_name": "Wikipedia「ユビッジャ・ポポポー」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%93%E3%83%83%E3%82%B8%E3%83%A3%E3%83%BB%E3%83%9D%E3%83%9D%E3%83%9D%E3%83%BC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ひよしなかよし",
+      "source_name": "Wikipedia「ひよしなかよし」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%88%E3%81%97%E3%81%AA%E3%81%8B%E3%82%88%E3%81%97",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:笑福亭鶴瓶",
+      "source_name": "Wikipedia「笑福亭鶴瓶」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%91%E7%A6%8F%E4%BA%AD%E9%B6%B4%E7%93%B6",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:立川志らく",
+      "source_name": "Wikipedia「立川志らく」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B7%9D%E5%BF%97%E3%82%89%E3%81%8F",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:春風亭一之輔",
+      "source_name": "Wikipedia「春風亭一之輔」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E9%A2%A8%E4%BA%AD%E4%B8%80%E4%B9%8B%E8%BC%94",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ハリガネロック",
+      "source_name": "Wikipedia「ハリガネロック」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%82%AC%E3%83%8D%E3%83%AD%E3%83%83%E3%82%AF",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:テツandトモ",
+      "source_name": "Wikipedia「テツandトモ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%84and%E3%83%88%E3%83%A2",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:アジアン",
+      "source_name": "Wikipedia「アジアン」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:変ホ長調 (お笑いコンビ)",
+      "source_name": "Wikipedia「変ホ長調 (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%89%E3%83%9B%E9%95%B7%E8%AA%BF%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:近藤春菜",
+      "source_name": "Wikipedia「近藤春菜」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E6%98%A5%E8%8F%9C",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:箕輪はるか",
+      "source_name": "Wikipedia「箕輪はるか」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%95%E8%BC%AA%E3%81%AF%E3%82%8B%E3%81%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ザブングル (お笑いコンビ)",
+      "source_name": "Wikipedia「ザブングル (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%96%E3%83%B3%E3%82%B0%E3%83%AB%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:U字工事",
+      "source_name": "Wikipedia「U字工事」",
+      "source_url": "https://ja.wikipedia.org/wiki/U%E5%AD%97%E5%B7%A5%E4%BA%8B",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:馬鹿よ貴方は",
+      "source_name": "Wikipedia「馬鹿よ貴方は」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%B9%BF%E3%82%88%E8%B2%B4%E6%96%B9%E3%81%AF",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:森田哲矢",
+      "source_name": "Wikipedia「森田哲矢」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E5%93%B2%E7%9F%A2",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:東ブクロ",
+      "source_name": "Wikipedia「東ブクロ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%83%96%E3%82%AF%E3%83%AD",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:キュウ",
+      "source_name": "Wikipedia「キュウ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%82%A6",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ザ・ギース",
+      "source_name": "Wikipedia「ザ・ギース」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%BB%E3%82%AE%E3%83%BC%E3%82%B9",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:木本武宏",
+      "source_name": "Wikipedia「木本武宏」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9C%AC%E6%AD%A6%E5%AE%8F",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:木下隆行",
+      "source_name": "Wikipedia「木下隆行」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E4%B8%8B%E9%9A%86%E8%A1%8C",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:高橋健一 (お笑い芸人)",
+      "source_name": "Wikipedia「高橋健一 (お笑い芸人)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E5%81%A5%E4%B8%80%20(%E3%81%8A%E7%AC%91%E3%81%84%E8%8A%B8%E4%BA%BA)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:やついいちろう",
+      "source_name": "Wikipedia「やついいちろう」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%A4%E3%81%84%E3%81%84%E3%81%A1%E3%82%8D%E3%81%86",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:今立進",
+      "source_name": "Wikipedia「今立進」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E7%AB%8B%E9%80%B2",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:アイアム野田",
+      "source_name": "Wikipedia「アイアム野田」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%A2%E3%83%A0%E9%87%8E%E7%94%B0",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:おおかわら",
+      "source_name": "Wikipedia「おおかわら」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8A%E3%81%8B%E3%82%8F%E3%82%89",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:アイアム和田",
+      "source_name": "Wikipedia「アイアム和田」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%A2%E3%83%A0%E5%92%8C%E7%94%B0",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ラブレターズ",
+      "source_name": "Wikipedia「ラブレターズ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%96%E3%83%AC%E3%82%BF%E3%83%BC%E3%82%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:うしろシティ",
+      "source_name": "Wikipedia「うしろシティ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%82%8D%E3%82%B7%E3%83%86%E3%82%A3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:原慎一",
+      "source_name": "Wikipedia「原慎一」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E6%85%8E%E4%B8%80",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:砂川禎一郎",
+      "source_name": "Wikipedia「砂川禎一郎」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E5%B7%9D%E7%A6%8E%E4%B8%80%E9%83%8E",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:夜ふかしの会",
+      "source_name": "Wikipedia「夜ふかしの会」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E3%81%B5%E3%81%8B%E3%81%97%E3%81%AE%E4%BC%9A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:巨匠 (お笑いコンビ)",
+      "source_name": "Wikipedia「巨匠 (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%A8%E5%8C%A0%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:わらふぢなるお",
+      "source_name": "Wikipedia「わらふぢなるお」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%82%89%E3%81%B5%E3%81%A2%E3%81%AA%E3%82%8B%E3%81%8A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ゾフィー (お笑いコンビ)",
+      "source_name": "Wikipedia「ゾフィー (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BE%E3%83%95%E3%82%A3%E3%83%BC%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ゼンモンキー",
+      "source_name": "Wikipedia「ゼンモンキー」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%A2%E3%83%B3%E3%82%AD%E3%83%BC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ヤッホイ",
+      "source_name": "Wikipedia「ヤッホイ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%83%E3%83%9B%E3%82%A4",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ダウ90000",
+      "source_name": "Wikipedia「ダウ90000」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A690000",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ヤング (お笑いコンビ)",
+      "source_name": "Wikipedia「ヤング (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%B3%E3%82%B0%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ガリバートンネル (お笑いコンビ)",
+      "source_name": "Wikipedia「ガリバートンネル (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AA%E3%83%90%E3%83%BC%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:尼神インター",
+      "source_name": "Wikipedia「尼神インター」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BC%E7%A5%9E%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ジャイアントジャイアン",
+      "source_name": "Wikipedia「ジャイアントジャイアン」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:赤もみじ",
+      "source_name": "Wikipedia「赤もみじ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%82%82%E3%81%BF%E3%81%98",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ハノーバー (お笑いコンビ)",
+      "source_name": "Wikipedia「ハノーバー (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ハイツ友の会",
+      "source_name": "Wikipedia「ハイツ友の会」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%84%E5%8F%8B%E3%81%AE%E4%BC%9A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ハマノとヘンミ",
+      "source_name": "Wikipedia「ハマノとヘンミ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%9E%E3%83%8E%E3%81%A8%E3%83%98%E3%83%B3%E3%83%9F",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:センチネル (お笑いコンビ)",
+      "source_name": "Wikipedia「センチネル (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%83%81%E3%83%8D%E3%83%AB%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ムネタ",
+      "source_name": "Wikipedia「ムネタ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%8D%E3%82%BF",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ダニエルズ",
+      "source_name": "Wikipedia「ダニエルズ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8B%E3%82%A8%E3%83%AB%E3%82%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:マッハスピード豪速球",
+      "source_name": "Wikipedia「マッハスピード豪速球」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%83%8F%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E8%B1%AA%E9%80%9F%E7%90%83",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ポンループ",
+      "source_name": "Wikipedia「ポンループ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%97",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ネギゴリラ",
+      "source_name": "Wikipedia「ネギゴリラ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%AE%E3%82%B4%E3%83%AA%E3%83%A9",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:群青団地",
+      "source_name": "Wikipedia「群青団地」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%A4%E9%9D%92%E5%9B%A3%E5%9C%B0",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:キャプテンバイソン",
+      "source_name": "Wikipedia「キャプテンバイソン」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3%E3%83%90%E3%82%A4%E3%82%BD%E3%83%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ポテトカレッジ",
+      "source_name": "Wikipedia「ポテトカレッジ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%86%E3%83%88%E3%82%AB%E3%83%AC%E3%83%83%E3%82%B8",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:サルベース",
+      "source_name": "Wikipedia「サルベース」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%83%99%E3%83%BC%E3%82%B9",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:フランツ (お笑いコンビ)",
+      "source_name": "Wikipedia「フランツ (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:にゅ〜くれ〜ぷ",
+      "source_name": "Wikipedia「にゅ〜くれ〜ぷ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%82%85%E3%80%9C%E3%81%8F%E3%82%8C%E3%80%9C%E3%81%B7",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:エイトブリッジ",
+      "source_name": "Wikipedia「エイトブリッジ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A4%E3%83%88%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:きついとこいけ",
+      "source_name": "Wikipedia「きついとこいけ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%A4%E3%81%84%E3%81%A8%E3%81%93%E3%81%84%E3%81%91",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:サーヤ (お笑い芸人)",
+      "source_name": "Wikipedia「サーヤ (お笑い芸人)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%BC%E3%83%A4%20(%E3%81%8A%E7%AC%91%E3%81%84%E8%8A%B8%E4%BA%BA)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ニシダ",
+      "source_name": "Wikipedia「ニシダ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B7%E3%83%80",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:イー☆リャン",
+      "source_name": "Wikipedia「イー☆リャン」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%BC%E2%98%86%E3%83%AA%E3%83%A3%E3%83%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ダブルネーム",
+      "source_name": "Wikipedia「ダブルネーム」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8D%E3%83%BC%E3%83%A0",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:Bコース",
+      "source_name": "Wikipedia「Bコース」",
+      "source_url": "https://ja.wikipedia.org/wiki/B%E3%82%B3%E3%83%BC%E3%82%B9",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ルサンチマン (お笑いコンビ)",
+      "source_name": "Wikipedia「ルサンチマン (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%B5%E3%83%B3%E3%83%81%E3%83%9E%E3%83%B3%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:パニーニ (お笑いコンビ)",
+      "source_name": "Wikipedia「パニーニ (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%8B%E3%83%BC%E3%83%8B%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:3フランシスコ",
+      "source_name": "Wikipedia「3フランシスコ」",
+      "source_url": "https://ja.wikipedia.org/wiki/3%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9%E3%82%B3",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:アナクロニスティック",
+      "source_name": "Wikipedia「アナクロニスティック」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8A%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:雨上がり決死隊",
+      "source_name": "Wikipedia「雨上がり決死隊」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E4%B8%8A%E3%81%8C%E3%82%8A%E6%B1%BA%E6%AD%BB%E9%9A%8A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ロンドンブーツ1号2号",
+      "source_name": "Wikipedia「ロンドンブーツ1号2号」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E3%83%96%E3%83%BC%E3%83%841%E5%8F%B72%E5%8F%B7",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:とんねるず",
+      "source_name": "Wikipedia「とんねるず」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%82%93%E3%81%AD%E3%82%8B%E3%81%9A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:さまぁ〜ず",
+      "source_name": "Wikipedia「さまぁ〜ず」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%BE%E3%81%81%E3%80%9C%E3%81%9A",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:極楽とんぼ",
+      "source_name": "Wikipedia「極楽とんぼ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%A5%B5%E6%A5%BD%E3%81%A8%E3%82%93%E3%81%BC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ラーメンズ",
+      "source_name": "Wikipedia「ラーメンズ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:カラテカ (お笑いコンビ)",
+      "source_name": "Wikipedia「カラテカ (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%86%E3%82%AB%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:はなしょー",
+      "source_name": "Wikipedia「はなしょー」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AF%E3%81%AA%E3%81%97%E3%82%87%E3%83%BC",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:B21スペシャル",
+      "source_name": "Wikipedia「B21スペシャル」",
+      "source_url": "https://ja.wikipedia.org/wiki/B21%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ザ・ドリフターズ",
+      "source_name": "Wikipedia「ザ・ドリフターズ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%BB%E3%83%89%E3%83%AA%E3%83%95%E3%82%BF%E3%83%BC%E3%82%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:てんぷくトリオ",
+      "source_name": "Wikipedia「てんぷくトリオ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A6%E3%82%93%E3%81%B7%E3%81%8F%E3%83%88%E3%83%AA%E3%82%AA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ドレス (お笑いコンビ)",
+      "source_name": "Wikipedia「ドレス (お笑いコンビ)」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AC%E3%82%B9%20(%E3%81%8A%E7%AC%91%E3%81%84%E3%82%B3%E3%83%B3%E3%83%93)",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:つぼみ大革命",
+      "source_name": "Wikipedia「つぼみ大革命」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%BC%E3%81%BF%E5%A4%A7%E9%9D%A9%E5%91%BD",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ANZEN漫才",
+      "source_name": "Wikipedia「ANZEN漫才」",
+      "source_url": "https://ja.wikipedia.org/wiki/ANZEN%E6%BC%AB%E6%89%8D",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:ABブラザーズ",
+      "source_name": "Wikipedia「ABブラザーズ」",
+      "source_url": "https://ja.wikipedia.org/wiki/AB%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%BA",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    }
+  ]
+}
