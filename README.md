@@ -144,6 +144,7 @@ ISC
   - 店の営業状況や捜査・裁判の状況は変わるので、続報があれば `data.ts` を直す。不祥事の記事は、事務所の処分か公的な手続きを報道で確認できたものだけを載せ、手続きの段階（書類送検・不起訴・控訴中など）を必ず書く。個人・組の詳細ページからはリンクしない
 - おもしろ荘2027の出演者と優勝予想の記事は `/tokushu/omoshiroso-2027/`（`app/tokushu/omoshiroso-2027/`）。出演者・予想・歴代の上位は `data.ts` に手入力し、賞レースの成績と所属は登録データから出す。放送後に結果を `data/db.ts` へ登録したら、記事も結果に合わせて直す
 - 改名した芸人の記事は `/tokushu/kaimei/`（`app/tokushu/kaimei/`）。`data.ts` に「旧名 → 新名」と時期・理由を1件ずつ出典付きで手入力する。Google News の配信日は古い記事の再配信で実際とずれることがあるので、日付は記事本文で確かめる
+- YouTubeで活躍する芸人の記事は `/tokushu/youtube/`（`app/tokushu/youtube/`）。開設の経緯・企画・節目を `data.ts` に出典付きで手入力する。現在の登録者数は `data/youtube.json` から出すので本文に書き込まず、過去の人数には時点を添える。順位は `/ranking/youtube/` に任せる
 - 芸人のラジオ番組の記事は `/tokushu/radio/`（`app/tokushu/radio/`）。`data.ts` に放送枠と出演者を手入力する。改編期（4月・10月）と番組の終了時に、radiko の番組表（`https://radiko.jp/v3/program/station/date/<日付>/<局id>.xml`）と見比べて直し、題名と本文の時点も更新する
 - 芸人の曲・映画・ドラマの記事は `/tokushu/songs/`・`/tokushu/movies/`・`/tokushu/dramas/`。作品は `app/tokushu/works/data.ts` に手入力し、題名・日付・役名・順位・受賞の事実だけを出典（Wikipedia の記事名、報道の URL）とともに載せる。登録のある芸人は id で書くと、その芸人・組の詳細ページにも記事へのリンクが出る
 - 誕生日別の一覧は `/birthday/` と `/birthday/<月>-<日>/`（`app/birthday/`）。対象は `/age/` と同じ生年月日の分かる芸人で、「今日」はビルド日（毎日のデプロイで更新）
