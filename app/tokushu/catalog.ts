@@ -8,6 +8,7 @@ import * as ageGap from "@/app/tokushu/age-gap/model"
 import type { Feature } from "@/app/tokushu/feature"
 import { feature as fushoji } from "@/app/tokushu/fushoji/data"
 import * as height from "@/app/tokushu/height/model"
+import { feature as kaimei } from "@/app/tokushu/kaimei/data"
 import * as kaisan from "@/app/tokushu/kaisan/model"
 import { RESULT } from "@/app/tokushu/m1-2026/data"
 import * as judges from "@/app/tokushu/m1-judges/model"
@@ -155,6 +156,7 @@ export const catalog: CatalogItem[] = [
   },
   fromFeature(raceUnits, "賞レース"),
   fromFeature(units, "コンビ・ユニット"),
+  fromFeature(kaimei, "コンビ・ユニット"),
   {
     href: kaisan.HREF,
     category: "コンビ・ユニット",

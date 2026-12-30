@@ -6,7 +6,7 @@ import { cardCss, FeatureCard } from "./cards"
 import { catalog, CATEGORIES } from "./catalog"
 
 const TITLE = "お笑い芸人の特集記事一覧"
-const DESCRIPTION = `芸人データベースの特集記事${catalog.length}本の一覧。M-1グランプリなど賞レースの結果と記録、コンビの解散・脱退・ユニット、芸人の曲・映画・ドラマ・事業、歌や演技がうまい芸人、身長ランキングをテーマ別にまとめています。`
+const DESCRIPTION = `芸人データベースの特集記事${catalog.length}本の一覧。M-1グランプリなど賞レースの結果と記録、コンビの解散・脱退・改名・ユニット、芸人の曲・映画・ドラマ・事業、歌や演技がうまい芸人、身長ランキングをテーマ別にまとめています。`
 
 export const metadata = {
   title: TITLE,
