@@ -21,7 +21,8 @@ export type SemifinalsDump = {
 }
 
 // 準決勝進出者のうち事務所公式・M-1 公式に載っていない芸人（data/semifinal-entrants.json）。
-// Wikipedia の記事で確かめた名前・よみと所属だけを持ち、日付などは wiki-profiles.json で補う
+// 名前・よみと所属を持つ。日付などは、Wikipedia に記事があれば wiki-profiles.json で補い、
+// なければ出典とともにここに書く
 export type EntrantsDump = {
   people: (Pick<Person, "id" | "name" | "reading"> & Partial<Person>)[]
   groups: (Pick<Group, "id" | "name" | "reading" | "group_type"> &
@@ -156,6 +157,34 @@ export const SEMIFINAL_ALIASES: Record<string, string> = {
   アーリアン: "g:y6329",
   伝書鳩: "g:y11645",
   島田秀平: "p:horipro-com-shimada_shuhei",
+  せんたくばさみ: "g:bigurusanjuuhachi",
+  花鳥風月: "g:kachoufuugetsu2002",
+  ブレーメン: "g:bremen",
+  リトルこいし: "p:shochiku-38nose",
+  伊藤麻子: "p:itoasako",
+  新塾タイガー: "p:watanabe-4000007-2",
+  どーよテル: "p:sunmusic-teru",
+  しましまてるお: "p:y634",
+  ユミミ: "p:sunmusic-maria-2",
+  "チャン・ドン・ゴン・ゲン": "p:y637",
+  ハローバイバイ金成: "p:m1-1049-1",
+  ポンバシ系向: "p:y169",
+  "コア・ファイター西井": "p:shochiku-rajibandarinishii",
+  後藤レクイエム: "p:tsukiteitaiyuu",
+  オーマイガット出水トゥギャ樹: "p:koide",
+  テレ出水テレ樹: "p:koide",
+  おしどり衣笠雅子: "p:oshidorimako",
+  ヒデヨシゆうき: "p:hideyoshi-yuuki",
+  ハッピーエンドゆずき: "p:yuzuki",
+  "キャン×キャン長浜": "p:yukki",
+  かたつむり林: "p:y2638",
+  "GOOD BOY": "p:y5071",
+  アポロン高佐: "p:takasakuniyasu",
+  サンシャイン坂田: "p:y3555",
+  アゲみざわ信子: "p:watanabe-4000107-3",
+  りっぺ: "p:raffine-m1-1235-1",
+  エクセレンツ山形: "p:y7169",
+  チャギントン: "p:y6358",
 }
 
 // 改名の前後などで別々に登録されている同じ出場者。集計ではまとめて数える（左を右に寄せる）

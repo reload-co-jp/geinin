@@ -69,7 +69,12 @@ export const feature: Feature = {
       entries: [
         {
           name: "トゥリオ／ドゥリオ",
-          who: ["p:satsumakawa", "p:maseki-249-2", "p:ohtapro-stretchees-2"],
+          who: [
+            "g:duurio",
+            "p:satsumakawa",
+            "p:maseki-249-2",
+            "p:ohtapro-stretchees-2",
+          ],
           meta: "キングオブコント2024・2025・2026 準決勝",
           body: "サツマカワRPG、ひつじねいりの松村祥維、ストレッチーズの高木貫太によるトリオ。「トゥリオ」として2年続けて準決勝に進み、2025年11月に解散ライブを開催。2026年2月に同じ3人で「ドゥリオ」を名乗り、3年連続の準決勝進出を果たした。",
           sources: [
@@ -103,7 +108,13 @@ export const feature: Feature = {
         },
         {
           name: "連合稽古",
-          who: ["p:akatsu", "g:y4409", "p:y8830", "p:kashunattsu"],
+          who: [
+            "g:rengoukeiko",
+            "p:akatsu",
+            "g:y4409",
+            "p:y8830",
+            "p:kashunattsu",
+          ],
           meta: "キングオブコント2023 準決勝",
           body: "相撲芸人のあかつが率いる大人数のユニット。キンボシ、めっちゃ、ゆんぼだんぷのカシューナッツが参加し、準決勝では体格を生かしたカラオケのコントを演じた。",
           sources: [
@@ -113,7 +124,7 @@ export const feature: Feature = {
         },
         {
           name: "チョコンヌ",
-          who: ["g:y2667", "g:y2735"],
+          who: ["g:chokonnu", "g:y2667", "g:y2735"],
           meta: "キングオブコント2021 準決勝",
           body: "2014年王者のシソンヌと同年準優勝のチョコレートプラネットが組んだ4人組。2010年から続くユニットで、出場が解禁された2021年に「今年限りの挑戦」として参戦した。",
           sources: [
@@ -136,7 +147,7 @@ export const feature: Feature = {
         },
         {
           name: "ヤギとひつじ",
-          who: ["p:y703", "p:y711"],
+          who: ["g:yagitohitsuji", "p:y703", "p:y711"],
           meta: "キングオブコント2021 準決勝",
           body: "間寛平と村上ショージのベテラン2人によるユニット。明石家さんまに「キングオブコントに出たら」と勧められたのがきっかけだった。",
           sources: [

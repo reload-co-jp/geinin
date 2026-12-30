@@ -28398,6 +28398,107 @@
           "former": true
         }
       ]
+    },
+    "g:oshidori": {
+      "title": "おしどり (お笑い)",
+      "formation_date": "2003"
+    },
+    "p:funaokaakihiro": {
+      "title": "舟岡昭浩",
+      "birth_date": "1975-10-14",
+      "birthplace": "滋賀県"
+    },
+    "g:sheen": {
+      "title": "シェーン (お笑い)",
+      "formation_date": "2000-06",
+      "dissolution_date": "2013-10-31"
+    },
+    "g:sandaazu": {
+      "title": "さんだあず"
+    },
+    "g:baruchikkukantai": {
+      "title": "バルチック艦隊 (お笑い)",
+      "formation_date": "2005-07",
+      "dissolution_date": "2007-11"
+    },
+    "g:body": {
+      "title": "BODY (お笑いコンビ)",
+      "formation_date": "2005"
+    },
+    "g:denisshu": {
+      "title": "デニッシュ (お笑いコンビ)",
+      "formation_date": "2006-06",
+      "dissolution_date": "2010-05"
+    },
+    "g:bremen": {
+      "title": "ブレーメン (お笑い)",
+      "formation_date": "2004",
+      "dissolution_date": "2011-04-20"
+    },
+    "g:kinderudaiku": {
+      "title": "キンデルダイク (お笑い)",
+      "formation_date": "2007-08",
+      "dissolution_date": "2009-08-23"
+    },
+    "g:karee": {
+      "title": "カレー (お笑い)",
+      "formation_date": "2006",
+      "dissolution_date": "2010-12-31"
+    },
+    "g:shangurira": {
+      "title": "シャングリラ (お笑い)",
+      "formation_date": "2009-03-03",
+      "dissolution_date": "2011-09-19"
+    },
+    "g:muuton": {
+      "title": "ムートン (お笑い)",
+      "formation_date": "2003-04-01",
+      "dissolution_date": "2013-09-20"
+    },
+    "p:imuratoshiya": {
+      "title": "井村俊哉",
+      "birth_date": "1984-09-10",
+      "birthplace": "茨城県"
+    },
+    "g:pitekantoropusu": {
+      "title": "ピテカントロプス (お笑い)",
+      "formation_date": "2009",
+      "dissolution_date": "2014-05-23"
+    },
+    "g:kisaragi": {
+      "title": "キサラギ (お笑いコンビ)",
+      "formation_date": "2010-04",
+      "dissolution_date": "2022-09-30"
+    },
+    "g:happiiendo": {
+      "title": "ハッピーエンド (お笑い)",
+      "formation_date": "2004-04",
+      "dissolution_date": "2022-05-31"
+    },
+    "g:hideyoshi": {
+      "title": "ヒデヨシ (お笑い)",
+      "formation_date": "2004-02",
+      "dissolution_date": "2017-12-31"
+    },
+    "g:uzuki": {
+      "title": "卯月 (お笑い)",
+      "formation_date": "2016-01-01",
+      "dissolution_date": "2018-08-20"
+    },
+    "g:katatsumuri": {
+      "title": "かたつむり (お笑い)",
+      "formation_date": "2017-01-01",
+      "dissolution_date": "2025-11-27"
+    },
+    "p:tent": {
+      "title": "テント (漫談家)",
+      "birth_date": "1951-05-16",
+      "death_date": "2016-09-27"
+    },
+    "p:ishinosakurako": {
+      "title": "石野桜子",
+      "birth_date": "1971-07-27",
+      "birthplace": "奈良県"
     }
   }
 }

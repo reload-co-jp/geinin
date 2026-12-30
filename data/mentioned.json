@@ -1009,6 +1009,26 @@
       "reading": "ほびー",
       "birth_date": "1992-01-11",
       "source_ids": ["wikipedia:アナクロニスティック"]
+    },
+    {
+      "id": "horokko-horita",
+      "name": "ほり太",
+      "reading": "ほりた",
+      "aliases": ["堀田訓幸"],
+      "birth_date": "1970-08-24",
+      "birthplace": "福岡県",
+      "activity_status": "active",
+      "source_ids": ["catalog:ホロッコ"]
+    },
+    {
+      "id": "yamasakishigotonin",
+      "name": "山﨑仕事人",
+      "reading": "やまさき しごとにん",
+      "aliases": ["山崎仕事人"],
+      "birth_date": "1982-08-02",
+      "birthplace": "鳥取県",
+      "activity_status": "active",
+      "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
     }
   ],
   "groups": [
@@ -1204,6 +1224,23 @@
       "group_type": "combi",
       "formation_date": "2007",
       "source_ids": ["wikipedia:ひよしなかよし"]
+    },
+    {
+      "id": "horokko",
+      "name": "ホロッコ",
+      "reading": "ほろっこ",
+      "group_type": "combi",
+      "formation_date": "1999-03",
+      "source_ids": ["catalog:ホロッコ"]
+    },
+    {
+      "id": "sensaaruman",
+      "name": "センサールマン",
+      "reading": "せんさーるまん",
+      "group_type": "combi",
+      "aliases": ["オレ・ラ・センサール"],
+      "formation_date": "2012-09-05",
+      "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
     }
   ],
   "members": [
@@ -1402,7 +1439,11 @@
     ["sunmusic-m1-4412-1", "satsuki", "current"],
     ["y8050", "juokuen", "former"],
     ["y5774", "y5772", "former"],
-    ["muneta", "sunmusic-m1-4412", "current"]
+    ["muneta", "sunmusic-m1-4412", "current"],
+    ["horokko-horita", "horokko", "current"],
+    ["horokko-komari", "horokko", "current"],
+    ["aiueo", "sensaaruman", "current"],
+    ["yamasakishigotonin", "sensaaruman", "current"]
   ],
   "sources": [
     {
