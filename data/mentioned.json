@@ -263,14 +263,6 @@
       "source_ids": ["wikipedia:スミス夫人"]
     },
     {
-      "id": "iiokazuki",
-      "name": "飯尾和樹",
-      "reading": "いいお かずき",
-      "aliases": ["ずん飯尾和樹"],
-      "agency_id": "asai",
-      "source_ids": ["wikipedia:飯尾和樹"]
-    },
-    {
       "id": "sugiyamayuka",
       "name": "杉山優華",
       "reading": "すぎやま ゆうか",
@@ -1705,14 +1697,6 @@
       "id": "wikipedia:スミス夫人",
       "source_name": "Wikipedia「スミス夫人」",
       "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9F%E3%82%B9%E5%A4%AB%E4%BA%BA",
-      "source_type": "encyclopedia",
-      "published_at": null,
-      "checked_at": "2026-12-30"
-    },
-    {
-      "id": "wikipedia:飯尾和樹",
-      "source_name": "Wikipedia「飯尾和樹」",
-      "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B0%BE%E5%92%8C%E6%A8%B9",
       "source_type": "encyclopedia",
       "published_at": null,
       "checked_at": "2026-12-30"

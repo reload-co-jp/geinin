@@ -344,7 +344,7 @@ export const engi: Feature = {
         },
         {
           name: "飯尾和樹",
-          who: ["p:iiokazuki", "p:asai-zun"],
+          who: ["p:asai-zun-1", "g:asai-zun"],
           meta: "第65回ブルーリボン賞 助演男優賞『沈黙のパレード』",
           body: "2022年公開の「ガリレオ」シリーズの映画で受賞した。",
           sources: [BLUE_RIBBON, wiki("飯尾和樹")],

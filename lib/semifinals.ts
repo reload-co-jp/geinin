@@ -112,7 +112,7 @@ export const SEMIFINAL_ALIASES: Record<string, string> = {
   学天即: "g:y2870",
   // 1人の芸人として登録されているコンビ・トリオ
   インスタントジョンソン: "p:ohtapro-instantjonson",
-  ずん: "p:asai-zun",
+  ずん: "g:asai-zun",
   // 旧名ラフレクランでの出場。登録の結成年より前の年があるため個別に指定する
   コットン: "g:y6040",
   COWCOW善し: "p:y193",

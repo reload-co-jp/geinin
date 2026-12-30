@@ -8461,7 +8461,30 @@
     "p:asai-village-2": null,
     "p:asai-yumemanako-1": null,
     "p:asai-yumemanako-2": null,
-    "p:asai-zun": null,
+    "g:asai-zun": {
+      "title": "ずん",
+      "formation_date": "2000"
+    },
+    "p:asai-zun-1": {
+      "title": "飯尾和樹",
+      "birth_date": "1968-12-22",
+      "birthplace": "東京都",
+      "groups": [
+        {
+          "title": "ずん"
+        }
+      ]
+    },
+    "p:asai-zun-2": {
+      "title": "やす",
+      "birth_date": "1969-11-18",
+      "birthplace": "宮崎県",
+      "groups": [
+        {
+          "title": "ずん"
+        }
+      ]
+    },
     "p:asakurahayato": null,
     "p:ashd-m1-24766-1": null,
     "p:ashd-m1-24766-2": null,
@@ -9342,16 +9365,6 @@
       "title": "星野卓也",
       "birth_date": "1977-03-04",
       "birthplace": "東京都"
-    },
-    "p:iiokazuki": {
-      "title": "飯尾和樹",
-      "birth_date": "1968-12-22",
-      "birthplace": "東京都",
-      "groups": [
-        {
-          "title": "ずん"
-        }
-      ]
     },
     "p:iizuka": {
       "title": "飯塚悟志",
