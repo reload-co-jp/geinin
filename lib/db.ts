@@ -1,4 +1,5 @@
 // サーバー側（静的生成時）専用。クライアントへは /data/*.json で必要な分だけ配信する
+import { agencyProfiles } from "@/data/agency-profiles"
 import { db as manual } from "@/data/db"
 import agencies from "@/data/agencies.json"
 import debuts from "@/data/debuts.json"
@@ -761,12 +762,19 @@ export const agencyListed = (agencyId: string) => ({
     (p) => p.agency_id === agencyId && !isThin(`p:${p.id}`)
   ),
 })
-// 一覧に載る芸人・コンビがこれ未満の事務所ページは noindex にする
+// 一覧に載る芸人・コンビがこれ未満の事務所ページには、isThin のものも含めて全員を並べる
 const AGENCY_MIN_LISTED = 5
-export const agencyIndexable = (agencyId: string) => {
+export const agencyEnoughListed = (agencyId: string) => {
   const { groups, people } = agencyListed(agencyId)
   return groups.length + people.length >= AGENCY_MIN_LISTED
 }
+// 検索に出す事務所ページ。一覧に載る芸人・コンビが足りなくても、事務所の説明
+// （data/agency-profiles.ts）があり、登録が AGENCY_MIN_LISTED 以上あれば出す
+export const agencyIndexable = (agencyId: string) =>
+  agencyEnoughListed(agencyId) ||
+  (agencyId in agencyProfiles &&
+    [...db.groups, ...db.people].filter((x) => x.agency_id === agencyId)
+      .length >= AGENCY_MIN_LISTED)
 
 // 番組ページを持つ番組（2組以上が出演）
 export const programIds = [...graph.nodes.values()]

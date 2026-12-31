@@ -1,4 +1,5 @@
 import { expect, test } from "vitest"
+import { agencyProfiles } from "@/data/agency-profiles"
 import {
   agencyIndexable,
   agencyListed,
@@ -79,6 +80,15 @@ test("事務所ページには isThin でない芸人・コンビだけを載せ
   expect(groups.some((g) => g.id === "yoshimoto-m1-45195")).toBe(false)
   expect(people.every((p) => !isThin(`p:${p.id}`))).toBe(true)
   expect(agencyIndexable("yoshimoto")).toBe(true)
+}, 60_000)
+
+test("説明のある事務所ページは検索に出し、説明も登録も少ない事務所は出さない", () => {
+  const ids = new Set(db.agencies.map((a) => a.id))
+  for (const id of Object.keys(agencyProfiles)) {
+    expect(ids.has(id), id).toBe(true)
+    expect(agencyIndexable(id), id).toBe(true)
+  }
+  expect(agencyIndexable("always")).toBe(false)
 }, 60_000)
 
 test("開催ページには決勝に届かなかった準決勝進出組を載せる", () => {
