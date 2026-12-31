@@ -11535,7 +11535,7 @@
     "p:ohtapro-aoiroichigo-3": null,
     "p:ohtapro-axolotl-1": null,
     "p:ohtapro-axolotl-2": null,
-    "p:ohtapro-bankaradio": {
+    "g:ohtapro-bankaradio": {
       "title": "バンカラジオ"
     },
     "p:ohtapro-blackpinnersos-1": null,
@@ -28499,6 +28499,30 @@
       "title": "石野桜子",
       "birth_date": "1971-07-27",
       "birthplace": "奈良県"
-    }
+    },
+    "g:otokodoushi": {
+      "title": "男同志",
+      "formation_date": "1990",
+      "dissolution_date": "1998",
+      "members": ["江頭2:50", "コンタキンテ"]
+    },
+    "p:egashira250": {
+      "title": "江頭2:50",
+      "birth_date": "1965-07-01",
+      "birthplace": "佐賀県",
+      "groups": [
+        {
+          "title": "男同志",
+          "former": true
+        }
+      ]
+    },
+    "p:fuwachan": {
+      "title": "フワちゃん"
+    },
+    "p:kontakinte": {
+      "title": "コンタキンテ"
+    },
+    "g:sfseikiuchunoko": null
   }
 }

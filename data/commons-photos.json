@@ -581,6 +581,20 @@
       "author": "Unknown photographer",
       "license": "Public domain",
       "license_url": null
+    },
+    "p:egashira250": {
+      "photo": "/images/photos/commons-p-egashira250.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E9%A0%AD2_50.png",
+      "author": "Kevincost",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "p:fuwachan": {
+      "photo": "/images/photos/commons-p-fuwachan.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Fuwa-chan_(cropped).jpg",
+      "author": "Memostothefuture",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   }
 }

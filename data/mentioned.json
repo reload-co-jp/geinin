@@ -1029,6 +1029,36 @@
       "birthplace": "鳥取県",
       "activity_status": "active",
       "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
+    },
+    {
+      "id": "egashira250",
+      "name": "江頭2:50",
+      "reading": "えがしら にじごじゅっぷん",
+      "agency_id": "bampeiyu",
+      "debut_date": "1988",
+      "activity_status": "active",
+      "source_ids": ["wikipedia:江頭2:50"]
+    },
+    {
+      "id": "kontakinte",
+      "name": "コンタキンテ",
+      "reading": "こんたきんて",
+      "birth_date": "1968-12-03",
+      "birthplace": "千葉県",
+      "activity_status": "active",
+      "source_ids": ["wikipedia:コンタキンテ"]
+    },
+    {
+      "id": "fuwachan",
+      "name": "フワちゃん",
+      "reading": "ふわちゃん",
+      "birth_date": "1993-11-26",
+      "birthplace": "東京都",
+      "debut_date": "2014-04",
+      "training_school": "ワタナベコメディスクール",
+      "training_school_term": 18,
+      "activity_status": "active",
+      "source_ids": ["wikipedia:フワちゃん", "fuwachan:nenpyou"]
     }
   ],
   "groups": [
@@ -1241,6 +1271,28 @@
       "aliases": ["オレ・ラ・センサール"],
       "formation_date": "2012-09-05",
       "source_ids": ["catalog:センサールマン", "netadana:ai-ueo"]
+    },
+    {
+      "id": "otokodoushi",
+      "name": "男同志",
+      "reading": "おとこどうし",
+      "group_type": "combi",
+      "formation_date": "1990",
+      "dissolution_date": "1998",
+      "agency_id": "okawa",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:男同志"]
+    },
+    {
+      "id": "sfseikiuchunoko",
+      "name": "SF世紀宇宙の子",
+      "reading": "えすえふせいきうちゅうのこ",
+      "group_type": "combi",
+      "formation_date": "2013-12",
+      "dissolution_date": "2017-09-30",
+      "agency_id": "watanabe",
+      "activity_status": "disbanded",
+      "source_ids": ["wikipedia:フワちゃん", "fuwachan:nenpyou"]
     }
   ],
   "members": [
@@ -1443,7 +1495,11 @@
     ["horokko-horita", "horokko", "current"],
     ["horokko-komari", "horokko", "current"],
     ["aiueo", "sensaaruman", "current"],
-    ["yamasakishigotonin", "sensaaruman", "current"]
+    ["yamasakishigotonin", "sensaaruman", "current"],
+    ["egashira250", "otokodoushi", "former"],
+    ["kontakinte", "otokodoushi", "former"],
+    ["fuwachan", "sfseikiuchunoko", "former"],
+    ["shibayamadaisuke", "sfseikiuchunoko", "former"]
   ],
   "sources": [
     {
@@ -2517,6 +2573,46 @@
       "source_type": "encyclopedia",
       "published_at": null,
       "checked_at": "2026-12-30"
+    },
+    {
+      "id": "wikipedia:江頭2:50",
+      "source_name": "Wikipedia「江頭2:50」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E9%A0%AD2%3A50",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "wikipedia:コンタキンテ",
+      "source_name": "Wikipedia「コンタキンテ」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%BF%E3%82%AD%E3%83%B3%E3%83%86",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "wikipedia:男同志",
+      "source_name": "Wikipedia「男同志」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E5%90%8C%E5%BF%97",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "wikipedia:フワちゃん",
+      "source_name": "Wikipedia「フワちゃん」",
+      "source_url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AF%E3%81%A1%E3%82%83%E3%82%93",
+      "source_type": "encyclopedia",
+      "published_at": null,
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "fuwachan:nenpyou",
+      "source_name": "フワちゃん OFFICIAL WEBSITE フワちゃん年表",
+      "source_url": "https://fuwachan.com/nenpyou/",
+      "source_type": "official",
+      "published_at": null,
+      "checked_at": "2026-12-31"
     }
   ]
 }
