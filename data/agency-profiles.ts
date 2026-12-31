@@ -344,6 +344,11 @@ export const agencyProfiles: Record<string, AgencyProfile> = {
     ],
     sources: [
       { label: "3PEACE 公式サイト", url: "https://www.3peace-inc.com/about/" },
+      {
+        label:
+          "note「お笑い芸人のいる事務所ってどんなものがあるんでしょうか」（星野梟月）",
+        url: "https://note.com/owlstear/n/n36fc937520c0",
+      },
     ],
   },
   "batten-arakawa": {
