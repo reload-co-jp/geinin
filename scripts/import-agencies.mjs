@@ -127,7 +127,8 @@ export const AGENCIES = {
     members: (html) =>
       names(
         html,
-        /<p class="member">\s*<ruby>\s*<rb>([^<]+)<\/rb>\s*<rt>([^<]*)<\/rt>/g
+        // 「きいた」のような仮名だけの名前には <ruby> が付かない
+        /<p class="member">\s*(?:<ruby>\s*<rb>)?([^<\s][^<]*)(?:<\/rb>\s*<rt>([^<]*)<\/rt>)?/g
       ),
   },
   jinrikisha: {

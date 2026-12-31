@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import { NodeDetail } from "@/components/node-detail"
 import { JsonLd } from "@/components/json-ld"
+import { Moved, movedMetadata } from "@/components/moved"
 import { BloodLink } from "@/app/blood/link"
 import { HeightLink } from "@/app/tokushu/height/link"
 import { M1JudgesLink } from "@/app/tokushu/m1-judges/link"
@@ -28,10 +29,20 @@ import {
 
 type Props = { params: Promise<{ id: string }> }
 
-export const generateStaticParams = () => db.people.map((p) => ({ id: p.id }))
+// 1人の芸人として登録していたが、組に直したもの。旧URLから組のページへ移す（id は同じ）
+const MOVED_TO_GROUP = ["ohtapro-bankaradio"]
+const movedTo = (id: string) =>
+  MOVED_TO_GROUP.includes(id) ? groupById.get(id) : undefined
+
+export const generateStaticParams = () => [
+  ...db.people.map((p) => ({ id: p.id })),
+  ...MOVED_TO_GROUP.map((id) => ({ id })),
+]
 
 export const generateMetadata = async ({ params }: Props) => {
   const { id } = await params
+  const moved = movedTo(id)
+  if (moved) return movedMetadata(`/groups/${id}/`, moved.name)
   const meta = personMeta(id)
   return meta
     ? {
@@ -44,6 +55,8 @@ export const generateMetadata = async ({ params }: Props) => {
 
 const Page = async ({ params }: Props) => {
   const { id } = await params
+  const moved = movedTo(id)
+  if (moved) return <Moved to={`/groups/${id}/`} title={moved.name} />
   const p = personById.get(id)
   if (!p) notFound()
   const agency = agencyName(p.agency_id)

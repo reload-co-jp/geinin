@@ -174,7 +174,7 @@ export const feature: Feature = {
         entry(
           "UCT5BVYrrhS7gD5xzloZ8FhA",
           "バンカラジオ",
-          ["p:ohtapro-bankaradio"],
+          ["g:ohtapro-bankaradio"],
           "2017年にコンビ結成",
           "早稲田大学出身のきいたとやねすけの2人組。「天才小学生」と「最恐の母」のやりとりを描くコメディー動画で小学生の人気を集めた。世界中の人に見てもらえる動画を作ることを目標に掲げている。",
           [

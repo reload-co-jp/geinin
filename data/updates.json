@@ -231,6 +231,14 @@
       "source_type": "media",
       "published_at": "2026-12-22",
       "checked_at": "2026-12-30"
+    },
+    {
+      "id": "hugkum:bankaradio",
+      "source_name": "HugKum「バンカラジオ」インタビュー",
+      "source_url": "https://hugkum.sho.jp/576288",
+      "source_type": "media",
+      "published_at": null,
+      "checked_at": "2026-12-31"
     }
   ],
   "people": {
@@ -401,6 +409,12 @@
     },
     "y74": {
       "aliases": ["井本貴史"]
+    },
+    "ohtapro-bankaradio-1": {
+      "birthplace": "千葉県"
+    },
+    "ohtapro-bankaradio-2": {
+      "birthplace": "神奈川県"
     }
   },
   "groups": {
@@ -667,6 +681,10 @@
       ],
       "dissolution_date": "2026-12-01",
       "activity_status": "disbanded"
+    },
+    "ohtapro-bankaradio": {
+      "formation_date": "2017",
+      "source_ids": ["hugkum:bankaradio"]
     }
   }
 }

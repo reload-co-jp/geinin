@@ -12415,7 +12415,16 @@
       "url": "https://www.ohtapro.co.jp/talent/bankaradio.html",
       "name": "バンカラジオ",
       "kana": "ばんからじお",
-      "members": [],
+      "members": [
+        {
+          "name": "きいた",
+          "kana": null
+        },
+        {
+          "name": "やねすけ",
+          "kana": null
+        }
+      ],
       "photo": "/images/photos/ohtapro-bankaradio.webp"
     },
     {
