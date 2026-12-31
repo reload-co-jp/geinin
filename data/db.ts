@@ -231,6 +231,7 @@ export const db: Db = {
     { id: "otona-gakugeikai", name: "劇団大人の学芸会" },
     { id: "bm", name: "BMコーポレーション" },
     { id: "okawa", name: "大川興業" },
+    { id: "bampeiyu", name: "ばんぺいゆマネジメント" },
     { id: "ccstation", name: "CC.STATION" },
     { id: "always", name: "ALWAYS" },
     { id: "island", name: "アイランドプロモーション" },
