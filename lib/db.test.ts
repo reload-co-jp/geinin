@@ -106,3 +106,10 @@ test("開催ページには決勝に届かなかった準決勝進出組を載�
     )
   )
 })
+
+test("放送の終わった番組には出演中の芸人を出さない", () => {
+  const id = programIds.find((id) => id === "v:有吉の壁")!
+  const info = nodeInfo(id)!
+  expect(info.links.some((l) => l.label === "出演中")).toBe(false)
+  expect(info.biography).not.toContain("現在も出演中")
+})

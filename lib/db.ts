@@ -74,6 +74,7 @@ import {
   applyAliases,
   factPeriod,
   hasSubstance,
+  isOngoing,
   programAliases,
   programDescription,
   type ProgramFacts,
@@ -340,14 +341,18 @@ const otherTitles = Map.groupBy(programAlias.keys(), (t) =>
 const programInfo = (nodeId: string): NodeInfo | null => {
   const node = graph.nodes.get(nodeId)
   if (node?.kind !== "program") return null
-  const links = linkInfos(graph, edgeIndex, nodeId).map((l) => {
+  const f = programFactsOf(nodeId)
+  const period = f && factPeriod(f)
+  // 芸人側の記載が「出演中」のままでも、番組側の期間で終わっていれば過去の出演とする
+  const ended = !!period && !isOngoing(period)
+  const links = linkInfos(graph, edgeIndex, nodeId).map((link) => {
+    const l =
+      ended && link.label === "出演中" ? { ...link, label: "過去に出演" } : link
     const note = programDump.nodes[l.other]?.items.find(
       (p) => p.title === node.label
     )?.note
     return note ? { ...l, period: note } : l
   })
-  const f = programFactsOf(nodeId)
-  const period = f && factPeriod(f)
   const facts: [string, string][] = [
     ["放送局", f?.stations.join("、") ?? ""],
     ["放送期間", period ?? ""],
