@@ -761,12 +761,36 @@ export const agencyListed = (agencyId: string) => ({
     (p) => p.agency_id === agencyId && !isThin(`p:${p.id}`)
   ),
 })
-// 一覧に載る芸人・コンビがこれ未満の事務所ページは noindex にする
+// 一覧に載る芸人・コンビがこれ未満の事務所ページには、isThin のものも含めて全員を並べる
 const AGENCY_MIN_LISTED = 5
-export const agencyIndexable = (agencyId: string) => {
+export const agencyEnoughListed = (agencyId: string) => {
   const { groups, people } = agencyListed(agencyId)
   return groups.length + people.length >= AGENCY_MIN_LISTED
 }
+// 事務所ごとの組数。活動中のコンビ・グループと、そのメンバーではない芸人（ピン）を
+// それぞれ1組と数える
+const agencyActs = new Map<string, number>()
+for (const x of [
+  ...db.groups.filter((g) => !g.dissolution_date),
+  ...db.people.filter(
+    (p) =>
+      !(groupsOfPerson.get(p.id) ?? []).some((m) => {
+        const g = groupById.get(m.group_id)
+        return (
+          m.status === "current" &&
+          g?.agency_id === p.agency_id &&
+          !g?.dissolution_date
+        )
+      })
+  ),
+])
+  if (x.agency_id)
+    agencyActs.set(x.agency_id, (agencyActs.get(x.agency_id) ?? 0) + 1)
+
+// 2組以上が所属する事務所ページを検索に出す。1組以下は noindex にする
+const AGENCY_MIN_ACTS = 2
+export const agencyIndexable = (agencyId: string) =>
+  (agencyActs.get(agencyId) ?? 0) >= AGENCY_MIN_ACTS
 
 // 番組ページを持つ番組（2組以上が出演）
 export const programIds = [...graph.nodes.values()]
