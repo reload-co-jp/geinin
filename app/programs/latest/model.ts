@@ -26,7 +26,7 @@ const NOT_THEM = new Set([
   "たむたむ",
   "りゅうのすけ",
 ])
-const comedianOf = (name: string) =>
+export const comedianOf = (name: string) =>
   NOT_THEM.has(name) ? null : nodeOfTvName(name)
 
 // 芸人の出演が1組も確かめられない回は載せない
