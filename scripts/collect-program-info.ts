@@ -11,7 +11,7 @@ import {
   type ProgramInfoDump,
 } from "@/lib/program-info"
 import type { ProgramsDump } from "@/lib/programs"
-import { fetchPages } from "./wikipedia"
+import { fetchPages, type Page } from "./wikipedia"
 
 const OUT = new URL("../data/program-info.json", import.meta.url)
 const all = process.argv.includes("--all")
@@ -30,11 +30,27 @@ const targets = [...count]
   .filter(([t, n]) => n >= 2 && !done.has(t) && !/[[\]{}|<>#]/.test(t))
   .map(([t]) => t)
 
+// 長い番組名が続くと URL が長すぎて 414 になるので、URL にしたときの長さで区切る
+const MAX_URL_CHARS = 5500
+const chunksOf = (titles: string[]) => {
+  const chunks: string[][] = [[]]
+  let size = 0
+  for (const t of titles) {
+    const n = encodeURIComponent(`${t}|`).length
+    if (size + n > MAX_URL_CHARS) {
+      chunks.push([])
+      size = 0
+    }
+    chunks.at(-1)!.push(t)
+    size += n
+  }
+  return chunks
+}
+
 const lookUp = async (titles: string[], suffix = "") => {
-  const pages = await fetchPages(
-    titles.map((t) => t + suffix),
-    true
-  )
+  const pages = new Map<string, Page | undefined>()
+  for (const chunk of chunksOf(titles.map((t) => t + suffix)))
+    for (const [k, v] of await fetchPages(chunk, true)) pages.set(k, v)
   return titles.filter((t) => {
     const page = pages.get(t + suffix)
     if (!page || page.missing || !isSameProgram(t, page.title)) return true

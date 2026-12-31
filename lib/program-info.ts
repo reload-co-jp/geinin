@@ -106,14 +106,14 @@ const names = (value: string | undefined) => [
       .map((l) =>
         l
           .replace(/^[^：:]*[：:]/, "")
-          .replace(/(?:ほか|他|など)$/, "")
+          .replace(/(?:ほか|\s他|など)$/, "")
           .trim()
       )
       .filter(
         (l) =>
           l.length >= 2 &&
           l.length <= 20 &&
-          !/[{}[\]|=<>※【】『』「」]|^\d|\d+(?:組|人|名)|別項|別記|皆さん|若手|芸人$|メンバー|アナウンサー$|後述|参照|出演者|年度?$|時代$|曜日?$|レギュラー|ゲスト|^(?:司会|進行|MC|解答者|パネラー|アシスタント|下記|以下)/.test(
+          !/[{}[\]|=<>※【】『』「」]|^\d|\d+(?:組|人|名)|別項|別記|皆さん|週替わり|数名|多数|別人|各界|タレント$|タレントたち|〈|〉|→|^週末|若手|芸人$|メンバー|アナウンサー$|後述|参照|出演者|年度?$|時代$|曜日?$|レギュラー|ゲスト|^(?:司会|進行|MC|解答者|パネラー|アシスタント|下記|以下)/.test(
             l
           )
       )
@@ -153,11 +153,17 @@ export const parseProgramInfo = (
     .map(run)
     .filter((r) => r.period || r.time)
   // 制作の欄や放送局の欄には制作会社・配信サイトも入るので、放送局と分かる名前だけを残す
-  const broadcasters = (...keys: string[]) =>
-    list(...keys).filter(
-      (s) =>
-        BROADCASTER.test(s) && !/スタジオ|映像|企画|サイト|プロダク/.test(s)
-    )
+  const broadcasters = (...keys: string[]) => [
+    ...new Set(
+      list(...keys)
+        .map((s) => s.replace(/(?:。|\s?他)$/, ""))
+        .filter(
+          (s) =>
+            BROADCASTER.test(s) &&
+            !/スタジオ|映像|企画|サイト|プロダク|[。）]|まで/.test(s)
+        )
+    ),
+  ]
   const stations = broadcasters("放送局", "放送チャンネル", "制作局", "製作局")
   return {
     page,
