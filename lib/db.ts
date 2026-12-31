@@ -6,6 +6,7 @@ import wikiProfiles from "@/data/wiki-profiles.json"
 import commonsPhotos from "@/data/commons-photos.json"
 import vipPhotos from "@/data/vip-photos.json"
 import yoshimoto from "@/data/yoshimoto.json"
+import programInfoDump from "@/data/program-info.json"
 import programs from "@/data/programs.json"
 import youtube from "@/data/youtube.json"
 import xDump from "@/data/x.json"
@@ -68,7 +69,16 @@ import {
 } from "@/lib/graph"
 import { linkInfos, termInfo, type NodeInfo } from "@/lib/node-info"
 import type { Confidence } from "@/lib/types"
-import { programDescription, type ProgramsDump } from "@/lib/programs"
+import type { ProgramsDump } from "@/lib/programs"
+import {
+  applyAliases,
+  factPeriod,
+  hasSubstance,
+  programAliases,
+  programDescription,
+  type ProgramFacts,
+  type ProgramInfoDump,
+} from "@/lib/program-info"
 import {
   mergeYoshimoto,
   type YoshimotoDump,
@@ -158,7 +168,10 @@ export const semifinalsUnlinked = unlinkedSemifinals(
     .filter((p) => p.stage === "準決勝" && !m1NodeOf(p.url, p.name))
     .map((p) => ({ name: p.name, competition: M1, year: p.year }))
 )
-const programDump = programs as ProgramsDump
+const programInfos = programInfoDump as ProgramInfoDump
+// 書き方の違う番組名 → まとめ先の番組名
+const programAlias = programAliases(programs as ProgramsDump, programInfos)
+const programDump = applyAliases(programs as ProgramsDump, programAlias)
 export const graph = buildGraph(db, programDump)
 export const edgeIndex = indexEdges(graph)
 
@@ -301,6 +314,28 @@ const sourceInfos = (ids: Iterable<string>): NodeInfo["sources"] =>
       : []
   })
 
+// 番組名（まとめ先）→ 番組記事の事実項目。まとめた名前の側で調べられていてもよい
+const factsByTitle = new Map<string, ProgramFacts>()
+for (const [title, facts] of Object.entries(programInfos.programs)) {
+  const main = programAlias.get(title) ?? title
+  if (main === title || !factsByTitle.has(main)) factsByTitle.set(main, facts)
+}
+export const programFactsOf = (nodeId: string) =>
+  factsByTitle.get(nodeId.slice(2)) ?? null
+export const programInfoFetchedAt = programInfos.fetched_at
+
+// まとめる前に番組ページのあった番組名と、まとめ先のノード id。元の URL は移転先を示すページにする
+export const movedPrograms = [...programAlias].flatMap(([title, main]) =>
+  Object.values((programs as ProgramsDump).nodes).filter(({ items }) =>
+    items.some((p) => p.title === title)
+  ).length >= 2 && graph.nodes.has(programId(main))
+    ? [{ title, to: programId(main) }]
+    : []
+)
+const otherTitles = Map.groupBy(programAlias.keys(), (t) =>
+  programAlias.get(t)!
+)
+
 // テレビ番組ごとの詳細。出演者と、各出演者の Wikipedia 記事に書かれた期間
 const programInfo = (nodeId: string): NodeInfo | null => {
   const node = graph.nodes.get(nodeId)
@@ -311,15 +346,25 @@ const programInfo = (nodeId: string): NodeInfo | null => {
     )?.note
     return note ? { ...l, period: note } : l
   })
+  const f = programFactsOf(nodeId)
+  const period = f && factPeriod(f)
+  const facts: [string, string][] = [
+    ["放送局", f?.stations.join("、") ?? ""],
+    ["放送期間", period ?? ""],
+    ["ジャンル", f?.genres.join("、") ?? ""],
+    ["前番組", f?.previous ?? ""],
+    ["後番組", f?.next ?? ""],
+    ["登録芸人の出演", `${links.length}組`],
+  ]
   return {
     id: nodeId,
     name: node.label,
     reading: "テレビ番組（Wikipedia記載・未照合）",
-    aliases: [],
+    aliases: otherTitles.get(node.label) ?? [],
     status: null,
-    biography: programDescription(node.label, links),
+    biography: programDescription(node.label, links, f),
     finals: null,
-    facts: [["登録芸人の出演", `${links.length}組`]],
+    facts: facts.filter(([, v]) => v),
     links,
     results: [],
     sources: [],
@@ -697,7 +742,8 @@ const buildNodeInfo = (nodeId: string): NodeInfo | null => {
 // なったページの大半がこれに当たるので、サイトマップや事務所ページの一覧から外す。
 // 番組はそのまま noindex にする。芸人・グループの noindex は isNoindex で決める
 // （検索流入のあるページがあるため）
-// - 番組: 出演の登録が2組だけ
+// - 番組: 出演の登録が2組だけで、番組記事から局・放送時期・出演者などの事実も取れていないもの。
+//   同じ人が重複登録されていることがあるので、組数は元の記事の数で数える
 // - 芸人・グループ: M-1 エントリー一覧から取り込んだだけのような、名前・事務所・
 //   コンビのメンバー構成と予選序盤の結果しか無いもの。関係はコンビの所属だけ、
 //   プロフィール項目は種別・事務所・結成・活動状況だけ、賞レースは M-1 の
@@ -714,8 +760,15 @@ const LIGHT_FACTS = new Set([
 const EARLY_STAGES = new Set(["1回戦", "2回戦"])
 const thinCache = new Map<string, boolean>()
 export const isThin = (nodeId: string) => {
-  if (nodeId.startsWith("v:"))
-    return (edgeIndex.get(nodeId) ?? []).length < MIN_PROGRAM_CAST
+  if (nodeId.startsWith("v:")) {
+    const pages = new Set(
+      (edgeIndex.get(nodeId) ?? []).map(
+        (e) => programDump.nodes[e.source]?.page
+      )
+    )
+    const facts = programFactsOf(nodeId)
+    return pages.size < (facts && hasSubstance(facts) ? 2 : MIN_PROGRAM_CAST)
+  }
   if (!/^[pg]:/.test(nodeId)) return false
   const cached = thinCache.get(nodeId)
   if (cached !== undefined) return cached

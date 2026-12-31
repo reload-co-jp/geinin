@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { FC } from "react"
+import { ComponentProps, FC } from "react"
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
 import { MediaCharts, RaceChart } from "@/components/charts"
@@ -74,7 +74,11 @@ const homeOrder = new Map(
 const MIN_DATED_PROGRAMS = 3
 
 // 芸人・グループ詳細ページ本体（サーバー側で生成）
-export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
+// extra: ページごとの節（番組の放送時期など）
+export const NodeDetail: FC<{
+  nodeId: string
+  extra?: ComponentProps<typeof Profile>["extra"]
+}> = ({ nodeId, extra = [] }) => {
   const info = nodeInfo(nodeId)
   if (!info) notFound()
   const homonyms = sameName(nodeId)
@@ -408,6 +412,7 @@ export const NodeDetail: FC<{ nodeId: string }> = ({ nodeId }) => {
         factHrefs={factHrefs}
         resultHref={resultHref}
         extra={[
+          ...extra,
           ...(gei.length > 0
             ? [
                 {

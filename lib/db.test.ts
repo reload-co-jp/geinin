@@ -7,10 +7,12 @@ import {
   isNoindex,
   isThin,
   nodeInfo,
+  programFactsOf,
   programIds,
   raceStagesOf,
 } from "@/lib/db"
 import { relationSummary } from "@/lib/node-info"
+import { hasSubstance } from "@/lib/program-info"
 
 test("biography 未登録なら登録データから紹介文を組み立てる", () => {
   const g = db.groups.find((g) => g.name === "ココリコ")!
@@ -40,9 +42,12 @@ test("情報の少ないページだけを isThin とする", () => {
   const g2 = nodeInfo("g:yoshimoto-m1-45195")!
   expect(g2.links.every((l) => l.kind === "member")).toBe(true)
   expect(isThin("g:yoshimoto-m1-45195")).toBe(true)
-  const casts = programIds.map((id) => (edgeIndex.get(id) ?? []).length)
-  const thinPrograms = programIds.filter(isThin)
-  expect(thinPrograms.length).toBe(casts.filter((n) => n < 3).length)
+  const cast = (id: string) => (edgeIndex.get(id) ?? []).length
+  // 出演が2組だけの番組は、番組記事の事実がそろっているときだけ検索に出す
+  for (const id of programIds.filter((id) => cast(id) < 3)) {
+    const facts = programFactsOf(id)
+    if (!isThin(id)) expect(facts && hasSubstance(facts)).toBe(true)
+  }
   expect(isThin("x:m1-2001")).toBe(false)
 })
 

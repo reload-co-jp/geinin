@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { FC } from "react"
 import { AdSplit } from "@/components/ad-split"
-import { edgeIndex, graph, programIds } from "@/lib/db"
+import { edgeIndex, graph, isThin, programIds } from "@/lib/db"
 import { nodeHref } from "@/lib/graph"
 import { InArticleAd } from "@/components/in-article-ad"
 
@@ -12,10 +12,8 @@ export const metadata = {
   alternates: { canonical: "/programs/" },
 }
 
-// 一覧は5組以上が出演した番組に絞る（全件だと1ページが1MBを超える）。
-// 2〜4組の番組ページへは各芸人のページからリンクする
-const MIN_CAST = 5
-
+// 検索に出す番組をすべて並べ、出演者の少ない番組ページにも一覧からたどれるようにする。
+// noindex の番組（出演者が少なく、番組の情報も無いもの）へは各芸人のページからだけリンクする
 // 登録芸人の出演が多い順
 const list = programIds
   .map((id) => ({
@@ -23,7 +21,7 @@ const list = programIds
     name: graph.nodes.get(id)!.label,
     count: edgeIndex.get(id)?.length ?? 0,
   }))
-  .filter((p) => p.count >= MIN_CAST)
+  .filter((p) => !isThin(p.id))
   .toSorted((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ja"))
 
 const Page: FC = () => (
@@ -32,9 +30,9 @@ const Page: FC = () => (
   >
     <h1 className="section-title">テレビ番組から探す（{list.length}番組）</h1>
     <p style={{ fontSize: ".85rem", color: "var(--muted)" }}>
-      登録芸人の{MIN_CAST}組以上が出演した番組（全{programIds.length}
-      番組のうち）。出演情報は各芸人の Wikipedia
-      記事から集めたもので、出典との照合はしていません。
+      登録芸人の出演が多い順（全{programIds.length}
+      番組のうち、出演者か番組の情報がそろった番組）。出演情報は各芸人の
+      Wikipedia 記事から集めたもので、出典との照合はしていません。
     </p>
     <p>
       <Link href="/programs/latest/">
@@ -55,7 +53,7 @@ const Page: FC = () => (
         >
           {part.map((p) => (
             <li key={p.id}>
-              <Link className="chip" href={nodeHref(p.id)}>
+              <Link className="chip" href={nodeHref(p.id)} prefetch={false}>
                 {p.name}
                 <small>{p.count}組</small>
               </Link>
