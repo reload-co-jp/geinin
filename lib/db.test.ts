@@ -82,12 +82,14 @@ test("事務所ページには isThin でない芸人・コンビだけを載せ
   expect(agencyIndexable("yoshimoto")).toBe(true)
 }, 60_000)
 
-test("説明のある事務所ページは検索に出し、説明も登録も少ない事務所は出さない", () => {
+test("2組以上が所属する事務所ページだけを検索に出す", () => {
   const ids = new Set(db.agencies.map((a) => a.id))
   for (const id of Object.keys(agencyProfiles)) {
     expect(ids.has(id), id).toBe(true)
     expect(agencyIndexable(id), id).toBe(true)
   }
+  // 登録はどちらも M-1 のエントリー情報だけ。2組と1組
+  expect(agencyIndexable("artemis")).toBe(true)
   expect(agencyIndexable("always")).toBe(false)
 }, 60_000)
 

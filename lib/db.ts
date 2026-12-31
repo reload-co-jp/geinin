@@ -1,5 +1,4 @@
 // サーバー側（静的生成時）専用。クライアントへは /data/*.json で必要な分だけ配信する
-import { agencyProfiles } from "@/data/agency-profiles"
 import { db as manual } from "@/data/db"
 import agencies from "@/data/agencies.json"
 import debuts from "@/data/debuts.json"
@@ -768,13 +767,30 @@ export const agencyEnoughListed = (agencyId: string) => {
   const { groups, people } = agencyListed(agencyId)
   return groups.length + people.length >= AGENCY_MIN_LISTED
 }
-// 検索に出す事務所ページ。一覧に載る芸人・コンビが足りなくても、事務所の説明
-// （data/agency-profiles.ts）があり、登録が AGENCY_MIN_LISTED 以上あれば出す
+// 事務所ごとの組数。活動中のコンビ・グループと、そのメンバーではない芸人（ピン）を
+// それぞれ1組と数える
+const agencyActs = new Map<string, number>()
+for (const x of [
+  ...db.groups.filter((g) => !g.dissolution_date),
+  ...db.people.filter(
+    (p) =>
+      !(groupsOfPerson.get(p.id) ?? []).some((m) => {
+        const g = groupById.get(m.group_id)
+        return (
+          m.status === "current" &&
+          g?.agency_id === p.agency_id &&
+          !g?.dissolution_date
+        )
+      })
+  ),
+])
+  if (x.agency_id)
+    agencyActs.set(x.agency_id, (agencyActs.get(x.agency_id) ?? 0) + 1)
+
+// 2組以上が所属する事務所ページを検索に出す。1組以下は noindex にする
+const AGENCY_MIN_ACTS = 2
 export const agencyIndexable = (agencyId: string) =>
-  agencyEnoughListed(agencyId) ||
-  (agencyId in agencyProfiles &&
-    [...db.groups, ...db.people].filter((x) => x.agency_id === agencyId)
-      .length >= AGENCY_MIN_LISTED)
+  (agencyActs.get(agencyId) ?? 0) >= AGENCY_MIN_ACTS
 
 // 番組ページを持つ番組（2組以上が出演）
 export const programIds = [...graph.nodes.values()]
